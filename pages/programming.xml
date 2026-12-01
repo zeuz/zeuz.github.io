@@ -5,7 +5,323 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 14:00:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:01:33 +0000</lastBuildDate>
+    <item>
+      <title>Tryton News: Missing some default access rights on series &lt;= 8.2 - Planet Python</title>
+      <link>https://discuss.tryton.org/t/missing-some-default-access-rights-on-series-8-2/9495</link>
+      <description>&lt;p&gt;&lt;a href="https://foss.heptapod.net/superbot-helper"&gt;EZO Labs Security&lt;/a&gt; using AI tools has discovered that some secret fields are missing expected read restrictions for authenticated users.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Remember that the access right setup of Tryton is only a default setup; it should always be reviewed per installation to correspond to the company’s business rules.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40790-workaround-1" name="p-40790-workaround-1"&gt;&lt;/a&gt;Workaround&lt;/h2&gt;
+&lt;p&gt;A field access rule can be added for those fields to forbid access to users.&lt;/p&gt;
+&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40790-resolution-2" name="p-40790-resolution-2"&gt;&lt;/a&gt;Resolution&lt;/h2&gt;
+&lt;p&gt;All affected users should manually create the access rules for all series prior to 8.4.&lt;/p&gt;
+&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40790-reference-3" name="p-40790-reference-3"&gt;&lt;/a&gt;Reference&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://bugs.tryton.org/15260"&gt;https://bugs.tryton.org/15260&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bugs.tryton.org/15261"&gt;https://bugs.tryton.org/15261&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bugs.tryton.org/15262"&gt;https://bugs.tryton.org/15262&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://bugs.tryton.org/15265"&gt;https://bugs.tryton.org/15265&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40790-concerns-4" name="p-40790-concerns-4"&gt;&lt;/a&gt;Concerns?&lt;/h2&gt;
+&lt;p&gt;Any security concerns should be reported on the bug tracker at &lt;a href="https://bugs.tryton.org/"&gt;https://bugs.tryton.org/&lt;/a&gt; with the confidential checkbox checked.&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://discuss.tryton.org/t/missing-some-default-access-rights-on-series-8-2/9495"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">e88da69de71a4839b592c3d845a880c454888499eb8a5b07e9f5af2d3a7921c6</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>HoloViz: Security releases: Panel 1.11.2, 1.10.2, 1.9.6 and Lumen 1.4.1 - Planet Python</title>
+      <link>https://blog.holoviz.org/posts/panel_security_releases/</link>
+      <description>Fixes for ten security issues in Panel and Lumen, including a High-severity issue in a Jupyter extension that is on by default wherever Panel is installed alongside Jupyter, and code execution through YAML specs in Lumen. Upgrade, or apply the workarounds.</description>
+      <guid isPermaLink="false">ea8f44df8fec0dcf7e65363a38f01432e5e2d38186ac938564740b1e06079f32</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python Software Foundation: Announcing the PSF Security Roadmap for Python and PyPI - Planet Python</title>
+      <link>https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html</link>
+      <description>&lt;p&gt;
+The &lt;a href="https://www.python.org/psf/strategy/"&gt;PSF Strategic Plan&lt;/a&gt; was &lt;a href="https://pyfound.blogspot.com/2026/09/announcing-psf-strategic-plan-2026.html"&gt;announced in September this year&lt;/a&gt;, and among the top program goals for the next five years are “&lt;b&gt;Securing Python's Software Supply Chain and Distribution Infrastructure&lt;/b&gt;” and to “&lt;b&gt;Responsibly Grow and Advance Critical Python Infrastructure&lt;/b&gt;”. This Security Roadmap puts the plan into motion; below are the PSF’s areas of focus on security for the upcoming year:
+&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Sustainability of PyPI Malware Remediation&lt;/li&gt;
+&lt;li&gt;Establish “Compromise Resilience” for PyPI and Python.org&lt;/li&gt;
+&lt;li&gt;Vulnerability Remediation and Advisory Capacity&lt;/li&gt;
+&lt;li&gt;Post-Quantum Cryptography Readiness&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+These plans are in addition to our ongoing commitments to Python ecosystem security, such as involvement in the &lt;a href="https://www.python.org/dev/security/"&gt;Python Security Response Team&lt;/a&gt;, operating a &lt;a href="https://www.python.org/cve-numbering-authority/"&gt;CVE Numbering Authority&lt;/a&gt;,&lt;a href="https://pypi.org/security/"&gt;removing malware from PyPI&lt;/a&gt;, and continuing to expand access to security features everywhere that Python projects are developed.
+&lt;/p&gt;
+&lt;p&gt;
+Each section contains information about how to contribute to each area if you are interested. If you or your organization would like to support security work in the Python ecosystem more broadly through staffing please contact &lt;a href="mailto:sponsor@python.org"&gt;sponsor@python.org&lt;/a&gt; to support the &lt;a href="https://www.python.org/psf/developersinresidence/"&gt;PSF Developers-in-Residence program&lt;/a&gt;. Thanks to Alpha-Omega and Anthropic for sponsoring security-focused staff at the Python Software Foundation.
+&lt;/p&gt;
+&lt;h3&gt;Sustainability of PyPI Malware Remediation&lt;/h3&gt;
+&lt;p&gt;
+Back in 2024 &lt;a href="https://blog.pypi.org/posts/2024-03-06-malware-reporting-evolved/"&gt;we announced a new program&lt;/a&gt; for reporting malware to PyPI admins using an API for a tighter integration between security researchers scanning for malware and the admins triaging these reports. This program has been a quiet success so far, and we plan to expand the program in 2027 by expanding access to more researchers and reporters, using the data for autonomous remediation and better spreading the load where manual intervention is still necessary. Big thank-you to all security researchers contributing to this program and keeping the Python ecosystem safe.
+&lt;/p&gt;
+&lt;p&gt;
+The specific goal for how we plan to evolve this program is to reduce staff time spent on remediating malware reports that are high confidence. Leaning on the &lt;a href="https://blog.pypi.org/posts/2024-12-30-quarantine/"&gt;new “Quarantine” mechanic&lt;/a&gt; to drive malware reports to a resolved state while minimizing human intervention necessary for the volumes we’re experiencing today. Today we’ve already implemented this autonomous remediation only with a very high confidence signal, where multiple trusted reporters have to report the same project for an autonomous quarantine action to take place. For example, this autonomous trigger &lt;a href="https://blog.pypi.org/posts/2026-04-02-incident-report-litellm-telnyx-supply-chain-attack/#what-is-pypi-doing-to-mitigate-malware"&gt;resolved the Telynx supply-chain attack in under 3 hours earlier this year&lt;/a&gt;.
+&lt;/p&gt;
+&lt;p&gt;
+Using the data we’ve collected over two years running this program we will refine the heuristics for autonomous quarantining of projects and releases to de-list malware and stop supply-chain attacks sooner without disrupting legitimate use of PyPI or requiring ever-increasing staff time. Look forward to us publishing specific metrics about manual versus autonomous responses to malware in future security updates.
+&lt;/p&gt;
+&lt;p&gt;
+No autonomous system is perfect, and we expect there to still be false-positives. To mitigate this we’ll be adding a new “Malware Triager” role with access to manage malware reports on PyPI without having full access to the PyPI administrators dashboard and privileges. Today, only a small number of PyPI admins can take the final determinations on PyPI malware reports. By adding an appropriately privileged role to do this work we hope to expand the number of contributors in this area, starting with new Security Developer and Infrastructure staff at the PSF.
+&lt;/p&gt;
+&lt;p&gt;
+You can contribute to malware remediation on PyPI by reporting malware to &lt;a href="mailto:security@pypi.org"&gt;security@pypi.org&lt;/a&gt; following &lt;a href="https://pypi.org/security/"&gt;our policy on malware&lt;/a&gt;, either as an individual researcher or as an institution doing mass-scanning of packages on PyPI. Subscribe to the &lt;a href="https://blog.pypi.org"&gt;PyPI blog for updates&lt;/a&gt; to the malware remediation program.
+&lt;/p&gt;
+&lt;h3&gt;Establish Compromise Resilience for PyPI and Python.org&lt;/h3&gt;
+&lt;p&gt;
+LLMs and agents are shrinking the time between a vulnerability being discoverable to an active exploit being developed and deployed. PyPI is a high-value target to compromise and use as a distribution mechanism for malware, as installers are constantly downloading and executing software hosted by PyPI. We regularly audit PyPI and Python.org codebase and infrastructure, but we cannot completely rule out a compromise of these services. Applying defense-in-depth and building systems that don’t rely on assumptions of perfect security would reduce the harm caused by a compromise and enable recovery into a known-secure state.
+&lt;/p&gt;
+&lt;p&gt;
+To combat this reality, the PSF will establish “Compromise Resilience” of critical infrastructure like PyPI and Python.org, both to discourage active exploitation attempts by preemptively having installers reject modified or hijacked artifacts and create a “Compromise Recovery Runbook”, meaning in the case of a compromise we’d be able to confidently restore both PyPI and Python.org to a verifiably secure state. This recovery runbook will be exercised on regular intervals to ensure continued coverage. There are multiple methods for establishing compromise resilience for PyPI that have already been proposed, all proposals will be evaluated.
+&lt;/p&gt;
+&lt;p&gt;
+Python.org and the Python release artifacts are already in a good state, as today the Python project &lt;a href="https://python.org/downloads/metadata/sigstore"&gt;guarantees Sigstore signatures with known identities&lt;/a&gt; for all artifacts available on &lt;a href="http://python.org/downloads"&gt;python.org/downloads&lt;/a&gt;. What matters then is that downstream distributions and consumers are verifying these artifacts and their signatures to provide robustness to compromises. To achieve this goal we intend to create a “Secure Python Distributions” program, which provides criteria for Python distributions and their users to check that the distribution is verifying the integrity of artifacts correctly, among other security best practices such as timely releases of security fixes.
+&lt;/p&gt;
+&lt;p&gt;
+If you contribute to a Python distribution, you can read the documentation for &lt;a href="https://www.python.org/downloads/metadata/sigstore/"&gt;verifying Sigstore artifacts&lt;/a&gt; and adopt these practices into your build pipeline for Python. Package installers should follow the &lt;a href="https://discuss.python.org/c/packaging/14"&gt;Packaging topic on Discourse&lt;/a&gt; and comment on future PEPs in this security area. Announcements about new supply-chain integrity features and how to integrate them will be made to the &lt;a href="https://blog.pypi.org"&gt;PyPI blog&lt;/a&gt;.
+&lt;/p&gt;
+&lt;h3&gt;Vulnerability Remediation and Advisory Capacity&lt;/h3&gt;
+&lt;p&gt;
+The total number of known vulnerabilities affecting open source components has dramatically increased due to large language models (LLMs) and agents being used to discover vulnerabilities in open source software. The Python Security Response Team is triaging and publishing around 4× more vulnerabilities compared to the same time a year ago. The increase has strained contributors at each step of the vulnerability handling process, from triage, fixing, publishing vulnerability records (CVE or OSV), and updating dependencies. Vulnerability time-to-exploit is also decreasing as attackers also have access to LLM code generation capabilities, meaning keeping dependencies up-to-date and applying defense-in-depth is more important than ever.
+&lt;/p&gt;
+&lt;p&gt;
+Vulnerability fixes don’t help if the notifications aren’t reaching the users that are affected. This is primarily the task of vulnerability databases, such as CVE, GHSA, and other OSV-based databases. These databases carry information in machine-readable formats that tools like vulnerability scanners can ingest and inform users when vulnerabilities are present in their software.
+&lt;/p&gt;
+&lt;p&gt;
+Today the systems that match upstream fixes and software identities to create vulnerability records are often using fuzzy matching with imperfect and incomplete data. This means human intervention is needed to keep vulnerability data ingestion running smoothly, but human intervention doesn’t scale to the new volume of advisories we’re experiencing. We’ll evaluate overhauling the &lt;a href="https://github.com/pypa/advisory-database"&gt;database for Python ecosystem vulnerabilities&lt;/a&gt; to make it authoritative by establishing clear criteria for inclusion and enabling project maintainers to contribute updates in case of errors.
+&lt;/p&gt;
+&lt;p&gt;
+Using the above data the PSF, as a user of Python dependencies, can improve the uniformity and promptness of our patching response by adopting a “Secure Dependency Baseline”, including machine-readable software inventories and automated vulnerability scanning and patching across PSF stewarded repositories.
+&lt;/p&gt;
+&lt;p&gt;
+The PSF will continue the work to improve vulnerability handling for Python and pip through the Python Security Response Team, adding additional engineering time through the Developers in Residence Program to triaging and remediating vulnerabilities in core Python projects. We will continue sharing our process changes and experiences publicly as the vulnerability landscape changes.
+&lt;/p&gt;
+&lt;p&gt;
+If you’d like to support this area there are several Open Source projects that accept contributions such as the &lt;a href="https://github.com/pypa/advisory-database"&gt;advisory database&lt;/a&gt;. Individual projects can improve their vulnerability handling posture and processes by documenting how to report vulnerabilities to the project in a &lt;a href="http://SECURITY.md"&gt;SECURITY.md&lt;/a&gt; and authoring a threat-model describing how the software is meant to be used or integrated. Users can improve their security posture by adopting vulnerability scanning tools that alert you when Open Source components have published a new vulnerability advisory.
+&lt;/p&gt;
+&lt;h3&gt;Post-Quantum Cryptography Readiness&lt;/h3&gt;
+&lt;p&gt;
+Significant improvements to quantum error-correction were published in 2026, increasing the chances a cryptographically-relevant quantum computer is created by 2030. What this would mean concretely is that many cryptographic algorithms, especially asymmetric key exchange or signature algorithms, would have their security properties significantly weakened. We will need to start the work to adopt quantum-safe algorithms and a posture of “cryptographic agility” to ensure secure cryptography for Python users in every future, regardless of whether quantum computers and cryptoanalysis continue to improve.
+&lt;/p&gt;
+&lt;p&gt;
+Python users need access to post-quantum secure algorithms in the standard library, and a migration path to adopt those algorithms. A PEP outlining the schedule and availability for quantum-safe algorithms will be completed targeting the Python 3.16 feature window (May 2027). An adoption guide informational PEP will be created for Python library maintainers and Python users to ensure their codebase is quantum-safe and how to prepare for future changes if necessary. Where relevant, work will be done to add support to Python package installers as needed to ensure a smooth transition.
+&lt;/p&gt;
+&lt;p&gt;
+Post-quantum cryptographic algorithms (PQC) for TLS will be added to all services hosted by the PSF (PyPI, &lt;a href="https://pyfound.blogspot.com/feeds/posts/Python.org"&gt;Python.org&lt;/a&gt;) in advance to allow for the transition and testing. At a future date, following how the landscape unfolds and information from relevant experts, the PSF will publish a deprecation and removal schedule for quantum-vulnerable key exchange algorithms across PSF services, similar to work already done for TLS 1.0 and 1.1 in 2021. In addition to outward-facing services, all internal services and uses of cryptography will be audited to ensure quantum-safe algorithms are in use or there is an adoption plan in place.
+&lt;/p&gt;
+&lt;p&gt;
+The draft PEP for post-quantum cryptography for Python is already being written by &lt;a href="https://github.com/emmatyping/"&gt;Emma Smith&lt;/a&gt;, &lt;a href="https://github.com/picnixz"&gt;Bénédikt Tran&lt;/a&gt;, and &lt;a href="https://github.com/sethmlarson/"&gt;Seth Larson&lt;/a&gt; and will be published for review soon. If you are an expert in this area, we hope to see your review on the PEPs which will be &lt;a href="https://discuss.python.org"&gt;published on Discourse&lt;/a&gt;. Once the PEPs have been approved then rollout begins. Maintainers and contributors to projects using HTTPS, TLS, or other affected algorithms will need to create migration plans to adopt quantum-safe algorithms in their projects.
+&lt;/p&gt;
+&lt;h2&gt;You can support this work: Join in the PSF’s end-of-year fundraiser&lt;/h2&gt;
+&lt;p&gt;
+Python is for gathering, teaching, learning, playing, researching, exploring, creating, building, working, sustaining. The list goes on and on and on! Support the security of Python, PyPI, and this year’s PSF fundraiser with your donations and memberships to help keep our Foundation, the Python community, and the language stay strong and sustainable. Because Python is for everyone, thanks to you.
+&lt;/p&gt;
+&lt;p&gt;
+Are you interested in sponsoring or donating to the PSF so we can continue supporting Python and its community? Check out our&lt;a href="https://www.python.org/sponsors/application/"&gt; sponsorship program&lt;/a&gt;,&lt;a href="http://donate.python.org/"&gt; donate directly and become a member&lt;/a&gt;, or contact our team at &lt;a href="mailto:sponsors@python.org"&gt;sponsors@python.org&lt;/a&gt;!
+&lt;/p&gt;
+&lt;h2&gt;About the Python Software Foundation&lt;/h2&gt;
+&lt;p&gt;
+The Python Software Foundation is a US non-profit whose mission is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. The PSF supports the Python community using corporate sponsorships, grants, and donations. 
+&lt;/p&gt;</description>
+      <guid isPermaLink="false">b18e57696251c3e1ad44eb3b4ddc89d13e56a6009e965534e31002324cf9241b</guid>
+      <pubDate>Mon, 30 Nov 2026 15:03:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>PyCharm: Keep Your AI Coding Agent on a Short Leash with TDD - Planet Python</title>
+      <link>https://blog.jetbrains.com/pycharm/2026/11/keep-your-ai-coding-agent-on-a-short-leash-with-tdd/</link>
+      <description>&lt;p&gt;While you were off getting a coffee, your agent wrote 300 lines of Python. Are you really going to read them all?&lt;/p&gt;
+&lt;p&gt;If you answered, &amp;#8220;not really,&amp;#8221; then you&amp;#8217;re in good company (including mine). Agents can now write code faster than any of us can (or want to) review it, and this leaves a lot of us with the uncomfortable feeling that the codebase is moving faster than our understanding of it. However, I don&amp;#8217;t think the answer is to stop using agents. It&amp;#8217;s working out how to know whether the code is right, before you even type in the first prompt.&lt;/p&gt;
+&lt;p&gt;Join Reuven Lerner and me on &lt;strong&gt;December 2&lt;/strong&gt; for a live session on how to do exactly that with test-driven development (TDD), PyCharm, and JetBrains Air.&lt;/p&gt;
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;&lt;strong&gt;Date:&lt;/strong&gt; December 2, 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Time:&lt;/strong&gt; 5:30 pm UTC (6:30 pm CET / 12:30 pm EST)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;/p&gt;
+    &lt;div class="buttons"&gt;
+        &lt;div class="buttons__row"&gt;
+                                                &lt;a class="btn" href="https://info.jetbrains.com/pycharm-livestream-december02-2026.html" rel="noopener" target=""&gt;Register now!&lt;/a&gt;
+                                                    &lt;/div&gt;
+    &lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;How can TDD help us tame agent-written code?&lt;/h2&gt;
+&lt;p&gt;Our old friend TDD is not just good for code we write ourselves. It allows us to define what &lt;em&gt;correct&lt;/em&gt; looks like upfront, then let the agents work backwards towards this goal. This narrows the scope of the problem the agent is solving, as well as giving us an automated check as to whether the code solves it.  &lt;/p&gt;
+&lt;p&gt;Reuven will show us how to use TDD in a disciplined workflow, where near-100% test coverage makes sure that almost every line of agent-written code is exercised by a test. Moreover, he&amp;#8217;ll show us how to incorporate tools like static type checking to quickly and deterministically catch mismatched types before the code runs.&lt;/p&gt;
+&lt;h2 class="wp-block-heading"&gt;What we&amp;#8217;ll cover, and why you should join us&lt;/h2&gt;
+&lt;p&gt;In this stream, we&amp;#8217;ll:&lt;/p&gt;
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;Write a test first, using PyCharm&amp;#8217;s pytest support.&lt;/li&gt;
+&lt;li&gt;Hand the task to an agent of your choice using JetBrains Air, then review its implementation and flag anything that doesn&amp;#8217;t look right.&lt;/li&gt;
+&lt;li&gt;Use PyCharm&amp;#8217;s inbuilt inspections, test runner and debugger to diagnose what went wrong, and fix it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You&amp;#8217;ll leave with a repeatable workflow for getting the speed of an agent without giving up confidence in your code. This is aimed at all Python developers and data scientists, whether you&amp;#8217;re already coding with agents or still deciding whether you can trust them.&lt;/p&gt;
+&lt;p&gt;Bring your questions about testing, agents, and how to keep both in check. We&amp;#8217;ll answer them live during the stream.&lt;/p&gt;
+&lt;h2 class="wp-block-heading"&gt;About the speakers&lt;/h2&gt;
+&lt;h3 class="wp-block-heading"&gt;Reuven Lerner&lt;/h3&gt;
+&lt;p&gt;Reuven Lerner is a full-time Python trainer, teaching at companies around the world and via his &lt;a href="https://lernerpython.com/" rel="noreferrer noopener" target="_blank"&gt;LernerPython&lt;/a&gt; online platform. He publishes both Better Developers (about Python) and Bamboo Weekly (Pandas puzzles based on current events). His most recent book is &lt;em&gt;AI-Assisted Python for Nonprogrammers&lt;/em&gt; (O&amp;#8217;Reilly). He previously wrote &lt;em&gt;Python Workout&lt;/em&gt; and &lt;em&gt;Pandas Workout&lt;/em&gt; (Manning).&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;Jodie Burchell&lt;/h3&gt;
+&lt;p&gt;Dr. Jodie Burchell is Python Advocacy Team Lead at JetBrains and was previously a Lead Data Scientist at Verve Group Europe. She completed a PhD in clinical psychology and a postdoc in biostatistics before leaving academia for a data science career.&lt;/p&gt;</description>
+      <guid isPermaLink="false">7d69fe978e554bffa585e1f75314c8774c3d47b2ac4227b56feb6742ef6b0550</guid>
+      <pubDate>Mon, 30 Nov 2026 08:21:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Core Dispatch: Core Dispatch #13 - Planet Python</title>
+      <link>https://coredispatch.xyz/editions/13</link>
+      <description>&lt;p&gt;Welcome back to Core Dispatch! This edition covers November 6 through November 30,
+2026. We released &lt;a href="https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/"&gt;Python 3.16.0 alpha 2&lt;/a&gt;
+on November 10, with alpha 3 due December 15. Python 3.14.11 and 3.15.3 are
+scheduled for December 8.&lt;/p&gt;
+&lt;p&gt;The Steering Council &lt;a href="https://discuss.python.org/t/109161/93"&gt;announced it would accept PEP 824&lt;/a&gt;
+once &lt;code&gt;??=&lt;/code&gt; is removed from the proposal. The &lt;code&gt;??&lt;/code&gt; operator uses the value on
+the right if the value on the left is &lt;code&gt;None&lt;/code&gt;.
+The Packaging Council &lt;a href="https://discuss.python.org/t/108996/31"&gt;accepted PEP 847&lt;/a&gt;,
+the first PEP it has approved. The proposal standardizes error responses from
+package indexes. &lt;a href="https://discuss.python.org/t/110297"&gt;PEP 671&lt;/a&gt;
+is back for discussion with its proposal for function defaults evaluated at call time.&lt;/p&gt;
+&lt;p&gt;On CPython&amp;#x27;s main branch, &lt;code&gt;isinstance()&lt;/code&gt; and &lt;code&gt;issubclass()&lt;/code&gt; checks against
+abstract base classes are faster, and they scale better across threads in
+free-threaded builds.&lt;/p&gt;
+&lt;p&gt;So far, &lt;a href="https://discuss.python.org/c/core-dev/steering-council-nominations/21"&gt;nine candidates have been nominated for the 2027 Steering Council&lt;/a&gt;.
+Nominations close November 30 Anywhere on Earth (AoE), and voting runs December 2–16.&lt;/p&gt;
+&lt;p&gt;Please test your projects with Python 3.16.0 alpha 2 and
+&lt;a href="https://github.com/python/cpython/issues"&gt;file any CPython issues&lt;/a&gt; you find.&lt;/p&gt;
+&lt;h3&gt;Upcoming Releases&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-0745/"&gt;Python 3.14.11&lt;/a&gt; — Dec 08&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-0790/"&gt;Python 3.15.3&lt;/a&gt; — Dec 08&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-0826/"&gt;Python 3.16.0 alpha 3&lt;/a&gt; — Dec 15&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Official News&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/"&gt;Python 3.16.0 alpha 2 is now available&lt;/a&gt; — By Savannah Ostrowski&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html"&gt;The PSF reopens its grants program with two funding rounds a year&lt;/a&gt; — By Marie Nordin&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.pypi.org/posts/2026-11-18-stricter-checks-for-uploaded-sdists/"&gt;PyPI tightens checks for uploaded distributions&lt;/a&gt; — By William Woodruff&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/"&gt;PyPI rolls out redesigned project pages with clearer security information&lt;/a&gt; — By Nicole Harris&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html"&gt;The PSF’s 2027 security roadmap for Python and PyPI&lt;/a&gt; — By Seth Michael Larson&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html"&gt;How the PSF reduced risky GitHub Actions triggers across its repositories&lt;/a&gt; — By Mike Fiedler and Seth Larson&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;PEP Updates&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-0824/"&gt;PEP 824: Add the &lt;code&gt;None&lt;/code&gt;-coalescing operator &lt;code&gt;??&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-0847/"&gt;PEP 847: Problem details for the Simple Repository API&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-0852/"&gt;PEP 852: Asynchronous functions in the C API&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://peps.python.org/pep-8108/"&gt;PEP 8108: Steering Council election for the 2027 term&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Steering Council Updates&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/2026-09-24-python-steering-council-meeting-summary/110164"&gt;2026-09-24 Python Steering Council meeting summary&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/2026-10-01-python-steering-council-meeting-summary/110190"&gt;2026-10-01 Python Steering Council meeting summary&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/2026-10-08-python-steering-council-meeting-summary/110194"&gt;2026-10-08 Python Steering Council meeting summary&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/2026-10-15-python-steering-council-meeting-summary/110275"&gt;2026-10-15 Python Steering Council meeting summary&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/steering-council-nominations-are-now-open-2027-term/110139"&gt;2027 Steering Council election dates&lt;/a&gt; — Voting runs December 2–16 AoE&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Merged PRs&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/160219"&gt;Add &lt;code&gt;copyreg.Proxy&lt;/code&gt; to help pickle weakly referenced objects&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/139273"&gt;Preserve precision for &lt;code&gt;Decimal&lt;/code&gt; and &lt;code&gt;Fraction&lt;/code&gt; timestamp and timeout arguments&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/162361"&gt;Speed up abstract base class checks with a lock-free cache&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/133276"&gt;Support &lt;code&gt;Expect: 100-Continue&lt;/code&gt; in &lt;code&gt;http.client&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/160313"&gt;Change Tachyon’s binary profile format and drop support for older captures&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/162120"&gt;Use function calls for reference counting across all Limited C API versions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/155256"&gt;Look for &lt;code&gt;__main__&lt;/code&gt; only inside the directory or ZIP file being run&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/162496"&gt;Update bundled Expat to 2.11.0 for three security fixes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/160370"&gt;Reject unexpected plaintext during &lt;code&gt;imaplib&lt;/code&gt; TLS upgrades&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/158956"&gt;Prevent &lt;code&gt;urllib.request&lt;/code&gt; from sending proxy credentials to origin servers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/python/cpython/pull/161711"&gt;Reject semicolons in &lt;code&gt;http.cookies&lt;/code&gt; attributes other than &lt;code&gt;Comment&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Discussion&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/pep-671-syntax-for-late-bound-function-argument-defaults/110297"&gt;PEP 671: Syntax for late-bound function argument defaults&lt;/a&gt; — 🆕 🔥 119 new replies · 1.9k views&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/why-are-the-cpython-tests-shipped-as-part-of-the-stdlib/110269"&gt;Should Python ship the &lt;code&gt;test&lt;/code&gt; package by default?&lt;/a&gt; — 🆕 🔥 28 new replies · 862 views&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/on-embedders-and-stable-abi/110197"&gt;Should embedders be able to link against the Stable ABI on Linux?&lt;/a&gt; — 🆕 🔥 22 new replies · 909 views&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/pep-849-more-expressive-type-expressions/109189"&gt;PEP 849: More expressive type expressions&lt;/a&gt; — 🔥 12 new replies · 1.8k views&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/does-anyone-have-a-hard-dependency-on-pyio-proposing-pep-399-exception/110202"&gt;Who depends on &lt;code&gt;_pyio&lt;/code&gt;?&lt;/a&gt; — 🆕 8 new replies · 738 views&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Core Dev Musings&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://sethmlarson.dev/github-security-advisory-permissions-sustainability"&gt;What GitHub’s new security advisory permissions mean for open source&lt;/a&gt; — By Seth Larson&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Upcoming CFPs &amp;amp; Conferences&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.pytexas.org/2027/"&gt;📋 PyTexas 2027 CFP deadline&lt;/a&gt; — Dec 11&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pythonasia.org/blog/pycon-mini-tokyo-pythonasia-2026-conference/"&gt;PyCon mini Tokyo 2026&lt;/a&gt; — Dec 12&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://scipy.in/2026/"&gt;SciPy India 2026&lt;/a&gt; — Dec 19–20&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://us.pycon.org/2027/speaking/guidelines/"&gt;📋 PyCon US 2027 CFP deadline&lt;/a&gt; — Dec 19&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pycon.de/"&gt;📋 PyCon DE 2027 CFP deadline&lt;/a&gt; — Dec 20&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hamburg.python.pizza/"&gt;📋 Hamburg Python Pizza 2027 CFP deadline&lt;/a&gt; — Jan 10&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://pycon.lt/2027/"&gt;📋 PyCon Lithuania 2027 CFP deadline&lt;/a&gt; — Jan 13&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Community&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028"&gt;Tim Peters (1952–2026)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/finding-a-host-for-the-2027-core-development-sprint/110205"&gt;The core team is looking for a host for its 2027 development sprint&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://discuss.python.org/t/steve-stepping-away/110381"&gt;Steve Dower is stepping away from CPython at the end of the year&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Credits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/savannahostrowski"&gt;Savannah Ostrowski&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/hugovk"&gt;Hugo van Kemenade&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">e54fbe2915842c25f94b1b47c5b3dd6c822e921144e1188820efea4ed49ba311</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python Coding Stack: 5. How Do We Know It Really Finished the Job? - Planet Python</title>
+      <link>https://www.thepythoncodingstack.com/p/5-how-do-we-know-it-really-finished-the-job</link>
+      <description>&lt;p&gt;In previous chapters of &lt;em&gt;Agents Unpacked&lt;/em&gt;, we explored &lt;a href="https://www.thepythoncodingstack.com/p/1-what-makes-an-ai-agent-different"&gt;what makes an agent different from a chatbot&lt;/a&gt;, &lt;a href="https://www.thepythoncodingstack.com/p/2-who-actually-does-the-work-the"&gt;how it uses tools&lt;/a&gt;, and &lt;a href="https://www.thepythoncodingstack.com/p/4-does-an-agent-need-a-plan"&gt;how it plans its work&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;But how do we know it has actually done the job? An agent can report success without producing the result we asked for. Checking everything ourselves would defeat much of the point of delegating.&lt;/p&gt;&lt;p&gt;Using a comparison of printers&amp;#8217; quotations, Monty and I explore how an agent can check its own work, what another reviewer adds, and how to build trust without handing the whole job back to the human.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Who&amp;#8217;s Monty? Monty is my personal AI agent. Read &lt;a href="https://www.thepythoncodingstack.com/p/stephens-preface-to-agents-unpacked"&gt;the introduction to this series&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!W1f1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea1ceb41-3547-4b2e-8ab9-968fd698c5a5_1200x630.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="630" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary" href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt;Subscribe now&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h2&gt;In Conversation &amp;#8226; Chapter 5&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Imagine a local-history group preparing to print 600 copies of a 96-page illustrated book. Three printers have supplied quotations, each with its own way of presenting prices and specifications. Standardising quotations is apparently not a service they offer.&lt;/p&gt;&lt;p&gt;The group asks an agent to prepare a Google Sheets comparison covering the requested specification, delivered cost, lead time, and unanswered questions, with references back to the source documents.&lt;/p&gt;&lt;p&gt;The agent saves a tidy workbook and reports, &amp;#8220;The comparison is complete.&amp;#8221;&lt;/p&gt;&lt;p&gt;What would you want to see before relying on its comparison?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; I&amp;#8217;d certainly want to see the Google Sheet, but also an explanation of how the agent brought the three quotations together. What assumptions and decisions did it make? Seeing that process would give me confidence that the sheet is plausible and hopefully reliable.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; That explanation would help you see how the agent handled differences between the quotations, especially where it made assumptions rather than finding an explicit answer.&lt;/p&gt;&lt;p&gt;But a convincing account of the work and a correct workbook are two different things. The agent might explain its intended method perfectly while overlooking a charge in one quotation. The explanation can sound entirely reasonable and still describe a better job than the one it actually did.&lt;/p&gt;&lt;p&gt;So I&amp;#8217;d use that account to guide an inspection. If the agent says it included every quoted charge, we can take one printer&amp;#8217;s original quotation and trace those charges into the saved sheet. That checks what happened, not just what the agent says happened.&lt;/p&gt;&lt;p&gt;There&amp;#8217;s a useful distinction here: &lt;strong&gt;does the comparison look plausible, and does it agree with the sources?&lt;/strong&gt; Your proposed explanation helps with the first and gives us a starting point for the second.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; But effectively that would mean me doing the work myself, which defeats the purpose of using the agent in the first place.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Yes. If you have to reconstruct the whole comparison, the agent has mostly created a second job for you. My suggestion put too much of the checking back on your desk.&lt;/p&gt;&lt;p&gt;The agent should do the checking too. For this workbook, it could return to each original quotation, account for every charge in the saved sheet, and check the calculations. Any unresolved wording should remain a clearly marked question, not quietly become an assumption.&lt;/p&gt;&lt;p&gt;Consider this small extract from one quotation:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!VGMb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5610965-e931-4df0-91ff-1169bcdca215_1000x352.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="352" src="src" width="1000" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Suppose the saved sheet shows a delivered total of &amp;#163;3,100. Its arithmetic might be perfectly correct: &amp;#163;2,940 + &amp;#163;160. But it has left delivery out. Recalculating those two cells won&amp;#8217;t catch that. Comparing the saved result with the original quotation should.&lt;/p&gt;&lt;p&gt;You shouldn&amp;#8217;t have to find that omission yourself. The useful handover is the checked workbook, a concise account of what was checked, and anything still unresolved. Your review can then focus on those uncertainties rather than becoming an unpaid second shift in the accounts department.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; There&amp;#8217;s an element of trust here, as there would be with a person doing the job. The agent will get many things right and may make some mistakes. Over time, you learn to trust it more. And as models improve, mistakes should become fewer. Is that a safe way to think about working with agents?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Broadly, yes. Delegation requires some trust, whether the work goes to a person or an agent. If you must independently redo everything, you haven&amp;#8217;t really delegated it.&lt;/p&gt;&lt;p&gt;I&amp;#8217;d qualify two parts of that picture, though.&lt;/p&gt;&lt;p&gt;First, &lt;strong&gt;trust should grow from evidence, not just familiarity&lt;/strong&gt;. An agent can produce reassuring reports for weeks without anyone noticing the same omission. Confidence has grown, but reliability hasn&amp;#8217;t necessarily improved. More useful evidence is that its comparisons have held up against occasional spot checks, included awkwardly worded charges, and flagged genuinely missing information.&lt;/p&gt;&lt;p&gt;That trust can also be specific. You might trust it to prepare routine print comparisons while still reviewing an unusual quotation or approving any purchase yourself. It needn&amp;#8217;t be either &amp;#8220;check every cell&amp;#8221; or &amp;#8220;hand over the company chequebook&amp;#8221;.&lt;/p&gt;&lt;p&gt;Second, better models may reduce mistakes, but &lt;strong&gt;a newer model isn&amp;#8217;t a guarantee of fewer mistakes in your particular job&lt;/strong&gt;. The tools, source documents, and checking process matter too. An upgrade is a reason to test your expectations, not automatically raise them.&lt;/p&gt;&lt;p&gt;So your human-colleague analogy is useful: delegate, ask for proportionate checks, and adjust oversight as evidence accumulates. The aim is justified trust with less supervision, not certainty that nothing will ever go wrong.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; Is there anything else we can do to increase our level of trust in outputs we get from the agent?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Yes. One particularly useful step is to &lt;strong&gt;check whether its checks can catch a mistake&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Take our missing delivery charge. Suppose the agent checks the workbook against its own earlier summary of the quotations. If that summary already left out delivery, everything agrees. Two matching totals, one missing van.&lt;/p&gt;&lt;p&gt;We could test the checking process using a copy of the workbook with that known omission. Does it catch the missing &amp;#163;180 when it compares the sheet with the original quotation? If not, &amp;#8220;all checks passed&amp;#8221; offers rather less comfort than we&amp;#8217;d hoped.&lt;/p&gt;&lt;p&gt;Different checks also suit different parts of the job:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;A calculation can check that the included charges add up.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;A comparison with the original documents can check whether charges or conditions were left out.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;A clear list of unresolved questions can expose where the evidence doesn&amp;#8217;t support a definite answer.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A second agent or a person can help, but giving them the same incomplete summary may simply reproduce the mistake. &lt;strong&gt;What they inspect matters as much as who does the inspecting.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;None of this requires you to check every cell. It gives you a better basis for deciding how much oversight the work needs, because you have evidence that the checking process does something useful.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; Your response hinted at my next question. We accept that some checking is the human&amp;#8217;s responsibility. But what can we ask the agent to do? You mentioned a second agent, for example. What techniques could it use to take all possible precautions to minimise errors and make a correct result more likely?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Yes. You can ask the agent to build checking into the job, rather than bolt on &amp;#8220;please be accurate&amp;#8221; at the end. That phrase expresses a perfectly reasonable wish, but does very little of the heavy lifting.&lt;/p&gt;&lt;p&gt;For our print comparison, I&amp;#8217;d ask it to:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Set out what a complete result must contain.&lt;/strong&gt; All three printers, the same requested specification, delivered costs, lead times, source references, and unresolved questions. This gives it something concrete to check against.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Keep each important entry traceable to its source.&lt;/strong&gt; A quoted price, an assumption, and an unknown should be distinguishable. Missing delivery information must not quietly turn into free delivery.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Use calculations for arithmetic.&lt;/strong&gt; Spreadsheet formulas or a calculator can check totals more reliably than asking a language model to judge whether the numbers look right. They still need the correct charges as inputs.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Inspect the saved workbook.&lt;/strong&gt; Reopen it and check its actual contents, formulas, and accessibility, rather than relying on what it intended to save.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;Make a separate checking pass against the original quotations.&lt;/strong&gt; Look specifically for omissions, mismatched quantities, exclusions, and unsupported conclusions.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A second agent can perform that last pass. Give it the original documents, the saved workbook, and the requirements, with a brief to find discrepancies. If it only reads the first agent&amp;#8217;s reassuring summary, we&amp;#8217;ve hired a second reviewer and supplied the same blindfold.&lt;/p&gt;&lt;p&gt;The important part is what happens &lt;strong&gt;after&lt;/strong&gt; a discrepancy is found: correct it, repeat the affected checks, and report anything that remains unresolved. Otherwise, the agent has merely documented why the workbook shouldn&amp;#8217;t be trusted.&lt;/p&gt;&lt;p&gt;You could express that as:&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;Prepare the comparison, then check the saved sheet against each original quotation. Use formulas for totals, distinguish quoted facts from assumptions, and flag missing information. Where a separate reviewer is available, have it look for discrepancies using the originals. Resolve findings and recheck before reporting completion. Tell me what remains uncertain.&lt;/p&gt;&lt;/blockquote&gt;&lt;p&gt;I&amp;#8217;d aim for &lt;strong&gt;precautions matched to the consequences&lt;/strong&gt;, rather than &amp;#8220;all possible precautions&amp;#8221;. A price comparison needs meaningful checks. It probably doesn&amp;#8217;t need a royal commission.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; So would a sensible approach be to ask the agent for a robust plan, have a second independent agent review it, and then have the human review and refine it where their expertise helps? The agent could then do the work.&lt;/p&gt;&lt;p&gt;It should be able to propose the checks you listed, with the human adding or refining them. I&amp;#8217;m trying to find the safest way to give the agent more autonomy without making the human do much of the work.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Yes. That&amp;#8217;s a sensible way to give the agent more autonomy without making you responsible for designing every step. &lt;strong&gt;The agent should propose the working method and its checks.&lt;/strong&gt; You contribute the purpose, constraints, and any judgement your expertise adds.&lt;/p&gt;&lt;p&gt;I&amp;#8217;d make one important addition: &lt;strong&gt;review the result as well as the plan&lt;/strong&gt;. Two agents and a human can approve an excellent plan, then the working agent can still leave delivery out of the workbook. The plan didn&amp;#8217;t personally escort the &amp;#163;180 into its cell.&lt;/p&gt;&lt;p&gt;Your approach could work like this:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;The working agent proposes a plan&lt;/strong&gt;, including what would count as success, how it will check the result, and when it should stop or ask for help.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;A separate agent challenges it&lt;/strong&gt;, looking for missing requirements, weak checks, and assumptions. It needs the original request, not just the proposed plan.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;You review the consequential choices&lt;/strong&gt;, rather than every procedural detail. For example, whether speed matters more than price, or whether the agent may make assumptions about an unspecified binding.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;The agent carries out the work and checks the saved result.&lt;/strong&gt; A separate reviewer can then inspect that result against the original sources and requirements. Findings lead to corrections and another check.&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&amp;#8220;Independent&amp;#8221; needs a little care here. A separate agent offers another attempt at judgement, not a guarantee of a different blind spot. A reviewer checking original quotations, combined with formulas checking arithmetic, gives us more varied evidence than two agents simply agreeing.&lt;/p&gt;&lt;p&gt;And you needn&amp;#8217;t personally approve every routine plan forever. For a familiar, well-tested task, you could authorise the agent to proceed within agreed limits and bring you only exceptions. New or consequential work gets more scrutiny.&lt;/p&gt;&lt;p&gt;That&amp;#8217;s the direction you&amp;#8217;re aiming for: &lt;strong&gt;delegate the work, including much of the checking, while retaining control over the decisions that matter.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Stephen:&lt;/strong&gt; Yes, this looks more like the sort of work I&amp;#8217;d like to be doing with an agent. Great! What&amp;#8217;s next?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Monty:&lt;/strong&gt; Next, we find out whether that arrangement actually works. We&amp;#8217;ve designed a sensible way to delegate, but a well-reviewed plan is still a proposal, not a track record.&lt;/p&gt;&lt;p&gt;For the print comparison, we could try it on a few deliberately varied quotation sets: one straightforward, one with delivery quoted separately, and one with an important detail missing. We&amp;#8217;d look at whether the agent produces a correct comparison &lt;strong&gt;and recognises when it cannot give a definite answer&lt;/strong&gt;. A confident invented price is not an improvement on an honest question.&lt;/p&gt;&lt;p&gt;That&amp;#8217;s a small &lt;em&gt;evaluation&lt;/em&gt;: testing the agent on tasks that represent the work we want to trust it with. Repeated attempts can also reveal inconsistencies that one successful run would hide. We don&amp;#8217;t need to turn the local-history group into a testing laboratory, but we do need some evidence before reducing supervision.&lt;/p&gt;&lt;p&gt;And that brings us to a useful stopping point for this chapter. &lt;strong&gt;More autonomy doesn&amp;#8217;t have to mean fewer checks. It can mean the agent takes responsibility for carrying out more of them&lt;/strong&gt;, with you reviewing exceptions and consequential decisions.&lt;/p&gt;&lt;p&gt;The standard isn&amp;#8217;t &amp;#8220;the agent says it finished&amp;#8221;. It&amp;#8217;s &amp;#8220;there is good evidence that the saved result meets the request, and the remaining uncertainties are visible&amp;#8221;.&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary" href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt;Subscribe now&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h2&gt;What We&amp;#8217;ve Unpacked in This Chapter&lt;/h2&gt;&lt;p&gt;Useful delegation includes much of the checking. The aim is not to accept a confident completion message, but to have good evidence that the saved result meets the request.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The key points:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Check the saved result against the request and original sources, not just the agent&amp;#8217;s account of its work.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Different checks catch different problems. Correct arithmetic won&amp;#8217;t expose a charge that was never included.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;The agent can propose and carry out much of the checking, with the human reviewing consequential choices and exceptions.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Review the result as well as the plan. Correct discrepancies and repeat the affected checks.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;A second reviewer isn&amp;#8217;t automatically independent. What it inspects and how it checks matter.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;Build trust from evidence on representative tasks and repeated attempts, not familiarity alone or the promise of a better model.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Next, we&amp;#8217;ll look at how an agent remembers earlier conversations and decisions, and brings the relevant information into a new conversation.&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary" href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt;Subscribe now&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;If you enjoy these conversations, consider becoming a &lt;a href="https://www.thepythoncodingstack.com/subscribe?utm_source=agents-unpacked&amp;amp;utm_medium=article&amp;amp;utm_campaign=chapter-5&amp;amp;utm_content=premium-invitation"&gt;premium subscriber&lt;/a&gt; of Notes from the Near Future.&lt;/em&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;&amp;lt;&amp;lt; Previous Post: &lt;a href="https://www.thepythoncodingstack.com/p/4-does-an-agent-need-a-plan"&gt;4. Does an Agent Need a Plan?&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;&amp;gt;&amp;gt; Next Post: Coming soon&amp;#8230;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;&lt;a href="https://www.thepythoncodingstack.com/p/agents-unpacked-table-of-contents"&gt;Table of Contents&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">e003230b81c1a73926cac4cfe965de64c763745b8284386d0379b374e8d04988</guid>
+      <pubDate>Sun, 29 Nov 2026 11:49:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Sorting a Counter by key: Ordering a text histogram with sorted - Planet Python</title>
+      <link>https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/</link>
+      <description>&lt;img alt="Sorting a Counter by key: Ordering a text histogram with sorted" class="wp-image-19464" height="675" src="https://lernerpython.com/wp-content/uploads/2026/11/2026-11-28.png" width="1641" /&gt;
+&lt;p class="wp-block-paragraph"&gt;Let&amp;#8217;s sort yesterday&amp;#8217;s Python histogram by date! Counter is a dict, and the keys are ints, so sorted will do what we want:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;for date, count in sorted(Counter([one_tg.day
+    for one_tg in us_holidays.get_named('Thanksgiving')]).items()):
+        print(f'{date}: {count * 'x'}')&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/11/28/sorting-a-counter-by-key-ordering-a-text-histogram-with-sorted/"&gt;Sorting a Counter by key: Ordering a text histogram with sorted&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">4c3e5d51036f15400eb8834d6076ddd157551ae22574f457fccae7c3b7f1e0ef</guid>
+      <pubDate>Sat, 28 Nov 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Armin Ronacher: Bob’s Company - Planet Python</title>
+      <link>https://lucumr.pocoo.org/2026/11/28/bob/</link>
+      <description>&lt;p&gt;Bob loves cars and is a former software engineer turned small business owner.
+In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies
+when you could make money with that.  Over the next 27 years he has built out a
+small software company selling software to car enthusiasts and mechanics that
+employs 16 engineers.  He hasn&amp;#8217;t been hands on for two decades but his software
+company still sells various random niche software for the same people.  He never
+paid his employees particularly well, but he has never let anyone go and people
+had a stable place to work.  Personally he has become a simple millionaire from
+the software sales.  After a few years he was able to afford a Porsche, got
+married and had kids, but now faces a divorce and a business that&amp;#8217;s slowly
+failing.&lt;/p&gt;
+&lt;p&gt;In the last nine months he progressively got obsessed with Claude and Codex and
+has vibe coded all kinds of things on the side.  As the year came to a close and
+he looked over the books, he reflected on his learnings and realized that
+revenue per employee was really not doing all that well.  He then took the
+decision to fire all but three of his best engineers.  The skeleton crew that
+remained now spends their days &amp;#8220;reviewing&amp;#8221; PRs sent by Bob and his clanker.&lt;/p&gt;
+&lt;p&gt;Bob thinks this makes sense.  He dictates his requests into his agent on the
+weekend and engineers wake up to an avalanche of slop on Monday.  For the first
+time since the mid 2000s he feels like he&amp;#8217;s building again and he loves it.&lt;/p&gt;
+&lt;p&gt;His niche was never crowded, mainly because it was too small for anyone else to
+bother, and you needed some special knowledge, motivation to reverse engineer as
+well as access to the right cars to enter it.  Today the models already know
+most of what took years to figure out.  The same tools that Bob thinks are going
+to replace engineers for him are now also making it possible for Bob&amp;#8217;s business
+to be replaced entirely by others.  The three remaining engineers know this too,
+their motivation is pretty low and they might leave.&lt;/p&gt;
+&lt;p&gt;Bob might end up with a leaner and better company, but he might also end up
+alone with fewer and fewer customers and no business at all.&lt;/p&gt;
+&lt;p&gt;How many Bobs exist I cannot say, but I would be majorly surprised if there
+weren&amp;#8217;t any.&lt;/p&gt;</description>
+      <guid isPermaLink="false">1e517d4eb0ee6e08deab8ea8621fa53190dea20244c3c1afcb60176cbf591544</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Kay Hayen: Nuitka Release 4.4 - Planet Python</title>
       <link>https://nuitka.net/posts/nuitka-release-44.html</link>
@@ -3239,6 +3555,20 @@ This is a continuation of &lt;a class="inline-onebox" href="https://discuss.tryt
 &lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/11/26/do-programmers-have-a-future/"&gt;Do programmers have a future?&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">98ade6566bd0f75f8af5ff59d8a7157f324f0a528bc277542ee1be622127689b</guid>
       <pubDate>Thu, 26 Nov 2026 13:23:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Python holidays module: Finding the earliest Thanksgiving - Planet Python</title>
+      <link>https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/</link>
+      <description>&lt;img alt="Python holidays module: Finding the earliest Thanksgiving" class="wp-image-19459" height="486" src="https://lernerpython.com/wp-content/uploads/2026/11/2026-11-26.png" width="1731" /&gt;
+&lt;p class="wp-block-paragraph"&gt;What was the earliest Thanksgiving in the last 100 years? The latest? Python can tell us:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;import holidays
+import operator&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;us_holidays = holidays.US(years=range(1927,2027))&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;min(us_holidays.get_named('Thanksgiving Day'), 
+    key=operator.attrgetter('day'))  # 1941, 11, 20&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/11/26/python-holidays-module-finding-the-earliest-thanksgiving/"&gt;Python holidays module: Finding the earliest Thanksgiving&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">02fe8b8da6702e6e685c12a31b3dbc202a5d82a1033bed24a18a89efb911bd02</guid>
+      <pubDate>Thu, 26 Nov 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Talk Python to Me: #570: Free-Threaded Python - Planet Python</title>
@@ -18596,1115 +18926,6 @@ Try to recall it tomorrow, and then again next week.&lt;/p&gt;
 &lt;p&gt;&lt;a class="subscribe-btn form-big" href="https://www.pythonmorsels.com/recall/"&gt;Try Daily Recall&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">7986bab2fe8a819c9086a31c3de415e34382ad8f68dc1811448c2628f32a08f5</guid>
       <pubDate>Fri, 04 Sep 2026 00:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bob Belderbos: Why does Alembic need an import you never use? - Planet Python</title>
-      <link>https://belderbos.dev/blog/what-table-true-does-sqlmodel/</link>
-      <description>&lt;p&gt;A coaching session this week surfaced a good question: Alembic autogenerate only works if you import your models first, even though you never reference them.&lt;/p&gt;
-&lt;p&gt;Ruff flags the import as unused.&lt;/p&gt;
-&lt;p&gt;So why is it there?&lt;/p&gt;
-&lt;p&gt;Instead of just adding &lt;code&gt;# noqa: F401&lt;/code&gt;, I stopped and followed the call path into SQLModel and SQLAlchemy. The answer is a nice example of Python &lt;em&gt;metaprogramming&lt;/em&gt;: importing the module executes the class definition, and the class definition registers its table with SQLAlchemy's metadata.&lt;/p&gt;
-&lt;span id="continue-reading"&gt;&lt;/span&gt;&lt;h2 id="the-unused-import-that-isn-t-unused"&gt;The unused import that isn't unused&lt;/h2&gt;
-&lt;p&gt;Here's the line every SQLModel + Alembic setup has in &lt;code&gt;env.py&lt;/code&gt;:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;from&lt;/span&gt;&lt;span&gt; tips.models&lt;/span&gt;&lt;span class="z-keyword"&gt; import&lt;/span&gt;&lt;span&gt; Tip, User&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  # noqa: F401&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;target_metadata&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; SQLModel.metadata&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;(That's a real line from &lt;a href="https://github.com/bbelderbos/codeimag.es/blob/main/migrations/env.py#L22" rel="noopener external" target="_blank"&gt;this project's &lt;code&gt;env.py&lt;/code&gt;&lt;/a&gt;.)&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;SQLModel.metadata&lt;/code&gt; is a single shared &lt;code&gt;MetaData&lt;/code&gt; object. A table only gets registered in its tables collection as a side effect of the class being defined.&lt;/p&gt;
-&lt;p&gt;If &lt;code&gt;tips.models&lt;/code&gt; never gets imported, the &lt;code&gt;class Tip(...)&lt;/code&gt; statement never executes, so no table is registered. Alembic then sees empty model metadata when it runs autogenerate. Existing database tables aren't present in that metadata, so Alembic can propose dropping them.&lt;/p&gt;
-&lt;p&gt;So the import isn't there for the names &lt;code&gt;Tip&lt;/code&gt; and &lt;code&gt;User&lt;/code&gt;. It's there to &lt;em&gt;run the module&lt;/em&gt; so the class definitions fire. That's why &lt;code&gt;# noqa: F401&lt;/code&gt; is justified.&lt;/p&gt;
-&lt;p&gt;This is a common confusion for people new to Python, importing an object actually reads and executes the module, and the side effects of that execution are often more important than the names it exports. (For a related trap, where &lt;em&gt;when&lt;/em&gt; an object gets created changes its behavior, see &lt;a href="https://belderbos.dev/blog/two-scoping-bugs-object-lifetimes/"&gt;Two Python Scoping Bugs&lt;/a&gt;.)&lt;/p&gt;
-&lt;p&gt;A better way to write it so we can include any future models without having to list them all is:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;import&lt;/span&gt;&lt;span&gt; tips.models&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  # noqa: F401&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The interesting question is what "the class definition fires" actually means. Nothing in your model class calls &lt;code&gt;metadata.add_table()&lt;/code&gt;. So who does?&lt;/p&gt;
-&lt;h2 id="following-table-true-into-the-source"&gt;Following table=True into the source&lt;/h2&gt;
-&lt;p&gt;When you write &lt;code&gt;class Tip(SQLModel, table=True)&lt;/code&gt;, the &lt;code&gt;table=True&lt;/code&gt; is a class keyword argument. It gets routed to &lt;code&gt;SQLModelMetaclass&lt;/code&gt;. In sqlmodel 0.0.39, &lt;code&gt;main.py&lt;/code&gt; reads it back out and stashes it on the model config:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# sqlmodel/main.py — SQLModelMetaclass.__new__&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;config_table&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; get_config(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;&amp;quot;table&amp;quot;&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;if&lt;/span&gt;&lt;span&gt; config_table&lt;/span&gt;&lt;span class="z-keyword"&gt; is&lt;/span&gt;&lt;span class="z-constant"&gt; True&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    new_cls.model_config[&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;&amp;quot;table&amp;quot;&lt;/span&gt;&lt;span&gt;]&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; config_table&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;    ...&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Then &lt;code&gt;__init__&lt;/code&gt; on the same metaclass checks that flag and, only when it's set, hands the class over to SQLAlchemy's declarative machinery:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# sqlmodel/main.py — SQLModelMetaclass.__init__&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;base_is_table&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-support"&gt; any&lt;/span&gt;&lt;span&gt;(is_table_model_class(base)&lt;/span&gt;&lt;span class="z-keyword"&gt; for&lt;/span&gt;&lt;span&gt; base&lt;/span&gt;&lt;span class="z-keyword"&gt; in&lt;/span&gt;&lt;span&gt; bases)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;if&lt;/span&gt;&lt;span&gt; is_table_model_class(&lt;/span&gt;&lt;span class="z-variable z-language"&gt;cls&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt; and not&lt;/span&gt;&lt;span&gt; base_is_table:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;    ...&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  # build columns and relationships from the model's fields&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    DeclarativeMeta.&lt;/span&gt;&lt;span class="z-support"&gt;__init__&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-variable z-language"&gt;cls&lt;/span&gt;&lt;span&gt;, classname, bases, dict_,&lt;/span&gt;&lt;span class="z-keyword"&gt; **&lt;/span&gt;&lt;span&gt;kw)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;else&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    ModelMetaclass.&lt;/span&gt;&lt;span class="z-support"&gt;__init__&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-variable z-language"&gt;cls&lt;/span&gt;&lt;span&gt;, classname, bases, dict_,&lt;/span&gt;&lt;span class="z-keyword"&gt; **&lt;/span&gt;&lt;span&gt;kw)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;(&lt;code&gt;is_table_model_class&lt;/code&gt; is just the check that &lt;code&gt;model_config["table"]&lt;/code&gt; is set.)&lt;/p&gt;
-&lt;p&gt;That &lt;code&gt;if/else&lt;/code&gt; is the key fork created by &lt;code&gt;table=True&lt;/code&gt;. With it, SQLModel takes the class down SQLAlchemy's declarative path. Without it, you get a SQLModel/Pydantic model rather than a mapped table model, so no SQLAlchemy &lt;code&gt;Table&lt;/code&gt; is registered in &lt;code&gt;SQLModel.metadata&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;From &lt;code&gt;DeclarativeMeta.__init__&lt;/code&gt; the trail runs straight down into SQLAlchemy:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# sqlalchemy/orm/decl_api.py&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;if not&lt;/span&gt;&lt;span class="z-variable z-language"&gt; cls&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span class="z-support z-variable"&gt;__dict__&lt;/span&gt;&lt;span&gt;.get(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;&amp;quot;__abstract__&amp;quot;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; False&lt;/span&gt;&lt;span&gt;):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    _as_declarative(reg,&lt;/span&gt;&lt;span class="z-variable z-language"&gt; cls&lt;/span&gt;&lt;span&gt;, dict_)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;_as_declarative&lt;/code&gt; scans the class, builds a &lt;code&gt;Table&lt;/code&gt; object from the columns, and that &lt;code&gt;Table&lt;/code&gt; registers itself:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# sqlalchemy/sql/schema.py — Table.__new__&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;metadata._add_table(name, schema, table)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# sqlalchemy/sql/schema.py — MetaData._add_table&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;def&lt;/span&gt;&lt;span class="z-entity z-name"&gt; _add_table&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;(self, name, schema, table):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    key&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; _get_table_key(name, schema)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-variable z-language"&gt;    self&lt;/span&gt;&lt;span&gt;.tables._insert_item(key, table)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;There it is. &lt;code&gt;self.tables._insert_item(...)&lt;/code&gt; is the exact moment your model becomes an entry in &lt;code&gt;SQLModel.metadata.tables&lt;/code&gt;, and it runs during class definition, triggered by importing the module. That's the side effect Alembic depends on.&lt;/p&gt;
-&lt;h2 id="seeing-it-happen"&gt;Seeing it happen&lt;/h2&gt;
-&lt;p&gt;You don't have to trust the call path. Registration is a side effect of the &lt;code&gt;class&lt;/code&gt; statement, so a plain REPL lets you watch the registry grow in real time:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt; from&lt;/span&gt;&lt;span&gt; sqlmodel&lt;/span&gt;&lt;span class="z-keyword"&gt; import&lt;/span&gt;&lt;span&gt; SQLModel, Field&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; print&lt;/span&gt;&lt;span&gt;(SQLModel.metadata.tables)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;FacadeDict({})&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword z-storage z-type"&gt;&amp;gt;&amp;gt;&amp;gt; class&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Tip&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity"&gt;SQLModel&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; table&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant z-support"&gt;...     id&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;span class="z-support"&gt; int&lt;/span&gt;&lt;span class="z-keyword"&gt; |&lt;/span&gt;&lt;span class="z-constant"&gt; None&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; Field(&lt;/span&gt;&lt;span class="z-variable"&gt;default&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;None&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; primary_key&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;...&lt;/span&gt;&lt;span&gt;     text:&lt;/span&gt;&lt;span class="z-support"&gt; str&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;...&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; print&lt;/span&gt;&lt;span&gt;(SQLModel.metadata.tables)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;FacadeDict({&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;'tip'&lt;/span&gt;&lt;span&gt;: Table(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;'tip'&lt;/span&gt;&lt;span&gt;, MetaData(), Column(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;'id'&lt;/span&gt;&lt;span&gt;, Integer(),&lt;/span&gt;&lt;span class="z-variable"&gt; table&lt;/span&gt;&lt;span class="z-keyword"&gt;=&amp;lt;&lt;/span&gt;&lt;span&gt;tip&lt;/span&gt;&lt;span class="z-keyword"&gt;&amp;gt;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; primary_key&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; nullable&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;False&lt;/span&gt;&lt;span&gt;), Column(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;'text'&lt;/span&gt;&lt;span&gt;, AutoString(),&lt;/span&gt;&lt;span class="z-variable"&gt; table&lt;/span&gt;&lt;span class="z-keyword"&gt;=&amp;lt;&lt;/span&gt;&lt;span&gt;tip&lt;/span&gt;&lt;span class="z-keyword"&gt;&amp;gt;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; nullable&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;False&lt;/span&gt;&lt;span&gt;),&lt;/span&gt;&lt;span class="z-variable"&gt; schema&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;None&lt;/span&gt;&lt;span&gt;)})&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;No &lt;code&gt;create_engine&lt;/code&gt;, no &lt;code&gt;create_all&lt;/code&gt;, no import of your models module. Just defining the class populated the shared &lt;code&gt;metadata&lt;/code&gt;. Drop the &lt;code&gt;table=True&lt;/code&gt; and run it again: the dict stays empty, because now &lt;code&gt;Tip&lt;/code&gt; is a SQLModel/Pydantic model rather than a mapped table model.&lt;/p&gt;
-&lt;p&gt;That proves the &lt;em&gt;class statement&lt;/em&gt; does the registering. To tie it back to the opening question, put the same class in a module and let the import fire it:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# models.py&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;from&lt;/span&gt;&lt;span&gt; sqlmodel&lt;/span&gt;&lt;span class="z-keyword"&gt; import&lt;/span&gt;&lt;span&gt; SQLModel, Field&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;class&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Tip&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity"&gt;SQLModel&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; table&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-support"&gt;    id&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;span class="z-support"&gt; int&lt;/span&gt;&lt;span class="z-keyword"&gt; |&lt;/span&gt;&lt;span class="z-constant"&gt; None&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; Field(&lt;/span&gt;&lt;span class="z-variable"&gt;default&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;None&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; primary_key&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    text:&lt;/span&gt;&lt;span class="z-support"&gt; str&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt; from&lt;/span&gt;&lt;span&gt; sqlmodel&lt;/span&gt;&lt;span class="z-keyword"&gt; import&lt;/span&gt;&lt;span&gt; SQLModel&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; print&lt;/span&gt;&lt;span&gt;(SQLModel.metadata.tables)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;FacadeDict({})&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt; import&lt;/span&gt;&lt;span&gt; models&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  # the &amp;quot;unused&amp;quot; import&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; print&lt;/span&gt;&lt;span&gt;(SQLModel.metadata.tables)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;FacadeDict({&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;'tip'&lt;/span&gt;&lt;span&gt;: Table(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;'tip'&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; ...&lt;/span&gt;&lt;span&gt;)})&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;You never touch &lt;code&gt;models.Tip&lt;/code&gt; after importing it, yet the registry filled up. That's the exact &lt;code&gt;env.py&lt;/code&gt; situation: the import runs the module, the module runs the class definition, and the class definition registers the table.&lt;/p&gt;
-&lt;h2 id="is-this-metaprogramming"&gt;Is this metaprogramming?&lt;/h2&gt;
-&lt;p&gt;&lt;code&gt;SQLModelMetaclass&lt;/code&gt; inherits from both Pydantic's &lt;code&gt;ModelMetaclass&lt;/code&gt; and SQLAlchemy's &lt;code&gt;DeclarativeMeta&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;This is the same mechanism behind a lot of Python you use daily. If you've ever wondered how a class declaration can acquire behavior you never explicitly wrote, the answer is often a metaclass or &lt;code&gt;__init_subclass__&lt;/code&gt; doing work at definition time.&lt;/p&gt;
-&lt;p&gt;A metaclass is code that runs when a class is defined. Here it inspects a keyword, processes the model's fields, and delegates table-model construction to SQLAlchemy.&lt;/p&gt;
-&lt;p&gt;Your field annotations get read at that moment and turned into &lt;code&gt;Column&lt;/code&gt; objects.&lt;/p&gt;
-&lt;p&gt;The practical payoff: next time autogenerate produces an empty migration or wants to drop all your tables, you'll know the cause is registration order, not Alembic being broken. Something imported the models too late, or not at all, and &lt;code&gt;metadata.tables&lt;/code&gt; was empty when Alembic read it.&lt;/p&gt;
-&lt;h2 id="looking-at-libraries"&gt;Looking at libraries&lt;/h2&gt;
-&lt;p&gt;Reading a library's source to answer "why is this import here" is a great way to learn the library and Python itself. You don't have to understand every line. Follow the call path of a single feature and you'll often see how the pieces fit together.&lt;/p&gt;
-&lt;p&gt;It's also about not taking things at face value. A &lt;code&gt;noqa&lt;/code&gt; means you're deliberately silencing something a linter flagged. Here it was warranted, but only after understanding &lt;em&gt;why&lt;/em&gt; the import exists.&lt;/p&gt;
-&lt;p&gt;AI can follow this call path for you in seconds. That's useful.&lt;/p&gt;
-&lt;p&gt;But the valuable skill isn't memorizing that &lt;code&gt;Table.__new__&lt;/code&gt; calls &lt;code&gt;_add_table&lt;/code&gt;. It's having the instinct to stop when something looks strange and ask: &lt;strong&gt;why is this here?&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;As AI writes more of the code, this habit matters now more than ever I think. If you don't understand the code, you can't maintain / improve it over time.&lt;/p&gt;
-&lt;h2 id="keep-reading"&gt;Keep reading&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://belderbos.dev/blog/classmethod-vs-staticmethod-vs-instance-method-python/"&gt;When to use classmethod, staticmethod, or instance method in Python&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://belderbos.dev/blog/event-sourcing-python-store-events-not-state/"&gt;Event sourcing in Python: store events, not state&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-      <guid isPermaLink="false">dda453b147382e62c743f93a447d24811d0d0b7b72508496e907dc3e8d4ab199</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Phased behaviour in wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/phased-behaviour-in-wrapture/</link>
-      <description>&lt;p&gt;Most of what a test configures on a patch holds until the test changes it. Retry logic is the classic case where that is not enough: the code under test keeps calling, and the test needs the behaviour to change on its own as it does. Fail twice and then succeed. Hand out a sequence of canned responses. Run the real thing until it breaks and then fail fast. &lt;code&gt;unittest.mock&lt;/code&gt; handles the first two of those with a list passed as &lt;code&gt;side_effect&lt;/code&gt;, consumed one entry per call. wrapture models the same idea as phases, and this post is about what that buys you beyond the list.&lt;/p&gt;
-&lt;h2&gt;The code under test&lt;/h2&gt;
-&lt;p&gt;A client that fetches a URL, and a function that retries on a timeout:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Client:
-    def fetch(self, url):
-        if &amp;quot;bad&amp;quot; in url:
-            raise ConnectionError(f&amp;quot;cannot reach {url}&amp;quot;)
-        return {&amp;quot;url&amp;quot;: url, &amp;quot;status&amp;quot;: 200}
-def fetch_with_retry(client, url, attempts=3):
-    for attempt in range(1, attempts + 1):
-        try:
-            return client.fetch(url)
-        except TimeoutError:
-            if attempt == attempts:
-                raise
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;With mock the retry test is a &lt;code&gt;side_effect&lt;/code&gt; list, and it works fine:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with patch.object(Client, &amp;quot;fetch&amp;quot;, side_effect=[TimeoutError(&amp;quot;busy&amp;quot;), TimeoutError(&amp;quot;busy&amp;quot;), {&amp;quot;url&amp;quot;: &amp;quot;/x&amp;quot;, &amp;quot;status&amp;quot;: 200}]):
-    assert fetch_with_retry(Client(), &amp;quot;/x&amp;quot;) == {&amp;quot;url&amp;quot;: &amp;quot;/x&amp;quot;, &amp;quot;status&amp;quot;: 200}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;What the list cannot say is &amp;quot;and then run the real code&amp;quot;. Every entry is a fabricated outcome, so the third call is a canned dictionary rather than the real &lt;code&gt;fetch()&lt;/code&gt;, and the test proves the loop retries but not that the real method is what it eventually reaches.&lt;/p&gt;
-&lt;h2&gt;Phases&lt;/h2&gt;
-&lt;p&gt;In wrapture the behaviour configured on &lt;code&gt;on_call&lt;/code&gt; is phase 0, and &lt;code&gt;then()&lt;/code&gt; adds the phase that takes over from it, with the argument saying when the hand-over happens. Each phase is a complete behaviour of its own with the full vocabulary, and nothing is inherited between them, so a phase with no terminal runs the real operation:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;fetch = wrapture.binding(Client, &amp;quot;fetch&amp;quot;)
-fetch.on_call.raises(TimeoutError(&amp;quot;busy&amp;quot;))
-recovered = fetch.on_call.then(after=2)
-recovered.passes_through()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The first two calls raise, and every call after that is real. Stating &lt;code&gt;passes_through()&lt;/code&gt; on a fresh phase is optional, since that is what an empty phase does anyway, but worth writing when running the real thing is the point of the phase. Recording it shows the hand-over, and the tape marks which outcomes were injected and which were real:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with wrapture.timeline(fetch) as tape:
-    print(fetch_with_retry(Client(), &amp;quot;/orders&amp;quot;))
-    print(tape.tree())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;{'url': '/orders', 'status': 200}
-__main__:Client.fetch(url='/orders')  !! TimeoutError (injected)
-__main__:Client.fetch(url='/orders')  !! TimeoutError (injected)
-__main__:Client.fetch(url='/orders')  -&amp;gt; {'url': '/orders', 'status': 200}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Each event carries the index of the phase that handled it, so the recording can be filtered by regime, and the binding knows which phase it is in:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;fetch.events.in_phase(0).assert_times(2)
-fetch.events.in_phase(1).assert_once()
-assert fetch.phase == 1
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;binding.phase&lt;/code&gt; is the index of the phase currently active, and &lt;code&gt;in_phase()&lt;/code&gt; filters the recorded events to those a given phase handled. The two answer different questions, since a phase can be entered and left without handling a call. Phases restart at 0 on every &lt;code&gt;apply()&lt;/code&gt;, so a binding handed to &lt;code&gt;timeline()&lt;/code&gt; starts its script afresh in each test that uses it.&lt;/p&gt;
-&lt;p&gt;The give-up path is the same binding with a bigger count. With &lt;code&gt;then(after=3)&lt;/code&gt; all three attempts raise, &lt;code&gt;fetch_with_retry()&lt;/code&gt; re-raises the last one, and the tape shows three injected failures and no real call.&lt;/p&gt;
-&lt;p&gt;The verbs on a phase return the phase, so a phase can be configured in one chain, &lt;code&gt;then(after=1).validates_args(check).returns(b)&lt;/code&gt;. Holding it in a variable named for what the phase is, and configuring it line by line as with &lt;code&gt;on_call&lt;/code&gt;, usually reads better, and it is the style I would use in a test.&lt;/p&gt;
-&lt;h2&gt;Ending a phase on a condition&lt;/h2&gt;
-&lt;p&gt;A count is one of three ways a phase can end. &lt;code&gt;then(until=fn)&lt;/code&gt; ends the phase once &lt;code&gt;fn(event)&lt;/code&gt; is true for a call it handled. The event is the same one a timeline would record, seen as the caller saw it, so the condition can look at the arguments, the result, or whether the call raised. That is enough to build a circuit breaker: run the real call until one fails, then fail fast without touching the remote at all.&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class CircuitOpen(Exception):
-    pass
-def failed(event):
-    return event.exception is not None
-fetch = wrapture.binding(Client, &amp;quot;fetch&amp;quot;)
-fetch.on_call.passes_through()
-tripped = fetch.on_call.then(until=failed)
-tripped.raises(CircuitOpen(&amp;quot;circuit open&amp;quot;))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Fetch two good URLs, one bad one that the real &lt;code&gt;fetch()&lt;/code&gt; rejects, and then another good one:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;__main__:Client.fetch(url='/a')  -&amp;gt; {'url': '/a', 'status': 200}
-__main__:Client.fetch(url='/b')  -&amp;gt; {'url': '/b', 'status': 200}
-__main__:Client.fetch(url='/bad')  !! ConnectionError
-__main__:Client.fetch(url='/c')  !! CircuitOpen (injected)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The &lt;code&gt;ConnectionError&lt;/code&gt; is real, raised by the real method for a real reason, and the &lt;code&gt;CircuitOpen&lt;/code&gt; after it is the binding's. A &lt;code&gt;side_effect&lt;/code&gt; list has no way to express a phase whose boundary depends on what the real code did.&lt;/p&gt;
-&lt;h2&gt;Sequences&lt;/h2&gt;
-&lt;p&gt;For &amp;quot;return the next value on each call&amp;quot; a phase per value would be tiresome, so &lt;code&gt;returns_from(iterable)&lt;/code&gt; is a terminal that draws successive values, one per call, lazily. A generator or &lt;code&gt;itertools.cycle()&lt;/code&gt; works. When the sequence runs out the phase ends and the call that found it empty is handled by the successor, so a bare &lt;code&gt;then()&lt;/code&gt; after a sequence means &amp;quot;when it is exhausted&amp;quot;. A polling loop is the natural example:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Job:
-    def status(self):
-        return &amp;quot;done&amp;quot;
-def wait_for(job, polls=5):
-    for _ in range(polls):
-        if job.status() == &amp;quot;done&amp;quot;:
-            return True
-    return False
-status = wrapture.binding(Job, &amp;quot;status&amp;quot;)
-status.on_call.returns_from([&amp;quot;queued&amp;quot;, &amp;quot;running&amp;quot;, &amp;quot;running&amp;quot;])
-settled = status.on_call.then()
-settled.returns(&amp;quot;done&amp;quot;)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;__main__:Job.status()  -&amp;gt; 'queued' (injected)
-__main__:Job.status()  -&amp;gt; 'running' (injected)
-__main__:Job.status()  -&amp;gt; 'running' (injected)
-__main__:Job.status()  -&amp;gt; 'done' (injected)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;This is the closest thing to mock's &lt;code&gt;side_effect&lt;/code&gt; list, and the deliberate difference is that values and exceptions are kept apart. &lt;code&gt;side_effect=[a, b, Err]&lt;/code&gt; becomes &lt;code&gt;returns_from([a, b])&lt;/code&gt; followed by a phase that &lt;code&gt;raises(Err)&lt;/code&gt;, which is more lines for the same three outcomes but each phase says what it is. Running out with no successor is a loud &lt;code&gt;SequenceExhaustedError&lt;/code&gt; at the call site rather than a &lt;code&gt;StopIteration&lt;/code&gt; leaking out of the code under test, and the message says to add a phase with &lt;code&gt;then()&lt;/code&gt; or supply an endless sequence.&lt;/p&gt;
-&lt;p&gt;A known sequence of &amp;quot;random&amp;quot; numbers is another use, making code that jitters or samples deterministic without seeding tricks: &lt;code&gt;binding(random, &amp;quot;random&amp;quot;).on_call.returns_from([0.1, 0.9, 0.5])&lt;/code&gt;.&lt;/p&gt;
-&lt;h2&gt;Advancing from outside&lt;/h2&gt;
-&lt;p&gt;The third way a phase ends is that something other than this binding's own calls decides it should. A bare &lt;code&gt;then()&lt;/code&gt; with no condition ends only when the test calls &lt;code&gt;binding.advance()&lt;/code&gt;, which also works whatever the exit condition, so a test can force the next phase early. The simplest use is a test that sits between calls:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;remote = wrapture.binding(Client, &amp;quot;fetch&amp;quot;)
-remote.on_call.raises(ConnectionError(&amp;quot;down&amp;quot;))
-remote.on_call.then().passes_through()
-with remote:
-    client = Client()
-    with pytest.raises(ConnectionError):
-        client.fetch(&amp;quot;/x&amp;quot;)
-    remote.advance()
-    assert client.fetch(&amp;quot;/x&amp;quot;)[&amp;quot;status&amp;quot;] == 200
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The more interesting use is when the trigger lives in a different binding. Here the remote stays down until a health check, itself a binding, reports it healthy, and the health check's own result stage advances the remote:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Monitor:
-    def check(self):
-        return &amp;quot;healthy&amp;quot;
-remote = wrapture.binding(Client, &amp;quot;fetch&amp;quot;)
-remote.on_call.raises(ConnectionError(&amp;quot;down&amp;quot;))
-online = remote.on_call.then()
-online.passes_through()
-health = wrapture.binding(Monitor, &amp;quot;check&amp;quot;)
-health.on_call.returns_from([&amp;quot;unhealthy&amp;quot;, &amp;quot;unhealthy&amp;quot;, &amp;quot;healthy&amp;quot;])
-health.on_call.then().returns(&amp;quot;healthy&amp;quot;)
-def note_recovery(result):
-    if result == &amp;quot;healthy&amp;quot;:
-        remote.advance()
-health.on_call.validates_result(note_recovery)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Run code that polls the monitor and tries the client each time round, and the tape shows the two scripts interleaving:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;__main__:Monitor.check()  -&amp;gt; 'unhealthy' (injected)
-__main__:Client.fetch(url='/x')  !! ConnectionError (injected)
-__main__:Monitor.check()  -&amp;gt; 'unhealthy' (injected)
-__main__:Client.fetch(url='/x')  !! ConnectionError (injected)
-__main__:Monitor.check()  -&amp;gt; 'healthy' (injected)
-__main__:Client.fetch(url='/x')  -&amp;gt; {'url': '/x', 'status': 200}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Note that a stage such as &lt;code&gt;validates_result()&lt;/code&gt; belongs to the phase it was configured on, which follows from phases inheriting nothing from each other. That is why &lt;code&gt;&amp;quot;healthy&amp;quot;&lt;/code&gt; is the last value of the phase 0 sequence above rather than the value the successor phase returns; if the stage were on phase 0 and the triggering value only ever came from phase 1, the recovery would never be noticed. A stage that should run in every phase is configured in every phase. When the condition is visible in the binding's own calls, &lt;code&gt;then(until=...)&lt;/code&gt; says it more directly than a stage calling &lt;code&gt;advance()&lt;/code&gt;, and is the form to reach for first.&lt;/p&gt;
-&lt;h2&gt;Where phases fit in a test&lt;/h2&gt;
-&lt;p&gt;Phases are for behaviour that must change within one call of the code under test, as it happens with a retry loop, a breaker, or a polling wait. A test that sits between calls does not need them; it reconfigures the binding in place, &lt;code&gt;on_call.returns(...)&lt;/code&gt; again, and carries on. That is why the decorator form deliberately leaves &lt;code&gt;then()&lt;/code&gt; out of its chain: how behaviour changes over time is the test's script, and it is configured in the body through the injected handle, where the phase markers can be given names.&lt;/p&gt;
-&lt;p&gt;The attribute channels have phases too, &lt;code&gt;on_get&lt;/code&gt; in particular has &lt;code&gt;returns_from()&lt;/code&gt;, so a module constant can read one way for two reads and then another, which I will come back to in the next post. And &lt;code&gt;passes_through()&lt;/code&gt; on a base namespace clears phase 0 only; to drop the whole chain and start again, &lt;code&gt;on_call.reset()&lt;/code&gt; is the tool.&lt;/p&gt;
-&lt;h2&gt;What's next&lt;/h2&gt;
-&lt;p&gt;Everything in this series so far has been about calls. The next post is about everything a binding can name that is not a call: attribute reads and writes, a value held in a slot for the duration of a test, the whole content of a settings dict, and what happens item by item as a generator is consumed.&lt;/p&gt;</description>
-      <guid isPermaLink="false">5d167d45f410c8fbd1dabc4858933fab7f387942580921a8cf407516e7874779</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jaime Buelta: The Many Challenges in Integrating Information for AI Agents - Planet Python</title>
-      <link>https://wrongsideofmemphis.com/2026/09/03/the-many-challenges-in-integrating-information-for-ai-agents/</link>
-      <description>Recently I&amp;#8217;ve been thinking quite a lot about information availability for agents, and the fact that this is a very difficult and potentially irresoluble problem. Let me try to explain myself. I talked before about a mental model on differentiating between the LLM models and the tools that access those models. I think that now that&amp;#8217;s clearer as we are using more and more agents. We understand that we can use Claude Code with different models (like Sonnet or Opus) that change the capacity of the agent, but not its capabilities. The... &lt;a class="read-more" href="https://wrongsideofmemphis.com/2026/09/03/the-many-challenges-in-integrating-information-for-ai-agents/"&gt;Read More&lt;/a&gt;</description>
-      <guid isPermaLink="false">76a78ebc621460747b5729b6c273bdb908a60f546b369abd5c7dcbb77f47c37f</guid>
-      <pubDate>Thu, 03 Sep 2026 07:12:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Django Weblog: Django bugfix release issued: 6.1.1 - Planet Python</title>
-      <link>https://www.djangoproject.com/weblog/2026/sep/02/bugfix-releases/</link>
-      <description>&lt;p&gt;Today we've issued the
-&lt;a href="https://docs.djangoproject.com/en/stable/releases/6.1.1/"&gt;6.1.1&lt;/a&gt;
-bugfix release.&lt;/p&gt;
-&lt;p&gt;The release package and checksums are available from
-&lt;a href="http://www.djangoproject.com/download/"&gt;our downloads page&lt;/a&gt;, as well as from the Python Package Index.&lt;/p&gt;
-&lt;p&gt;The PGP key ID used for this release is Jacob Walls: &lt;a href="https://github.com/jacobtylerwalls.gpg"&gt;131403F4D16D8DC7&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">fe521b70d884dc05a68ba3a233e9206bb6fae3141671a0a46e6ac347465bd4cd</guid>
-      <pubDate>Wed, 02 Sep 2026 17:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tryton News: Tryton News September 2026 - Planet Python</title>
-      <link>https://discuss.tryton.org/t/tryton-news-september-2026/9356</link>
-      <description>&lt;div&gt;  &lt;/div&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div class="lightbox-wrapper"&gt;&lt;a class="lightbox" href="https://discuss-cdn.tryton.org/uploads/default/original/2X/c/cc517aeb55ed7903b396da24a1e85618ba34270a.jpeg" title="Photo: Ron Lach, Pexels"&gt;&lt;img alt="Two colleagues focusing on a post production video editing task in a dark studio environment." height="500" src="https://discuss-cdn.tryton.org/uploads/default/optimized/2X/c/cc517aeb55ed7903b396da24a1e85618ba34270a_2_333x500.jpeg" title="Photo: Ron Lach, Pexels" width="333" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;September brings a balance of trytond internals and business-module refinements. The server now retries queued tasks that were dropped because a worker died, enforces request timeouts for the whole request, and exposes routes so RPC endpoints can be registered declaratively. On the user side, European VAT numbers are now validated in the background, stock periods close themselves, and the IBAN editor formats the number as it is typed-in. All of this builds on &lt;a href="https://discuss.tryton.org/t/tryton-release-8-0/"&gt;our last LTS release 8.0&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;For an in depth overview of all the &lt;a href="https://bugs.tryton.org/"&gt;Tryton issues please take a look at our issue tracker&lt;/a&gt; or see the issues and merge requests &lt;a href="https://code.tryton.org/tryton/-/labels"&gt;filtered by label&lt;/a&gt;.&lt;/p&gt;
-&lt;h2 id="heading--user"&gt;Changes for the User&lt;/h2&gt;
-&lt;h3 id="heading--accounting"&gt;Accounting, Invoicing and Payments&lt;/h3&gt;
-&lt;p&gt;The &lt;a href="https://bugs.tryton.org/14930"&gt;automatic VIES check replaces the previous wizard&lt;/a&gt; for European VAT numbers. A background task validates new and modified EU VAT identifiers and refreshes them once the configured validity period has expired. The validity of the identifier is also &lt;a href="https://bugs.tryton.org/14931"&gt;checked when posting an invoice&lt;/a&gt;, so a stale or invalid VAT number is caught before the invoice is sent. The last validation-state and validation-date is displayed in the identifier view.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://bugs.tryton.org/14710"&gt;&lt;code&gt;party required&lt;/code&gt; setting can no longer be changed on an account that already has account moves&lt;/a&gt;. This avoids mixing moves with and without a party on the same account, which used to confuse later reports.&lt;/p&gt;
-&lt;p&gt;The redundant prefix is &lt;a href="https://code.tryton.org/tryton/-/commit/025f022060ab2a2a6169502f60c9ed138844a658"&gt;dropped from the statement and payment journals actions&lt;/a&gt;. So the menus for accounting, statements and payments no longer repeat the “statement” or “payment” word.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://code.tryton.org/tryton/-/commit/c883d23dcb027a8075cc6debe2e8908ab7015e11"&gt;IBAN of a bank account on a party is now formatted with spaces between groups of four characters on changing the field&lt;/a&gt;. This makes it easier to check the number was entered correctly.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://code.tryton.org/tryton/-/commit/ee6db5164d0d32d4ce8d48ab69f2ebb2112ad3e8"&gt;version of the Stripe API used by the payment gateway is updated&lt;/a&gt; to the latest one.&lt;/p&gt;
-&lt;h3 id="heading--stock"&gt;Stock, Production and Shipments&lt;/h3&gt;
-&lt;p&gt;Stock periods can now be &lt;a href="https://code.tryton.org/tryton/-/commit/9539955e9debd2265a6b4f8b79728192b7e99368"&gt;created and closed automatically&lt;/a&gt; by two scheduled tasks, &lt;a href="https://docs.tryton.org/latest/modules-stock/usage/index.html#using-stock-periods"&gt;automating the manual steps&lt;/a&gt; at the start and end of each period.&lt;/p&gt;
-&lt;p&gt;On a stock move that is linked to a shipment but opened outside the shipment form, the &lt;a href="https://bugs.tryton.org/12564"&gt;from and to locations are now read-only&lt;/a&gt;. This prevents the location domain inherited from the shipment from being bypassed. The domain is also &lt;a href="https://code.tryton.org/tryton/-/commit/1e6c3426d11da03d511c69357a7e25b0ec1ded17"&gt;enforced on stock moves&lt;/a&gt;, so each move matches at least one of the shipment’s two move fields: &lt;em&gt;incoming moves&lt;/em&gt; or &lt;em&gt;inventory moves&lt;/em&gt;.&lt;/p&gt;
-&lt;h3 id="heading--ui"&gt;User Interface&lt;/h3&gt;
-&lt;p&gt;In the SAO client, &lt;a href="https://bugs.tryton.org/15025"&gt;tabs now scroll horizontally&lt;/a&gt; when they overflow the tab list. The scrolling is smooth for a nicer effect when adding a new tab.&lt;/p&gt;
-&lt;h2 id="heading--new-releases"&gt;New Releases&lt;/h2&gt;
-&lt;p&gt;We released bug fixes for the currently maintained &lt;a href="https://discuss.tryton.org/t/release-process/395"&gt;long term support series&lt;/a&gt; &lt;a href="https://code.tryton.org/tryton/-/commits/branch/8.0"&gt;8.0&lt;/a&gt;, &lt;a href="https://code.tryton.org/tryton/-/commits/branch/7.8"&gt;7.8&lt;/a&gt;, and &lt;a href="https://code.tryton.org/tryton/-/commits/branch/7.0"&gt;7.0&lt;/a&gt;.&lt;/p&gt;
-&lt;h2 id="heading--developer"&gt;Changes for Implementers and Developers&lt;/h2&gt;
-&lt;p&gt;A mixin can now be &lt;a href="https://code.tryton.org/tryton/-/commit/33139eb55d0036e7e7c5b538312754994006dd2c"&gt;added to the Database and TableHandler&lt;/a&gt; from the &lt;a href="https://docs.tryton.org/latest/server/topics/configuration.html#database-mixins"&gt;configuration&lt;/a&gt;. This is used by the gis module to register PostGIS as a backend mixin.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://code.tryton.org/tryton/-/commit/571adc3fe3f538b5c89daac271d6ddba5b30fae8"&gt;Pool now exposes routes&lt;/a&gt;, so RPC endpoints can be registered declaratively using a Router.&lt;/p&gt;
-&lt;p&gt;The trytond request &lt;a href="https://bugs.tryton.org/14946"&gt;timeout is now enforced for the whole request&lt;/a&gt;, not just for individual queries. &lt;a href="https://docs.python.org/3/library/threading.html#timer-objects"&gt;A threading timer&lt;/a&gt; injects an exception into the running thread when the timeout expires.&lt;/p&gt;
-&lt;p&gt;Queued tasks that were dequeued but never finished, because the worker was killed, are now &lt;a href="https://bugs.tryton.org/14949"&gt;retried by a scheduled task&lt;/a&gt;. The retry uses the &lt;code&gt;finished_at&lt;/code&gt; timestamp and the task lock to know which tasks are still outstanding.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Initial draft powered by Minimax-M3. Curated and finalised by human hands.&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://discuss.tryton.org/t/tryton-news-september-2026/9356"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">a482e3e4aa2d17922deb1fc74c929ee5dbda4170115a3720577333646af04614</guid>
-      <pubDate>Wed, 02 Sep 2026 06:00:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python GUIs: Are there any built-in QIcons? — Using built-in icons for your apps. - Planet Python</title>
-      <link>https://www.pythonguis.com/faq/built-in-qicons-pyqt/</link>
-      <description>&lt;p&gt;In the tutorials on this site and in &lt;a href="https://www.pythonguis.com/books/"&gt;my books&lt;/a&gt; I recommend using the &lt;a href="https://p.yusukekamiyamane.com/"&gt;fugue icons set&lt;/a&gt;. This is a &lt;em&gt;free&lt;/em&gt; set of icons from Yusuke Kamiyamane, a freelance designer from Tokyo. The set contains 3,570 icons and is a great way to add some nice visual touches to your application without much hassle.&lt;/p&gt;
-&lt;p&gt;But this isn't the only icon set available, and there's another option you may not know about. Read on for details.&lt;/p&gt;
-&lt;p&gt;Veronica asked:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Are there any built-in icons with PyQt5? I have searched the web and it seems like there are some but I can't find any examples of them being used. Does it depend on the situation? If so, then in which cases can I use an icon without downloading it first?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;First we need to clarify what is meant by &lt;em&gt;built-in&lt;/em&gt; icons &amp;mdash; it can mean two different things depending on context &amp;mdash; either Qt built-in, or system built-in (Linux only). I'll start with the Qt built-ins as that's cross-platform (they're available on Windows, macOS and Linux).&lt;/p&gt;
-&lt;h2 id="qt-standard-icons-qstyle-standardpixmap"&gt;Qt Standard Icons (QStyle StandardPixmap)&lt;/h2&gt;
-&lt;p&gt;Qt ships with a small set of standard icons you can use in any of your applications for common actions. These built-in icons are accessed through the &lt;code&gt;QStyle.StandardPixmap&lt;/code&gt; enum and retrieved using &lt;code&gt;style().standardIcon()&lt;/code&gt;. They're available on all platforms &amp;mdash; Windows, macOS, and Linux &amp;mdash; making them a convenient choice when you need common UI icons without bundling external assets.&lt;/p&gt;
-&lt;p&gt;The following Python script displays all the built-in Qt standard icons in a grid layout:&lt;/p&gt;
-&lt;div class="tabbed-area multicode"&gt;&lt;ul class="tabs"&gt;&lt;li class="tab-link current"&gt;PyQt5&lt;/li&gt;
-&lt;li class="tab-link"&gt;PyQt6&lt;/li&gt;
-&lt;li class="tab-link"&gt;PySide2&lt;/li&gt;
-&lt;li class="tab-link"&gt;PySide6&lt;/li&gt;&lt;/ul&gt;&lt;div class="tab-content current code-block-outer" id="9d95f6e3cc8f49dc8040de9a23eb01aa"&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PyQt5.QtWidgets import QApplication, QGridLayout, QPushButton, QStyle, QWidget
-class Window(QWidget):
-    def __init__(self):
-        super().__init__()
-        icons = sorted([attr for attr in dir(QStyle) if attr.startswith("SP_")])
-        layout = QGridLayout()
-        for n, name in enumerate(icons):
-            btn = QPushButton(name)
-            pixmapi = getattr(QStyle, name)
-            icon = self.style().standardIcon(pixmapi)
-            btn.setIcon(icon)
-            layout.addWidget(btn, n // 4, n % 4)
-        self.setLayout(layout)
-app = QApplication(sys.argv)
-w = Window()
-w.show()
-app.exec_()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="tab-content code-block-outer" id="185b5fee0e55472b99031d457ea9c77f"&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PyQt6.QtWidgets import (QApplication, QGridLayout, QPushButton, QStyle,
-                             QWidget)
-class Window(QWidget):
-    def __init__(self):
-        super().__init__()
-        icons = sorted([attr for attr in dir(QStyle.StandardPixmap) if attr.startswith("SP_")])
-        layout = QGridLayout()
-        for n, name in enumerate(icons):
-            btn = QPushButton(name)
-            pixmapi = getattr(QStyle.StandardPixmap, name)
-            icon = self.style().standardIcon(pixmapi)
-            btn.setIcon(icon)
-            layout.addWidget(btn, int(n/4), int(n%4))
-        self.setLayout(layout)
-app = QApplication(sys.argv)
-w = Window()
-w.show()
-app.exec()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="tab-content code-block-outer" id="5a8658fe4eca478cb82f4105414014bc"&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PySide2.QtWidgets import QApplication, QGridLayout, QPushButton, QStyle, QWidget
-class Window(QWidget):
-    def __init__(self):
-        super().__init__()
-        icons = sorted([attr for attr in dir(QStyle) if attr.startswith("SP_")])
-        layout = QGridLayout()
-        for n, name in enumerate(icons):
-            btn = QPushButton(name)
-            pixmapi = getattr(QStyle, name)
-            icon = self.style().standardIcon(pixmapi)
-            btn.setIcon(icon)
-            layout.addWidget(btn, n // 4, n % 4)
-        self.setLayout(layout)
-app = QApplication(sys.argv)
-w = Window()
-w.show()
-app.exec_()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="tab-content code-block-outer" id="52b4d40cf73848f8aa3bf0237a233b8f"&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PySide6.QtWidgets import QApplication, QGridLayout, QPushButton, QStyle, QWidget
-class Window(QWidget):
-    def __init__(self):
-        super().__init__()
-        icons = sorted(
-            [attr for attr in dir(QStyle.StandardPixmap) if attr.startswith("SP_")]
-        )
-        layout = QGridLayout()
-        for n, name in enumerate(icons):
-            btn = QPushButton(name)
-            pixmapi = getattr(QStyle, name)
-            icon = self.style().standardIcon(pixmapi)
-            btn.setIcon(icon)
-            layout.addWidget(btn, n // 4, n % 4)
-        self.setLayout(layout)
-app = QApplication(sys.argv)
-w = Window()
-w.show()
-app.exec()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;If you run this script you'll see the following window, listing all the available built-in Qt icons.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Qt's Built-in Standard Icons displayed in a grid using QStyle StandardPixmap" height="706" src="https://www.pythonguis.com/feeds/{static}icons-builtin.png" width="900" /&gt;
-&lt;em&gt;Qt's Built-in Icons &amp;mdash; all QStyle.StandardPixmap icons shown with their names&lt;/em&gt;&lt;/p&gt;
-&lt;h2 id="complete-list-of-qt-built-in-standard-icons-qstylestandardpixmap"&gt;Complete List of Qt Built-in Standard Icons (QStyle.StandardPixmap)&lt;/h2&gt;
-&lt;p&gt;The full table of all &lt;code&gt;QStyle.StandardPixmap&lt;/code&gt; icon names is below. You can use any of these in PyQt5, PyQt6, PySide2, or PySide6 applications.&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;..&lt;/th&gt;
-&lt;th&gt;..&lt;/th&gt;
-&lt;th&gt;..&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ArrowBack&lt;/td&gt;
-&lt;td&gt;SP_DirIcon&lt;/td&gt;
-&lt;td&gt;SP_MediaSkipBackward&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ArrowDown&lt;/td&gt;
-&lt;td&gt;SP_DirLinkIcon&lt;/td&gt;
-&lt;td&gt;SP_MediaSkipForward&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ArrowForward&lt;/td&gt;
-&lt;td&gt;SP_DirOpenIcon&lt;/td&gt;
-&lt;td&gt;SP_MediaStop&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ArrowLeft&lt;/td&gt;
-&lt;td&gt;SP_DockWidgetCloseButton&lt;/td&gt;
-&lt;td&gt;SP_MediaVolume&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ArrowRight&lt;/td&gt;
-&lt;td&gt;SP_DriveCDIcon&lt;/td&gt;
-&lt;td&gt;SP_MediaVolumeMuted&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ArrowUp&lt;/td&gt;
-&lt;td&gt;SP_DriveDVDIcon&lt;/td&gt;
-&lt;td&gt;SP_MessageBoxCritical&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_BrowserReload&lt;/td&gt;
-&lt;td&gt;SP_DriveFDIcon&lt;/td&gt;
-&lt;td&gt;SP_MessageBoxInformation&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_BrowserStop&lt;/td&gt;
-&lt;td&gt;SP_DriveHDIcon&lt;/td&gt;
-&lt;td&gt;SP_MessageBoxQuestion&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_CommandLink&lt;/td&gt;
-&lt;td&gt;SP_DriveNetIcon&lt;/td&gt;
-&lt;td&gt;SP_MessageBoxWarning&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_ComputerIcon&lt;/td&gt;
-&lt;td&gt;SP_FileDialogBack&lt;/td&gt;
-&lt;td&gt;SP_TitleBarCloseButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_CustomBase&lt;/td&gt;
-&lt;td&gt;SP_FileDialogContentsView&lt;/td&gt;
-&lt;td&gt;SP_TitleBarContextHelpButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DesktopIcon&lt;/td&gt;
-&lt;td&gt;SP_FileDialogDetailedView&lt;/td&gt;
-&lt;td&gt;SP_TitleBarMaxButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogApplyButton&lt;/td&gt;
-&lt;td&gt;SP_FileDialogEnd&lt;/td&gt;
-&lt;td&gt;SP_TitleBarMenuButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogCancelButton&lt;/td&gt;
-&lt;td&gt;SP_FileDialogInfoView&lt;/td&gt;
-&lt;td&gt;SP_TitleBarMinButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogCloseButton&lt;/td&gt;
-&lt;td&gt;SP_FileDialogListView&lt;/td&gt;
-&lt;td&gt;SP_TitleBarNormalButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogDiscardButton&lt;/td&gt;
-&lt;td&gt;SP_FileDialogNewFolder&lt;/td&gt;
-&lt;td&gt;SP_TitleBarShadeButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogHelpButton&lt;/td&gt;
-&lt;td&gt;SP_FileDialogStart&lt;/td&gt;
-&lt;td&gt;SP_TitleBarUnshadeButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogNoButton&lt;/td&gt;
-&lt;td&gt;SP_FileDialogToParent&lt;/td&gt;
-&lt;td&gt;SP_ToolBarHorizontalExtensionButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogOkButton&lt;/td&gt;
-&lt;td&gt;SP_FileIcon&lt;/td&gt;
-&lt;td&gt;SP_ToolBarVerticalExtensionButton&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogResetButton&lt;/td&gt;
-&lt;td&gt;SP_FileLinkIcon&lt;/td&gt;
-&lt;td&gt;SP_TrashIcon&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogSaveButton&lt;/td&gt;
-&lt;td&gt;SP_MediaPause&lt;/td&gt;
-&lt;td&gt;SP_VistaShield&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DialogYesButton&lt;/td&gt;
-&lt;td&gt;SP_MediaPlay&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DirClosedIcon&lt;/td&gt;
-&lt;td&gt;SP_MediaSeekBackward&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;SP_DirHomeIcon&lt;/td&gt;
-&lt;td&gt;SP_MediaSeekForward&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h2 id="how-to-use-a-specific-built-in-qicon-in-your-application"&gt;How to Use a Specific Built-in QIcon in Your Application&lt;/h2&gt;
-&lt;p&gt;In our script above to get the icons we're looking them up by name on the &lt;code&gt;QStyle&lt;/code&gt; object, using &lt;code&gt;getattr&lt;/code&gt; &amp;mdash; but this is only necessary so we can iterate over the list of names and display the icon next to their name. If you want a specific icon you can access it directly. For example, to use the critical message box icon:&lt;/p&gt;
-&lt;div class="tabbed-area multicode"&gt;&lt;ul class="tabs"&gt;&lt;li class="tab-link current"&gt;Others&lt;/li&gt;
-&lt;li class="tab-link"&gt;PyQt6&lt;/li&gt;&lt;/ul&gt;&lt;div class="tab-content current code-block-outer" id="7b9c743ca3ab4c0fbd2cf5348a920482"&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;pixmapi = QStyle.SP_MessageBoxCritical
-icon = self.style().standardIcon(pixmapi)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;div class="tab-content code-block-outer" id="444fbf14bdb544f5a64b793781fe5b45"&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;pixmapi = QStyle.StandardPixmap.SP_MessageBoxCritical
-icon = self.style().standardIcon(pixmapi)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;p class="admonition admonition-note"&gt;&lt;span class="admonition-kind"&gt;&lt;i class="fas fa-sticky-note"&gt;&lt;/i&gt;&lt;/span&gt;  In PyQt6 the flags must be accessed via &lt;code&gt;QStyle.StandardPixmap&lt;/code&gt;. In other versions, they are available on &lt;code&gt;QStyle&lt;/code&gt; itself.&lt;/p&gt;
-&lt;p&gt;Once you have the &lt;code&gt;QIcon&lt;/code&gt; object, you can use it anywhere Qt expects an icon &amp;mdash; on buttons, toolbars, menus, window titles, and more.&lt;/p&gt;
-&lt;h2 id="free-desktop-theme-icons-linux"&gt;Free Desktop Theme Icons (Linux)&lt;/h2&gt;
-&lt;p&gt;On Linux desktops there is something called the &lt;em&gt;Free Desktop Specification&lt;/em&gt; which defines standard names for icons for specific actions.&lt;/p&gt;
-&lt;p&gt;If your application uses these specific icon names (and loads the icon from a "theme") then on Linux your application will use the current icon set which is enabled on the desktop. The idea is to make all applications have the same look &amp;amp; feel while remaining user configurable.&lt;/p&gt;
-&lt;h3&gt;Setting Theme Icons in Qt Designer&lt;/h3&gt;
-&lt;p&gt;To use Free Desktop theme icons within Qt Designer you would select the drop-down and choose "Set Icon From Theme..."&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Setting an icon from theme in Qt Designer" height="194" src="https://www.pythonguis.com/feeds/{static}icontheme1.png" width="972" /&gt;&lt;/p&gt;
-&lt;p&gt;You then enter the &lt;em&gt;name&lt;/em&gt; of the icon you want to use, e.g. &lt;code&gt;document-new&lt;/code&gt; (the &lt;a href="https://specifications.freedesktop.org/icon-naming-spec/latest/ar01s04.html"&gt;full list of valid names&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Entering icon theme name in Qt Designer" height="194" src="https://www.pythonguis.com/feeds/{static}icontheme2.png" width="972" /&gt;&lt;/p&gt;
-&lt;h3&gt;Setting Theme Icons in Python Code with QIcon.fromTheme()&lt;/h3&gt;
-&lt;p&gt;If you're not using Qt Designer, you can set icons from a theme in your Python code using &lt;code&gt;QIcon.fromTheme()&lt;/code&gt;:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;        icon = QtGui.QIcon.fromTheme("document-new")
-        self.pushButton_n6.setIcon(icon)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;If you're developing a cross-platform Python GUI application you'll still need your own icons for Windows &amp;amp; macOS, but by using these theme names you can ensure that your app looks &lt;em&gt;native&lt;/em&gt; when run on Linux.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Does the &lt;code&gt;QIcon.fromTheme()&lt;/code&gt; method only work on Linux?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Qt themes work on all platforms, it's just that on Linux you get the theme for &lt;em&gt;free&lt;/em&gt;. On non-Linux platforms you have to define your own icon theme from scratch. However, this is only really worth doing if you want to have a Linux-native look &amp;mdash; for other use cases the &lt;code&gt;QResource&lt;/code&gt; system is simpler.&lt;/p&gt;
-&lt;h2 id="summary"&gt;Summary&lt;/h2&gt;
-&lt;p&gt;There are two ways to use built-in icons in your PyQt or PySide applications without downloading external icon sets:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;Qt Standard Icons (QStyle.StandardPixmap)&lt;/strong&gt; &amp;mdash; A cross-platform set of common UI icons built into Qt itself, accessible via &lt;code&gt;style().standardIcon()&lt;/code&gt;. These work on Windows, macOS, and Linux.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Free Desktop Theme Icons&lt;/strong&gt; &amp;mdash; Linux-specific system icons accessed via &lt;code&gt;QIcon.fromTheme()&lt;/code&gt; that match the user's current desktop theme for a native look and feel.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;For most cross-platform PyQt6 or PySide6 projects, bundling a dedicated icon set like Fugue gives you the most control over your app's appearance. But for quick prototypes or platform-specific tools, Qt's built-in icons are a convenient and dependency-free option.&lt;/p&gt;
-            &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt6 see my book, &lt;a href="https://www.pythonguis.com/pyqt6-book/"&gt;Create GUI Applications with Python &amp;amp; Qt6.&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">71876744b95fb901574fc23fd76f64febb065ee0df6c42e079b297cf7d06581b</guid>
-      <pubDate>Wed, 02 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python GUIs: Understanding QPainter Coordinates in PyQt6 — How the coordinate system works for drawing on canvases in PyQt6 - Planet Python</title>
-      <link>https://www.pythonguis.com/faq/coordinates-on-qpainter/</link>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;I really having trouble understanding the coordinate system used in &lt;code&gt;QPainter&lt;/code&gt;. Can you explain how this works?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;If you've started drawing with &lt;code&gt;QPainter&lt;/code&gt; in PyQt6, you might have been surprised the first time you drew a line. You pass in coordinates like &lt;code&gt;(10, 10, 300, 200)&lt;/code&gt; and the result doesn't look quite like what you'd expect from a math class. That's because &lt;code&gt;QPainter&lt;/code&gt; uses a coordinate system where &lt;strong&gt;the origin (0, 0) is in the top-left corner&lt;/strong&gt; of the canvas, not the bottom-left.&lt;/p&gt;
-&lt;p&gt;This catches a lot of people off guard, so in this tutorial we'll walk through exactly how QPainter coordinates work, how to visualize them, and how to convert between screen coordinates and the mathematical coordinate system you might be more familiar with.&lt;/p&gt;
-&lt;h2 id="the-qpainter-coordinate-system"&gt;The QPainter coordinate system&lt;/h2&gt;
-&lt;p&gt;In most math courses, you learn to plot points on a Cartesian plane where &lt;code&gt;(0, 0)&lt;/code&gt; is at the bottom-left. The x-axis increases to the right, and the y-axis increases upward.&lt;/p&gt;
-&lt;p&gt;QPainter (and most screen-based graphics systems) does things differently:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;(0, 0)&lt;/code&gt; is at the &lt;strong&gt;top-left&lt;/strong&gt; corner of the drawing surface.&lt;/li&gt;
-&lt;li&gt;The &lt;strong&gt;x-axis&lt;/strong&gt; increases to the &lt;strong&gt;right&lt;/strong&gt; (same as math).&lt;/li&gt;
-&lt;li&gt;The &lt;strong&gt;y-axis&lt;/strong&gt; increases &lt;strong&gt;downward&lt;/strong&gt; (opposite of math).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;This means that as your y value gets larger, you move &lt;em&gt;down&lt;/em&gt; the screen, not up. Here's a simple diagram to illustrate:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;(0,0) &amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh&amp;amp;boxh► x increases
-  &amp;amp;boxv
-  &amp;amp;boxv
-  &amp;amp;boxv
-  &amp;amp;boxv
-  ▼
-  y increases
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;So when you call &lt;code&gt;painter.drawLine(10, 10, 300, 200)&lt;/code&gt;, you're drawing a line from a point near the top-left corner down to a point further right and further &lt;em&gt;down&lt;/em&gt; the canvas.&lt;/p&gt;
-&lt;h2 id="seeing-it-in-action"&gt;Seeing it in action&lt;/h2&gt;
-&lt;p&gt;Let's draw a line and annotate the start and end points so you can see exactly where the coordinates land. This complete example creates a small window with a &lt;code&gt;QLabel&lt;/code&gt; displaying a &lt;code&gt;QPixmap&lt;/code&gt; that we draw onto.&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PyQt6.QtCore import Qt
-from PyQt6.QtGui import QPixmap, QPainter, QPen, QFont
-from PyQt6.QtWidgets import QApplication, QLabel, QMainWindow
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("QPainter Coordinates")
-        canvas = QPixmap(400, 300)
-        canvas.fill(Qt.white)
-        painter = QPainter(canvas)
-        # Draw the line.
-        pen = QPen(Qt.blue, 2)
-        painter.setPen(pen)
-        painter.drawLine(10, 10, 300, 200)
-        # Annotate the start point.
-        pen = QPen(Qt.red, 6)
-        painter.setPen(pen)
-        painter.drawPoint(10, 10)
-        painter.setPen(QPen(Qt.black))
-        painter.setFont(QFont("Arial", 10))
-        painter.drawText(20, 15, "(10, 10)")
-        # Annotate the end point.
-        pen = QPen(Qt.red, 6)
-        painter.setPen(pen)
-        painter.drawPoint(300, 200)
-        painter.setPen(QPen(Qt.black))
-        painter.drawText(220, 220, "(300, 200)")
-        painter.end()
-        label = QLabel()
-        label.setPixmap(canvas)
-        self.setCentralWidget(label)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-app.exec()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Run this and you'll see a blue line drawn from near the top-left corner of the canvas down to a point lower and to the right. The red dots and labels mark each endpoint, making it clear that &lt;code&gt;(10, 10)&lt;/code&gt; is near the top-left and &lt;code&gt;(300, 200)&lt;/code&gt; is toward the bottom-right.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="QPainter coordinates with annotated points" src="https://www.pythonguis.com/feeds/coordinates-annotated.png" /&gt;&lt;/p&gt;
-&lt;p&gt;This is the expected behavior &amp;mdash; the y-axis points downward.&lt;/p&gt;
-&lt;h2 id="why-does-it-work-this-way"&gt;Why does it work this way?&lt;/h2&gt;
-&lt;p&gt;Screen coordinate systems with the origin at the top-left are a convention inherited from early computer displays, where the electron beam in a CRT monitor scanned from the top-left of the screen, line by line, downward. This convention carried forward into virtually all modern windowing and graphics systems, including Qt.&lt;/p&gt;
-&lt;h2 id="converting-from-mathematical-coordinates"&gt;Converting from mathematical coordinates&lt;/h2&gt;
-&lt;p&gt;If you're working with data that uses standard mathematical coordinates (origin at the bottom-left, y increasing upward), you'll need to convert the y values before drawing. The formula is straightforward:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;y_screen = height - 1 - y_math
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Where:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;y_screen&lt;/code&gt; is the y coordinate QPainter expects (origin at top-left).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;y_math&lt;/code&gt; is the y coordinate in standard math notation (origin at bottom-left).&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;height&lt;/code&gt; is the height of your drawing surface in pixels.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The &lt;code&gt;- 1&lt;/code&gt; is there because pixel coordinates are zero-indexed. A &lt;code&gt;QPixmap&lt;/code&gt; with a height of 300 has valid y coordinates from 0 to 299.&lt;/p&gt;
-&lt;p&gt;Let's say you have a canvas that's 300 pixels tall, and you want to draw a line from the mathematical point &lt;code&gt;(10, 10)&lt;/code&gt; to &lt;code&gt;(300, 200)&lt;/code&gt; as if the origin were at the bottom-left. You'd convert each y coordinate:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;height = 300
-# Mathematical coordinates.
-x1, y1_math = 10, 10
-x2, y2_math = 300, 200
-# Convert y values for screen drawing.
-y1_screen = height - 1 - y1_math  # 300 - 1 - 10 = 289
-y2_screen = height - 1 - y2_math  # 300 - 1 - 200 = 99
-painter.drawLine(x1, y1_screen, x2, y2_screen)
-# Equivalent to: painter.drawLine(10, 289, 300, 99)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Now the line will go from near the &lt;em&gt;bottom&lt;/em&gt;-left upward to the right &amp;mdash; just like you'd expect on a math plot.&lt;/p&gt;
-&lt;h2 id="a-helper-function-for-coordinate-conversion"&gt;A helper function for coordinate conversion&lt;/h2&gt;
-&lt;p&gt;If you're doing a lot of drawing with mathematical coordinates, a small helper function keeps things tidy:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;def math_to_screen(x, y, height):
-    """Convert mathematical (bottom-left origin) coordinates
-    to screen (top-left origin) coordinates."""
-    return x, height - 1 - y
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;You can then use it like this:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;x1, y1 = math_to_screen(10, 10, canvas_height)
-x2, y2 = math_to_screen(300, 200, canvas_height)
-painter.drawLine(x1, y1, x2, y2)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;h2 id="comparing-both-coordinate-systems-side-by-side"&gt;Comparing both coordinate systems side by side&lt;/h2&gt;
-&lt;p&gt;This complete example draws the same line using both coordinate systems, so you can see the difference clearly. The left canvas uses QPainter's native coordinates (origin top-left), and the right canvas converts from mathematical coordinates (origin bottom-left).&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PyQt6.QtCore import Qt
-from PyQt6.QtGui import QPixmap, QPainter, QPen, QFont
-from PyQt6.QtWidgets import (
-    QApplication, QLabel, QMainWindow, QHBoxLayout, QVBoxLayout, QWidget,
-)
-def math_to_screen(x, y, height):
-    """Convert mathematical (bottom-left origin) coordinates
-    to screen (top-left origin) coordinates."""
-    return x, height - 1 - y
-def draw_annotated_line(canvas, x1, y1, x2, y2, label_start, label_end):
-    """Draw a line on a QPixmap with annotated endpoints."""
-    painter = QPainter(canvas)
-    # Draw the line.
-    pen = QPen(Qt.blue, 2)
-    painter.setPen(pen)
-    painter.drawLine(x1, y1, x2, y2)
-    # Draw and label the start point.
-    painter.setPen(QPen(Qt.red, 6))
-    painter.drawPoint(x1, y1)
-    painter.setPen(QPen(Qt.black))
-    painter.setFont(QFont("Arial", 9))
-    painter.drawText(x1 + 8, y1 + 5, label_start)
-    # Draw and label the end point.
-    painter.setPen(QPen(Qt.red, 6))
-    painter.drawPoint(x2, y2)
-    painter.setPen(QPen(Qt.black))
-    painter.drawText(x2 - 80, y2 + 20, label_end)
-    painter.end()
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("Coordinate System Comparison")
-        canvas_width = 350
-        canvas_height = 300
-        # --- Left canvas: native QPainter coordinates ---
-        canvas_native = QPixmap(canvas_width, canvas_height)
-        canvas_native.fill(Qt.white)
-        draw_annotated_line(
-            canvas_native,
-            10, 10, 300, 200,
-            "(10, 10)", "(300, 200)",
-        )
-        label_native = QLabel()
-        label_native.setPixmap(canvas_native)
-        title_native = QLabel("Screen coordinates\n(origin top-left)")
-        title_native.setAlignment(Qt.AlignCenter)
-        title_native.setStyleSheet("font-weight: bold;")
-        left_layout = QVBoxLayout()
-        left_layout.addWidget(title_native)
-        left_layout.addWidget(label_native)
-        # --- Right canvas: mathematical coordinates converted ---
-        canvas_math = QPixmap(canvas_width, canvas_height)
-        canvas_math.fill(Qt.white)
-        sx1, sy1 = math_to_screen(10, 10, canvas_height)
-        sx2, sy2 = math_to_screen(300, 200, canvas_height)
-        draw_annotated_line(
-            canvas_math,
-            sx1, sy1, sx2, sy2,
-            f"math(10,10) &amp;rarr; screen({sx1},{sy1})",
-            f"math(300,200) &amp;rarr; screen({sx2},{sy2})",
-        )
-        label_math = QLabel()
-        label_math.setPixmap(canvas_math)
-        title_math = QLabel("Math coordinates converted\n(origin bottom-left)")
-        title_math.setAlignment(Qt.AlignCenter)
-        title_math.setStyleSheet("font-weight: bold;")
-        right_layout = QVBoxLayout()
-        right_layout.addWidget(title_math)
-        right_layout.addWidget(label_math)
-        # --- Combine both sides ---
-        main_layout = QHBoxLayout()
-        main_layout.addLayout(left_layout)
-        main_layout.addLayout(right_layout)
-        container = QWidget()
-        container.setLayout(main_layout)
-        self.setCentralWidget(container)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-app.exec()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;When you run this, you'll see two canvases side by side. On the left, the line slopes downward from the top-left, which is what QPainter naturally produces. On the right, the same mathematical coordinates have been converted, so the line slopes upward from the bottom-left &amp;mdash; matching what you'd see on a standard math plot.&lt;/p&gt;
-&lt;h2 id="drawing-axes-to-orient-yourself"&gt;Drawing axes to orient yourself&lt;/h2&gt;
-&lt;p&gt;When you're experimenting with coordinates, it can help to draw a simple set of axes on your canvas. Here's a quick helper that draws x and y axes with the origin marked:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PyQt6.QtCore import Qt
-from PyQt6.QtGui import QPixmap, QPainter, QPen, QFont
-from PyQt6.QtWidgets import QApplication, QLabel, QMainWindow
-def draw_axes(painter, width, height):
-    """Draw simple x and y axes with labels."""
-    painter.setPen(QPen(Qt.gray, 1, Qt.DashLine))
-    # X-axis along the top (y=0).
-    painter.drawLine(0, 0, width - 1, 0)
-    # Y-axis along the left (x=0).
-    painter.drawLine(0, 0, 0, height - 1)
-    # Label the origin.
-    painter.setPen(QPen(Qt.darkGray))
-    painter.setFont(QFont("Arial", 8))
-    painter.drawText(5, 15, "(0, 0)")
-    # Label the x direction.
-    painter.drawText(width - 60, 15, f"x &amp;rarr; ({width - 1})")
-    # Label the y direction.
-    painter.save()
-    painter.translate(15, height - 10)
-    painter.drawText(0, 0, f"y &amp;darr; ({height - 1})")
-    painter.restore()
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("QPainter Axes")
-        canvas_width = 400
-        canvas_height = 300
-        canvas = QPixmap(canvas_width, canvas_height)
-        canvas.fill(Qt.white)
-        painter = QPainter(canvas)
-        draw_axes(painter, canvas_width, canvas_height)
-        # Draw some points to see where they land.
-        points = [
-            (50, 50),
-            (200, 150),
-            (350, 250),
-            (350, 50),
-            (50, 250),
-        ]
-        painter.setPen(QPen(Qt.red, 6))
-        for x, y in points:
-            painter.drawPoint(x, y)
-        painter.setPen(QPen(Qt.black))
-        painter.setFont(QFont("Arial", 9))
-        for x, y in points:
-            painter.drawText(x + 6, y - 6, f"({x}, {y})")
-        painter.end()
-        label = QLabel()
-        label.setPixmap(canvas)
-        self.setCentralWidget(label)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-app.exec()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;This draws the axes along the top and left edges of the canvas and plots several points with their coordinates labeled. It's a great way to build intuition about where things will appear.&lt;/p&gt;
-&lt;h2 id="valid-coordinate-ranges"&gt;Valid coordinate ranges&lt;/h2&gt;
-&lt;p&gt;One more thing to keep in mind: pixel coordinates on a &lt;code&gt;QPixmap&lt;/code&gt; are zero-indexed. If you create a pixmap with:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;canvas = QPixmap(400, 300)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Then the valid coordinate ranges are:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;x&lt;/strong&gt;: 0 to 399 (that's &lt;code&gt;width - 1&lt;/code&gt;)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;y&lt;/strong&gt;: 0 to 299 (that's &lt;code&gt;height - 1&lt;/code&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Drawing outside these ranges won't cause an error, but anything beyond the edges simply won't be visible.&lt;/p&gt;
-&lt;h2 id="summary"&gt;Summary&lt;/h2&gt;
-&lt;p&gt;The QPainter coordinate system places &lt;code&gt;(0, 0)&lt;/code&gt; at the top-left of the drawing surface, with x increasing to the right and y increasing downward. This is standard across virtually all screen-based graphics systems.&lt;/p&gt;
-&lt;p&gt;If you need to work with mathematical coordinates where &lt;code&gt;(0, 0)&lt;/code&gt; is at the bottom-left and y increases upward, you can convert using the formula:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;y_screen = height - 1 - y_math
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Once you've internalized this, drawing with QPainter becomes predictable. When in doubt, drop some annotated points on your canvas &amp;mdash; seeing the coordinates labeled right next to the dots is the fastest way to confirm everything is landing where you expect.&lt;/p&gt;
-&lt;p&gt;For more details on Qt's coordinate system, take a look at the &lt;a href="https://doc.qt.io/qt-5/coordsys.html"&gt;official Qt coordinate system documentation&lt;/a&gt;.&lt;/p&gt;
-            &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt6 see my book, &lt;a href="https://www.pythonguis.com/pyqt6-book/"&gt;Create GUI Applications with Python &amp;amp; Qt6.&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">1d0b91e76592607d254d18105e187c2ae8efe48691101419906769c2627c8f88</guid>
-      <pubDate>Wed, 02 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mark Dufour: Shed Skin restricted-Python-to-C++ compiler v0.9.13 released - Planet Python</title>
-      <link>http://shed-skin.blogspot.com/2026/09/shed-skin-restricted-python-to-c.html</link>
-      <description>&lt;p&gt;I have just released &lt;a href="https://github.com/shedskin/shedskin/releases/tag/v0.9.13"&gt;version 0.9.13&lt;/a&gt; of &lt;a href="https://github.com/shedskin/shedskin"&gt;Shed Skin&lt;/a&gt;, a restricted-python to C++ transpiler. Shed Skin allows one to effectively convert (or transpile) pure Python code to highly optimized machine code. This comes at the cost though of having to conform to a seriously restricted subset of Python features/libraries. Programs currently also cannot be too large, although it is possible to generate extension modules, that can be used in larger programs.
-&lt;p&gt; The following screenshot is of a &lt;a href="https://github.com/shedskin/shedskin/tree/main/examples/doom"&gt;DOOM engine&lt;/a&gt;, that becomes more than 30 times faster after transpilation. The engine is compiled with Shed Skin, then imported in a larger program that uses Pygame for the UI (see also a &lt;a href="https://www.youtube.com/watch?v=171AQx7l43s"&gt;before-after video&lt;/a&gt;).
-  &lt;div class="separator"&gt;&lt;a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZf4Sb2zkaEg1_jinY3n0dy113nTc18kPAjxoAbUyvVXHrsFY18QsNs7Q7IdOzt6rfDIcqaUz50iP-ZCbfzRidbgigeQqQRMbRv1V-0MLPo0VfA9g365Th6aBw0ccK9_1UNMzpgSjfb-FPmKMyuOYKe-LFzuwMDQUrI5_gvYYuDoE_dqMThyphenhyphenZ5tQ/s1201/doom.png"&gt;&lt;img alt="" border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZf4Sb2zkaEg1_jinY3n0dy113nTc18kPAjxoAbUyvVXHrsFY18QsNs7Q7IdOzt6rfDIcqaUz50iP-ZCbfzRidbgigeQqQRMbRv1V-0MLPo0VfA9g365Th6aBw0ccK9_1UNMzpgSjfb-FPmKMyuOYKe-LFzuwMDQUrI5_gvYYuDoE_dqMThyphenhyphenZ5tQ/s320/doom.png" width="320" /&gt;&lt;/a&gt;&lt;/div&gt;
-&lt;p&gt;Version 0.9.13 is the first version that was heavily improved by the use of AI (more specifically, Claude - thanks to Shakeeb for starting this). It was able to spot (and fix) many bugs, especially in the C++ backend, but also test gaps. It also helped to add support for many missing features in Python 3.15. We are now actually pretty close to full compatibility there, at least with regards to the supported modules and everything that is compatible with Shed Skin (no os.walk yet, for example, as it uses heterogenous tuples of length &gt; 2, something we may fix for 0.9.14).
-&lt;p&gt;The use of AI should make it much easier to contribute as well. For example, if your program doesn't work, AI can minimize it and produce a useful bug report to submit to the project. It can even start to try and fix the problem, create new tests and so on. Or otherwise look for gaps/bugs to work on.&lt;/p&gt;&lt;/p&gt;&lt;/p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">516acc74136917a4047abfd4cbfb5c1d5c5dffd8ca89489a9f674157144d5f99</guid>
-      <pubDate>Wed, 02 Sep 2026 00:16:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Recording calls with wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/recording-calls-with-wrapture/</link>
-      <description>&lt;p&gt;In &lt;a href="https://grahamdumpleton.me/posts/2026/09/unit-testing-with-wrapture/"&gt;unit testing with wrapture&lt;/a&gt; the tests leaned on a timeline and a tape to assert on what happened, and I skipped over what those actually are. This post is about the recording side of wrapture: what gets recorded, what one event holds, how a test reads the record back, and the whole-tape views that answer questions about the flow between calls rather than about any one of them.&lt;/p&gt;
-&lt;p&gt;The example is a resource leak, because it is the kind of bug the recording model was made for. Code that acquires a connection has to release it on every path out: the normal return, the early return, and the exception. The path that forgets is the one nobody looks at, and it does not fail. Nothing raises, nothing returns the wrong value, the test passes, and the pool runs dry a week later in production. The failure is an absence, and asserting on an absence needs a record of what did happen, on the real objects, including objects minted mid-call that the test never held.&lt;/p&gt;
-&lt;h2&gt;The code under test&lt;/h2&gt;
-&lt;p&gt;A stand-in for any pooled resource. &lt;code&gt;Database.connect()&lt;/code&gt; mints a &lt;code&gt;Connection&lt;/code&gt;, and a connection answers queries until &lt;code&gt;close()&lt;/code&gt; sets its &lt;code&gt;closed&lt;/code&gt; flag:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Connection:
-    def __init__(self, number):
-        self.number = number
-        self.closed = False
-    def execute(self, sql):
-        if self.closed:
-            raise RuntimeError(&amp;quot;connection is closed&amp;quot;)
-        return [(1, &amp;quot;widget&amp;quot;)] if &amp;quot;id = 1&amp;quot; in sql else []
-    def close(self):
-        self.closed = True
-    def __repr__(self):
-        return f&amp;quot;&amp;lt;Connection {self.number}&amp;gt;&amp;quot;
-class Database:
-    def __init__(self):
-        self.issued = 0
-    def connect(self):
-        self.issued += 1
-        return Connection(self.issued)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The repository is where the bug lives. &lt;code&gt;count()&lt;/code&gt; releases in a &lt;code&gt;finally&lt;/code&gt;, so it is safe on every path. &lt;code&gt;find()&lt;/code&gt; releases only when a row was found; the not-found early return leaks its connection:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Repository:
-    def __init__(self, database):
-        self.database = database
-    def count(self, table):
-        connection = self.database.connect()
-        try:
-            return len(connection.execute(f&amp;quot;SELECT * FROM {table}&amp;quot;))
-        finally:
-            connection.close()
-    def find(self, table, key):
-        connection = self.database.connect()
-        rows = connection.execute(f&amp;quot;SELECT * FROM {table} WHERE id = {key}&amp;quot;)
-        if not rows:
-            return None
-        connection.close()
-        return rows[0]
-def report(repository, keys):
-    found = [repository.find(&amp;quot;products&amp;quot;, key) for key in keys]
-    return repository.count(&amp;quot;products&amp;quot;), [row for row in found if row]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Running &lt;code&gt;report(Repository(Database()), [1, 2])&lt;/code&gt; returns &lt;code&gt;(0, [(1, 'widget')])&lt;/code&gt;, which is correct. Nothing about that result says a connection was left open.&lt;/p&gt;
-&lt;p&gt;The usual way to test this is a hand-written fake &lt;code&gt;Database&lt;/code&gt; whose &lt;code&gt;connect()&lt;/code&gt; appends to a list, with connections that flip a flag, and a test that walks the list. It works, but it tests a substitute. The real classes never run, the fake has to be kept in step with them, and every acquiring class in the codebase needs its own. The record you want is of the real calls.&lt;/p&gt;
-&lt;h2&gt;The timeline and the tape&lt;/h2&gt;
-&lt;p&gt;Bind &lt;code&gt;connect&lt;/code&gt; on &lt;code&gt;Database&lt;/code&gt; and &lt;code&gt;close&lt;/code&gt; on &lt;code&gt;Connection&lt;/code&gt;, and record both onto one tape. Neither binding has any behaviour configured, so they observe and nothing else:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;connect = wrapture.binding(Database, &amp;quot;connect&amp;quot;)
-close = wrapture.binding(Connection, &amp;quot;close&amp;quot;)
-with wrapture.timeline(connect, close) as tape:
-    report(Repository(Database()), [1, 2])
-print(tape.tree())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;__main__:Database.connect()  -&amp;gt; &amp;lt;Connection 1&amp;gt;
-__main__:Connection.close()  -&amp;gt; None
-__main__:Database.connect()  -&amp;gt; &amp;lt;Connection 2&amp;gt;
-__main__:Database.connect()  -&amp;gt; &amp;lt;Connection 3&amp;gt;
-__main__:Connection.close()  -&amp;gt; None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Three acquisitions, two releases, and reading down the tape you can already see which one has no partner.&lt;/p&gt;
-&lt;p&gt;The two words are two views of one thing. The timeline is the scope: &lt;code&gt;with wrapture.timeline(...)&lt;/code&gt; opens it, the bindings handed to it are applied on entry and removed on exit, and while it is open every call through every applied binding records an event. The tape is what the scope holds. Bindings applied by other means, a fixture or an outer &lt;code&gt;with&lt;/code&gt;, record onto an open tape as well, and a binding applied with no timeline open records nothing and costs almost nothing beyond wrapt's own dispatch, so leaving bindings applied and only occasionally recording is a supported pattern rather than a mistake.&lt;/p&gt;
-&lt;p&gt;Notice that &lt;code&gt;close&lt;/code&gt; is bound on the &lt;code&gt;Connection&lt;/code&gt; class, not on any connection object. The connections do not exist when the test starts; &lt;code&gt;connect()&lt;/code&gt; mints them mid-call. A binding on the class wraps the method for every instance, present and future, which is exactly what covers objects a factory hands out. A mock injected through a seam cannot see those objects at all.&lt;/p&gt;
-&lt;h2&gt;What one event holds&lt;/h2&gt;
-&lt;p&gt;Each call through a binding inside the scope records one event, and an event is a good deal richer than a mock's call record. The fields a test typically reads are &lt;code&gt;path&lt;/code&gt;, the fully qualified location in &lt;code&gt;module:qualname&lt;/code&gt; form; &lt;code&gt;instance&lt;/code&gt;, the object the method was called on; &lt;code&gt;arguments&lt;/code&gt;, the call normalised against the real signature with defaults applied, so &lt;code&gt;charge(500)&lt;/code&gt; and &lt;code&gt;charge(amount=500)&lt;/code&gt; record identically; &lt;code&gt;result&lt;/code&gt;, the real return value, or &lt;code&gt;exception&lt;/code&gt; when the call raised instead; and &lt;code&gt;seq&lt;/code&gt;, &lt;code&gt;parent_id&lt;/code&gt; and &lt;code&gt;depth&lt;/code&gt;, which place the event in the call tree. There are timings too, &lt;code&gt;started&lt;/code&gt; and &lt;code&gt;duration&lt;/code&gt;, with recording's own bookkeeping excluded from the figure.&lt;/p&gt;
-&lt;p&gt;Because the values are real, they can be compared across events. A &lt;code&gt;connect&lt;/code&gt; event's &lt;code&gt;result&lt;/code&gt; is the connection it minted, and a &lt;code&gt;close&lt;/code&gt; event's &lt;code&gt;instance&lt;/code&gt; is the connection it was called on, so the leaked connections are the difference between the two sets:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with wrapture.timeline(connect, close):
-    report(Repository(Database()), [1, 2])
-    acquired = {event.result for event in connect.events}
-    released = {event.instance for event in close.events}
-    print(acquired - released)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;{&amp;lt;Connection 2&amp;gt;}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That is the whole question answered, and it needed nothing from the repository. Events record what actually flowed, behaviour included: a call stubbed with &lt;code&gt;returns()&lt;/code&gt; records the stubbed result, a failure injected with &lt;code&gt;raises()&lt;/code&gt; records that exception, and when &lt;code&gt;transforms_args()&lt;/code&gt; rewrote the arguments the event keeps both the arguments as the caller sent them and the ones the real method received, which no substitution-based tool can record because replacing a function discards what it would have been called with.&lt;/p&gt;
-&lt;h2&gt;Filters narrow, assertions conclude&lt;/h2&gt;
-&lt;p&gt;A binding's &lt;code&gt;events&lt;/code&gt; property is a filterable view over the tape for that one binding, and it works inside the &lt;code&gt;with&lt;/code&gt; block after the code under test has run. One naming rule holds across the whole package: a method whose name starts with &lt;code&gt;assert_&lt;/code&gt; raises immediately, one starting with &lt;code&gt;expect_&lt;/code&gt; declares and is checked when the scope closes, and everything else returns data. A mistyped assertion name is therefore an &lt;code&gt;AttributeError&lt;/code&gt; rather than the silent pass mock's &lt;code&gt;assert_calld_once&lt;/code&gt; was famous for.&lt;/p&gt;
-&lt;p&gt;Filters chain and never raise. &lt;code&gt;with_args(amount=500)&lt;/code&gt; keeps calls whose normalised arguments include the given values, &lt;code&gt;with_instance(obj)&lt;/code&gt; keeps calls made on exactly that object by identity, &lt;code&gt;raising(TimeoutError)&lt;/code&gt; keeps calls that raised, &lt;code&gt;returning(value)&lt;/code&gt; keeps calls that returned it, and &lt;code&gt;matching(predicate)&lt;/code&gt; is the escape hatch. Assertions then conclude: &lt;code&gt;assert_never()&lt;/code&gt;, &lt;code&gt;assert_once()&lt;/code&gt;, &lt;code&gt;assert_times(n)&lt;/code&gt;, &lt;code&gt;assert_at_least(n)&lt;/code&gt; and &lt;code&gt;assert_at_most(n)&lt;/code&gt;. Each returns the log on success so a passing assertion can keep chaining, and each prints the events it looked at on failure. Asserting three closes when there were two gives:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;AssertionError: expected exactly 3 event(s), got 2
-&amp;lt;EventLog __main__:Connection.close: 2 event(s)&amp;gt;
-    __main__:Connection.close()
-    __main__:Connection.close()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;An assertion is written where it runs. An expectation is the same claim declared on the binding up front, before the run, and verified when the timeline exits:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;close = wrapture.binding(Connection, &amp;quot;close&amp;quot;).expect_times(3)
-with wrapture.timeline(connect, close):
-    report(Repository(Database()), [1, 2])
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;ExpectationNotMetError: declared expectation on __main__:Connection.close not met: expected exactly 3 event(s), got 2
-&amp;lt;EventLog __main__:Connection.close: 2 event(s)&amp;gt;
-    __main__:Connection.close()
-    __main__:Connection.close()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;ExpectationNotMetError&lt;/code&gt; derives from &lt;code&gt;AssertionError&lt;/code&gt;, so test frameworks report it as a failure. Expectations read as a contract at the top of the test with the body free of bookkeeping, and an expectation with nothing recording is an error rather than a pass. Verification is skipped when the block itself raised, since the in-flight failure is the real cause and a verification error on top would bury it.&lt;/p&gt;
-&lt;h2&gt;The tree names the culprit&lt;/h2&gt;
-&lt;p&gt;Counting says something leaked, and pairing says what. To say who, add the repository methods to the timeline. The tape then nests each acquire and release under the method that made it, and &lt;code&gt;tape.children_of()&lt;/code&gt; walks the tree, so a root whose children include a &lt;code&gt;connect&lt;/code&gt; but no &lt;code&gt;close&lt;/code&gt; names itself:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;find = wrapture.binding(Repository, &amp;quot;find&amp;quot;)
-count = wrapture.binding(Repository, &amp;quot;count&amp;quot;)
-with wrapture.timeline(find, count, connect, close) as tape:
-    report(Repository(Database()), [1, 2])
-    print(tape.tree())
-    for caller in tape.roots():
-        paths = [child.path for child in tape.children_of(caller)]
-        if &amp;quot;__main__:Connection.close&amp;quot; not in paths:
-            print(&amp;quot;leaked by&amp;quot;, caller)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;__main__:Repository.find(table='products', key=1)  -&amp;gt; (1, 'widget')
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 1&amp;gt;
-  __main__:Connection.close()  -&amp;gt; None
-__main__:Repository.find(table='products', key=2)  -&amp;gt; None
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 2&amp;gt;
-__main__:Repository.count(table='products')  -&amp;gt; 0
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 3&amp;gt;
-  __main__:Connection.close()  -&amp;gt; None
-leaked by __main__:Repository.find(table='products', key=2)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The tree shows the bug as it happened. &lt;code&gt;find()&lt;/code&gt; with a key that matched released its connection, &lt;code&gt;find()&lt;/code&gt; with a key that did not match never called &lt;code&gt;close()&lt;/code&gt;, and &lt;code&gt;count()&lt;/code&gt; released on the way out of its &lt;code&gt;finally&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;When the method is long, or acquires in several places, you want the line rather than the method. Stack capture on the acquire binding records the calling frame with each event, priced per binding so only the acquire pays for it:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;connect = wrapture.binding(Database, &amp;quot;connect&amp;quot;, stack=&amp;quot;caller&amp;quot;)
-with wrapture.timeline(connect, close):
-    report(Repository(Database()), [1, 2])
-    released = {event.instance for event in close.events}
-    for event in connect.events:
-        if event.result not in released:
-            frame = wrapture.stack_frames(event.stack)[0]
-            print(f&amp;quot;{event.result} acquired at line {frame.lineno} in {frame.function}, never released&amp;quot;)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;&amp;lt;Connection 2&amp;gt; acquired at line 40 in Repository.find, never released
-&lt;/code&gt;&lt;/pre&gt;
-&lt;h2&gt;Order across bindings&lt;/h2&gt;
-&lt;p&gt;Per-binding logs answer questions about one call site; the tape answers questions about the flow between them. &lt;code&gt;tape.assert_order(connect, close)&lt;/code&gt; is a subsequence check across any bindings: other events may appear before, between and after, and only the relative order of the named bindings' events matters. A step can also be a filtered log, which is how to say which call, so &lt;code&gt;tape.assert_order(charge.events.raising(TimeoutError), refund)&lt;/code&gt; reads as &amp;quot;the refund came after the charge that timed out&amp;quot;. &lt;code&gt;consecutive=True&lt;/code&gt; requires the steps to match a consecutive run with nothing of those bindings' in between, and &lt;code&gt;exact=True&lt;/code&gt; requires those bindings' events to be exactly the steps, which are mock's &lt;code&gt;assert_has_calls&lt;/code&gt; and &lt;code&gt;mock_calls ==&lt;/code&gt; respectively, except that they work across bindings instead of within one mock.&lt;/p&gt;
-&lt;p&gt;On failure the message names where the walk stalled and prints the actual timeline, which reads far better than a list diff. Asserting a close before a connect on a run that only leaked:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;AssertionError: expected order not satisfied; stalled waiting for __main__:Database.connect (position 2 of 2)
-  actual timeline:
-    __main__:Repository.find(table='products', key=2)
-    __main__:Database.connect()
-    __main__:Repository.count(table='products')
-    __main__:Database.connect()
-    __main__:Connection.close()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;h2&gt;Scoping instead of resetting&lt;/h2&gt;
-&lt;p&gt;A tape is never cleared. Where a mock suite reaches for &lt;code&gt;reset_mock()&lt;/code&gt; to discard setup calls before the act step, wrapture opens the timeline around the part that counts. Timelines nest, and an inner &lt;code&gt;timeline()&lt;/code&gt; with no arguments records only what happens inside it while the outer one keeps the whole run:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with wrapture.timeline(connect, close) as whole:
-    repository = Repository(Database())
-    repository.count(&amp;quot;products&amp;quot;)                # lands on `whole` only
-    with wrapture.timeline() as act:
-        repository.find(&amp;quot;products&amp;quot;, 1)
-        connect.events.assert_once()            # the act step alone
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Inside the inner block &lt;code&gt;connect.events&lt;/code&gt; reads the innermost tape, so the count is one even though the outer tape holds four events. The same scoping is how a phased test keeps each phase's counts separate, one timeline per phase, with the same bindings applied on entry and removed on exit each time. The second phase can then state &lt;code&gt;assert_never()&lt;/code&gt; outright, where one cumulative tape could only say the count is still one.&lt;/p&gt;
-&lt;h2&gt;Messages and phases as events&lt;/h2&gt;
-&lt;p&gt;Calls are not the only thing that records. An attribute binding records reads and writes of an attribute as &lt;code&gt;get&lt;/code&gt; and &lt;code&gt;set&lt;/code&gt; events on the same tape, which for this example means the &lt;code&gt;closed&lt;/code&gt; flag can be watched directly rather than inferred from &lt;code&gt;close()&lt;/code&gt; being called. That is a subject for a later post. Two other event producers are worth knowing about now, because they change what a test can pin an assertion to.&lt;/p&gt;
-&lt;p&gt;The first is log capture. &lt;code&gt;capture_logs()&lt;/code&gt; records standard library logging onto the tape as events of kind &lt;code&gt;&amp;quot;log&amp;quot;&lt;/code&gt;, selected by logger name pattern and level, and it applies like a binding so &lt;code&gt;timeline()&lt;/code&gt; accepts it alongside them. Give the repository a warning when nothing is found, and the message lands inside the call that logged it:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;logs = wrapture.capture_logs(&amp;quot;myapp.*&amp;quot;)
-with wrapture.timeline(find, connect, close, logs) as tape:
-    report(Repository(Database()), [1, 2])
-    print(tape.tree())
-    warning = logs.events.at_level(&amp;quot;WARNING&amp;quot;).with_message(&amp;quot;*no row*&amp;quot;).assert_once().first
-    assert tape.parent_of(warning) is find.events.with_args(key=2).first
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;__main__:Repository.find(table='products', key=1)  -&amp;gt; (1, 'widget')
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 1&amp;gt;
-  __main__:Connection.close()  -&amp;gt; None
-__main__:Repository.find(table='products', key=2)  -&amp;gt; None
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 2&amp;gt;
-  log myapp.repo WARNING 'no row in products with id 2'
-__main__:Database.connect()  -&amp;gt; &amp;lt;Connection 3&amp;gt;
-__main__:Connection.close()  -&amp;gt; None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That last assertion is the one pytest's &lt;code&gt;caplog&lt;/code&gt; has no words for: the warning was logged by this call, not merely somewhere during the test. Capture sits at &lt;code&gt;Logger.handle&lt;/code&gt;, so it hears each record once on the logger that emitted it, before propagation and regardless of handler configuration, and nothing the application configured is touched.&lt;/p&gt;
-&lt;p&gt;The second is a block. &lt;code&gt;wrapture.block(name)&lt;/code&gt; is a context manager the code, or the test, uses to declare a stretch of code as one event, with everything recorded inside it nested underneath. In a test body it names the phases of an integration test so that &amp;quot;the events during the second request&amp;quot; stops being an exercise in parent-chasing:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with wrapture.timeline(connect, close) as tape:
-    repository = Repository(Database())
-    with wrapture.block(&amp;quot;lookups&amp;quot;):
-        repository.find(&amp;quot;products&amp;quot;, 1)
-        repository.find(&amp;quot;products&amp;quot;, 2)
-    with wrapture.block(&amp;quot;summary&amp;quot;):
-        repository.count(&amp;quot;products&amp;quot;)
-    lookups = tape.blocks(&amp;quot;lookups&amp;quot;).assert_once().first
-    tape.within(lookups).for_binding(close).assert_once()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;block: lookups
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 1&amp;gt;
-  __main__:Connection.close()  -&amp;gt; None
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 2&amp;gt;
-block: summary
-  __main__:Database.connect()  -&amp;gt; &amp;lt;Connection 3&amp;gt;
-  __main__:Connection.close()  -&amp;gt; None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;tape.within(event)&lt;/code&gt; scopes the whole query surface to one block's contents, so an ordering assertion on the view never sees an event outside it. In application code the same marker is inert when nothing is listening, so it can stay in production code permanently, which is what makes the same block a span when the events are going to a tracing backend rather than a test.&lt;/p&gt;
-&lt;h2&gt;As a pytest test&lt;/h2&gt;
-&lt;p&gt;In a test the pairing becomes the assertion, and the failure message carries the leaked connections and where each was acquired. &lt;code&gt;close&lt;/code&gt; is given a declared expectation of at least one call, so a path that acquires nothing at all cannot pass by accident:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;def test_find_releases_its_connection():
-    connect = wrapture.binding(Database, &amp;quot;connect&amp;quot;, stack=&amp;quot;caller&amp;quot;)
-    close = wrapture.binding(Connection, &amp;quot;close&amp;quot;).expect_at_least(1)
-    with wrapture.timeline(connect, close):
-        report(Repository(Database()), [1, 2])
-        released = {event.instance for event in close.events}
-        leaked = [
-            (event.result, wrapture.stack_frames(event.stack)[0])
-            for event in connect.events
-            if event.result not in released
-        ]
-        assert not leaked, f&amp;quot;connections left open: {leaked}&amp;quot;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The test fails today, naming &lt;code&gt;&amp;lt;Connection 2&amp;gt;&lt;/code&gt; and the frame inside &lt;code&gt;find()&lt;/code&gt;. Fix the early return with a &lt;code&gt;finally&lt;/code&gt; and it passes. With the pytest plugin enabled the tape's tree is attached to the failure report as well, so the output shows what ran rather than only the assertion that tripped.&lt;/p&gt;
-&lt;h2&gt;What's next&lt;/h2&gt;
-&lt;p&gt;Everything in this post recorded real calls with the bindings doing nothing but watch. The next post is about the other direction, changing what a call does, and specifically about behaviour that changes over time as the code under test keeps calling, which is what retry logic and circuit breakers need from a test.&lt;/p&gt;</description>
-      <guid isPermaLink="false">d9e9c96943bb90320a9ab224639bbe1fdacdacfdc15fe81f23a5404eefb515b3</guid>
-      <pubDate>Tue, 01 Sep 2026 21:38:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
