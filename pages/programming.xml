@@ -5,7 +5,409 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 14:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:00:59 +0000</lastBuildDate>
+    <item>
+      <title>Hugo van Kemenade: Steering Council election - Planet Python</title>
+      <link>https://hugovk.dev/blog/2026/steering-council-election/</link>
+      <description>&lt;p&gt;The Python Steering Council election is on!&lt;/p&gt;
+&lt;p&gt;This year nine candidates are running for the five seats, and only two have served
+before.&lt;/p&gt;
+&lt;p&gt;This is the first time all nominations came in more than three days before the deadline.
+And apart from the special first election, this is the most nominations to arrive in the
+first week.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://peps.python.org/pep-8108/"&gt;PEP 8108&lt;/a&gt; for links to their nomination
+statements and &lt;a href="https://peps.python.org/pep-0013/"&gt;PEP 13&lt;/a&gt; for more on Python language
+governance.&lt;/p&gt;
+&lt;p&gt;This is our second year using a new voting system: with
+&lt;a href="https://www.starvoting.org/multi_winner"&gt;&amp;ldquo;Multi-winner Bloc STAR&amp;rdquo;&lt;/a&gt; you give between 0-6
+stars per candidate.&lt;/p&gt;
+&lt;p&gt;If you&amp;rsquo;re in the core team, remember to vote by 16th December!&lt;/p&gt;</description>
+      <guid isPermaLink="false">b704f2c1ff55adaf04095e9740ad4009fae7e5670687c5becf29ccac37907301</guid>
+      <pubDate>Wed, 02 Dec 2026 13:11:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Django Weblog: Django security releases issued: 6.1.4, 6.0.11, and 5.2.20 - Planet Python</title>
+      <link>https://www.djangoproject.com/weblog/2026/dec/02/security-releases/</link>
+      <description>&lt;p&gt;In accordance with &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/"&gt;our security release policy&lt;/a&gt;,
+the Django team is issuing releases for
+&lt;a href="https://docs.djangoproject.com/en/dev/releases/6.1.4/"&gt;Django 6.1.4&lt;/a&gt;, &lt;a href="https://docs.djangoproject.com/en/dev/releases/6.0.11/"&gt;Django
+6.0.11&lt;/a&gt;, and &lt;a href="https://docs.djangoproject.com/en/dev/releases/5.2.20/"&gt;Django
+5.2.20&lt;/a&gt;.
+These releases address the security issues detailed below. We encourage all
+users of Django to upgrade as soon as possible.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-124827-server-side-file-write-via-rasterfield-assignment"&gt;CVE-2026-124827: Server-side file-write via &lt;code&gt;RasterField&lt;/code&gt; assignment&lt;/h2&gt;
+&lt;p&gt;Assigning a raster &lt;a href="https://docs.djangoproject.com/en/stable/ref/contrib/gis/gdal/#creating-rasters-from-data"&gt;data definition&lt;/a&gt; to
+&lt;code&gt;django.contrib.gis.db.models.RasterField&lt;/code&gt; with a user-controlled &lt;code&gt;name&lt;/code&gt; parameter and a non-default &lt;code&gt;driver&lt;/code&gt; could cause GDAL to write a file to an attacker-controlled location. Depending on the raster driver, this could enable remote code execution. Because &lt;code&gt;RasterField&lt;/code&gt; falls back to the
+&lt;code&gt;CharField&lt;/code&gt; form field, the flaw was reachable by default on models with &lt;code&gt;RasterField&lt;/code&gt; registered in the admin or using &lt;code&gt;ModelForm&lt;/code&gt;s or writable model serializers.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;RasterField&lt;/code&gt; now defaults &lt;code&gt;editable&lt;/code&gt; to &lt;code&gt;False&lt;/code&gt;, excluding it from a &lt;code&gt;ModelForm&lt;/code&gt; unless explicitly included. &lt;code&gt;RasterField&lt;/code&gt; also now raises &lt;code&gt;GDALException&lt;/code&gt; when assigning a &lt;code&gt;dict&lt;/code&gt; or JSON string specifying a non-default driver. To use other drivers, wrap the definition in &lt;code&gt;GDALRaster&lt;/code&gt; to signify the value is trusted. This exception only limits server-side file writes. Server-side request forgery is still possible if untrusted input is assigned to &lt;code&gt;RasterField&lt;/code&gt;. See &lt;a href="https://docs.djangoproject.com/en/stable/ref/contrib/gis/gdal/#security-considerations"&gt;raster security considerations&lt;/a&gt; and implement validation before accepting untrusted input.&lt;/p&gt;
+&lt;p&gt;Geometry fields were not affected. &lt;code&gt;RasterField&lt;/code&gt; is only implemented on PostGIS.&lt;/p&gt;
+&lt;p&gt;This issue has severity "high" according to the &lt;a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to Mohammed Fathy for the report.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-115868-potential-cross-site-scripting-vulnerability-in-truncatechars_html"&gt;CVE-2026-115868: Potential cross-site scripting vulnerability in &lt;code&gt;truncatechars_html&lt;/code&gt;&lt;/h2&gt;
+&lt;p&gt;The &lt;code&gt;truncatechars_html&lt;/code&gt; template filter and the &lt;code&gt;django.utils.text.Truncator.chars()&lt;/code&gt;
+method (with &lt;code&gt;html=True&lt;/code&gt;) were subject to a potential cross-site scripting (XSS) attack
+when certain inputs whose text length matched the truncation length were processed
+and rendered in an HTML attribute.&lt;/p&gt;
+&lt;p&gt;This issue has severity "moderate" according to the &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to JoeCyberTech for the report.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-125673-potential-cache-poisoning-via-dot-segments-in-request-paths"&gt;CVE-2026-125673: Potential cache poisoning via dot segments in request paths&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;django.middleware.cache.UpdateCacheMiddleware&lt;/code&gt; and
+&lt;code&gt;django.views.decorators.cache.cache_page()&lt;/code&gt; were affected by a bug in
+&lt;code&gt;django.http.HttpRequest.build_absolute_uri()&lt;/code&gt;, which incorrectly
+normalized request paths containing &lt;code&gt;.&lt;/code&gt; or &lt;code&gt;..&lt;/code&gt; segments. Under certain
+deployment and URL configurations, this could allow an unauthenticated attacker
+to cause cached responses to be served for unintended URLs.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;django.http.HttpRequest.build_absolute_uri()&lt;/code&gt; now preserves dot segments
+in the request path when called without a location. Existing cached responses
+are not invalidated, so users should clear any potentially affected caches
+after upgrading.&lt;/p&gt;
+&lt;p&gt;This issue has severity "low" according to the &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to 4drez for the report.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-119642-information-leakage-in-admin-changelist-via-pk-alias-for-onetoonefield"&gt;CVE-2026-119642: Information leakage in admin changelist via "pk" alias for &lt;code&gt;OneToOneField&lt;/code&gt;&lt;/h2&gt;
+&lt;p&gt;The admin changelist allowed staff users with view permissions on a registered
+model with a custom &lt;code&gt;django.db.models.OneToOneField&lt;/code&gt; primary key to
+enumerate data from those models by including the &lt;code&gt;pk&lt;/code&gt; alias in the
+querystring and performing repeated lookup searches. This requires sufficient
+knowledge of the fields on the related model. It is a special case of
+CVE-2010-4534.&lt;/p&gt;
+&lt;p&gt;Models using multi-table inheritance were affected by default, as the implicit
+primary key field created by Django is a &lt;code&gt;OneToOneField&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;This issue has severity "low" according to the &lt;a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to JoeCyberTech for the report.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-127929-information-leakage-in-admin-changelist-via-reverse-relations"&gt;CVE-2026-127929: Information leakage in admin changelist via reverse relations&lt;/h2&gt;
+&lt;p&gt;The admin changelist allowed staff users with view permissions on a registered
+model to enumerate values on those models via manipulating the querystring to
+perform repeated lookup searches. This requires knowledge of the related model
+names or &lt;code&gt;django.db.models.ForeignKey.related_query_name&lt;/code&gt; overrides. It
+is a special case of CVE-2010-4534 that regressed in Django 5.0.3.&lt;/p&gt;
+&lt;p&gt;This issue has severity "low" according to the &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to OpenAI for the report.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-132809-heap-buffer-overflow-in-ogrgeometrywkb"&gt;CVE-2026-132809: Heap buffer overflow in &lt;code&gt;OGRGeometry.wkb&lt;/code&gt;&lt;/h2&gt;
+&lt;p&gt;The &lt;code&gt;django.contrib.gis.gdal.OGRGeometry.wkb&lt;/code&gt; property allocated an undersized buffer for geometries larger than 4GB on 64-bit platforms. This could result in segmentation faults or undefined behavior. The &lt;code&gt;hex&lt;/code&gt; and &lt;code&gt;geos&lt;/code&gt; properties of &lt;code&gt;OGRGeometry&lt;/code&gt; and its pickling were also affected.&lt;/p&gt;
+&lt;p&gt;This issue has severity "low" according to the &lt;a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to Zhixi "Jace" Sun for the report.&lt;/p&gt;
+&lt;h2 id="s-cve-2026-132092-potential-sql-injection-in-range-and-in-lookups"&gt;CVE-2026-132092: Potential SQL injection in &lt;code&gt;range&lt;/code&gt; and &lt;code&gt;in&lt;/code&gt; lookups&lt;/h2&gt;
+&lt;p&gt;The &lt;code&gt;range&lt;/code&gt; and &lt;code&gt;in&lt;/code&gt; lookups were subject to SQL injection in
+queries involving aliases or key transforms containing percent signs. The
+&lt;code&gt;__range&lt;/code&gt; flaw required incorrectly using more than two right-hand side
+values. The &lt;code&gt;__in&lt;/code&gt; flaw required a bilateral transform.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;range&lt;/code&gt; lookup now requires exactly two right-hand side values.&lt;/p&gt;
+&lt;p&gt;Note that using percent signs in column aliases and key transforms was
+deprecated in Django 6.0 and is scheduled for removal in Django 2028.&lt;/p&gt;
+&lt;p&gt;This issue has severity "high" according to the &lt;a href="https://docs.djangoproject.com/en/stable/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to Cristian Panaro for the report.&lt;/p&gt;
+&lt;h2 id="s-affected-supported-versions"&gt;Affected supported versions&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Django main&lt;/li&gt;
+&lt;li&gt;Django 6.1&lt;/li&gt;
+&lt;li&gt;Django 6.0&lt;/li&gt;
+&lt;li&gt;Django 5.2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="s-resolution"&gt;Resolution&lt;/h2&gt;
+&lt;p&gt;Patches to resolve the issue have been applied to Django's
+main, 6.1, 6.0, and 5.2 branches.
+The patches may be obtained from the following changesets.&lt;/p&gt;
+&lt;h3 id="s-cve-2026-124827-server-side-file-write-via-rasterfield-assignment_1"&gt;CVE-2026-124827: Server-side file-write via &lt;code&gt;RasterField&lt;/code&gt; assignment&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/a3934abd4c0d43430efec34d6ae933794df2c2f5"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/b70d098878ae1a65fa2377be776610500ff44336"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/6b5d29eae050ac7cf72cc5a407d2094ad8e83789"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/02d09443c441ffc8064206dc4a8bdc6496fa49b0"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="s-cve-2026-115868-potential-cross-site-scripting-vulnerability-in-truncatechars_html_1"&gt;CVE-2026-115868: Potential cross-site scripting vulnerability in &lt;code&gt;truncatechars_html&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/454f44fc8f52d0b925a7661b9809061f257eeac9"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/7cf220a2486a7c5944893818bad9a6bbaebc48df"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/aaf82df0c772d98a71b740a331fccc0accb818a3"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/781dd5f5d53b6848dce649582d30bef4f0f94f67"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="s-cve-2026-125673-potential-cache-poisoning-via-dot-segments-in-request-paths_1"&gt;CVE-2026-125673: Potential cache poisoning via dot segments in request paths&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/bc2ceaddafbedbb047c860805e63d855dc855051"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/2fa6e4160c69bd71d14a1dc31a706f2c918be7fa"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/9ad3bcba17cec28c021dd589368bed48a1263df6"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/7e797bf00d147b152859be0ca778e984728ab3b8"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="s-cve-2026-119642-information-leakage-in-admin-changelist-via-pk-alias-for-onetoonefield_1"&gt;CVE-2026-119642: Information leakage in admin changelist via "pk" alias for &lt;code&gt;OneToOneField&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/3a88a554a0f45792e91e9338bbd01346af654b57"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/2690ef254abf5120f84d7c99c998f7344455eac2"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/99d9c8da0f4d2ff6e9ff0ecc9dd388f1089b1663"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/8171bbca0a7a22ead364c3f8b97b94fc06a62a1d"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="s-cve-2026-127929-information-leakage-in-admin-changelist-via-reverse-relations_1"&gt;CVE-2026-127929: Information leakage in admin changelist via reverse relations&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/83f15ad66da658d121f4d3beefc5f30ffdfd328a"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/8b6069a51832e96100d8ee8045babf436b956468"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/8cff913e8205dc012eff87052a6fa42ab947ff9b"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/b171e45ad9e3a16cf359aca128ca8a0c78eee2b5"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="s-cve-2026-132809-heap-buffer-overflow-in-ogrgeometrywkb_1"&gt;CVE-2026-132809: Heap buffer overflow in &lt;code&gt;OGRGeometry.wkb&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/c2ccd78ec0a9fe6fe897815db941e09a845a6e91"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/7f7d6ca6999de67321f5c0a7d8aaf56e192426ef"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/06768e69078df785496f2987effd3e902c07f53d"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/51dcaaf51d1ccb9db8e5755b641d6dd34facb7f7"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="s-cve-2026-132092-potential-sql-injection-in-range-and-in-lookups_1"&gt;CVE-2026-132092: Potential SQL injection in &lt;code&gt;range&lt;/code&gt; and &lt;code&gt;in&lt;/code&gt; lookups&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/1eb6104c5805d55fca4cd6cf9c715521934d45fc"&gt;main branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/e0e7876984f1b0b63700e2743d6f2a3edf01e0c6"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/da230e17c9d77a2801419b911772aefe2cbed4b3"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/5a8963c9fcb45dba9825e19c19c4190ca4772768"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="s-the-following-releases-have-been-issued"&gt;The following releases have been issued&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Django 6.1.4 (&lt;a href="https://www.djangoproject.com/download/6.1.4/tarball/"&gt;tarball&lt;/a&gt; | &lt;a href="https://www.djangoproject.com/download/6.1.4/checksum/"&gt;checksums&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Django 6.0.11 (&lt;a href="https://www.djangoproject.com/download/6.0.11/tarball/"&gt;tarball&lt;/a&gt; | &lt;a href="https://www.djangoproject.com/download/6.0.11/checksum/"&gt;checksums&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;Django 5.2.20 (&lt;a href="https://www.djangoproject.com/download/5.2.20/tarball/"&gt;tarball&lt;/a&gt; | &lt;a href="https://www.djangoproject.com/download/5.2.20/checksum/"&gt;checksums&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The PGP key ID used for this release is Jacob Walls: &lt;a href="https://github.com/jacobtylerwalls.gpg"&gt;131403F4D16D8DC7&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="s-general-notes-regarding-security-reporting"&gt;General notes regarding security reporting&lt;/h2&gt;
+&lt;p&gt;As always, we ask that potential security issues be reported via private email
+to &lt;code&gt;security@djangoproject.com&lt;/code&gt;, and not via Django's Trac instance, nor via
+the Django Forum. Please see
+&lt;a href="https://www.djangoproject.com/security/"&gt;our security policies&lt;/a&gt; for further
+information.&lt;/p&gt;</description>
+      <guid isPermaLink="false">d05c48aaace163b2a327efb9b9d89f41287d4a966b569731f86ea04c9dfa33b8</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tryton News: Tryton News December 2026 - Planet Python</title>
+      <link>https://discuss.tryton.org/t/tryton-news-december-2026/9513</link>
+      <description>&lt;div&gt;  &lt;/div&gt;
+&lt;p&gt;&lt;/p&gt;&lt;div class="lightbox-wrapper"&gt;&lt;a class="lightbox" href="https://discuss-cdn.tryton.org/uploads/default/original/2X/1/19a415477ffc638fdd915bdd1c8ac68cef97159e.jpeg" title="Photo: Vitaly Gariev, Pexels"&gt;&lt;img alt="Young professional working in a modern office with laptop and diverse decor." height="500" src="https://discuss-cdn.tryton.org/uploads/default/optimized/2X/1/19a415477ffc638fdd915bdd1c8ac68cef97159e_2_500x500.jpeg" title="Photo: Vitaly Gariev, Pexels" width="500" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;December is dominated by languages and by lock-downs of sensitive data. Translated fields are read and written in several languages within one call, a scheduled task keeps the local translations current, and a whole set of changes makes sure that passwords, tokens and credentials stay out of reach of users who have no business reading them. On the surface, the carrier configuration moves into a notebook and cron and queue records finally say what they run. All of this follows the &lt;a href="https://discuss.tryton.org/t/tryton-release-8-2/"&gt;Tryton 8.2 release&lt;/a&gt; and builds on &lt;a href="https://discuss.tryton.org/t/tryton-release-8-0/"&gt;our last LTS release 8.0&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For an in depth overview of the &lt;a href="https://bugs.tryton.org/"&gt;Tryton issues please take a look at our issue tracker&lt;/a&gt; or see the issues and merge requests &lt;a href="https://code.tryton.org/tryton/-/labels"&gt;filtered by label&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="heading--user"&gt;Changes for the User&lt;/h2&gt;
+&lt;h3 id="heading--sales-purchase"&gt;Sales, Purchases and Projects&lt;/h3&gt;
+&lt;p&gt;The carrier form now &lt;a href="https://code.tryton.org/tryton/-/commit/3739409035ffff2488810757a2c23bd5b12be77e"&gt;groups its settings in a notebook&lt;/a&gt;. Other modules add their own carrier options, and the single long page had become hard to survey. The pages keep the basic data, the costs and the extra settings apart, so the layout stays readable as the number of carriers grows.&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://code.tryton.org/tryton/-/commit/59672b46801a20d5e4db637c5bedbb419c9c8ffc"&gt;web shop of a sale order turns read-only as soon as the sale is saved&lt;/a&gt;, so web shop and web id always stay in sync.&lt;/p&gt;
+&lt;p&gt;The Shopify connection &lt;a href="https://code.tryton.org/tryton/-/commit/96de70420cfe9eba7eb9b9c247b9793b9a2e0b40"&gt;no longer creates a contact mechanism from an invalid phone number&lt;/a&gt;, it &lt;a href="https://code.tryton.org/tryton/-/commit/95ad8adcfa4fb672e99e530b06a47c71f5ac46ee"&gt;validates the phone number that arrives with an address&lt;/a&gt;, and it &lt;a href="https://code.tryton.org/tryton/-/commit/14ad0898b7bbab1052f21fef39f3e2f7be1ca9f6"&gt;filters out order numbers that are already in the database when fetching new orders&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id="heading--accounting"&gt;Accounting, Invoicing and Payments&lt;/h3&gt;
+&lt;p&gt;SEPA payments are &lt;a href="https://code.tryton.org/tryton/-/commit/fe09ebefd331d65b322bba20048abb38c9c83b20"&gt;matched on the EndToEndId reference alone&lt;/a&gt;. The previous matching was too strict for the statements some banks deliver, so payments that belonged to an invoice stayed unreconciled.&lt;/p&gt;
+&lt;h3 id="heading--stock"&gt;Stock, Production and Shipments&lt;/h3&gt;
+&lt;p&gt;An &lt;a href="https://code.tryton.org/tryton/-/commit/9dcc1f4b4dde4ed25bf2a27d5ed665c14d3736ac"&gt;inventory line whose counted quantity is zero&lt;/a&gt; now gets a quantity to fix, so counting an empty location works as expected.&lt;/p&gt;
+&lt;h3 id="heading--ui"&gt;User Interface&lt;/h3&gt;
+&lt;p&gt;Dates in &lt;a href="https://code.tryton.org/tryton/-/commit/d17976f28db5277b1835304915c94b2a0db91a78"&gt;PYSON expressions keep the calendar date the user typed&lt;/a&gt; instead of shifting by the timezone offset, so a condition on a date field evaluates against the day that is shown in the form.&lt;/p&gt;
+&lt;p&gt;Removing a line from a &lt;a href="https://code.tryton.org/tryton/-/commit/bf2f5a9b28e2c9c3b12642c97a65dbc061076ff4"&gt;not yet saved One2Many no longer opens the search window&lt;/a&gt;, and records are &lt;a href="https://code.tryton.org/tryton/-/commit/a1485a28b52017b2ef69e8bfa045b1f9839a6f78"&gt;destroyed only after the server confirms the deletion&lt;/a&gt;, so a failed delete leaves the line in place instead of dropping it from the view.&lt;/p&gt;
+&lt;p&gt;The buttons of a &lt;a href="https://code.tryton.org/tryton/-/commit/397add08553eeb3453d355a1fdcb04f5d9898857"&gt;dictionary field react as soon as its lines appear&lt;/a&gt;, and adding a key to a dictionary field &lt;a href="https://code.tryton.org/tryton/-/commit/72da15fd112d8da7b95b3996789242bfcdbb66fb"&gt;keeps the keys that are already there&lt;/a&gt; instead of resetting them. Fields such as the &lt;a href="https://code.tryton.org/tryton/-/commit/8455b4444125aadae3db5a2808ac057aad519cb6"&gt;street of an address&lt;/a&gt; and the &lt;a href="https://code.tryton.org/tryton/-/commit/f16f1737054bf19b77efff2b444923791bd1643d"&gt;code of a product that is numbered by a sequence&lt;/a&gt; are now blocked with a non-editable state instead of a read-only one.&lt;/p&gt;
+&lt;h3 id="heading--system-data-config"&gt;System Data and Configuration&lt;/h3&gt;
+&lt;p&gt;A cron task record now &lt;a href="https://bugs.tryton.org/15174"&gt;shows the method it runs in its name&lt;/a&gt; instead of a bare number. Cron and queue names appear wherever a failure is listed, so the message says which action went wrong. Queued tasks &lt;a href="https://bugs.tryton.org/15175"&gt;carry the id, the model and the method&lt;/a&gt; of the task in the same way.&lt;/p&gt;
+&lt;p&gt;A &lt;a href="https://bugs.tryton.org/15144"&gt;new scheduled task synchronises the local translations&lt;/a&gt; for every translatable language. The translation wizards had to be run by hand in a fixed order and could take a long time on a large database, so the interface and the record translations now stay current without somebody remembering to start them.&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://code.tryton.org/tryton/-/commit/c0545c4987cc0a990bbbfcac9df896ae33ba640c"&gt;VIES check of VAT numbers is limited to 20 identifiers per run&lt;/a&gt;, which keeps the periodic validation inside the rate limits of the public service on large databases.&lt;/p&gt;
+&lt;p&gt;A &lt;a href="https://code.tryton.org/tryton/-/commit/3e8f44469c15fb565a079bd113d950f1a9a8beb7"&gt;cron record is now editable while its task is not running&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="heading--new-documentation"&gt;New Documentation&lt;/h2&gt;
+&lt;p&gt;The module development tutorial now &lt;a href="https://code.tryton.org/tryton/-/commit/1dab049ec548c96b03ee657e9753e3a448b79418"&gt;explains how to extend an existing method of a base model&lt;/a&gt;, which is the usual way to add behaviour on top of a standard module.&lt;/p&gt;
+&lt;h2 id="heading--new-releases"&gt;New Releases&lt;/h2&gt;
+&lt;p&gt;Bug fixes land regularly on the &lt;a href="https://code.tryton.org/tryton/-/commits/branch/8.2"&gt;8.2&lt;/a&gt; series and on the maintained long term support series &lt;a href="https://code.tryton.org/tryton/-/commits/branch/8.0"&gt;8.0&lt;/a&gt;, &lt;a href="https://code.tryton.org/tryton/-/commits/branch/7.8"&gt;7.8&lt;/a&gt; and &lt;a href="https://code.tryton.org/tryton/-/commits/branch/7.0"&gt;7.0&lt;/a&gt;. See the &lt;a href="https://discuss.tryton.org/t/release-process/395"&gt;release process&lt;/a&gt; for the support window of each series.&lt;/p&gt;
+&lt;h2 id="heading--security"&gt;Security&lt;/h2&gt;
+&lt;p&gt;User credentials are locked down. The &lt;a href="https://code.tryton.org/tryton/-/commit/ab0f324fe7fc1c341b68b198e7cf72ef2bcc5efe"&gt;reset password of a user can no longer be read&lt;/a&gt;, &lt;a href="https://code.tryton.org/tryton/-/commit/959f63b78ea6dbb9565addc0d0c86e5461e4fc9e"&gt;password fields are excluded from searches&lt;/a&gt;, and a &lt;a href="https://code.tryton.org/tryton/-/commit/489f0c6a6959e51567b81bb5ad1a1fb9c4603acf"&gt;set of sensitive fields can no longer be stored as user preferences&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Access rights are &lt;a href="https://code.tryton.org/tryton/-/commit/9237d25735840fbf99c71cd9d56a15a8ba8de8f1"&gt;enforced when the label of a selection value is read&lt;/a&gt;, when a &lt;a href="https://code.tryton.org/tryton/-/commit/f25fb84b134412d0f7c0600e850ea262fe5a5872"&gt;translated field is read through a language suffix&lt;/a&gt;, and when &lt;a href="https://code.tryton.org/tryton/-/commit/2bc10bed0aecfcb947ce03f869428b555f4a4cf1"&gt;resource data is exported&lt;/a&gt;, so a user no longer sees values they are not allowed to read.&lt;/p&gt;
+&lt;p&gt;Wizard execution is restricted. A &lt;a href="https://code.tryton.org/tryton/-/commit/2bad239629b382318b219dc99887df4f06b6dd86"&gt;wizard session belongs to the user who created it&lt;/a&gt;, and &lt;a href="https://code.tryton.org/tryton/-/commit/22897711abb09d83f972c6a2b850cccbfa877021"&gt;wizards without a model or group restriction run only for administrators&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Service credentials moved behind administrator groups, the &lt;a href="https://code.tryton.org/tryton/-/commit/c537a915a01c6fd47cc96e3f7fadd522c16bd1ee"&gt;Chorus pro secret and password&lt;/a&gt; for accounting and the &lt;a href="https://code.tryton.org/tryton/-/commit/229ddb248e00b818410d05a5db573f33621bb435"&gt;Shopify token and secret&lt;/a&gt; for sales. The &lt;a href="https://code.tryton.org/tryton/-/commit/9739720469417840f3ad10aec954a6866a912ac3"&gt;OCR service in the incoming documents module&lt;/a&gt; gained the document administrator group it was missing, and &lt;a href="https://code.tryton.org/tryton/-/commit/140aaaceae594692f1f134f69e053ed1e0bddd0a"&gt;quality alerts got the company access rule&lt;/a&gt; they lacked.&lt;/p&gt;
+&lt;p&gt;Incoming requests &lt;a href="https://code.tryton.org/tryton/-/commit/e592ed66d339edf8ff2d6d970ab08ea74a0f524b"&gt;limit the size of the decompressed body&lt;/a&gt;, which closes a resource-exhaustion vector through compressed payloads. The &lt;a href="https://code.tryton.org/tryton/-/commit/237ba4423bf4d269127317c5e5001cc804ed7e23"&gt;session cookie is marked secure only for secure requests&lt;/a&gt;, so plain HTTP deployments keep working while HTTPS deployments get the flag.&lt;/p&gt;
+&lt;p&gt;Update the server to benefit from all of the above.&lt;/p&gt;
+&lt;h2 id="heading--sysadmin"&gt;Changes for the System Administrator&lt;/h2&gt;
+&lt;p&gt;The Stripe payment integration moves to the &lt;a href="https://code.tryton.org/tryton/-/commit/e45af52de3ba9dbe4a3181ee1deacd9b043570f3"&gt;2026-10-28.endive&lt;/a&gt; and &lt;a href="https://code.tryton.org/tryton/-/commit/8078bb2ec9aedbded7cb7ad3c1f3225c93ea4e17"&gt;2026-11-18.endive&lt;/a&gt; API versions, so installations that take card payments should upgrade before Stripe retires the older versions.&lt;/p&gt;
+&lt;p&gt;The SAO client installs its dependencies &lt;a href="https://code.tryton.org/tryton/-/commit/51b86dccb4c2df089b7caeba4553b674d823fa7d"&gt;without the development tool chain&lt;/a&gt; and keeps grunt as a development-only dependency. A production install no longer pulls the build tools, and grunt is needed only when SAO is rebuilt from source. The &lt;a href="https://code.tryton.org/tryton/-/commit/a146afa81439a7ed5d3b3b4e9c84ba9d4f12b754"&gt;minimal node.js version for such a build is raised  to v24 or later&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="heading--developer"&gt;Changes for Implementers and Developers&lt;/h2&gt;
+&lt;p&gt;Translated fields accept &lt;a href="https://bugs.tryton.org/15132"&gt;any language suffix on read&lt;/a&gt; and &lt;a href="https://bugs.tryton.org/15140"&gt;several languages in one create or write call&lt;/a&gt;, which removes the per-language round trip in synchronisations that export or compare languages.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;delete_many()&lt;/code&gt; on the FileStore is &lt;a href="https://code.tryton.org/tryton/-/commit/7ef7833dc9a67236e56e9ff4ab4d570b9bb68f3f"&gt;renamed to &lt;code&gt;deletemany()&lt;/code&gt;&lt;/a&gt;, in line with the other method names of the interface. Update the modules that call it directly.&lt;/p&gt;
+&lt;p&gt;SAO code uses &lt;a href="https://code.tryton.org/tryton/-/commit/6c39c9437f473faa3ad55c3ab75458c5ecaf98df"&gt;&lt;code&gt;includes()&lt;/code&gt;&lt;/a&gt; in place of the &lt;code&gt;~indexOf&lt;/code&gt; and &lt;code&gt;contains&lt;/code&gt; idioms, and the translation files are converted with &lt;a href="https://code.tryton.org/tryton/-/commit/17fae2c73637ed701771a753c1dc09b2df3a15f4"&gt;gettext-parser&lt;/a&gt; instead of grunt-po2json.&lt;/p&gt;
+&lt;p&gt;Views now express availability through &lt;a href="https://code.tryton.org/tryton/-/commit/e0edc315b9859632e1a42b2ce1dee7878f7c006c"&gt;&lt;code&gt;editable&lt;/code&gt;&lt;/a&gt; rather than inverted readonly conditions, so a custom view that only wants to block editing should set &lt;code&gt;editable="False"&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Initial draft powered by qwen3.8-flash. Curated and finalized by human hands.&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;a href="https://discuss.tryton.org/t/tryton-news-december-2026/9513"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">ac73ed568d5d3d6b9d1333431ba145de66f1ac0075cdadcd62704652ee76e982</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python GUIs: Clearing the canvas in QPainter — Fix the common black background issue when painting on a QPixmap in PyQt6 - Planet Python</title>
+      <link>https://www.pythonguis.com/faq/clearing-the-canvas-in-qpainter/</link>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;My canvas is not clearing every time I run my painting app, and on Windows the background appears black instead of white. How do I properly clear or fill the canvas when using QPainter and QPixmap in PyQt6?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;If you've been following along with &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-bitmap-graphics/"&gt;QPainter tutorials&lt;/a&gt; and find that your canvas has a black background &amp;mdash; or that previous drawings aren't being cleared properly &amp;mdash; you're running into one of the most common gotchas when working with &lt;code&gt;QPixmap&lt;/code&gt; in PyQt6, especially on Windows.&lt;/p&gt;
+&lt;p&gt;The good news is that the fix is simple: you just need to explicitly fill your &lt;code&gt;QPixmap&lt;/code&gt; with a color when you create it.&lt;/p&gt;
+&lt;h2 id="why-does-the-canvas-appear-black"&gt;Why does the canvas appear black?&lt;/h2&gt;
+&lt;p&gt;When you create a new &lt;code&gt;QPixmap&lt;/code&gt;, the pixel data it contains is &lt;em&gt;uninitialized&lt;/em&gt;. On some platforms (particularly Windows), this uninitialized data shows up as solid black. On other platforms, you might see random garbage pixels or a transparent background. The behavior is unpredictable because you're looking at whatever happened to be in that block of memory.&lt;/p&gt;
+&lt;p&gt;The solution is to fill the pixmap with your desired background color right after creating it.&lt;/p&gt;
+&lt;h2 id="filling-the-canvas-with-a-background-color"&gt;Filling the canvas with a background color&lt;/h2&gt;
+&lt;p&gt;Here's how to create a &lt;code&gt;QPixmap&lt;/code&gt; and fill it with white:&lt;/p&gt;
+&lt;div class="code-block"&gt;
+&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
+&lt;pre&gt;&lt;code class="python"&gt;from PyQt6 import QtGui
+canvas = QtGui.QPixmap(400, 300)
+canvas.fill(QtGui.QColor("#ffffff"))  # Fill entire canvas with white.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;p&gt;The &lt;code&gt;fill()&lt;/code&gt; method sets every pixel in the pixmap to the color you specify. By calling it immediately after creating the pixmap, you ensure a predictable background before you start drawing anything.&lt;/p&gt;
+&lt;p&gt;You can use any color you like &amp;mdash; &lt;code&gt;#ffffff&lt;/code&gt; or &lt;code&gt;Qt.GlobalColor.white&lt;/code&gt; for white, or any other &lt;code&gt;QColor&lt;/code&gt; value.&lt;/p&gt;
+&lt;h2 id="a-complete-working-example"&gt;A complete working example&lt;/h2&gt;
+&lt;p&gt;Here's a full example that creates a small painting application. The canvas starts with a white background, and you can click buttons to draw shapes on it. Notice how &lt;code&gt;canvas.fill()&lt;/code&gt; is called right after the &lt;code&gt;QPixmap&lt;/code&gt; is created.&lt;/p&gt;
+&lt;div class="code-block"&gt;
+&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
+&lt;pre&gt;&lt;code class="python"&gt;import sys
+from PyQt6 import QtCore, QtGui, QtWidgets
+class MainWindow(QtWidgets.QMainWindow):
+    def __init__(self):
+        super().__init__()
+        self.canvas = QtGui.QPixmap(400, 300)
+        self.canvas.fill(QtGui.QColor("#ffffff"))  # Start with a white canvas.
+        self.label = QtWidgets.QLabel()
+        self.label.setPixmap(self.canvas)
+        button_draw = QtWidgets.QPushButton("Draw Rectangle")
+        button_draw.clicked.connect(self.draw_rectangle)
+        button_clear = QtWidgets.QPushButton("Clear Canvas")
+        button_clear.clicked.connect(self.clear_canvas)
+        layout = QtWidgets.QVBoxLayout()
+        layout.addWidget(self.label)
+        layout.addWidget(button_draw)
+        layout.addWidget(button_clear)
+        container = QtWidgets.QWidget()
+        container.setLayout(layout)
+        self.setCentralWidget(container)
+    def draw_rectangle(self):
+        painter = QtGui.QPainter(self.canvas)
+        pen = QtGui.QPen()
+        pen.setWidth(3)
+        pen.setColor(QtGui.QColor("#333333"))
+        painter.setPen(pen)
+        painter.drawRect(50, 50, 200, 150)
+        painter.end()
+        self.label.setPixmap(self.canvas)
+    def clear_canvas(self):
+        self.canvas.fill(QtGui.QColor("#ffffff"))  # Reset to white.
+        self.label.setPixmap(self.canvas)
+app = QtWidgets.QApplication(sys.argv)
+window = MainWindow()
+window.show()
+app.exec()
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;p&gt;Copy and run this to see it in action. Click "Draw Rectangle" to paint a shape, then click "Clear Canvas" to reset everything back to white. If you're new to building PyQt6 applications, see &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-creating-your-first-window/"&gt;creating your first window&lt;/a&gt; for a beginner-friendly introduction.&lt;/p&gt;
+&lt;h2 id="how-clearing-works"&gt;How clearing works&lt;/h2&gt;
+&lt;p&gt;The &lt;code&gt;clear_canvas&lt;/code&gt; method does the same thing we did during initialization &amp;mdash; it calls &lt;code&gt;self.canvas.fill()&lt;/code&gt; to overwrite every pixel with white, then updates the &lt;code&gt;QLabel&lt;/code&gt; by calling &lt;code&gt;setPixmap()&lt;/code&gt; again. That's all there is to it. You don't need to call &lt;code&gt;self.update()&lt;/code&gt; or any other manual refresh method when you're displaying your pixmap through a &lt;code&gt;QLabel&lt;/code&gt;, because &lt;code&gt;setPixmap()&lt;/code&gt; already triggers a repaint of the label widget.&lt;/p&gt;
+&lt;h2 id="when-do-you-need-selfupdate"&gt;When do you need &lt;code&gt;self.update()&lt;/code&gt;?&lt;/h2&gt;
+&lt;p&gt;If you're painting directly in a widget's &lt;code&gt;paintEvent&lt;/code&gt; method (rather than painting onto a &lt;code&gt;QPixmap&lt;/code&gt; displayed in a &lt;code&gt;QLabel&lt;/code&gt;), then you &lt;em&gt;would&lt;/em&gt; need to call &lt;code&gt;self.update()&lt;/code&gt; to schedule a repaint after changing your drawing data. This approach is common when &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-creating-your-own-custom-widgets/"&gt;creating your own custom widgets&lt;/a&gt;. But when you're working with a &lt;code&gt;QPixmap&lt;/code&gt; and a &lt;code&gt;QLabel&lt;/code&gt; as shown above, calling &lt;code&gt;setPixmap()&lt;/code&gt; handles the display update for you.&lt;/p&gt;
+&lt;h2 id="summary"&gt;Summary&lt;/h2&gt;
+&lt;p&gt;Whenever you create a &lt;code&gt;QPixmap&lt;/code&gt; to use as a drawing canvas:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Call &lt;code&gt;canvas.fill()&lt;/code&gt; immediately after creation to set a known background color.&lt;/li&gt;
+&lt;li&gt;To clear the canvas later, call &lt;code&gt;canvas.fill()&lt;/code&gt; again with your background color.&lt;/li&gt;
+&lt;li&gt;After modifying the pixmap, call &lt;code&gt;label.setPixmap(canvas)&lt;/code&gt; to update the display.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This approach works reliably across all platforms and avoids the black background issue entirely. For more advanced drawing techniques, including working with &lt;code&gt;QPainter&lt;/code&gt; paths and shapes, check out the &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-bitmap-graphics/"&gt;QPainter and bitmap graphics&lt;/a&gt; tutorial.&lt;/p&gt;
+            &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt6 see my book, &lt;a href="https://www.pythonguis.com/pyqt6-book/"&gt;Create GUI Applications with Python &amp;amp; Qt6.&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">a5c254a69932b354408694430a385bf2d82d42caa52ccdef06ee2bc0231ab0e2</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Django Weblog: Welcome Our Executive Director - Planet Python</title>
+      <link>https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/</link>
+      <description>&lt;p&gt;We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.&lt;/p&gt;
+&lt;p&gt;Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the DSF, she will focus on growing the resources that keep Django sustainable and on supporting the Fellows, volunteers, and contributors who make the project what it is.&lt;/p&gt;
+&lt;p&gt;Most recently, Paola was Director of Development at Floating Museum, a Chicago arts nonprofit, where she led foundation, government, corporate, and individual giving. Earlier in her career, she founded Paraguay's first AgTech accelerator with Global Entrepreneurship Network Paraguay, worked at the U.S. Embassy in Asunción, and received NADO's Aliceann Wohlbruck Impact Award for her economic development work. She holds an MBA from Universidad Europea de Madrid and a BA in Communications from Universidad Nacional de Asunción.&lt;/p&gt;
+&lt;p&gt;Paola speaks six languages: English, Spanish, Portuguese, Italian, German, and Guaraní. She has worked as an interpreter for organizations including the United Nations and the European Union, and she sees working across languages and cultures as a real asset for a community as global as Django's.&lt;/p&gt;
+&lt;p&gt;She lives in Chicago, where she volunteers with No Salt Sailing, a nonprofit offering therapeutic sailing for military veterans, and leads the local LPGA Amateurs chapter.&lt;/p&gt;
+&lt;h2 id="s-say-hello"&gt;Say hello&lt;/h2&gt;
+&lt;p&gt;Paola would love to hear from you. If you work at a company that depends on Django, run a Django event or community group, or have ideas about how the DSF can better support the project, please reach out to her at &lt;a href="mailto:paola@djangoproject.com"&gt;paola@djangoproject.com&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Please join us in welcoming Paola to the Django community!&lt;/p&gt;
+&lt;h2 id="s-thank-you"&gt;Thank you&lt;/h2&gt;
+&lt;p&gt;Hiring an Executive Director has been one of the board's biggest goals for the past two years, and we &lt;a href="https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/"&gt;announced the search&lt;/a&gt; back in June. Thank you to everyone who applied or shared the posting.&lt;/p&gt;
+&lt;p&gt;Thank you to the six Django agencies that jointly pledged funding toward the Executive Director's first year: &lt;a href="https://www.caktusgroup.com/"&gt;Caktus Group&lt;/a&gt;, &lt;a href="https://lincolnloop.com/"&gt;Lincoln Loop&lt;/a&gt;, &lt;a href="https://www.sixfeetup.com/"&gt;Six Feet Up&lt;/a&gt;, &lt;a href="https://cuttlesoft.com/"&gt;Cuttlesoft&lt;/a&gt;, &lt;a href="https://www.oddbird.net/"&gt;OddBird&lt;/a&gt;, and &lt;a href="https://tworock.io/"&gt;Two Rock Software&lt;/a&gt;. &lt;a href="https://about.readthedocs.com"&gt;Read the Docs&lt;/a&gt; also chipped in after we announced the search. Thank you as well to all of our donors who chipped in to help us fundraise.&lt;/p&gt;
+&lt;p&gt;Thank you to the Board of Directors, who were all involved from start to finish through several rounds and dozens of interviews, and to our Board Assistant and our Fellows, who helped throughout the last three months. Together, the group put hundreds of hours into this search.&lt;/p&gt;</description>
+      <guid isPermaLink="false">b833d7d5c014e5b3a234998c9a9c290f0712167060bdbd5776577867c91366b9</guid>
+      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python Software Foundation: PSF Grants Program Funding Round: May 1 - September 30, 2027 - Planet Python</title>
+      <link>https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html</link>
+      <description>&lt;p&gt;As &lt;a href="https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html" target="_blank"&gt;we announced in our last post about grants&lt;/a&gt;, the Python Software Foundation (PSF) is reopening the PSF Grants Program with a restructured schedule of two funding rounds per year. This post outlines eligibility, grant types, caps, schedule and more details for the upcoming funding round that covers Python conferences and workshops taking place between May 1 and September 30, 2027.&amp;nbsp;&lt;br /&gt;&lt;br /&gt;One big change we’d like to highlight is that we have brought on a new piece of software to manage our grant-making process: &lt;a href="https://goodgrants.com/" target="_blank"&gt;Good Grants&lt;/a&gt;. This new platform is integrated with psfmember.org and will &lt;b&gt;&lt;i&gt;significantly&lt;/i&gt;&lt;/b&gt; reduce workload for our program administrators and Grants Work Group (GWG). It should also provide a more modern and automated process for the program’s applicants. More information below!&lt;br /&gt;&lt;/p&gt;&lt;h2&gt;The upcoming funding round&lt;/h2&gt;&lt;h3&gt;Eligibility Timeframe &amp;amp; Exceptions&lt;/h3&gt;&lt;p&gt;&lt;b&gt;The upcoming Grants Program Funding Round will be scoped to Conferences and Workshops of all types that are scheduled between May 1 and September 30, 2027.&amp;nbsp;&lt;/b&gt;&lt;br /&gt;&lt;br /&gt;Based on feedback from the community and the first grants funding round we are also introducing an exception to this time frame. &lt;b&gt;Events that take place before May 1st, 2027, but no earlier than March 1st, may also apply.&lt;/b&gt; The PSF understands that each funding round cycle is quite long (~8 months from applications opening to the end of the eligibility period) and that many community events are organized on a shorter cycle. This exception hopes to address this gap and provide more opportunities for community events to receive grants. Applications that fall outside of the standard May 1 - September 30 eligibility time frame will be given second priority.&amp;nbsp;&lt;br /&gt;&lt;/p&gt;&lt;h3&gt;Grant Types &amp;amp; Caps&lt;/h3&gt;&lt;p&gt;To continue our focus on sustainability for the PSF Grants Program, we are maintaining a limited scope for grant types and caps.&amp;nbsp;&lt;br /&gt;&lt;br /&gt;Categories of grants that will be considered (includes virtual):&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Conferences. One or more days of conference programming, with at least 60% Python content.&lt;/li&gt;&lt;li&gt;Workshops (Python-related, PyLadies, and DjangoGirls). One or more days of workshop programming, with at least 6 hours per day of instruction.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br /&gt;The upcoming Grants Program Funding Round will maintain the following caps:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Conference type grants cap to $2,000 USD&amp;nbsp;&lt;/li&gt;&lt;li&gt;Workshop type grant cap at $1,500 USD&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br /&gt;Please note that the caps are the maximum amount applicants can request. The guidelines the Grants Work Group observes are generally as follows:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Conferences: Up to $15 USD per attendee per day.&lt;/li&gt;&lt;li&gt;Workshops: Up to $25 USD per student per day.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;The GWG will not consider exceptions to exceed the maximum, and if you don’t need the maximum, please ask for less.&amp;nbsp;&lt;br /&gt;&lt;/p&gt;&lt;h3&gt;Notes on Scope, Criteria, and Communication&lt;/h3&gt;&lt;p&gt;&lt;b&gt;All previous criteria and guidelines for the PSF Grants Program will be applied to this funding round. &lt;/b&gt;This post won’t go over every single piece of information required on the application, but we want to highlight a couple of things:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;If the applicant has received a grant in the past for a different event, or the event itself has received a grant, a report must be submitted via &lt;a href="https://forms.gle/wjYnCFBoRK16SpUu8" target="_blank"&gt;our reporting form&lt;/a&gt; before a new grant can be awarded. &lt;/b&gt;This is a hard requirement due to our status as a charity based in the US, as our grant awards must be auditable to the best of our ability. We do our best to make this as small a burden on grant recipients as possible. Please contact us at grants@python.org if you have any questions or concerns.&lt;/li&gt;&lt;li&gt;&lt;b&gt;The applying event must have a Code of Conduct and reporting mechanism prominently displayed on your event’s website.&lt;/b&gt; Part of the PSF’s mission is to support and facilitate a diverse and international community of Python programmers, which means that it is essential for our grant recipients to have an enforceable Code of Conduct. If your event or workshop does not have a Code of Conduct or reporting mechanism, check out our &lt;a href="https://policies.python.org/python.org/code-of-conduct/Best-Practices/" target="_blank"&gt;event Code of Conduct best practices documentation&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;&lt;b&gt;We are unable to provide grant funding for:&lt;/b&gt;&lt;/li&gt;&lt;ul&gt;&lt;li&gt;Personal travel requests&lt;/li&gt;&lt;li&gt;Hackathons&lt;/li&gt;&lt;li&gt;T-shirts, swag, giveaways, and prizes&lt;/li&gt;&lt;li&gt;Events and initiatives unrelated to Python or the PSF’s charitable mission&lt;/li&gt;&lt;/ul&gt;&lt;li&gt;&lt;b&gt;There is a limit of 5 applications/grants per applicant. &lt;/b&gt;We understand that some community folks are very active organizers, but in order to ensure a sustainable program we need to maintain this limit for the time being.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;/p&gt;&lt;h3&gt;Detailed Upcoming Funding Round Schedule&lt;/h3&gt;&lt;p&gt;Listed in the table below is the anticipated schedule for the upcoming PSF Grants Program Funding Round. Based on our experiences from the last funding round, we have:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Added an initial review phase&amp;nbsp;&lt;/li&gt;&lt;li&gt;Added a voting-specific phase for the Grants Work Group&lt;/li&gt;&lt;li&gt;Lengthened the decision delivery phase&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Please note that applications open in a couple of weeks!&lt;/b&gt;&lt;br /&gt;
+&lt;/p&gt;&lt;div class="table"&gt;
+  &lt;table&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;
+        &lt;th&gt;Date&lt;/th&gt;
+        &lt;th&gt;Phase&lt;/th&gt;
+        &lt;th&gt;Description&lt;/th&gt;
+      &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;
+        &lt;td&gt;December 14, 2026 - January 4, 2027&lt;/td&gt;
+        &lt;td&gt;Application&lt;/td&gt;
+        &lt;td&gt;Applications open; PSF Staff performs initial reviews as applications are received; missing information is collected&lt;br /&gt; &lt;i&gt;Note: There are several PSF holidays during this time frame so responses may be delayed.&lt;/i&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;January 4 - 11&lt;/td&gt;
+        &lt;td&gt;Initial review&lt;/td&gt;
+        &lt;td&gt;PSF Staff perform in depth reviews and continue to gather missing information&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;January 11 - February 4&lt;/td&gt;
+        &lt;td&gt;GWG review&lt;/td&gt;
+        &lt;td&gt;Grants Work Group review; clarifying information collected as needed&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;February 4 - 10&lt;/td&gt;
+        &lt;td&gt;Vote&lt;/td&gt;
+        &lt;td&gt;Grants Work Group votes&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;February 11 - 19&lt;/td&gt;
+        &lt;td&gt;Decision&lt;/td&gt;
+        &lt;td&gt;Decisions communicated to applicants&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;February 11 and onwards&lt;/td&gt;
+        &lt;td&gt;Disbursement&lt;/td&gt;
+        &lt;td&gt;Funds disbursed&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+.table {
+    display: block;
+    overflow-y: hidden;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+} 
+.table thead {
+    display: table-header-group;
+    vertical-align: middle;
+    border-color: inherit;
+    color: inherit;
+    background: darkcyan;
+}
+  table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}  
+tr {
+    display: table-row;
+    vertical-align: inherit;
+    border-color: inherit;
+}
+ table th {
+    padding: 16px;
+    text-align: inherit;
+    border-bottom: 1px solid black;
+   color:white!important;
+}
+  tbody {
+    display: table-row-group;
+    vertical-align: middle;
+    border-color: inherit;
+}
+ table:not(.tr-caption-container) {
+    min-width: 100%;
+    border-radius: 3px;
+}
+&lt;br /&gt;After things kick off, the PSF may need to adjust dates by a couple days here and there. This program is dependent on just a couple of staff (Hi, Marie and Laura!) and our wonderful Grants Work Group (Thank you, team!) that is composed of volunteers. If dates need to be adjusted, we will be sure to communicate that directly to applicants.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;The PSF asks that applicants closely monitor their emails from the point they submit their application to the end of the review phase. &lt;/b&gt;We would be disappointed to see events and initiatives miss out on grant funding due to gaps in their application. The more responsive applicants can be, the better!&lt;/div&gt;&lt;div class="table"&gt;&amp;nbsp;&lt;/div&gt;&lt;h3&gt;Good Grants: How to Apply&lt;/h3&gt;&lt;p&gt;As we mentioned at the beginning of this post, we are introducing Good Grants, a new platform for the PSF’s grant making processes. The platform has a lot of capabilities, which we are just beginning to explore. The PSF expects to introduce more features and automation round over round as we get to know the platform. Applicants are encouraged to provide feedback about the new platform as we learn to use it together!&lt;br /&gt;&lt;br /&gt;Here’s how to login an apply:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Login to &lt;a href="https://psfmember.org/" target="_blank"&gt;https://psfmember.org/&amp;nbsp;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Go to the PSF’s Grant Program gateway page: &lt;a href="https://psfmember.org/grant-application/" target="_blank"&gt;https://psfmember.org/grant-application/&amp;nbsp;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Click “Submit Application” and it will redirect you to the PSF’s Good Grant platform&lt;/li&gt;&lt;li&gt;If you navigate to &lt;a href="https://psfmember.org/grant-application/"&gt;https://psfmember.org/grant-application/&lt;/a&gt; directly and click “Submit Application”, it will ask you to login using your &lt;a href="https://psfmember.org/"&gt;https://psfmember.org/&lt;/a&gt; credentials and then redirect you.&lt;/li&gt;&lt;li&gt;Once the application period opens, under “My applications” click “Start application” under the corresponding grant category&lt;/li&gt;&lt;li&gt;Enter your application information and submit&lt;/li&gt;&lt;li&gt;Keep an eye on your email for notifications and updates about your application!&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Find more information about customizing your account in Good Grant’s ‘&lt;a href="https://help.goodgrants.com/hc/en-gb/articles/4405817472271-Ultimate-guide-for-applicants" target="_blank"&gt;Ultimate Guide for Applicants&lt;/a&gt;’ knowledge base article.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;h3&gt;Questions or feedback?&lt;/h3&gt;&lt;p&gt;The PSF expects questions and feedback about both the reopened Grants Program restructure and the upcoming funding round. Your feedback will help us improve during the process and for future rounds. There are multiple ways for you to reach out to us with your questions, feedback, and comments:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Discuss forum thread&lt;/li&gt;&lt;li&gt;Email grants@python.org&lt;/li&gt;&lt;li&gt;PSF Grants Office Hour sessions (more info below)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br /&gt;This is big news! And, applications for the next round are opening soon. To help answer the community’s questions, we are holding supplemental &lt;a href="https://pyfound.blogspot.com/2024/02/introducing-psf-grants-office-hours.html" target="_blank"&gt;PSF Grants Program Office Hours&lt;/a&gt; on the &lt;a href="https://discord.gg/7rthGF3BBe" target="_blank"&gt;PSF Discord&lt;/a&gt;:&lt;br /&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;December 15th at 1 PM UTC (this is our regular day/time!)&lt;/li&gt;&lt;li&gt;December 22nd at 8PM UTC&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Check out what times these are for you using this &lt;a href="https://time.is/" target="_blank"&gt;timezone converter&lt;/a&gt;. We welcome you to join us to ask your questions, discuss the process, suggest ideas for future rounds, or anything else related to the PSF Grants Program.&amp;nbsp;&lt;br /&gt;&lt;/p&gt;&lt;h3&gt;About the Python Software Foundation&lt;/h3&gt;&lt;p&gt;The Python Software Foundation is a US non-profit whose mission is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. The PSF supports the Python community using corporate sponsorships, grants, and donations. Are you interested in sponsoring or donating to the PSF so we can continue supporting Python and its community? Check out our &lt;a href="https://www.python.org/sponsors/application/" target="_blank"&gt;sponsorship program&lt;/a&gt;, &lt;a href="http://donate.python.org/" target="_blank"&gt;donate directly&lt;/a&gt;, or contact our team at sponsors@python.org!&lt;br /&gt;&lt;br /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">0cfc12f82ddb8e74420f0f2173ed711b5d2d723459aff2097af34c1bb20c61a8</guid>
+      <pubDate>Tue, 01 Dec 2026 08:57:25 +0000</pubDate>
+    </item>
     <item>
       <title>Tryton News: Missing some default access rights on series &lt;= 8.2 - Planet Python</title>
       <link>https://discuss.tryton.org/t/missing-some-default-access-rights-on-series-8-2/9495</link>
@@ -30,10 +432,80 @@
       <pubDate>Tue, 01 Dec 2026 07:00:46 +0000</pubDate>
     </item>
     <item>
+      <title>LernerPython blog, from Reuven Lerner: Python list files in a directory: Use pathlib’s iterdir - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/</link>
+      <description>&lt;img alt="Python list files in a directory: Use pathlib&amp;#x27;s iterdir" class="wp-image-19521" height="1284" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-01.png" width="2323" /&gt;
+&lt;p class="wp-block-paragraph"&gt;Want the files in a directory? You could use Python&amp;#8217;s os.listdir, but it returns strings. Better to use pathlib&amp;#8217;s iterdir:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;from pathlib import Path
+p = Path('/etc/')
+type(p.iterdir()) # generator&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;for fn in p.iterdir():
+    if fn.is_file(): # a path!
+        print(fn, end=' ')&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/01/python-list-files-in-a-directory-use-pathlibs-iterdir/"&gt;Python list files in a directory: Use pathlib&amp;#8217;s iterdir&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">d236bcffe86b8400dde5c881aa6deb25fff456c089d0687e3e935b1ae2a56940</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>HoloViz: Security releases: Panel 1.11.2, 1.10.2, 1.9.6 and Lumen 1.4.1 - Planet Python</title>
       <link>https://blog.holoviz.org/posts/panel_security_releases/</link>
       <description>Fixes for ten security issues in Panel and Lumen, including a High-severity issue in a Jupyter extension that is on by default wherever Panel is installed alongside Jupyter, and code execution through YAML specs in Lumen. Upgrade, or apply the workarounds.</description>
       <guid isPermaLink="false">ea8f44df8fec0dcf7e65363a38f01432e5e2d38186ac938564740b1e06079f32</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Seth Michael Larson: Thoughts on “Super Mario Bros. on a QR code” - Planet Python</title>
+      <link>https://sethmlarson.dev/smb-to-qr-code?utm_campaign=rss</link>
+      <description>&lt;p&gt;I saw a YouTube video about &lt;a href="https://www.youtube.com/watch?v=jYMxhCjjUCo"&gt;embedding
+the NES game Super Mario Bros. into a QR code&lt;/a&gt;
+by Game of Tobi (shared by &lt;a href="https://blog.omgmog.net/lwal/week-48/"&gt;Max Glenister in LWAL 48&lt;/a&gt;)
+and thought this was a fun meshing of a few
+of my past projects. The whole video is worth a watch,
+but at the end there is a link to &lt;a href="https://qr-smb.gameoftobi.net/"&gt;create
+your own Super Mario Bros. QR code&lt;/a&gt;
+by supplying an NES ROM file for the game.
+This is done to avoid distributing copyrighted art
+assets made by Nintendo.&lt;/p&gt;
+&lt;!-- more --&gt;
+&lt;p&gt;How to get a ROM of Super Mario Bros? Maybe you have a
+copy of Animal Crossing for the GameCube: I've written
+about &lt;a href="https://sethmlarson.dev/extracting-nes-and-famicom-roms-from-animal-crossing"&gt;how to extract the 21 NES ROMs&lt;/a&gt; from a ROM of Animal
+Crossing using a simple Python script. Among these
+ROMs is a compatible ROM of Super Mario Bros. that
+I've tested with this website to create a QR code.
+But when you attempt to scan the QR code... &lt;a href="https://sethmlarson.dev/websites-without-servers-or-networking#data-urls-are-dead-long-live-data-urls"&gt;it doesn't work!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The QR code generated by the website doesn't scan because it uses
+a data URL with embedded &lt;code&gt;text/html&lt;/code&gt; data. I've &lt;a href="https://sethmlarson.dev/websites-without-servers-or-networking"&gt;published an article&lt;/a&gt; about data URLs,
+using them within QR codes, and how they don't work in today's
+browsers and QR code scanners, unfortunately.
+So you'll need to manually copy and paste the data URL into your browser to load
+the game.&lt;/p&gt;
+&lt;p&gt;How is the game encoded into a QR code? This is where I learned something: QR codes
+can have more than one data "segment" and each segment &lt;em&gt;can have a different mode&lt;/em&gt;. QR codes
+have four "modes" for embedding data: &lt;a href="https://en.wikipedia.org/wiki/QR_code#Information_capacity"&gt;Kanji/Kana, Binary, Alphanumeric, and Numeric&lt;/a&gt;.
+The highest information density is "numeric", so we want to use this encoding
+as much as possible to contain more information.&lt;/p&gt;
+&lt;p&gt;The embedded data URL avoids needing to use base64 encoding to encode arbitrary bytes
+of the NES ROM by using a large integer and shifting compressed bytes out of the integer at runtime.
+This integer can be stored efficiently
+in the QR code by sandwiching a numeric mode QR code segment (with &lt;code&gt;{ROM as integer}&lt;/code&gt;) between two binary mode
+segments containing the "HTML" (actually a top-level &lt;code&gt;&amp;lt;script&amp;gt;&lt;/code&gt; tag):&lt;/p&gt;
+&lt;div class="codehilite"&gt;
+&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="p"&gt;&amp;lt;&lt;/span&gt;&lt;span class="nt"&gt;script&lt;/span&gt;&lt;span class="p"&gt;&amp;gt;&lt;/span&gt;
+&lt;span class="k"&gt;for&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;n&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;BigInt&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;{ROM as integer}&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;b&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;[];&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;n&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;n&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&amp;gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;8n&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="nx"&gt;b&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;unshift&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nb"&gt;Number&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;n&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;amp;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;255n&lt;/span&gt;&lt;span class="p"&gt;));&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="ow"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;Response&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="ow"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;Response&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="ow"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Uint8Array&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;b&lt;/span&gt;&lt;span class="p"&gt;)).&lt;/span&gt;&lt;span class="nx"&gt;body&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;pipeThrough&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;
+&lt;span class="w"&gt;      &lt;/span&gt;&lt;span class="ow"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;DecompressionStream&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;deflate-raw&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;arrayBuffer&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;then&lt;/span&gt;&lt;span class="p"&gt;((&lt;/span&gt;&lt;span class="nx"&gt;a&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;eval&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nb"&gt;String&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;fromCharCode&lt;/span&gt;&lt;span class="p"&gt;(...(&lt;/span&gt;&lt;span class="nx"&gt;D&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="ow"&gt;new&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Uint8Array&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;a&lt;/span&gt;&lt;span class="p"&gt;)))));&lt;/span&gt;
+&lt;span class="p"&gt;&amp;lt;/&lt;/span&gt;&lt;span class="nt"&gt;script&lt;/span&gt;&lt;span class="p"&gt;&amp;gt;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;br /&gt;&lt;hr /&gt;&lt;p&gt;Thanks for reading ♥ I would love to hear your thoughts! Contact me via &lt;a href="https://mastodon.social/@sethmlarson"&gt;Mastodon&lt;/a&gt;, &lt;a href="https://bsky.app/profile/sethmlarson.dev"&gt;Bluesky&lt;/a&gt;, or &lt;a href="mailto:sethmichaellarson@gmail.com"&gt;email&lt;/a&gt;. Browse the &lt;a href="https://sethmlarson.dev/"&gt;blog archive&lt;/a&gt;. Check out my &lt;a href="https://sethmlarson.dev/blogroll"&gt;blogroll&lt;/a&gt;.&lt;/p&gt;&lt;hr /&gt;&lt;br /&gt;</description>
+      <guid isPermaLink="false">8dc26291c3d0e4d02330d60f7d7d5da2c02c774454f5aa5fc2ad0aabd181a874</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -18272,660 +18744,6 @@ endeavors&lt;/a&gt;, you can &lt;a href="https://glyph.twistedmatrix.com/pages/p
 sponsor&lt;/a&gt;!&lt;/p&gt;</description>
       <guid isPermaLink="false">61abf78e2333bb90ddaa8b9255bb3f8edbe125eeb8a171bd6db023028b94c950</guid>
       <pubDate>Sun, 06 Sep 2026 22:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Glyph Lefkowitz: ... but what about video games? - Planet Twisted</title>
-      <link>https://blog.glyph.im/2026/09/but-what-about-video-games.html</link>
-      <description>&lt;p&gt;I get asked this rhetorical question a lot, in various forms:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Sure, datacenters might use a lot of energy, but you don’t &lt;em&gt;have&lt;/em&gt; to use a
-hosted frontier model to do software development.  What if I just run a local
-open-weights model to do some coding, with an open-source coding agent?
-Video games also use my GPU.  Is local model development any worse than
-playing a video game?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;So I want to write down my comprehensive answer to this: Yes, using an LLM to
-write some code is worse than playing a video game, for a few reasons.&lt;/p&gt;
-&lt;h2 id="video-games-are-interactive-llms-are-batch-jobs"&gt;Video Games Are Interactive, LLMs Are Batch Jobs&lt;/h2&gt;
-&lt;p&gt;Video games use compute to respond to human input. You are using your GPU while
-you are looking at a screen, displaying an image. When you are done playing,
-you shut off the game, and your computer goes back to idle. It’s much less
-energy. By contrast, agentic loops with evals (the only kind of “AI” that is
-meaningfully any good at coding) are running hot, for days. To use the most
-recent example of such a thing, &lt;a href="https://forums.paint.net/topic/134563-🍷-extremely-experimental-winelinux-support-how-to-get-started/"&gt;a &lt;em&gt;very rough&lt;/em&gt; first sketch of an
-implementation of a Windows graphics API backend to help port a paint program
-to other
-platforms&lt;/a&gt;,
-it took 3 weeks of Claude time, “day and night”. Do you play a lot of video
-games for 500 hours to make it past the tutorial level, while &lt;em&gt;also&lt;/em&gt; using
-&lt;em&gt;other&lt;/em&gt; computers for other things, as well as the rest of your carbon
-footprint?&lt;/p&gt;
-&lt;h2 id="video-games-need-development-llms-need-training"&gt;Video Games Need Development, LLMs Need Training&lt;/h2&gt;
-&lt;p&gt;Video games use compute to respond to human input during development, too.
-Your game has to be made, but your LLM has to be &lt;em&gt;trained&lt;/em&gt;.  LLMs use a
-historically extreme amount of power, &lt;em&gt;probably&lt;/em&gt; using &lt;a href="https://science.feedback.org/training-and-using-chatgpt-uses-a-lot-of-energy-but-exact-numbers-are-tricky-to-pin-down-without-data-from-openai/"&gt;more than the entire
-Internet&lt;/a&gt;,
-but it’s kind of hard to say.  Still, it seems a reasonable estimate to within
-several orders of magnitude that even over a multi-year project with hundreds
-of developers, the power used to develop an individual video game is &lt;em&gt;nowhere
-close&lt;/em&gt; to training even a small LLM.&lt;/p&gt;
-&lt;p&gt;This is true even for local models.  OpenAI has &lt;a href="https://www.fdd.org/analysis/2026/02/13/openai-alleges-chinas-deepseek-stole-its-intellectual-property-to-train-its-own-models/"&gt;openly claimed that DeepSeek
-“stole its intellectual
-property”&lt;/a&gt;,
-and I have heard grumblings that none of the open-weights generalist models
-could realistically exist without the massive lift that the frontier labs are
-doing with their training, in various other ways too.  Secrecy throughout the
-industry makes this kind of impossible to understand rigorously, but it seems
-fair to say that you are partially culpable for all that famously
-energy-intensive frontier lab training if you’re using a local model.&lt;/p&gt;
-&lt;h3 id="and-they-keep-needing-training"&gt;And They &lt;em&gt;Keep&lt;/em&gt; Needing Training&lt;/h3&gt;
-&lt;p&gt;You also can’t dismiss this as a sunk cost, because in order to stay current
-with industry developments, models need to be updated with new information from
-the rest of the world, which means that you need to &lt;em&gt;keep&lt;/em&gt; training them.
-Beyond the energy for your own use, if you want a real-life agentic workflow
-that actually does useful stuff, practically speaking you would still need to
-update your local models over and over again, at least once every few months,
-which means you would be incentivizing continued energy consumption by whoever
-was doing that training for you, including the energy cost of scraping.&lt;/p&gt;
-&lt;h2 id="lets-be-real-here-you-arent-actually-using-a-local-model"&gt;Let’s Be Real Here, You Aren’t Actually Using A Local Model&lt;/h2&gt;
-&lt;p&gt;This question is a hypothetical thought experiment.  Despite &lt;a href="https://www.faros.ai/blog/open-models-vs-frontier-models"&gt;synthetic
-benchmarks that keep showing there isn’t much
-difference&lt;/a&gt; between
-open weight and frontier models, &lt;a href="https://aimultiple.com/llm-market-share"&gt;nobody’s actually using local models for much
-of anything&lt;/a&gt; beyond sharing those
-talking points.  Depending on which benchmark you’re looking at, &lt;a href="https://whatllm.org/blog/open-source-vs-proprietary-llms-2026"&gt;maybe it’s
-good enough or maybe it’s
-worse&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;As an inveterate AI hater, all these systems seem pretty bad to me, but it
-seems that people who find them useful tend to &lt;em&gt;subjectively&lt;/em&gt; believe the
-frontier models are worth the premium, and that’s what they’re actually using.
-Once you have accepted that it is OK to use LLMs for coding at all, it seems
-like a &lt;em&gt;very&lt;/em&gt; quick slippery slope on down to “we’ll go ahead and use the
-frontier models for now anyway, but we could be ethically better in the future
-by switching to an open weights one, that option is always available”.&lt;/p&gt;
-&lt;h2 id="theres-a-reason-we-have-data-centers"&gt;There’s A Reason We Have Data Centers&lt;/h2&gt;
-&lt;p&gt;Devolving power usage to local LLMs might be good to make users responsible for
-their costs and decrease the impacts to communities that are physically next to
-huge concentrations of power utilization, not to mention generation.  However,
-there’s a reason that it makes sense for the providers to build these giant
-facilities: economies of scale &lt;em&gt;reduce&lt;/em&gt; total power consumption, they don’t
-increase it.  If you do all the same stuff with a local model that they have to
-do in hosted environments, &lt;a href="https://omniforge.online/blog/green-ai-at-the-edge"&gt;it will probably take &lt;em&gt;more&lt;/em&gt; power, even though you
-will be incentivized to do different
-stuff&lt;/a&gt;.  This incentive to
-“do different stuff” is why although local models can hypothetically hold their
-own against the frontier labs for some tasks, when people or businesses take
-their inference costs in-house they often find that it’s too painful and move
-back to hosted LLMs.&lt;/p&gt;
-&lt;h2 id="there-are-problems-other-than-power"&gt;There Are Problems Other Than Power&lt;/h2&gt;
-&lt;p&gt;These are subjects for a different post, but you have to consider a lot of
-other externalities: AI psychosis, de-skilling, comprehension debt, cultivating
-a dependency, introducing security defects, limiting your design space based on
-what LLMs can understand, context rot, wasting time on invalid solutions,
-introducing unpredictability into your workflows.  You still have to consider
-the &lt;a href="https://blog.glyph.im/2025/08/futzing-fraction.html"&gt;total cost benefit ratio&lt;/a&gt;.&lt;/p&gt;
-&lt;h2 id="to-sum-up"&gt;To Sum Up&lt;/h2&gt;
-&lt;p&gt;Local LLMs might alleviate &lt;em&gt;some&lt;/em&gt; of the harms from using the hosted frontier
-providers.  There are fewer privacy concerns, you can measure your power
-utilization and be more directly responsible for it, you can build interfaces
-with affordances that are less oriented towards addiction and dependency than
-the major frontier labs’ harnesses.&lt;/p&gt;
-&lt;p&gt;But they’re not automatically “the same as playing a video game” just because
-they can use the same GPU.&lt;/p&gt;
-&lt;h2 id="acknowledgments"&gt;Acknowledgments&lt;/h2&gt;
-&lt;p class="update-note"&gt;Thank you to &lt;a href="https://glyph.twistedmatrix.com/pages/patrons.html"&gt;my patrons&lt;/a&gt; who are supporting my writing on
-this blog.  If you like what you’ve read here and you’d
-like to read more of it, or you’d like to support my &lt;a href="https://github.com/glyph/"&gt;various open-source
-endeavors&lt;/a&gt;, you can &lt;a href="https://glyph.twistedmatrix.com/pages/patrons.html"&gt;support my work as a
-sponsor&lt;/a&gt;!&lt;/p&gt;</description>
-      <guid isPermaLink="false">78ee0ff46cd5b6492008e98a00090de66fb4ebd3d5598f87bcc5a559277f5e88</guid>
-      <pubDate>Sun, 06 Sep 2026 22:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python Coding Stack: How I Code (Late 2026 Version) - Planet Python</title>
-      <link>https://www.thepythoncodingstack.com/p/how-i-code-late-2026-version</link>
-      <description>&lt;p&gt;&lt;span&gt;You open a blank &lt;/span&gt;&lt;code&gt;.py&lt;/code&gt;&lt;span&gt; file in your favourite IDE. You have a blank page in front of you. You start writing code.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;This is how it used to be. And perhaps it&amp;#8217;s how it still is for you. This is how I wrote computer programs just over half a year ago, too. But things started changing gradually for me earlier in 2026.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Last week, I ran a live course. In the first few minutes of the first live session, I opened a blank &lt;/span&gt;&lt;code&gt;.py&lt;/code&gt;&lt;span&gt; file in my IDE. There was nothing on my screen. Then I wrote code. Word by word. Line by line.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;And about half an hour into this first session, it dawned on me: the last time I had gone through this process of opening a blank file and writing code from scratch was the previous time I had to run a live course a couple of months earlier.&lt;/span&gt;&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;&lt;span&gt;My Agent and I&lt;/span&gt;&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;&lt;span&gt;Every bit of code I had worked on in between these two live courses was written by my AI agent. I was very much involved in those processes, and I read and reviewed lots of code. But I didn&amp;#8217;t write any.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Like many, I have mixed feelings about this. I&amp;#8217;m getting a lot more done. But I miss the process of writing code, exploring options, putting a project together, function by function, class by class, module by module.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;The Coding Gym&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;I&amp;#8217;m going to force myself to write code. I&amp;#8217;ll make time for it, as I enjoy it too much and I don&amp;#8217;t want to lose the skills and fluency. But it will be like going for a run or lifting weights in the gym. I don&amp;#8217;t run because I need to get from point A to point B quickly and I don&amp;#8217;t lift weights because I need to move those weights from one place to another. I do those things to keep my body healthy and strong. I&amp;#8217;ll code by hand to do the same thing for my mind.&lt;/span&gt;&lt;/p&gt;&lt;h2&gt;&lt;strong&gt;&lt;span&gt;A Real World Example&lt;/span&gt;&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;&lt;span&gt;But let&amp;#8217;s go back to how I code now, in late 2026. And let me give you an example of something I worked on last week and used successfully this weekend.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;It&amp;#8217;s not Python code. It&amp;#8217;s a Google Sheets spreadsheet. But that doesn&amp;#8217;t matter. The process is the same.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;The Scenario&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;I&amp;#8217;m a member of an athletics club (or &amp;#8216;track and field&amp;#8217;, depending on which flavour of English you speak). This weekend we had our club championships and I was tasked to take care of results and overall points. We award a shield for the best track performance and another for the best field performance.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;The Pain Point&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;Last year I was asked to help out at the last minute (and by &amp;#8220;last minute&amp;#8221; I mean it almost literally, as it was 20 minutes before the meeting started). It was a nightmare. I wasn&amp;#8217;t responsible for collating the results, that was done by someone else manually as if it was 1965. I just had to work out their performance points by tapping in lots of numbers into an online calculator using my phone. A laptop would have been easier, but I was only tasked with this job on the day and I only had a phone with me.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;This year I had more notice, so I chose to make my life easier... and the whole process smoother.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;The Problem&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;The problem we&amp;#8217;re trying to solve&amp;#8230;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;&amp;#8230;is not rocket science. Officials on the track or in the field write results on result sheets and they&amp;#8217;re passed on to the result room by a runner. These sheets contain the name of the event, the athletes&amp;#8217; bib numbers, and their performances. So a result slip may look like this:&lt;/span&gt;&lt;/p&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-plaintext"&gt;| Event: U16 Boys 100m-1 |                 |
-| ---------------------- | --------------- |
-| Athlete                | Performance (s) |
-| 23                     | 11.5            |
-| 47                     | 11.8            |
-| 13                     | 11.9            |&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;Here&amp;#8217;s what happened last year:&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;My colleague had to cross-reference bib numbers with a printed-out sheet of registered athletes. She matched names and age groups, then she sorted results into separate sheets for each event and age group.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;I had to look up each athlete&amp;#8217;s date of birth from a spreadsheet I&amp;#8217;d been given that morning (browsing spreadsheets on a phone screen is not fun), then tap their age, event, and performance into an online calculator, one by one, and write the resulting points on a separate sheet.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span&gt;The points allow you to compare performances by athletes of different ages in different events, so that we could then find the single best track performance and the single best field performance.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;I was already thinking, at last year&amp;#8217;s event, of the Python program I could write to automate all of this.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;The Solution (I would have never bothered with in 2025)&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;So, fast-forward to a couple of weeks ago. This time I had some time to come up with something. But I opted to create a Google Sheet instead of a Python program for two reasons:&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;It&amp;#8217;s much easier for others in the club to use it and share it in the future.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;My usual objection that it&amp;#8217;s easier and more fun to write a Python program than create a complex spreadsheet full of linked tabs and formulae didn&amp;#8217;t apply. Either way, it was my agent who was going to do the hard work.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span&gt;And here&amp;#8217;s the thing. If I was doing this last year, when I was still coding most things manually (and occasionally opening a ChatGPT window to ask a few things), I still wouldn&amp;#8217;t have done this. I wouldn&amp;#8217;t have had the time.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;But this year was different. Sure, if anything I was busier this year than I was last year. But this year I had agents at my fingertips. Agents who know me and have been working alongside me for a while.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Here&amp;#8217;s why I wouldn&amp;#8217;t have bothered doing this myself:&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;The age group cut-off dates are different for younger age groups (31 August), older age groups (31 December), and Masters athletes (over 35s, where the age group is determined on the day of the competition.)&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;There are published points tables to compare performances in different events for senior athletes.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;There are published points tables to compare performances in the same event for older athletes, above 30.&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;There are older tables to deal with age comparisons for under 30s&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;span&gt;The system needs to take care of all this. None of it is too difficult to write in a Python program or to create one of those power-spreadsheets that link everything together. But it would have required some time and patience, which I didn&amp;#8217;t have.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;But here&amp;#8217;s what I had time for&amp;#8230;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;I was using an agent I communicate with through Discord, which I also have on my phone. I have a good dictation tool on my phone, too. So in the past week, whenever I was preparing dinner, or waiting in line at the shops, or sitting on the sofa in the evening watching TV, I could have a chat with my agent to guide him (it?) to what I wanted. I knew what I wanted. I just didn&amp;#8217;t have the time or desire to do it myself.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;And after a few days of these on-and-off conversations, I had a Google Sheet with 20 tabs, including all the points tables for the various scenarios, all the age group rules, all the registered athletes, who-knows-how-many formulae linking columns, rows, and tabs, and, importantly, just two tabs to input results, one for track events and one for field events.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;You just enter the event session (selecting from a drop-down menu), the bib number, and the performance. And that&amp;#8217;s it. The spreadsheet works out each age group results, the points for each athlete, it shows a live points leaderboard, and so on.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;As I said, none of this is rocket science. I know I would have been able to create this spreadsheet by hand, or write Python code that does the same thing. But I would have needed more time. And I wouldn&amp;#8217;t have been able to multitask as I did last week.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Oh, and one more thing: I also asked my agent to check the spreadsheet every 15 minutes during our club championships, read the latest results, and post them on a Telegram channel I could share with everyone at the track. So we had live results published online too. I&amp;#8217;d never have bothered to set that up manually.&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;Programming Will Never Be The Same&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;The real-world example I described above doesn&amp;#8217;t represent every programming task I work on with the help of my AI agents. This was a hobby-type project that I probably wouldn&amp;#8217;t have worked on otherwise because I didn&amp;#8217;t have the time. It wasn&amp;#8217;t too difficult, but it would have been time-consuming to do by hand. The stakes weren&amp;#8217;t high. Sure, we didn&amp;#8217;t want to make mistakes when assigning medals and shields, but it was easy to spot obvious mistakes, and this wasn&amp;#8217;t the Olympic Games, either!&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;I&amp;#8217;ll write about other case studies soon, including ones where I was more closely involved in the nitty-gritty of the Python code even though I didn&amp;#8217;t write any, nor make any changes to the code by hand.&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;&lt;span&gt;Do you want to master Python and programming one article at a time, even in this age of AI? Then don&amp;#8217;t miss out on the articles in The Club which are exclusive to premium subscribers here on The Python Coding Stack&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary" href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt;Subscribe now&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;&lt;span&gt;Coming Soon&amp;#8230; Exploring SOLID Through AI-Assisted Coding&lt;/span&gt;&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;&lt;span&gt;I&amp;#8217;m starting a series on the SOLID principles here on &lt;/span&gt;&lt;em&gt;&lt;span&gt;The Python Coding Stack&lt;/span&gt;&lt;/em&gt;&lt;span&gt; soon. I&amp;#8217;ll write posts about each of the five principles, and I&amp;#8217;ll do it my way, the same style I always use when tackling Python topics.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;I&amp;#8217;ll also have a series of posts, which will include video, where I&amp;#8217;ll work on a project from beginning to end using my AI agent and reviewing the code it writes. This project will meander through several OOP concepts, and you&amp;#8217;ll be able to see the SOLID principles come in naturally into the project as solutions to problems we might encounter as the project grows.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Stay tuned.&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;span&gt;How far are you in the traditional-coding-to-AI-coding arc? Leave a comment and let&amp;#8217;s compare notes!&lt;/span&gt;&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!wVbn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61bacbdb-ec15-431f-abf9-91a5f9515c74_1280x720.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="298.125" src="src" width="530" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;&lt;/div&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;&lt;strong&gt;&lt;a href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt;Join&lt;/span&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/em&gt;&lt;strong&gt;&lt;a href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt; The Club&lt;/span&gt;&lt;/a&gt;&lt;/strong&gt;&lt;em&gt;&lt;span&gt;, the exclusive area for paid subscribers for &lt;/span&gt;&lt;a href="https://www.thepythoncodingstack.com/s/the-club"&gt;&lt;span&gt;more Python posts&lt;/span&gt;&lt;/a&gt;&lt;span&gt;, videos, a members&amp;#8217; forum, and more.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary" href="https://www.thepythoncodingstack.com/subscribe"&gt;&lt;span&gt;Subscribe now&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;&lt;span&gt;You can also support this publication by making a &lt;/span&gt;&lt;a href="https://buy.stripe.com/00g3de2iGdgg4gg7su"&gt;&lt;span&gt;one-off contribution of any amount you wish&lt;/span&gt;&lt;/a&gt;&lt;span&gt;.&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary" href="https://buy.stripe.com/00g3de2iGdgg4gg7su"&gt;&lt;span&gt;Support The Python Coding Stack&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;&lt;span&gt;For more Python resources, you can also visit&lt;/span&gt;&lt;/em&gt;&lt;span&gt; &lt;/span&gt;&lt;em&gt;&lt;a href="https://realpython.com/?utm_source=the-python-coding-stack"&gt;&lt;span&gt;Real Python&lt;/span&gt;&lt;/a&gt;&lt;span&gt;&amp;#8212;you may even stumble on one of my own articles or courses there!&lt;/span&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;&lt;span&gt;Also, are you interested in technical writing? You&amp;#8217;d like to make your own writing more narrative, more engaging, more memorable? Have a look at&lt;/span&gt;&lt;/em&gt;&lt;span&gt; &lt;/span&gt;&lt;em&gt;&lt;a href="http://stephengruppetta.com/breaking-the-rules"&gt;&lt;span&gt;Breaking the Rules&lt;/span&gt;&lt;/a&gt;&lt;/em&gt;&lt;span&gt;.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;&lt;span&gt;And you can find out more about me at&lt;/span&gt;&lt;/em&gt;&lt;span&gt; &lt;/span&gt;&lt;em&gt;&lt;a href="https://stephengruppetta.com/?utm_source=the-python-coding-stack"&gt;&lt;span&gt;stephengruppetta.com&lt;/span&gt;&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">e66411661be7d67d4cb65f08ce705a3e292f5f9045d59dd1a3ef5ca8c690f312</guid>
-      <pubDate>Sun, 06 Sep 2026 20:25:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bob Belderbos: 5 design patterns used in my new habit tracker app - Planet Python</title>
-      <link>https://belderbos.dev/blog/python-patterns-django-habit-tracker/</link>
-      <description>&lt;p&gt;There are plenty of habit trackers, but I wanted to build mine with constraints, a calendar view and habit streaks. So I built &lt;a href="https://commitgraph.app" rel="noopener external" target="_blank"&gt;commitgraph&lt;/a&gt;: a small Django + HTMX app. Here are five Python design and testing patterns from building it.&lt;/p&gt;
-&lt;span id="continue-reading"&gt;&lt;/span&gt;&lt;h2 id="1-pure-functions"&gt;1. Pure functions&lt;/h2&gt;
-&lt;p&gt;Streak counting and calendar shading live in two plain modules. They take dates and return values. And work independently from Django, the database, or the user. That makes them easy to test.&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# streaks.py&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;from&lt;/span&gt;&lt;span&gt; datetime&lt;/span&gt;&lt;span class="z-keyword"&gt; import&lt;/span&gt;&lt;span&gt; date, timedelta&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;def&lt;/span&gt;&lt;span class="z-entity z-name"&gt; longest_streak&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;(dates: list[date], is_due&lt;/span&gt;&lt;span class="z-keyword z-storage z-type"&gt;=lambda&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt; _:&lt;/span&gt;&lt;span class="z-constant"&gt; True&lt;/span&gt;&lt;span&gt;) -&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; int&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    days&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-support"&gt; set&lt;/span&gt;&lt;span&gt;(dates)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    if not&lt;/span&gt;&lt;span&gt; days:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-constant"&gt; 0&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    best&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; run&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-constant"&gt; 0&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    cur, last&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-support"&gt; min&lt;/span&gt;&lt;span&gt;(days),&lt;/span&gt;&lt;span class="z-support"&gt; max&lt;/span&gt;&lt;span&gt;(days)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    while&lt;/span&gt;&lt;span&gt; cur&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;lt;=&lt;/span&gt;&lt;span&gt; last:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        if&lt;/span&gt;&lt;span&gt; is_due(cur):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;            run&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; run&lt;/span&gt;&lt;span class="z-keyword"&gt; +&lt;/span&gt;&lt;span class="z-constant"&gt; 1&lt;/span&gt;&lt;span class="z-keyword"&gt; if&lt;/span&gt;&lt;span&gt; cur&lt;/span&gt;&lt;span class="z-keyword"&gt; in&lt;/span&gt;&lt;span&gt; days&lt;/span&gt;&lt;span class="z-keyword"&gt; else&lt;/span&gt;&lt;span class="z-constant"&gt; 0&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;            best&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-support"&gt; max&lt;/span&gt;&lt;span&gt;(best, run)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;        cur&lt;/span&gt;&lt;span class="z-keyword"&gt; +=&lt;/span&gt;&lt;span&gt; timedelta(&lt;/span&gt;&lt;span class="z-variable"&gt;days&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;1&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    return&lt;/span&gt;&lt;span&gt; best&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Thanks to this boundary the streak logic is easy to unit test; no database nor user are needed.&lt;/p&gt;
-&lt;p&gt;Another example: each calendar cell gets a shade from how much you completed that day. It is tempting to compute that in the template. Instead, I turned it into a helper function:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;# calendars.py&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;def&lt;/span&gt;&lt;span class="z-entity z-name"&gt; shade&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;(completed:&lt;/span&gt;&lt;span class="z-support"&gt; int&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;, active:&lt;/span&gt;&lt;span class="z-support"&gt; int&lt;/span&gt;&lt;span&gt;) -&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; str&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    if&lt;/span&gt;&lt;span&gt; active&lt;/span&gt;&lt;span class="z-keyword"&gt; ==&lt;/span&gt;&lt;span class="z-constant"&gt; 0&lt;/span&gt;&lt;span class="z-keyword"&gt; or&lt;/span&gt;&lt;span&gt; completed&lt;/span&gt;&lt;span class="z-keyword"&gt; ==&lt;/span&gt;&lt;span class="z-constant"&gt; 0&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt; &amp;quot;bg-[var(--g0)] text-muted&amp;quot;&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    frac&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; completed&lt;/span&gt;&lt;span class="z-keyword"&gt; /&lt;/span&gt;&lt;span&gt; active&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    if&lt;/span&gt;&lt;span&gt; frac&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;gt;=&lt;/span&gt;&lt;span class="z-constant"&gt; 1&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt; &amp;quot;bg-[#a84420] text-white&amp;quot;&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    if&lt;/span&gt;&lt;span&gt; frac&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;gt;=&lt;/span&gt;&lt;span class="z-constant"&gt; 0.6&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt; &amp;quot;bg-[#d97a4e] text-[#3a1c0e]&amp;quot;&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    return&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt; &amp;quot;bg-[#f6ddc9] text-[#3a1c0e]&amp;quot;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;assert shade(5, 5).endswith("text-white")&lt;/code&gt; is again easy to test and it's reusable in different parts of the app.&lt;/p&gt;
-&lt;h2 id="2-a-schedule-is-a-7-bit-integer"&gt;2. A schedule is a 7-bit integer&lt;/h2&gt;
-&lt;p&gt;Claude suggested this nifty approach: a habit runs on a subset of weekdays. That is seven yes/no answers, which fit cleanly into a single 7-bit integer.&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;class&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Habit&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity"&gt;models&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span class="z-entity"&gt;Model&lt;/span&gt;&lt;span&gt;):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;    ALL_DAYS&lt;/span&gt;&lt;span class="z-keyword z-storage z-type"&gt; = 0b&lt;/span&gt;&lt;span class="z-constant"&gt;1111111&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;   # every day&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;    WEEKDAYS&lt;/span&gt;&lt;span class="z-keyword z-storage z-type"&gt; = 0b&lt;/span&gt;&lt;span class="z-constant"&gt;0011111&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;   # Mon-Fri (weekday() 0-4)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    due_days&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; models.PositiveSmallIntegerField(&lt;/span&gt;&lt;span class="z-variable"&gt;default&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;ALL_DAYS&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;    def&lt;/span&gt;&lt;span class="z-entity z-name"&gt; is_due_on&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;(self, day: date) -&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; bool&lt;/span&gt;&lt;span&gt;:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-support"&gt; bool&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-variable z-language"&gt;self&lt;/span&gt;&lt;span&gt;.due_days&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;amp;&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span class="z-constant"&gt;1&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;lt;&amp;lt;&lt;/span&gt;&lt;span&gt; day.weekday()))&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;No join table, no seven boolean columns. Adding "weekends only" is a new constant, not a migration.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;is_due_on&lt;/code&gt; one-liner treats &lt;code&gt;due_days&lt;/code&gt; as a &lt;strong&gt;7-bit binary calendar&lt;/strong&gt;, one switch per weekday, ordered right-to-left from Monday (0) to Sunday (6).&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;day.weekday()&lt;/code&gt; gives 0-6 (Mon-Sun). &lt;code&gt;1 &amp;lt;&amp;lt; day.weekday()&lt;/code&gt; puts a single bit at that day's position, and &lt;code&gt;&amp;amp; self.due_days&lt;/code&gt; is non-zero only if the habit is scheduled that day. &lt;code&gt;bool()&lt;/code&gt; turns that into &lt;code&gt;True&lt;/code&gt;/&lt;code&gt;False&lt;/code&gt;.&lt;/p&gt;
-&lt;h2 id="3-let-the-standard-library-build-the-month-grid"&gt;3. Let the standard library build the month grid&lt;/h2&gt;
-&lt;p&gt;A month grid can be tricky: leading blanks, trailing blanks, weeks that straddle two months. Python's &lt;code&gt;calendar&lt;/code&gt; module already knows all of it.&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;import&lt;/span&gt;&lt;span&gt; calendar&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;for&lt;/span&gt;&lt;span&gt; week&lt;/span&gt;&lt;span class="z-keyword"&gt; in&lt;/span&gt;&lt;span&gt; calendar.Calendar(&lt;/span&gt;&lt;span class="z-variable"&gt;firstweekday&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;0&lt;/span&gt;&lt;span&gt;).monthdatescalendar(year, month):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    for&lt;/span&gt;&lt;span&gt; day&lt;/span&gt;&lt;span class="z-keyword"&gt; in&lt;/span&gt;&lt;span&gt; week:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        if&lt;/span&gt;&lt;span&gt; day.month&lt;/span&gt;&lt;span class="z-keyword"&gt; !=&lt;/span&gt;&lt;span&gt; month:&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-constant"&gt;            ...&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  # a padding cell from the previous or next month&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;monthdatescalendar&lt;/code&gt; returns real &lt;code&gt;date&lt;/code&gt; objects, one clean list of weeks; no need to write any logic around how many days April has.&lt;/p&gt;
-&lt;h2 id="4-a-query-vocabulary-on-the-model"&gt;4. A query vocabulary on the model&lt;/h2&gt;
-&lt;p&gt;"Active habits" and "habits active on a given day" show up everywhere. Rather than repeating the filters in every view, I named them on a custom &lt;code&gt;QuerySet&lt;/code&gt; so they are chainable:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;class&lt;/span&gt;&lt;span class="z-entity z-name"&gt; HabitQuerySet&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity"&gt;models&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span class="z-entity"&gt;QuerySet&lt;/span&gt;&lt;span&gt;):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;    def&lt;/span&gt;&lt;span class="z-entity z-name"&gt; active&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;(self):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-variable z-language"&gt; self&lt;/span&gt;&lt;span&gt;.filter(&lt;/span&gt;&lt;span class="z-variable"&gt;archived_at__isnull&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;    def&lt;/span&gt;&lt;span class="z-entity z-name"&gt; active_on&lt;/span&gt;&lt;span class="z-variable z-parameter z-function"&gt;(self, day: date):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        return&lt;/span&gt;&lt;span class="z-variable z-language"&gt; self&lt;/span&gt;&lt;span&gt;.filter(&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;            Q(&lt;/span&gt;&lt;span class="z-variable"&gt;start_date__lte&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span&gt;day)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;            &amp;amp;&lt;/span&gt;&lt;span&gt; (Q(&lt;/span&gt;&lt;span class="z-variable"&gt;archived_at__isnull&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt; |&lt;/span&gt;&lt;span&gt; Q(&lt;/span&gt;&lt;span class="z-variable"&gt;archived_at__date__gte&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span&gt;day))&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;        )&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;class&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Habit&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity"&gt;models&lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;span class="z-entity"&gt;Model&lt;/span&gt;&lt;span&gt;):&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    objects&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; HabitQuerySet.as_manager()&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Now &lt;code&gt;Habit.objects.filter(user=u).active()&lt;/code&gt; is very readable and the relatively complex &lt;code&gt;Q&lt;/code&gt; expressions are abstracted into the model.&lt;/p&gt;
-&lt;h2 id="5-done-and-due-is-set-algebra"&gt;5. "Done and due" is set algebra&lt;/h2&gt;
-&lt;p&gt;The Today screen needs habits that are due today and not yet checked off. Two sets and one operator.&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span&gt;due_ids&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; {h.id&lt;/span&gt;&lt;span class="z-keyword"&gt; for&lt;/span&gt;&lt;span&gt; h&lt;/span&gt;&lt;span class="z-keyword"&gt; in&lt;/span&gt;&lt;span&gt; habits}&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;done_ids&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-support"&gt; set&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    HabitCompletion.objects&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    .filter(&lt;/span&gt;&lt;span class="z-variable"&gt;habit__user&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span&gt;user,&lt;/span&gt;&lt;span class="z-variable"&gt; date&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span&gt;day)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    .values_list(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;&amp;quot;habit_id&amp;quot;&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable"&gt; flat&lt;/span&gt;&lt;span class="z-keyword"&gt;=&lt;/span&gt;&lt;span class="z-constant"&gt;True&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;amp;&lt;/span&gt;&lt;span&gt; due_ids&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The intersection drops any completion for a habit that is not due today, so a spurious record can't inflate the count. The logic is the math, not a nest of &lt;code&gt;if&lt;/code&gt; statements.&lt;/p&gt;
-&lt;p&gt;Here is a REPL snippet that demonstrates how set intersection (&lt;code&gt;&amp;amp;&lt;/code&gt;) filters down to only the elements present in both sets:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span&gt; due_ids&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;span class="z-constant"&gt;10&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; 11&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; 12&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; 13&lt;/span&gt;&lt;span&gt;}&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;      # Habits scheduled for today&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span&gt; completed_ids&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;span class="z-constant"&gt;11&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; 13&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; 99&lt;/span&gt;&lt;span&gt;}&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;    # Logged completions (99 is a stray record)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt; # The '&amp;amp;' operator keeps ONLY IDs present in BOTH sets&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span&gt; done_today&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span&gt; completed_ids&lt;/span&gt;&lt;span class="z-keyword"&gt; &amp;amp;&lt;/span&gt;&lt;span&gt; due_ids&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="z-support"&gt; print&lt;/span&gt;&lt;span&gt;(done_today)&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  # 10, 12 and 99 are dropped because they are not in both sets&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;{&lt;/span&gt;&lt;span class="z-constant"&gt;11&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-constant"&gt; 13&lt;/span&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;I have also seen this used in RBAC logic to cross-check user roles with endpoint permissions. The intersection of the two sets is the effective permissions a user has.&lt;/p&gt;
-&lt;h2 id="keep-reading"&gt;Keep reading&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://belderbos.dev/blog/build-the-simplest-thing-that-works/"&gt;Build the Simplest Thing That Works&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://belderbos.dev/blog/unsubscribe-without-login-django-signing/"&gt;Unsubscribe links without a login: Django signing&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://belderbos.dev/blog/rust-made-me-a-better-python-developer/"&gt;Learning Rust Made Me a Better Python Developer&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The thread running through all five patterns: when a piece of logic doesn't strictly need the database or a dependency, stick to this boundary. Fetch your primitive values, do the math in plain Python, so it's more testable in isolation.&lt;/p&gt;
-&lt;p&gt;What is one function in your Django views that would be much easier to trust and test if you decoupled it?&lt;/p&gt;</description>
-      <guid isPermaLink="false">397495e786cfadae07e5929376d9d40856ac1d79b8c70d019d06d9880e62b902</guid>
-      <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Beyond callables in wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/beyond-callables-in-wrapture/</link>
-      <description>&lt;p&gt;Every example in this series so far has wrapped a call. A binding named a method, and what flowed through the call was recorded or changed. Plenty of what a test needs to control is not a call, though. An outcome stored in an attribute, an environment variable that must be set or missing, a settings dict that other modules imported by reference at import time, a formatter looked up in a registry, and a generator whose interesting behaviour is spread over its consumption. &lt;code&gt;unittest.mock&lt;/code&gt; and pytest between them cover most of this with &lt;code&gt;patch.dict&lt;/code&gt;, &lt;code&gt;monkeypatch.setattr&lt;/code&gt;, &lt;code&gt;monkeypatch.setenv&lt;/code&gt; and so on, one idiom per shape. wrapture spells all of them as bindings, which buys the same lifecycle everywhere, and in a couple of places lets the binding observe as well as hold.&lt;/p&gt;
-&lt;h2&gt;Attribute bindings&lt;/h2&gt;
-&lt;p&gt;A binding on a class attribute which is not a callable is detected as attribute mode, and instead of &lt;code&gt;on_call&lt;/code&gt; it has &lt;code&gt;on_get&lt;/code&gt;, &lt;code&gt;on_set&lt;/code&gt; and &lt;code&gt;on_delete&lt;/code&gt;, one channel per operation. Under the covers it installs a data descriptor on the class, wrapping whatever was there before, so a property's getter still runs and writes still land in the instance dictionary. Take a model with a status:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Model:
-    status = &amp;quot;draft&amp;quot;
-    def publish(self):
-        self.status = &amp;quot;published&amp;quot;
-    def archive(self):
-        self.status = &amp;quot;archived&amp;quot;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Inside a timeline, reads and writes record as &lt;code&gt;get&lt;/code&gt; and &lt;code&gt;set&lt;/code&gt; events on the same tape as everything else:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;status = wrapture.binding(Model, &amp;quot;status&amp;quot;)
-with wrapture.timeline(status) as tape:
-    model = Model()
-    model.status
-    model.publish()
-    model.status
-    print(tape.tree())
-    status.events.of_kind(&amp;quot;set&amp;quot;).with_value(&amp;quot;published&amp;quot;).assert_once()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;get __main__:Model.status -&amp;gt; 'draft'
-set __main__:Model.status = 'published'
-get __main__:Model.status -&amp;gt; 'published'
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That assertion says &lt;code&gt;publish()&lt;/code&gt; wrote the status exactly once, without the test knowing anything about how &lt;code&gt;publish()&lt;/code&gt; works inside. A &lt;code&gt;get&lt;/code&gt; event records the value read in &lt;code&gt;result&lt;/code&gt;, the same field a call's return value uses, and a &lt;code&gt;set&lt;/code&gt; event records the value written in &lt;code&gt;value&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;The channels carry the same kinds of verb as &lt;code&gt;on_call&lt;/code&gt;. &lt;code&gt;on_get.returns(value)&lt;/code&gt; answers a read without touching the real attribute, &lt;code&gt;on_set.rejects()&lt;/code&gt; makes a write an &lt;code&gt;AttributeError&lt;/code&gt;, &lt;code&gt;on_set.validates(check)&lt;/code&gt; checks a written value and lets it through, and &lt;code&gt;decorates()&lt;/code&gt; takes full control with the real operation handed in as a function. A guard on state transitions, which needs the current value as well as the new one, is a &lt;code&gt;decorates()&lt;/code&gt;:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;ALLOWED = {(&amp;quot;draft&amp;quot;, &amp;quot;published&amp;quot;), (&amp;quot;published&amp;quot;, &amp;quot;archived&amp;quot;)}
-def guard(write, instance, value):
-    current = instance.status
-    if (current, value) not in ALLOWED:
-        raise ValueError(f&amp;quot;cannot move from {current} to {value}&amp;quot;)
-    write(value)
-status.on_set.decorates(guard)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;With that applied, &lt;code&gt;publish()&lt;/code&gt; on a fresh model works, a second &lt;code&gt;publish()&lt;/code&gt; raises &lt;code&gt;cannot move from published to published&lt;/code&gt;, and &lt;code&gt;archive()&lt;/code&gt; then works. The real write happens through &lt;code&gt;write(value)&lt;/code&gt; when the guard allows it. Attribute channels have phases too, so &lt;code&gt;on_get.returns_from([...])&lt;/code&gt; can read one way for two reads and another afterwards.&lt;/p&gt;
-&lt;p&gt;Two details come up as soon as this is used on real code. An attribute assigned in &lt;code&gt;__init__&lt;/code&gt; rather than defined on the class does not exist when the binding is created, so the binding takes &lt;code&gt;missing_ok=True&lt;/code&gt;, and the write made in &lt;code&gt;__init__&lt;/code&gt; is then recorded like any other. And when the attribute is a property whose getter does work, the &lt;code&gt;get&lt;/code&gt; event is the parent of whatever that work recorded, which is exactly the question a lazy-loading bug turns on:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Account:
-    def __init__(self):
-        self._balance = None
-    def load(self):
-        return 42
-    @property
-    def balance(self):
-        if self._balance is None:
-            self._balance = self.load()
-        return self._balance
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;get __main__:Account.balance -&amp;gt; 42
-  __main__:Account.load()  -&amp;gt; 42
-get __main__:Account.balance -&amp;gt; 42
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The first read triggered the load and the second was served from the cache, which is what the property was written to do, and a test can now assert it.&lt;/p&gt;
-&lt;p&gt;One limit follows from the mechanism. A descriptor on a class fires for access through instances, so &lt;code&gt;Model.status&lt;/code&gt; read off the class itself returns the descriptor without recording, and a class-level write replaces the descriptor outright, which the binding reports by going inactive rather than pretending. The &lt;a href="https://wrapture.readthedocs.io/en/latest/known-limitations.html"&gt;known limitations&lt;/a&gt; page has the details.&lt;/p&gt;
-&lt;h2&gt;Module attributes&lt;/h2&gt;
-&lt;p&gt;A module's plain data is detected as attribute mode too, so a constant or a flag on a module gets the same three channels. A module cannot take a descriptor directly, so while a binding on it is applied the module is given a private subclass of its type with the descriptor installed there, and the original type comes back when the last binding is removed. &lt;code&gt;isinstance(module, ModuleType)&lt;/code&gt; and &lt;code&gt;inspect.ismodule()&lt;/code&gt; are unaffected, and the class is named &lt;code&gt;module&lt;/code&gt; so reprs read the same.&lt;/p&gt;
-&lt;p&gt;What is intercepted is access through the module object. Code that did &lt;code&gt;from config import TIMEOUT&lt;/code&gt; at import time holds the value already, and reads through &lt;code&gt;vars(config)&lt;/code&gt; bypass the descriptor, which is the same caveat that applies to patching a module attribute with mock.&lt;/p&gt;
-&lt;h2&gt;Value bindings&lt;/h2&gt;
-&lt;p&gt;Often a test does not want to observe anything. It wants an environment variable set, a settings key changed, or a module constant lowered, for the duration of the test and then put back. That is a value binding: name the owner positionally, name the slot with &lt;code&gt;attr=&lt;/code&gt; for an attribute or &lt;code&gt;item=&lt;/code&gt; for a mapping entry, and say what it should hold. The pricing function below reads its configuration from all the usual places:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;config.SETTINGS = {&amp;quot;currency&amp;quot;: &amp;quot;USD&amp;quot;, &amp;quot;tax_rate&amp;quot;: 0.2}
-config.TIMEOUT = 30.0
-config.FORMATTERS = {&amp;quot;plain&amp;quot;: lambda total: f&amp;quot;total={total:.2f}&amp;quot;}
-def price(amount, style=&amp;quot;plain&amp;quot;):
-    if &amp;quot;API_KEY&amp;quot; not in os.environ:
-        raise RuntimeError(&amp;quot;API_KEY is not configured&amp;quot;)
-    total = amount * (1 + config.SETTINGS[&amp;quot;tax_rate&amp;quot;])
-    formatter = config.FORMATTERS[style]
-    return f&amp;quot;[{config.SETTINGS['currency']} within {config.TIMEOUT}s] &amp;quot; + formatter(total)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;An environment variable is one entry of &lt;code&gt;os.environ&lt;/code&gt;, so it is &lt;code&gt;item=&lt;/code&gt;. &lt;code&gt;overrides()&lt;/code&gt; holds the value while applied, and on exit the prior state comes back, whether the variable existed before or not:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;api_key = wrapture.binding(os.environ, item=&amp;quot;API_KEY&amp;quot;)
-with api_key.overrides(&amp;quot;sk_test&amp;quot;):
-    print(price(100))
-print(&amp;quot;API_KEY&amp;quot; in os.environ)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;[USD within 30.0s] total=120.00
-False
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The other direction is &lt;code&gt;hides()&lt;/code&gt;, under which the slot is absent, which is how the missing-configuration branch gets tested even on a machine where the variable is set. &lt;code&gt;overrides(None)&lt;/code&gt; cannot say that, since &lt;code&gt;None&lt;/code&gt; is a value that is there. A module constant is the same shape with &lt;code&gt;attr=&lt;/code&gt;, and the module can be named by import path so the test needs no import of its own:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with wrapture.binding(&amp;quot;config&amp;quot;, attr=&amp;quot;TIMEOUT&amp;quot;).overrides(0.5), api_key.overrides(&amp;quot;sk_test&amp;quot;):
-    print(price(100))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;[USD within 0.5s] total=120.00
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A value binding holds a value and observes nothing. It has no channels, no events and no phases, and it says so if you ask for them. The two spellings differ by exactly that: &lt;code&gt;binding(&amp;quot;config&amp;quot;, attr=&amp;quot;TIMEOUT&amp;quot;)&lt;/code&gt; holds, and &lt;code&gt;binding(&amp;quot;config&amp;quot;, &amp;quot;TIMEOUT&amp;quot;)&lt;/code&gt; intercepts. When the question shifts from &amp;quot;hold this value&amp;quot; to &amp;quot;does the retry path re-read the timeout, or did it cache it&amp;quot;, the same location upgrades to the interception form and each read becomes an event:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;timeout = wrapture.binding(&amp;quot;config&amp;quot;, &amp;quot;TIMEOUT&amp;quot;)
-timeout.on_get.returns(0.5)
-with timeout, wrapture.timeline() as tape, api_key.overrides(&amp;quot;sk_test&amp;quot;):
-    price(100)
-    price(100)
-print([event.kind for event in tape.for_binding(timeout)])
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;['get', 'get']
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Two calls, two reads. &lt;code&gt;price()&lt;/code&gt; reads the timeout every time, and the tape proves it.&lt;/p&gt;
-&lt;p&gt;Everything around bindings applies to value bindings. They are context managers, they can be suspended and resumed, &lt;code&gt;active&lt;/code&gt; reports whether the slot still holds what the binding put there so a teardown can see that something else overwrote it, and the pytest plugin's leak sweep reports one left applied. In the fixture shape one binding is applied holding nothing and each test says what the slot should be, &lt;code&gt;api_key.overrides(&amp;quot;sk_test&amp;quot;)&lt;/code&gt; in one test and &lt;code&gt;api_key.hides()&lt;/code&gt; in the next.&lt;/p&gt;
-&lt;h2&gt;Mapping bindings&lt;/h2&gt;
-&lt;p&gt;The settings dict has a complication. Other modules did &lt;code&gt;from config import SETTINGS&lt;/code&gt; at import time, so they hold the same dict by reference, and a test that replaces &lt;code&gt;config.SETTINGS&lt;/code&gt; with a new dict strands them with the old one. &lt;code&gt;mode=&amp;quot;mapping&amp;quot;&lt;/code&gt; on the location mutates the one dict in place and never replaces it, so every holder sees the test's content, and the original entries come back on exit in their original order:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;SETTINGS = config.SETTINGS      # a holder, as another module would have
-settings = wrapture.binding(config, &amp;quot;SETTINGS&amp;quot;, mode=&amp;quot;mapping&amp;quot;)
-with settings.updates({&amp;quot;tax_rate&amp;quot;: 0.0}), api_key.overrides(&amp;quot;sk_test&amp;quot;):
-    print(price(100))
-with settings.overrides({&amp;quot;currency&amp;quot;: &amp;quot;EUR&amp;quot;, &amp;quot;tax_rate&amp;quot;: 0.1}), api_key.overrides(&amp;quot;sk_test&amp;quot;):
-    print(price(100))
-print(SETTINGS, SETTINGS is config.SETTINGS)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;[USD within 30.0s] total=100.00
-[EUR within 30.0s] total=110.00
-{'currency': 'USD', 'tax_rate': 0.2} True
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;updates()&lt;/code&gt; merges the named keys over what is there, which is &lt;code&gt;patch.dict&lt;/code&gt;'s default, and &lt;code&gt;overrides()&lt;/code&gt; makes the given entries the whole content, which is &lt;code&gt;patch.dict(..., clear=True)&lt;/code&gt;. Both took effect through the holder's reference and both restored it. Three dict spellings exist for three different intentions: &lt;code&gt;item=&lt;/code&gt; for one entry changed or absent, &lt;code&gt;attr=&lt;/code&gt; to make &lt;code&gt;config.SETTINGS&lt;/code&gt; a different object with holders of the old one unaffected, and &lt;code&gt;mode=&amp;quot;mapping&amp;quot;&lt;/code&gt; for the one dict to hold these entries for every holder.&lt;/p&gt;
-&lt;p&gt;Bindings group, and a group applies and removes atomically, so a test that needs several of these pinned at once does it in one declaration, and as a fixture the group is a &lt;code&gt;with&lt;/code&gt; around a &lt;code&gt;yield&lt;/code&gt;:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;pinned = wrapture.bindings(
-    api_key=wrapture.binding(os.environ, item=&amp;quot;API_KEY&amp;quot;).overrides(&amp;quot;sk_test&amp;quot;),
-    settings=wrapture.binding(config, &amp;quot;SETTINGS&amp;quot;, mode=&amp;quot;mapping&amp;quot;).overrides({&amp;quot;currency&amp;quot;: &amp;quot;EUR&amp;quot;, &amp;quot;tax_rate&amp;quot;: 0.0}),
-    timeout=wrapture.binding(&amp;quot;config&amp;quot;, attr=&amp;quot;TIMEOUT&amp;quot;).overrides(0.5),
-)
-with pinned:
-    print(price(100))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;[EUR within 0.5s] total=100.00
-&lt;/code&gt;&lt;/pre&gt;
-&lt;h2&gt;A callable held in a mapping&lt;/h2&gt;
-&lt;p&gt;The formatter registry is configuration too, a callable in a dict. A value binding could swap the entry wholesale, but naming the entry with &lt;code&gt;mode=&amp;quot;callable&amp;quot;&lt;/code&gt; wraps it instead. The stand-in is installed in the slot, records like any bound callable, has phases like any bound callable, and the original entry comes back on removal:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;loud = wrapture.binding(config.FORMATTERS, item=&amp;quot;plain&amp;quot;, mode=&amp;quot;callable&amp;quot;)
-loud.on_call.transforms_result(str.upper)
-with loud, api_key.overrides(&amp;quot;sk_test&amp;quot;):
-    print(price(100))
-print(config.FORMATTERS[&amp;quot;plain&amp;quot;](120.0))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;[USD within 30.0s] TOTAL=120.00
-total=120.00
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The real formatter ran and its result was adjusted on the way out. This reaches a handler in a dispatch table with the whole call vocabulary, which is something that previously needed the callable to be pulled out and wrapped by hand.&lt;/p&gt;
-&lt;h2&gt;Generators and iteration&lt;/h2&gt;
-&lt;p&gt;A callable that returns a generator produces its values later, one at a time, as the caller iterates. That changes both what recording means and what behaviour can do. Take a paginated catalogue and two consumers, one that reads to the end and one that stops as soon as it finds what it wants:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class Catalogue:
-    def __init__(self, records, page_size=2):
-        self.records = records
-        self.page_size = page_size
-    def pages(self, cursor=0):
-        while cursor &amp;lt; len(self.records):
-            yield {&amp;quot;cursor&amp;quot;: cursor, &amp;quot;items&amp;quot;: self.records[cursor:cursor + self.page_size]}
-            cursor += self.page_size
-def collect_ids(pages):
-    ids = []
-    for page in pages:
-        ids.extend(item[&amp;quot;id&amp;quot;] for item in page[&amp;quot;items&amp;quot;])
-    return ids
-def first_match(pages, predicate):
-    for page in pages:
-        for item in page[&amp;quot;items&amp;quot;]:
-            if predicate(item):
-                return item
-    return None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A test that hands the consumer a canned list of pages proves it can add up ids and nothing else. A list is never lazy, cannot be abandoned, and cannot fail between items, so the properties a streaming consumer is written to have are exactly the ones such a test cannot check.&lt;/p&gt;
-&lt;p&gt;Binding the generator method records one event covering the whole iteration, not one per page, and the event's &lt;code&gt;items&lt;/code&gt; field counts what was pulled through it. Reading to the end fills in &lt;code&gt;result&lt;/code&gt; with the generator's return value, &lt;code&gt;None&lt;/code&gt; here:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;pages = wrapture.binding(Catalogue, &amp;quot;pages&amp;quot;)
-with wrapture.timeline(pages) as tape:
-    collect_ids(catalogue.pages())
-    event = pages.events.first
-    print(event.items, event.result)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;3 None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Stopping early looks different. &lt;code&gt;first_match()&lt;/code&gt; finds id 3 on the second page and returns, dropping the generator before it is exhausted. The event closes with the item count reached and no result at all, &lt;code&gt;wrapture.MISSING&lt;/code&gt; rather than &lt;code&gt;None&lt;/code&gt;, and no &lt;code&gt;-&amp;gt;&lt;/code&gt; in the tree, which is the honest signal that the iteration never finished:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;with wrapture.timeline(pages) as tape:
-    first_match(catalogue.pages(), lambda item: item[&amp;quot;id&amp;quot;] == 3)
-    event = pages.events.first
-    print(event.items, event.result is wrapture.MISSING)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;2 True
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That already answers &amp;quot;how far did it read&amp;quot; and &amp;quot;did it finish&amp;quot; without touching the consumer. Item values are deliberately not captured on the tape, since a long stream would retain every item and no policy can guess which ones matter. When a test wants to see the items, or react to them, it says so with an iterator proxy. &lt;code&gt;iterator()&lt;/code&gt; creates a factory with no target, behaviour is configured on its channels, and calling the factory with a generator returns a wrapped generator applying that behaviour. Since the factory takes an iterator and returns one it slots straight into the binding's &lt;code&gt;transforms_result()&lt;/code&gt;:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;cursors = []
-outcomes = []
-watch = wrapture.iterator()
-watch.on_item.validates_item(lambda page: cursors.append(page[&amp;quot;cursor&amp;quot;]))
-watch.on_finish.validates(lambda value: outcomes.append((&amp;quot;finished&amp;quot;, value)))
-watch.on_abandon.notifies(lambda: outcomes.append((&amp;quot;abandoned&amp;quot;, None)))
-pages.on_call.transforms_result(watch)
-with pages:
-    collect_ids(catalogue.pages())
-print(cursors, outcomes)
-cursors.clear(); outcomes.clear()
-with pages:
-    first_match(catalogue.pages(), lambda item: item[&amp;quot;id&amp;quot;] == 3)
-print(cursors, outcomes)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;[0, 2, 4] [('finished', None)]
-[0, 2] [('abandoned', None)]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;code&gt;on_abandon&lt;/code&gt; fires when a started, unexhausted generator is closed, whether explicitly or because the consumer dropped it and the garbage collector closed it. That is the question nothing else can see asked: the loop that stopped early, the generator left half-consumed. The proxy also has &lt;code&gt;on_error&lt;/code&gt; for an iteration that raised, and &lt;code&gt;on_item.transforms_item()&lt;/code&gt; to rewrite each item on its way through.&lt;/p&gt;
-&lt;p&gt;An item stage that raises fails the iteration at that point, as if the generator itself had raised while producing that page, which is how to test what a consumer does when page two fails to arrive:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;def fail_at(position, exc):
-    seen = 0
-    def check(page):
-        nonlocal seen
-        seen += 1
-        if seen == position:
-            raise exc
-    return check
-flaky = wrapture.iterator()
-flaky.on_item.validates_item(fail_at(2, OSError(&amp;quot;page 2 failed&amp;quot;)))
-pages.on_call.transforms_result(flaky)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;With that applied, &lt;code&gt;collect_ids()&lt;/code&gt; receives the first page and then an &lt;code&gt;OSError&lt;/code&gt; on the second, and a consumer written to cope with that can be tested doing so.&lt;/p&gt;
-&lt;h2&gt;One lifecycle for all of it&lt;/h2&gt;
-&lt;p&gt;The thread through everything here is that whichever shape a patch takes, it is a binding, and everything that applies to a binding applies to it. It is a context manager and it has a decorator form. It groups with other bindings and the group applies and removes as one unit. It can be suspended and resumed, it knows whether it is still in place, and the pytest plugin's leak sweep reports it if a test forgets to remove it. Where the shape allows it, the same binding that holds a value can be upgraded to one that sees who reads it, and a callable pulled out of a dict gets the same phases and recording as one on a class.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://wrapture.readthedocs.io/en/latest/monkey-patching.html"&gt;monkey patching&lt;/a&gt; guide is the full reference for every binding mode, and the worked examples on &lt;a href="https://wrapture.readthedocs.io/en/latest/example-pinning-configuration.html"&gt;pinning configuration&lt;/a&gt;, &lt;a href="https://wrapture.readthedocs.io/en/latest/example-resource-hygiene.html"&gt;checking that resources are released&lt;/a&gt; and &lt;a href="https://wrapture.readthedocs.io/en/latest/example-streaming-data.html"&gt;testing generators and streamed results&lt;/a&gt; each take one of the questions above further than a blog post has room for.&lt;/p&gt;</description>
-      <guid isPermaLink="false">10cfae3b17f7bc1ae84a26d8625df0b1d9e484bdaebd5e290168572e0cd40072</guid>
-      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Armin Ronacher: Latent Powers - Planet Python</title>
-      <link>https://lucumr.pocoo.org/2026/9/5/latent-powers/</link>
-      <description>&lt;p&gt;A few weeks ago I felt like it would be fun to see if I can make one of those
-cheap Chinese CarPlay dongles run something other than the stock firmware.  The
-idea was that rather than just forwarding CarPlay, why not do something more
-interesting with them?  They all work quite similarly: they act as bridges
-between your car and the phone.  From there they deal with video and audio
-streams and pass some other data through.  Most of them also bring up a custom
-UI for pairing and have a web interface that your phone can reach for updates.&lt;/p&gt;
-&lt;p&gt;Long story short: I had a conversation with Fable and Sol via Pi about what
-could be done with such a dongle or whether I should use a Raspberry Pi instead
-if I wanted to do my own thing there.  I figured it might be quite fun to run my
-own code while still allowing regular CarPlay to pass through.&lt;/p&gt;
-&lt;p&gt;Through working with the LLM I learned about
-&lt;a href="https://github.com/catplay-labs/catplay"&gt;CatPlay&lt;/a&gt;, which is a Rust
-reimplementation of the CarPlay protocol that can run on Carlinkit devices.  In
-particular, it can run on the Carlinkit Mini Ultra, which I figured would be
-easy enough to buy.  I do have a few CarPlay adapters around, but I did not have
-that particular model, so I bought one on Amazon.  Twenty-four hours later, I
-had a device in my hand that was branded as a Carlinkit Mini Ultra, but instead
-of being the Ingenic device that the original author used, it turned out to be
-something else.&lt;/p&gt;
-&lt;p&gt;This is normally where the story would stop.  However, it&amp;#8217;s 2026.  Armed with a
-bit of knowledge about how these systems work, I managed to have some fruitful
-discussions with Kimi K3 and Sol and figure out how &lt;a href="https://github.com/catplay-labs/catplay-firmware/issues/4"&gt;flash the
-device&lt;/a&gt; and in turn,
-how to make CatPlay compile for that SoC.&lt;/p&gt;
-&lt;p&gt;I guess that hacking these USB devices is not necessarily hard, but it&amp;#8217;s
-laborious and you can easily end up bricking your devices.  It also just sucks
-because sometimes you need to work with someone else&amp;#8217;s code that does not itself
-run on your machine.  In the past, I would abandon many such projects for lack
-of tenacity.  But my clanker is tenacious.&lt;/p&gt;
-&lt;p&gt;But so are &lt;em&gt;all of our clankers&lt;/em&gt;.  Some of the projects we&amp;#8217;re now attempting are
-happening because of conversations we have with them.  In this case I did not
-find or decide on CatPlay, the model did.  It was not the only suggestion, but
-it became the best starting point after discarding others.&lt;/p&gt;
-&lt;p&gt;And I discover this more and more.  Particularly when we have solitary
-interactions with these models, some of us &amp;#8220;independently&amp;#8221; decide to work on
-similar projects.  When I talked with an acquaintance about CarPlay he also
-mentioned recently that he decided to try something similar because he too
-wanted to see if he can get his own agent be hooked up with the car.  And guess
-what: he too learned about the CarPlay hacking community, and that it&amp;#8217;s an
-option, from the models and roughly around the same time.&lt;/p&gt;
-&lt;p&gt;It really got me thinking about how this could create situations in which
-completely independent people end up building things they believe are their own
-ideas.  Yet they were inspired or pushed towards doing something by a
-conversation with an LLM — a conversation that someone else also had.  What if
-we took paths, because those were the paths that were more likely with current
-generation models?  There is a running joke in the AI builder community right
-now that we&amp;#8217;re all working on the same things, and in many ways it feels like we
-are.  That might be because those things are obvious, or it might be partly
-because we all use the same models with the same capabilities.&lt;/p&gt;
-&lt;p&gt;A few months ago, I first saw &lt;a href="https://x.com/lucasmeijer"&gt;Lucas Meijer&lt;/a&gt; share the
-idea to make a model in Pi produce HTML reports rather than Markdown.  I thought
-that was pretty unique.  Except, well turns out the models are probably trained
-more and more for that (e.g. Claude Artifacts), and now it has become for many
-the default choice for sharing reports.&lt;/p&gt;
-&lt;p&gt;How much of what we build comes from eliciting the same latent capabilities from
-the same models?  Did the models make us prompt them that way?  Was it because
-we shared ideas on Twitter and other communities that inspired us?  Or is it all
-unrelated?&lt;/p&gt;
-&lt;p&gt;There is something powerful and strange about how LLMs diffuse knowledge and
-capabilities, while perhaps also nudging us all simultaniously and independently
-toward building the same things.&lt;/p&gt;</description>
-      <guid isPermaLink="false">5d266e331f62cd28728b3866d1b686cf51872a3cace210addb5f035e64103b86</guid>
-      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python Morsels: Creating temporary files in Python - Planet Python</title>
-      <link>https://www.pythonmorsels.com/temporary-files/</link>
-      <description>&lt;p&gt;How to create temporary files and directories in Python using the &lt;code&gt;tempfile&lt;/code&gt; module's &lt;code&gt;NamedTemporaryFile&lt;/code&gt; and &lt;code&gt;TemporaryDirectory&lt;/code&gt;.&lt;/p&gt;
-&lt;div&gt;
-    &lt;a href="https://www.pythonmorsels.com/temporary-files/"&gt;&lt;img height="270" src="https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F2196808272-1faa9c1ea9afcbdca269693a805ce48bc95f4cbecfd1a1a5856668254582c2d2-d_1920x1080%3F%26region%3Dus&amp;amp;src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png" width="480" /&gt;&lt;/a&gt;
-  &lt;p&gt;
-  &lt;strong&gt;Table of contents&lt;/strong&gt;
-  &lt;ol&gt;
-  &lt;li&gt;&lt;a href="https://www.pythonmorsels.com/temporary-files/#making-a-temporary-file" target="_blank"&gt;Making a temporary file&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.pythonmorsels.com/temporary-files/#leaving-temporary-files-open" target="_blank"&gt;Leaving temporary files open&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.pythonmorsels.com/temporary-files/#making-a-temporary-directory" target="_blank"&gt;Making a temporary directory&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.pythonmorsels.com/temporary-files/#you-probably-want-a-named-file" target="_blank"&gt;You probably want a named file&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://www.pythonmorsels.com/temporary-files/#create-temporary-files-with-tempfile" target="_blank"&gt;Create temporary files with &lt;code&gt;tempfile&lt;/code&gt;&lt;/a&gt;&lt;/li&gt;
-  &lt;/ol&gt;
-  &lt;/p&gt;
-&lt;/div&gt;
-&lt;div&gt;
-    &lt;h2&gt;Making a temporary file&lt;/h2&gt;
-        &lt;p&gt;To make a temporary file in Python, you can use the &lt;code&gt;NamedTemporaryFile&lt;/code&gt; &lt;a href="https://www.pythonmorsels.com/what-is-a-context-manager/" target="_blank"&gt;context manager&lt;/a&gt; from the &lt;code&gt;tempfile&lt;/code&gt; module in Python's standard library:&lt;/p&gt;
-        &lt;div class="codehilite"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;tempfile&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;NamedTemporaryFile&lt;/span&gt;
-&lt;span class="k"&gt;with&lt;/span&gt; &lt;span class="n"&gt;NamedTemporaryFile&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mode&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s2"&gt;"wt"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt; &lt;span class="k"&gt;as&lt;/span&gt; &lt;span class="n"&gt;file&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
-    &lt;span class="n"&gt;file&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;write&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;"Temporary text.&lt;/span&gt;&lt;span class="se"&gt;\n&lt;/span&gt;&lt;span class="s2"&gt;"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-    &lt;span class="nb"&gt;print&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;"The filename is &lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;file&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-        &lt;p&gt;Note this context manager will delete the file as soon as it exits, which may be a problem if we actually want to use the file after the context manager has exited:&lt;/p&gt;
-        &lt;div class="codehilite"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="gp"&gt;&amp;gt;&amp;gt;&amp;gt; &lt;/span&gt;&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;tempfile&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;NamedTemporaryFile&lt;/span&gt;
-&lt;span class="gp"&gt;&amp;gt;&amp;gt;&amp;gt; &lt;/span&gt;&lt;span class="k"&gt;with&lt;/span&gt; &lt;span class="n"&gt;NamedTemporaryFile&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;mode&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s2"&gt;"wt"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt; &lt;span class="k"&gt;as&lt;/span&gt; &lt;span class="n"&gt;file&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
-&lt;span class="gp"&gt;... &lt;/span&gt;    &lt;span class="n"&gt;file&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;write&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;"Temporary text.&lt;/span&gt;&lt;span class="se"&gt;\n&lt;/span&gt;&lt;span class="s2"&gt;"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="gp"&gt;... &lt;/span&gt;    &lt;span class="n"&gt;filename&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;file&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;
-&lt;span class="gp"&gt;...&lt;/span&gt;
-&lt;span class="go"&gt;16&lt;/span&gt;
-&lt;span class="gp"&gt;&amp;gt;&amp;gt;&amp;gt; &lt;/span&gt;&lt;span class="nb"&gt;open&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;filename&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;read&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="gt"&gt;Traceback (most recent call last):&lt;/span&gt;
-  File &lt;span class="nb"&gt;"&amp;lt;stdin&amp;gt;"&lt;/span&gt;, line &lt;span class="m"&gt;1&lt;/span&gt;, in &lt;span class="n"&gt;&amp;lt;module&amp;gt;&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nb"&gt;open&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;filename&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;read&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="pm"&gt;~~~~^^^^^^^^^^&lt;/span&gt;
-&lt;span class="gr"&gt;FileNotFoundError&lt;/span&gt;: &lt;span class="n"&gt;[Errno 2] No such file or directory: '/tmp/tmph52sw7ra'&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-        &lt;p&gt;Pretty much every time I make a temporary file, I need to close the file without actually deleting it so that I can then pass the filename off to other code that actually uses the file.&lt;/p&gt;
-    &lt;h2&gt;Leaving temporary files open&lt;/h2&gt;
-      &lt;p&gt;If you&amp;#x27;d like to make …&lt;/p&gt;
-&lt;/div&gt;
-&lt;h3&gt;&lt;a href="https://www.pythonmorsels.com/temporary-files/" target="_blank"&gt;Read the full article: https://www.pythonmorsels.com/temporary-files/&lt;/a&gt;&lt;/h3&gt;</description>
-      <guid isPermaLink="false">af4722aaec5e21ff7dd80025e8eeed9f917afe3203bfc8dc53ea454938ab212b</guid>
-      <pubDate>Fri, 04 Sep 2026 14:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Talk Python to Me: #561: TonIO, a Multi-threaded Async Runtime for Python - Planet Python</title>
-      <link>https://talkpython.fm/episodes/show/561/tonio-a-multi-threaded-async-runtime-for-python</link>
-      <description>How many cores does your machine have, 10, 18? Your async Python code uses just one of them. That isn't a bug in asyncio. That's the design, and optimizing event loops to be faster by 20% doesn't change it. So Giovanni Barillari started over. Joe is the creator of Granian, the Rust-based server that powers Talk Python. His new project is TonIO, an async runtime written from scratch for free-threaded Python. Real threads, a handful of primitives instead of asyncio's pile of them, and it flat out refuses to start if the GIL is on.&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Episode sponsors&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;a href='https://talkpython.fm/sentry'&amp;gt;Sentry Error Monitoring, Code talkpython26&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
-&amp;lt;a href='https://talkpython.fm/devopsbook'&amp;gt;Python in Production&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
-&amp;lt;a href='https://talkpython.fm/training'&amp;gt;Talk Python Courses&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;h2 class="links-heading mb-4"&amp;gt;Links from the show&amp;lt;/h2&amp;gt;
-&amp;lt;div&amp;gt;&amp;lt;strong&amp;gt;Guest&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Giovanni Barillari&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/gi0baro?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Granian&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/emmett-framework/granian?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Hyper&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/hyperium/hyper?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Free threaded Python&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://docs.python.org/3/howto/free-threading-python.html#freethreading-python-howto" target="_blank" &amp;gt;docs.python.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Sort of&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://labs.quansight.org/blog/free-threaded-one-year-recap?featured_on=talkpython" target="_blank" &amp;gt;labs.quansight.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;did a whole course&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://training.talkpython.fm/courses/python-concurrency-deep-dive" target="_blank" &amp;gt;training.talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;uvloop&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/magicstack/uvloop?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;rloop&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/gi0baro/rloop?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;TonIO&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/gi0baro/tonio?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;your EuroPython 2026 talk&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.youtube.com/watch?v=3GwyadhJZBQ&amp;amp;amp;list=PLQHk3YPV3Dgk&amp;amp;amp;index=4&amp;amp;amp;t=753s" target="_blank" &amp;gt;www.youtube.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael's Cutting Python Web App Memory Over 31% Article&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://mkennedy.codes/posts/cutting-python-web-app-memory-over-31-percent/?featured_on=talkpython" target="_blank" &amp;gt;mkennedy.codes&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Watch this episode on YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.youtube.com/watch?v=lmG0ocDTsZo" target="_blank" &amp;gt;youtube.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Episode #561 deep-dive&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/561/tonio-a-multi-threaded-async-runtime-for-python#takeaways-anchor" target="_blank" &amp;gt;talkpython.fm/561&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Episode transcripts&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/transcript/561/tonio-a-multi-threaded-async-runtime-for-python" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Theme Song: Developer Rap&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;🥁 Served in a Flask 🎸&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/flasksong" target="_blank" &amp;gt;talkpython.fm/flasksong&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;---==  Don't be a stranger  ==---&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/youtube" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-youtube"&amp;gt;&amp;lt;/i&amp;gt; youtube.com/@talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/talkpython.fm" target="_blank" &amp;gt;@talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @talkpython@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael on Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/mkennedy.codes?featured_on=talkpython" target="_blank" &amp;gt;@mkennedy.codes&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael on Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@mkennedy" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael on X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/mkennedy?featured_on=talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;/div&amp;gt;</description>
-      <guid isPermaLink="false">5467ec0651652e149b283abbf45cfb77dc5aab4e5b504eca333bf8e3bcdc05cd</guid>
-      <pubDate>Fri, 04 Sep 2026 07:33:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trey Hunner: Python Morsels now has spaced repetition - Planet Python</title>
-      <link>https://treyhunner.com/2026/09/python-morsels-now-has-spaced-repetition/</link>
-      <description>&lt;p&gt;Nearly every book I&amp;rsquo;ve read on teaching and education over the past decade has talked about the value of &lt;strong&gt;spaced repetition&lt;/strong&gt;.
-For much of that time, spaced repetition has been something I would &lt;em&gt;recommend&lt;/em&gt; learners do, but it wasn&amp;rsquo;t something I &lt;em&gt;helped&lt;/em&gt; anyone do&amp;hellip; until now.&lt;/p&gt;
-&lt;p&gt;Python Morsels now has &lt;a href="https://www.pythonmorsels.com/recall/"&gt;Daily Recall&lt;/a&gt;: a spaced repetition system &lt;strong&gt;for Python programmers&lt;/strong&gt;.&lt;/p&gt;
-&lt;h2&gt;We learn by recalling, not by reading&lt;/h2&gt;
-&lt;p&gt;The most effective learning techniques all rely on &lt;strong&gt;active recall&lt;/strong&gt;: trying to remember something &lt;em&gt;without&lt;/em&gt; looking it up, whether with flash cards, by explaining an idea in your own words, or by doing a task that requires it.&lt;/p&gt;
-&lt;p&gt;We don&amp;rsquo;t learn by putting information &lt;em&gt;into&lt;/em&gt; our heads.
-We learn by retrieving information &lt;em&gt;from&lt;/em&gt; our heads.
-That&amp;rsquo;s why Python Morsels has always been built around exercises rather than videos: writing code is the most useful form of recall for a Python programmer.&lt;/p&gt;
-&lt;p&gt;But not everything worth remembering warrants an entire Python exercise.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Which &lt;code&gt;uv&lt;/code&gt; command runs a tool without installing it?&lt;/li&gt;
-&lt;li&gt;What is the time complexity of various list operations?&lt;/li&gt;
-&lt;li&gt;Which string method can remove a substring from the end of a string?&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;A 20-minute exercise is overkill for practicing something that small.
-But practicing it just once isn&amp;rsquo;t enough either.
-A quick question, asked again just before you&amp;rsquo;d forget, is a much better fit.&lt;/p&gt;
-&lt;h2&gt;Spaced repetition beats the forgetting curve&lt;/h2&gt;
-&lt;p&gt;Many of the things I learned in school are long gone, especially the ones I haven&amp;rsquo;t thought about even once in &lt;em&gt;years&lt;/em&gt;.
-I think I could explain photosynthesis in 9th grade.
-I can&amp;rsquo;t today.&lt;/p&gt;
-&lt;p&gt;This is explained by &lt;a href="https://en.wikipedia.org/wiki/Forgetting_curve"&gt;the forgetting curve&lt;/a&gt;: we forget what we don&amp;rsquo;t recall, and the rate of forgetting is somewhat predictable.
-&lt;strong&gt;Spaced repetition&lt;/strong&gt; is about using active recall to beat the forgetting curve.
-Instead of recalling an idea over and over right after learning it, you wait until it has &lt;em&gt;started&lt;/em&gt; to fade, and then try to recall it.
-Each successful recall earns a longer wait before the next one: minutes at first, then hours, then days, and eventually weeks and months.&lt;/p&gt;
-&lt;p&gt;The tricky part is the timing: &lt;em&gt;when&lt;/em&gt; should you try to recall each thing?
-That&amp;rsquo;s where an algorithm helps.
-A spaced repetition system tracks every idea you&amp;rsquo;re trying to remember and prompts you to recall each one right before you&amp;rsquo;d forget it.&lt;/p&gt;
-&lt;h2&gt;What Daily Recall does&lt;/h2&gt;
-&lt;p&gt;Back in April, just before Earth Day, I made &lt;a href="https://whereabouts.earth"&gt;Whereabouts.Earth&lt;/a&gt; to help me learn the name and location of every country in the world.
-When I started, I could name about 90 of the 197 countries on a map.
-By mid-June, with about 10 minutes of practice a day, I knew all of them.&lt;/p&gt;
-&lt;p&gt;Daily Recall is the same idea, but for Python.
-You pick the packs you want to practice, and each day it asks you a few questions from them.
-Answer a question correctly and it&amp;rsquo;ll be a while before you see that one again.
-Miss it and you&amp;rsquo;ll see it again soon.&lt;/p&gt;
-&lt;p&gt;Daily Recall uses &lt;a href="https://github.com/open-spaced-repetition/fsrs4anki/wiki/ABC-of-FSRS"&gt;FSRS&lt;/a&gt; for scheduling, which is one of the most effective spaced repetition algorithms (it&amp;rsquo;s an option in the &lt;a href="https://apps.ankiweb.net/"&gt;Anki&lt;/a&gt; flash card app).&lt;/p&gt;
-&lt;p&gt;If you have trouble remembering which operations on different data structures are fast and which are slow, there&amp;rsquo;s a &lt;a href="https://www.pythonmorsels.com/recall/packs/time-complexity/"&gt;Time Complexity pack&lt;/a&gt; for that.
-If you&amp;rsquo;re struggling to remember the &lt;em&gt;many&lt;/em&gt; different subcommands that &lt;code&gt;uv&lt;/code&gt; supports, there&amp;rsquo;s a &lt;a href="https://www.pythonmorsels.com/recall/packs/uv/"&gt;uv pack&lt;/a&gt; for that.
-There are also &lt;a href="https://www.pythonmorsels.com/recall/packs/"&gt;packs&lt;/a&gt; on string methods, built-in functions, dictionaries, iterable unpacking, f-strings, pytest, and what&amp;rsquo;s new in Python 3.13 and 3.14.
-I&amp;rsquo;m hoping to release about one new pack each week over the next many months.&lt;/p&gt;
-&lt;p&gt;Daily Recall also &lt;strong&gt;works well on a phone&lt;/strong&gt; because recall questions don&amp;rsquo;t require typing a bunch of code.
-So you can &lt;strong&gt;replace 5 minutes of your daily doomscrolling&lt;/strong&gt; with 5 minutes of extra Python learning.&lt;/p&gt;
-&lt;p&gt;Early users who practiced about 5 minutes a day ended their first month with 25 to 50 new things they could still recall weeks after last seeing them.&lt;/p&gt;
-&lt;h2&gt;You can use Daily Recall for free&lt;/h2&gt;
-&lt;p&gt;Most &lt;a href="https://www.pythonmorsels.com/recall/"&gt;Daily Recall&lt;/a&gt; packs are free, and the rest are included with the &lt;a href="https://www.pythonmorsels.com/pricing/"&gt;All Access&lt;/a&gt; plan.
-To get started, &lt;a href="https://www.pythonmorsels.com/accounts/signup/"&gt;create a free Python Morsels account&lt;/a&gt;, pick a pack or two, and answer a few questions.&lt;/p&gt;
-&lt;p&gt;And whether or not you ever use Daily Recall, I&amp;rsquo;d recommend spaced repetition.
-If you&amp;rsquo;d rather write your own flash cards, on Python or anything else, &lt;a href="https://apps.ankiweb.net/"&gt;Anki&lt;/a&gt; works well too.
-The next time you learn something new in Python, don&amp;rsquo;t just read it a second time.
-Try to recall it tomorrow, and then again next week.&lt;/p&gt;
-&lt;p&gt;&lt;a class="subscribe-btn form-big" href="https://www.pythonmorsels.com/recall/"&gt;Try Daily Recall&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">7986bab2fe8a819c9086a31c3de415e34382ad8f68dc1811448c2628f32a08f5</guid>
-      <pubDate>Fri, 04 Sep 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

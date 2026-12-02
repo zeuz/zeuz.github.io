@@ -5,7 +5,83 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 14:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:00:59 +0000</lastBuildDate>
+    <item>
+      <title>With Omnidrive One Blu-Ray Drive Can Backup Them All - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/02/with-omnidrive-one-blu-ray-drive-can-backup-them-all/</link>
+      <description>&lt;div&gt;&lt;img alt="A person&amp;#039;s hand over a PC disc drive." class="attachment-large size-large wp-post-image" height="571" src="https://hackaday.com/wp-content/uploads/2026/11/pexels-cottonbro-5473400.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Setting disc cases on a bookshelf in alphabetical order is not a plan for the future. No matter how temperature controlled a room is, silent killers such as bit rot will decay the data stored on them. Which is why &lt;a href="https://github.com/RibShark/OmniDrive" target="_blank"&gt;[RibShark] created OmniDrive&lt;/a&gt;. This customized firmware can be flashed onto a variety of Blu-ray drives from various brands, and it allows users to backup their game library regardless of what state of repair of their original console is in.&lt;/p&gt;
+&lt;p&gt;Previous to the release of OmniDrive, ripping game discs typically required modifying the matching game console itself in order to properly read the data. Now it is possible to take an &amp;#8220;off the shelf&amp;#8221; PC disc drive to dump the contents of releases on GameCube, Wii, Xbox, Xbox 360, Xbox One, and even Wii U.&lt;/p&gt;
+&lt;p&gt;The firmware currently only supports optical drives made by Hitatchi-LG Data Storage that are based on the MediaTek MT1959 chip. Flashing OmniDrive is a simple as utilizing the SDFTool Flasher tool to overwrite the stock firmware on a compatible drive. It should also be noted that attempting to flash OmniDrive firmware onto a non-compatible drive will result in a one-way ticket to creating a fancy paperweight. A recent &lt;a href="https://youtu.be/OSxxI2JLeIE?t" target="_blank"&gt;tutorial video from &lt;em&gt;Archades Games&lt;/em&gt;&lt;/a&gt; steps through the OmniDrive setup process.&lt;/p&gt;
+&lt;p&gt;Since Sony announced their intent to &lt;a href="https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/" target="_blank"&gt;stop manufacturing discs in 2028&lt;/a&gt;, there has been renewed focus on preserving the physical media we currently have. OmniDrive paired with backup software, like Media Preservation Frontend, can help ensure that the future media landscape will be informed by the past. There are lots of game publishers churning out remakes and remasters of old video games with varying degrees of aptitude, and it never hurts to have the original on stand-by. Because whenever that wave of nostalgia hits, thanks to [RibShark], now it can be more easily experienced in all its rose-tinted glory.&lt;/p&gt;
+&lt;p&gt;For more on the game preservation efforts, check out &lt;a href="https://hackaday.com/2025/06/23/video-game-preservation-through-decompilation/"&gt;article on game preservation&lt;/a&gt; through the process of decompilation.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1431521"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">1deadd0e153cf8154b8b3229d8b30d0335a98b52ae2be145386530a1de2b7ec5</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>$10 Microcontroller Board Emulates Over 15 Classic Systems - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/1015511790260318277-e1796088596209.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Classic game consoles once existed at a balance between performance and what the market could reasonably bear in terms of price point. They generally cost a fair whack, meaning you had to choose your allegiances carefully. These days, you can turn a $10 microcontroller board into something that emulates a whole heap of classic systems, &lt;a href="https://hackaday.io/project/206782-turn-a-10-board-into-a-multisystem-retro-computer/details" target="_blank"&gt;as [Fernando] demonstrates.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The build is based around the LILYGO ESP32 VGA, which combines the powerful ESP32 microcontroller with an on-board VGA video output. It also has classic PS/2 ports for plugging in a mouse and keyboard, as well as an SD card slot for storage.&lt;/p&gt;
+&lt;p&gt;[Fernando] compiled a list of over 15 machines that can be emulated on this hardware, including the Apple II, Atari 2600, ZX Spectrum, MSX 2, Commodore 64, and even the Macintosh Classic. You can throw in just about any other 8-bit machine from that era and stick it on the list, too. [Fernando] notes that part of what makes this setup viable is that there is very little overhead—the emulation is running in bare metal on the ESP32, without an OS getting in the way, taking up resources. &lt;a href="https://alternativebits.com/esp32/" target="_blank"&gt;Files are available online.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;ve wanted to emulate a bunch of old gear on the cheap on a device with a tiny form factor, this is a fun way to go. We&amp;#8217;ve also seen some other fun feats with the ESP32 of late, like &lt;a href="https://hackaday.com/2026/09/10/lara-croft-on-a-microcontroller/"&gt;having it run the original &lt;/a&gt;&lt;em&gt;&lt;a href="https://hackaday.com/2026/09/10/lara-croft-on-a-microcontroller/"&gt;Tomb Raider&lt;/a&gt;. &lt;/em&gt;Once, you needed a whole PlayStation just to play that! How times change.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c3d7478de9f8cd593dab901c91194cebf7bb1e71cb68a6598f157a3ba41b5c9a</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Frequency Generator for Not a Lot - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/mega-hurts-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are many ways to generate a square wave, and given the availability of phase-locked-loop-based clock generator chips, it&amp;#8217;s easy enough to do so from a microcontroller. But the microcontroller can be persuaded to make a square wave on its own, and and this is what [Alun Morris] has done &lt;a href="https://github.com/alunmorris/Mega_Hurts_frequency_generator" target="_blank"&gt;with his Mega Hurts frequency generator&lt;/a&gt;. It&amp;#8217;s a pocket square wave signal generator, powered from a USB-C socket.&lt;/p&gt;
+&lt;p&gt;At its heart is the inexpensive CH32V203F6P6 microcontroller mounted on a small dev board in a 3D printed case. There&amp;#8217;s an OLED display and a rotary encoder to provide a user interface. The maximum frequency achievable is 30 MHz, with variable duty cycle. The generation is achieved using the chip&amp;#8217;s 16-bit timer operating as a PWM peripheral, and the output reaches the world through a BNC socket. We can see it could be a useful little instrument, even if it&amp;#8217;s limited to square waves alone.&lt;/p&gt;
+&lt;p&gt;We quite like the very simple prototyping technique used here, dead-bugging SMD parts without the need for a custom PCB. IT proves that sometimes, just going ahead and making the thing with what you have is the way forward.&lt;/p&gt;</description>
+      <guid isPermaLink="false">5407327cd94541346149737c11b6f6ed788b9bc022104e6d7937727fe72071f8</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Weather Dashboard Shows Off Satellite Data - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/ESP32-Weather-Dashboard-with-Satellite-Maps-and-16-day-Weather-Forecast-0-11-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Once upon a time, if you wanted to check out some satellite maps and learn about the weather, you&amp;#8217;d switch on cable TV. These days, though, you can get the same sort of intel right on a neat weather dashboard that sits on your desk—&lt;a href="https://maker.pro/everything-esp/projects/esp32-weather-dashboard-with-satellite-maps-and-16-day-weather-forecast" target="_blank"&gt;like this one that [Mirko Pavleski] built!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[Mirko] started with the ELECROW CrowPanel 7-inch HMI display, which packs a nice bright color LCD into a sturdy acrylic case. It also packs in capactive touch capability, and an ESP32-S3 microcontroller which controls the screen. [Mirko] leveraged the microcontroller&amp;#8217;s WiFi connectivity to get it online, such that it could pull down all sorts of useful data. In this regard, it&amp;#8217;s a weather dashboard, so it reports 16-day forecasts from the Open-Meteo website. Current time is grabbed from an NTP server. As for the beautiful weather maps, those are from OpenWeatherMap and are pulled in via the site&amp;#8217;s API.&lt;/p&gt;
+&lt;p&gt;Now, [Mirko] has an attractive desk ornament and can learn what&amp;#8217;s happening weather-wise at a glance. You might also consider &lt;a href="https://hackaday.com/2025/12/19/915-mhz-forecast-rolling-your-own-offline-weather-station/"&gt;building your own weather station to log more localized data&lt;/a&gt; that&amp;#8217;s relevant to your exact area. Video after the break.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1431534"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">d3f4dd0289d7ed726cd646aef6b9cfccddd56248691fb80c56e104c2f89ee5d9</guid>
+      <pubDate>Wed, 02 Dec 2026 03:00:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Retrotechtacular: The Dawn Of The Jet Age - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/01/retrotechtacular-the-dawn-of-the-jet-age/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/jet-age-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Travel by jet aircraft is a routine part of moving around the world for many people in 2026, and has long since left behind the glamour and novelty it had decades ago.  The Farnborough Air Services Trust museum has put up &lt;a href="https://www.youtube.com/watch?v=i8MRnyKCEB0" target="_blank"&gt;a film from the earliest days of jet aviation&lt;/a&gt;, when it might not yet have acquired the glamour, but certainly had the novelty of the very leading edge of technology.&lt;/p&gt;
+&lt;p&gt;The film starts with a potted history of jet aircraft, from a very British perspective. We see Sir Frank Whittle and the engineers at work in his factory, then the Gloster E28 prototype, and finally the first Gloster Meteor fighter aircraft going into service in 1944. We know now that jet aircraft were developed concurrently and independently by several nations, not least the Germans, however since this was filmed in 1948 we can see why they might have omitted to mention that.&lt;/p&gt;
+&lt;p&gt;Where the film becomes interesting is in its review of the jet aircraft on show at the 1948 Farnborough Air Show. Aside from the Meteor and de Haviland Vampire fighters as well as the AW52 flting wing, it offers a fascinating glimpse into the very earliest prototype commercial jet aircraft. If you had a pub quiz question ask what the first jet airliner was and answered with the ill-fated de Haviland Comet you&amp;#8217;d be right, but here before the Comet&amp;#8217;s launch we have a couple of jet-converted piston engined airliners. The Avro Tudor and Vickers Viking are both tail-dragging aircraft derived in part from wartime heavy bombers, yet here we see them sporting sleek under-wing nacelles holding Rolls-Royce Nene engines.&lt;/p&gt;
+&lt;p&gt;Perhaps what the film captures best is the optimism of the era. The Comet was yet to suffer its metal fatigue, the prototype de Haviland DH.110 was yet to crash into the crowd at the 1953 Farnborough show, and the country was yet to discover that it couldn&amp;#8217;t sustain such a large aircraft industry on peacetime demand alone. Some of the Jet Set of later decades would take to the air in British airliners, but it would be the American Boeings which would be the ones remembered. The video is below the break.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1431510"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">8397e710a5628cdfa39f5b458a7aa45e51a8fa2a6bbb33960e619c986fa409fd</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>A 3D Printed Microscope Stage For Accurate Motion - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/11/nema11-precision-stage-e1796085155944.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Let&amp;#8217;s say you&amp;#8217;re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to move something carefully enough to keep the relevant parts in view when you&amp;#8217;re zoomed in at high magnification. If that&amp;#8217;s your struggle, you might find use &lt;a href="https://hackaday.io/project/207357-3d-printed-microscope-stage-motion-measured" target="_blank"&gt;in this microscope stage from [Ali Azadbakht].&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The precision build combines 3D-printed parts with off-the-shelf bearings to create a microscope stage capable of precise movement. The stage uses a NEMA 11 stepper motor, which drives an M3 lead screw through a set of 3D-printed gears. This moves the carriage, which is preloaded against the drive with elastic cord to eliminate slop. An Arduino Uno R4 Minima is used to run the show, paired with a TMC2209 stepper driver. The setup can do 200 motor steps per revolution, and 256 microsteps per step, which, with an 0.5mm pitch on the lead screw, leads to a minimum command increment of approximately 9.77 nm. However, in practice, the measured useful incremental motion possible with the setup was more like 2.5-4 µm. Still, very good and useful for a wide range of microscopy work.&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;re stick of slipping past what you were looking at through your microscope, it might be worth building yourself something like this. Alternatively, consider building yourself something &lt;a href="https://hackaday.com/2026/10/18/building-a-microscope-with-a-3d-view/"&gt;capable of providing a 3D view.&lt;/a&gt; If you&amp;#8217;re working on your own microscopy projects or similar, don&amp;#8217;t hesitate to let us know on the tipsline.&lt;/p&gt;</description>
+      <guid isPermaLink="false">a831455f88e29a244322ffea888016e5c7c893a8bd7319b85ef6ecb075e24c6e</guid>
+      <pubDate>Tue, 01 Dec 2026 21:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Water Monitoring With Edge AI - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/YLzlVnkGWw-e1796083827328.avif?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Water! If you&amp;#8217;re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. &lt;a href="https://www.hackster.io/thomasvikstrom/waterlens-c2075c" target="_blank"&gt;WaterLens from [Thomas Vikström]&lt;/a&gt; is a device that can aid in this regard.&lt;/p&gt;
+&lt;p&gt;The build is based around the Arduino Uno Q. If you&amp;#8217;re &lt;a href="https://hackaday.com/2025/10/07/qualcomm-introduces-the-arduino-uno-q-linux-capable-sbc/"&gt;unfamiliar with this board&lt;/a&gt;, it&amp;#8217;s a single-board computer with 4 GB of RAM and a powerful ARM Cortex A53 chip running the show. With that kind of power available, the Uno Q is able to run an edge AI model trained specifically for the purposes of determining water quality.&lt;/p&gt;
+&lt;p&gt;The device uses four sensors to measure the water—pH, oxidation-reduction potential, turbidity, and total dissolved solids. All the sensor outputs are then fed into two Edge Impulse models which can use these figures to try and classify the water based on past data. For example, having trained the system to identify representative values for sea water, it should be able to give a clear identification of such if that&amp;#8217;s what your test sample really is.&lt;/p&gt;
+&lt;p&gt;[Thomas] notes the challenges of a limited dataset for this sort of classification work, but it&amp;#8217;s an interesting project, and one we&amp;#8217;d love to see developed even further. We&amp;#8217;ve featured &lt;a href="https://hackaday.com/2023/03/20/remote-water-quality-monitoring/"&gt;other water quality projects before, as well.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1431536"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">c83a41260c20f8aee4609ec673886b126aa4b79f1424c137c8db25540e66c487</guid>
+      <pubDate>Tue, 01 Dec 2026 19:30:36 +0000</pubDate>
+    </item>
     <item>
       <title>Air Quality Monitor Runs For Months On Batteries - Hack a Day</title>
       <link>https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/</link>
@@ -59,6 +135,108 @@
 &lt;p&gt;If you&amp;#8217;d like to see some other interesting projects either with or inspired by retro hardware, be sure to check out our &lt;a href="https://hackaday.com/2026/11/04/yesterday-has-never-looked-this-good-feast-your-eyes-on-the-2026-retrocomputing-challenge-winners/"&gt;Retrocomputing Challenge!&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">4ac36897c0225637b147459d15ff5a11b2764160c77b93056e66ff8bbca14af3</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - elk ridge mobile home park - computers are bad</title>
+      <link>https://computer.rip/2026-12-01-advent-1.html</link>
+      <description>&lt;p&gt;Here is a concept, or at least an idea: an advent calendar of places. These will
+be short, minimally researched, and I will probably miss at least one day and
+catch up the next one. But I think it will be fun, and perhaps compensate for
+the limited time I have to write full articles around the holidays. Out of
+respect for everyone's inboxes, I will not email these out each day - instead,
+I will email out a digest once or twice. And without further ado...&lt;/p&gt;
+&lt;p&gt;There are two ways to drive into the town of Los Alamos, Main Hill Road and what
+is commonly called the truck route. Main Hill Road has a charismatic historic
+guard tower, which postdates the famous Los Alamos Project gatehouse by a couple
+of decades but is &lt;em&gt;genuinely&lt;/em&gt; historic, unlike the reproduction of the better
+known structure across the road from it. The truck route is of similar, later
+vintage.&lt;/p&gt;
+&lt;p&gt;One of the reasons that Los Alamos was well suited for a secret government
+laboratory is that it is genuinely hard to get to. The town sits on a series of
+finger mesas, the &amp;quot;wrist&amp;quot; of the hand is a steep mountain and the fingers are
+surrounded by steep cliffs. Main Hill Road wasn't easy to put in, and it still
+isn't that easy to drive, with a couple of sharp turns around projections in the
+mesa it hugs. Now, I thought that it would be trivially easy to tell you when
+the truck route was put in to alleviate the problems with Main Hill Road, but
+that turns out to be a harder question to answer than I expected. LANL's
+environmental division has a nice report on historic transportation routes in
+the area, and from its references to the truck route—more formally, East Jemez
+Road—I can infer that it was not present until after the Second World War. The
+authors of the report seem a little confused at the lack of more obvious
+documentation of when the current, paved road was put in. I think it's probably
+from the '50s, based on a visual assessment (ocular patdown; vibe scan) of the
+old guard shack at its base.&lt;/p&gt;
+&lt;p&gt;Near the top of that road, on a mesa projecting from the lab's core TA-3, there
+is a mobile home park. Now called Elk Ridge, it's strangely far away from any
+other residential area in the town. It's basically surrounded by the laboratory
+on all sides, and I think it's fair to say that it's the only residential area
+south of the Omega bridge, which generally separates laboratory from modern
+town.&lt;/p&gt;
+&lt;p&gt;It's also a place that a mobile home park probably shouldn't be. I often run
+into mentions of Elk Ridge because of it's close proximity to the lab. In
+environmental reports related to lab activities, whether impact assessments of
+planned activity or investigations of past accidents, Elk Ridge and its former
+name Royal Crest make frequent appearances. Sometimes it represents the only
+residential community within the study area, sometimes it's just mentioned as
+being the closest. A trivial search doesn't turn up why it's there, or when it
+was built.&lt;/p&gt;
+&lt;p&gt;Royal Crest Trailer Park opened to residents around September 15th of 1960, with
+Jerry Geiger taking the rental applications. Earlier that year, the AEC, as part
+of one of its more unusual Los Alamos housing schemes, had let a contract for a
+private company to develop a trailer park on an unsued section of AEC land. It's
+a bit odd, but you have to remember that this was a very strange time in Los
+Alamos, as I wrote about in my series &lt;a href="https://computer.rip/2023-04-27-los-alamos---compound-to-county-pt-I.html"&gt;compound to county&lt;/a&gt;. There was a significant
+shortage of housing for the lab's growing staff, but the AEC was already unhappy
+abut its role as accidental landlord to the &amp;quot;Atomic Communities.&amp;quot; It was not
+inclined to do more government-funded construction, but the fact that Los Alamos
+was still virtually all government propert without ready plans for disposal
+ruled out privately-built housing.&lt;/p&gt;
+&lt;p&gt;The AEC experimented with various compromise points, and Royal Crest ended up
+bundling together two of them. On the east end of Los Alamos mesa, there is a
+small project called DP Mesa. Back in the 1950s, the AEC had built a trailer
+park on DP Mesa and then let out a contract for a property management company to
+operate it. It seems like that situation proved unsatisfactory, because the AEC
+took a second shot at it with a different setup. This time, AEC leased the land
+to Royal Crest and left them to do everything else. That was a lot less work for
+the AEC, and they took the opportunity to solve two problems at once: as part
+of the contract deal for the land lease, the bidders would also take over the
+DP Mesa trailer park, at least for the interim.&lt;/p&gt;
+&lt;p&gt;The winner was a Las Vegas based company called Royal Crest, Inc. There's a
+neighborhood in Las Vegas called Royal Crest, and therefore several apartment
+and condo buildings with variations on that name, but I don't know if there's
+any relation. E. A. Collins was the president of Royal Crest, and I would infer
+that Jerry Geiger worked for them. The deal was $26 per acre per month for about
+20 acres, which would fit 125 spaces. The article announcing the new park
+emphasized that the trailers would be &amp;quot;modern trailrs with built-in bath
+facilities,&amp;quot; drawing a distinction to the spartan Army-era trailers that were
+still kicking around the town.&lt;/p&gt;
+&lt;p&gt;There were apparently high points and low points in the relationship. In 1962,
+under the era's &amp;quot;master plan&amp;quot; to transition the town to private property, DP
+mesa had been selected for private sale. That meant removing the trailer park,
+so in 1963 the AEC reached a deal with Royal Crest: the DP Mesa trailer park
+would be razed, and Royal Crest proper expanded by adding the former &amp;quot;Civil
+Defense Fire Brigade&amp;quot; building and yard on to the trailer park—about four acres.&lt;/p&gt;
+&lt;p&gt;In 1965, the Albuquerque Journal reported on an unusual form of landlord-tenant
+dispute. Royal Crest residents, frustrated with the company's management of the
+trailer park, took their concerns to the AEC. The AEC investigated and
+apparently determined that there were indeed deficiencies, but their response
+illustrates the complexity of Los Alamos's transition: the AEC directed the Zia
+Company, the private company which held the contract to manage the town, to
+revise their contract with Royal Crest, who operated the trailer park, to
+require better maintenance.&lt;/p&gt;
+&lt;p&gt;After that, Royal Crest continued how trailer parks tend to... it's still there
+today, under the name Elk Ridge and the management of YES Communities. If the
+name &amp;quot;YES Communities&amp;quot; gave you a twitch, yeah, residents still have their
+complaints. A recent controversy is another bit of only-in-Los-Alamos arcana:
+the trailers used natural gas, which was obtained from the laboratory via a
+master meter that Los Alamos county used to bill the trailer park and reimburse
+the lab. The condition of those gas lines was deteriorating and the lab did not
+liek the arrangement, so a few years ago YES decided to drop natural gas
+entirely and switch to propane. This requires conversions for appliances, and
+YES seems to have done a slipshod job of communicating with residents and
+coordinating the changeover. Classic landlord stuff, atomic twist.&lt;/p&gt;</description>
+      <guid isPermaLink="false">be1b34fde338d3ccabeef52469762b08dd00f07706ee6c2429f9ba4b3c49e690</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Prius Air Conditioner Compressor Drives Cable Winch - Hack a Day</title>
@@ -3640,118 +3818,6 @@ impulses of one. There's nothing quite like a searchlight.&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">a3a8e3d3fa58f123ea300353ebd828b60cb8990d11d0259b4f27021154976a97</guid>
       <pubDate>Tue, 20 Oct 2026 11:00:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Visualize Regular Expressions with Marbles - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/20/visualize-regular-expressions-with-marbles/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/marble.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If you are one of those people who visualize things physically better than in the abstract, then &lt;a href="https://www.regexmarblerun.com/" target="_blank"&gt;Regex Marble Run&lt;/a&gt; by [bottomless] might be for you. You enter a test expression and a string, and the site generates a virtual marble machine that lets you see the regular expression pick apart the string in a physical way.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.regexmarblerun.com/#p=XltoSF1hY2suW2REXVteMC05XSok&amp;amp;f=&amp;amp;s=SGFja2FEYXk" target="_blank"&gt;Click this link&lt;/a&gt;, and you&amp;#8217;ll see the regular expression &amp;#8220;^[hH]ack.[dD][^0-9]*$&amp;#8221; which, if you aren&amp;#8217;t a regular expression user, might seem a bit cryptic. However, it is fairly simple if you take it bit-by-bit.&lt;/p&gt;
-&lt;p&gt;The caret character tells it to match the start of the string. So &amp;#8220;^dog&amp;#8221; will match &amp;#8220;dog&amp;#8221; and &amp;#8220;dog food&amp;#8221; but won&amp;#8217;t match &amp;#8220;food for a dog.&amp;#8221; The following bit &amp;#8220;[hH]&amp;#8221; will match either &amp;#8220;h&amp;#8221; or &amp;#8220;H&amp;#8221;. Then there is &amp;#8220;ack&amp;#8221; which is just what you think it is. So a string starting with &amp;#8220;hack&amp;#8221; or &amp;#8220;Hack&amp;#8221; might match (depending on the rest of the expression.&lt;/p&gt;
-&lt;p&gt;The period means match any single character. Then there&amp;#8217;s another &amp;#8220;[]&amp;#8221; but this time with &amp;#8220;dD&amp;#8221; to match any kind of D. The next &amp;#8220;[]&amp;#8221; character class is a range from 0-9, but since there is a caret, the match is negated. So &amp;#8220;[^0-9]&amp;#8221; means match anything except a digit from 0 to 9. The &amp;#8220;*&amp;#8221; means we can have zero or more of these. So &amp;#8220;HackxD&amp;#8221; matches, but so does &amp;#8220;HackxDXYZabc&amp;#8221; for now. Trick question: Does &amp;#8220;HackxDXYZabc123&amp;#8221; match? So far, yes, but it only matches to the lowercase &amp;#8220;c&amp;#8221; character.&lt;/p&gt;
-&lt;p&gt;The final character, &amp;#8220;$&amp;#8221; means end of string. So now &amp;#8220;HackxDXYZabc123&amp;#8221; does not match because we are still in the middle of the string. However, &amp;#8220;HackxDXYZabc&amp;#8221; will match since the previous &amp;#8220;*&amp;#8221; &amp;#8220;ate&amp;#8221; the rest of the string.&lt;/p&gt;
-&lt;p&gt;Head spinning? The site will let you see each letter of a test string as a marble that falls through the different parts of the regular expression. Balls that pass wind up in the left-hand box, while failures are in the right-hand box. Will it help you? We don&amp;#8217;t know, but it is fun to watch.&lt;/p&gt;
-&lt;p&gt;Want a refresher on &lt;a href="https://hackaday.com/2018/03/09/linux-fu-regular-expressions/"&gt;regular expressions&lt;/a&gt;? Or perhaps you want &lt;a href="https://hackaday.com/2016/01/31/crosswords-help-you-learn-regular-expressions/"&gt;some practice&lt;/a&gt;?&lt;/p&gt;</description>
-      <guid isPermaLink="false">4ec4df691ed9af84ad797834bfb5cd06fb0a64999027b1117b76e2b76f13e84d</guid>
-      <pubDate>Tue, 20 Oct 2026 08:00:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Birduino Plays Bird Calls on Demand with NFC-enabled Cards - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/19/birduino-plays-bird-calls-on-demand-with-nfc-enabled-cards/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/assembled-banner.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;All [Hannah Robertson]&amp;#8217;s &lt;a href="https://hannahilea.com/blog/birduino/" target="_blank"&gt;Birduino&lt;/a&gt; needs is for one to tap an NFC-enabled card to the reader, and the device plays one of the vocalizations associated with the bird shown on the card. It ties together a few different components into a whole, and acts as a good reference design for similar work. There are a few time-saving construction tips worth keeping in mind, too.&lt;/p&gt;
-&lt;p&gt;The major components are an Arduino Nano, an RC522 RFID reader, and an MP3 player module. Using hardware modules and breakout boards means simpler wiring and being able to take advantage of existing libraries and sample code. There are also a few other things in this build that avoid re-inventing the wheel.&lt;/p&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1243511" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/10/cards-thumb.png" target="_blank"&gt;&lt;img alt="" class="wp-image-1243511 size-medium" height="400" src="https://hackaday.com/wp-content/uploads/2026/10/cards-thumb.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1243511"&gt;A deck of bird cards plus a roll of NFC stickers equals a ready-to-scan assortment without having to design it oneself.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;Rather than design, print, and cut a set of bird cards, [Hannah] found a set of bird-themed playing cards with a different North American bird on each. The back of each card gets an NFC sticker off a big roll purchased online. The result? A set of NFC-enabled bird cards with a minimum of work and fuss. The RC522 RFID reader doesn&amp;#8217;t fully support NFC, but it works well enough to read the ID off the stickers.&lt;/p&gt;
-&lt;p&gt;When the user touches a card to the reader, the device plays one of the vocalizations from a collection of sounds for each bird. Creating the manifests and linking each card&amp;#8217;s ID to them was a lot of manual work, but the result is great. The sound themselves come from the &lt;a href="https://www.macaulaylibrary.org/product/the-cornell-guide-to-bird-sounds-us-and-canada/" target="_blank"&gt;Cornell Guide to Bird Sounds of the United States and Canada&lt;/a&gt;, a $20 USD curated compilation of vocalizations from a staggering 908 bird species of North America. In a way, the biggest bottleneck is the card deck itself. At 52 cards plus two Jokers, it contains only a small subset of the total birds in the Cornell collection.&lt;/p&gt;
-&lt;p&gt;The enclosure is laser-cut clear acrylic, and here [Hannah] offers some time- and money-saving advice for anyone looking to glue acrylic to acrylic in a way that doesn&amp;#8217;t frost or cloud the clear acrylic: Clear Gorilla Glue Gel. There are of course other glues made for this purpose, but Clear Gorilla Glue Gel (the one in a squeeze tube) is something one should be able to find in just about any hardware store. Another tip: double-check before buying, because many Gorilla Glue products are very similarly named despite being significantly different products.&lt;/p&gt;
-&lt;p&gt;Watch (and listen to) the video embedded below. If birds and their vocalizations are something that intrigues and inspires you, Cornell also has a resource for identifying birds by sound alone &amp;#8212; we&amp;#8217;ve seen it &lt;a href="https://hackaday.com/2026/08/08/track-bird-visitors-with-a-raspberry-pi-and-a-usb-mic/"&gt;implemented with a Raspberry Pi and USB microphone&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1243497"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">76b6733ad7b4910ab7e5651f849ee56aa20d46d16541e3f0053b5a1e9dc2b75f</guid>
-      <pubDate>Tue, 20 Oct 2026 05:00:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making Photovoltaic Solar Cells with a Microwave - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/19/making-photovoltaic-solar-cells-with-a-microwave/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="426" src="https://hackaday.com/wp-content/uploads/2026/10/diy_solar_cell_dr.semiconductor_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although solar panels may seem like a kind of magic, they&amp;#8217;re really quite simple devices, in their silicon form featuring nothing but the p-type silicon wafer and an n-type layer doped with e.g. phosphorus. Because of this simplicity it&amp;#8217;s quite possible to make your own solar cells at home using only a few basic, off-the-shelf ingredients and a kiln, &lt;a href="https://www.youtube.com/watch?v=zcWkApGjyGM" target="_blank"&gt;which in this recent video&lt;/a&gt; by [Dr. Semiconductor] uses a microwave kiln and thus justifies the video&amp;#8217;s title.&lt;/p&gt;
-&lt;p&gt;Even the silicon wafer that you start with can be easily purchased online, though you have to be careful that it&amp;#8217;s a bare wafer, without existing etchings on it. On this you need to get a phosphorus-rich layer, which is done by creating a delicious mixture of 1 mL of tetraethyl orthosilicate (TEOS), 0.3 mL of 85 wt% phosphoric acid, 5 mL of ethanol and 0.25 mL of distilled water. After low heat boiling this for 30 minutes, it is spincoated onto the cut square of silicon wafer using a spinning platform, like a PC fan.&lt;/p&gt;
-&lt;p&gt;Next, you shove the coated silicon into the kiln and put it into the microwave to bake at a fairly low power level for half an hour. In the video it took less than 50% power of the microwave to not melt the silicon, so remember that those microwave kilns get pretty hot.&lt;/p&gt;
-&lt;p&gt;With the delightful smells of freshly baked silicon now teasing your nostrils, you can then take out the doped silicon to sand or etch off the thin layer of glass that&amp;#8217;s formed around the new PV cell. On the clear spots you can now put a gallium-indium contact on the p-type Si side and a wad of indium on the newly doped Si-P side, which are now your contacts for the PV cell.&lt;/p&gt;
-&lt;p&gt;The full recipe along with many of the issues discussed in the video can also be found on the &lt;a href="https://www.semiconductor.diy/guides/microwave-solar-panels/" target="_blank"&gt;blog article&lt;/a&gt;, though the video conclusion notes that many improvements are still possible. The created PV cell in the video reaches an efficiency of about 5%, but this could be improved through changes like the use of a clean-room, adding an anti-reflection coating and improving the contact with the cell.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1353594"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">5f66f6ec2c5e30a77d8659379cd61de5f7c228566ba6ff6744ade58aaf49415d</guid>
-      <pubDate>Tue, 20 Oct 2026 02:00:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meshtastic Sniffer for DragonOS - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/19/meshtastic-sniffer-for-dragonos/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/dragonos-meshtastic-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Meshtastic has gained a lot of popularity over the last few years thanks to its low barrier of entry. No licenses are needed and the hardware is dirt cheap, at least when compared to a lot of ham radio gear. But while that physical barrier is low, there is a bit of a learning curve. Part of that comes from the fact that there are a lot of channels and modes that people could be communicating on, and unless the user knows that information up front it can be hard to find where the conversations are happening. [cemaxecuter] noticed this problem &lt;a href="https://www.youtube.com/watch?v=D-YchDayPr8" target="_blank"&gt;and built a Meshtastic sniffer into his radio-forward Linux distribution, DragonOS&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The sniffing software is built in C and comes as a complete standalone binary and does not rely on GNU Radio. With DragonOS up and running and the software loaded, it can look at the entire bandwidth that Meshtastic operates on and detect any traffic and decode it (as long as the key is known). [cemaxecuter] is using a HackRF as a software-defined radio for this project, which he notes doesn&amp;#8217;t quite have enough bandwidth to cover every Meshtastic operating frequency, but it can get most of them. After firing up his own node, the software quickly detects it and shows its details in the terminal.&lt;/p&gt;
-&lt;p&gt;Software like this opens up a lot of opportunities for things that would be tedious, difficult, or impossible to do with with a standard Meshtastic node. Besides finding places where conversations are happening more easily, [cemaxecuter] also suggests that it could be used for wardriving and for locating or finding other networks much more easily. For those who still haven&amp;#8217;t tried it out, &lt;a href="https://hackaday.com/2023/06/26/meshtastic-for-the-greater-good/"&gt;take a look at this 2023 treatise on the protocol and hardware&lt;/a&gt; and then dive right in.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1243427"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">65652a6f888c94b0ae010c753e0ffd9eaefbd15d85f0f1a75c78932aa035037b</guid>
-      <pubDate>Mon, 19 Oct 2026 20:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Open Micro-Maniplulator Improved - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/19/an-open-micro-maniplulator-improved/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/micro.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If you need a micro-manipulator, you probably already have a good idea of what it does. For example, you might be moving a probe over an IC die or wafer. You might be looking at something through a microscope. The key is moving something in very small, precise increments along three axes. An &lt;a href="https://github.com/0x23/MicroManipulatorStepper" target="_blank"&gt;open-source design for a micro-manipulator&lt;/a&gt; has seen significant improvements lately. You can see several videos about the device below.&lt;/p&gt;
-&lt;p&gt;The device uses stepper motors, parallel kinematics, and miniature ball joints to achieve precise motion. The recent version 4.0 update fixes a few problems. According to the GitHub page:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;ul&gt;
-&lt;li&gt;Self-collision during homing fixed.&lt;/li&gt;
-&lt;li&gt;Connection of the ball joint block with screws only was not well constrained and could be rotated a bit.&lt;/li&gt;
-&lt;li&gt;No reliable way to ensure consistent linkage rod length&lt;/li&gt;
-&lt;li&gt;Unnecessary ball joint friction&lt;/li&gt;
-&lt;li&gt;Accurate ball position heavily dependent on print quality and corner rounding&lt;/li&gt;
-&lt;li&gt;Rubber bands could not be changed or removed once glued in.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;span id="more-1243408"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve covered &lt;a href="https://hackaday.com/2025/09/04/designing-an-open-source-micro-manipulator/"&gt;earlier versions of this device&lt;/a&gt;, and we were watching the &lt;a href="https://hackaday.com/2026/03/04/embossing-precision-ball-joints-for-a-micromanipulator/"&gt;improvements to the ball joints&lt;/a&gt;. Since then, the project has updated much of its mechanical design and documentation, and it has also changed the API that drives it. It can even use tools in g-code now to support things like fine control over laser engraving.&lt;/p&gt;
-&lt;p&gt;If you prefer something old-school manual, consider &lt;a href="https://hackaday.com/2023/10/11/micromanipulator-touches-the-tiny-things-cheaply/"&gt;a 3D-printed one&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">0387ae51446e4490cf212746847cdafbfb5213b0084781a21fafd2d97c80c7f3</guid>
-      <pubDate>Mon, 19 Oct 2026 18:00:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>An LCR Meter with Compromises - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/19/an-lcr-meter-with-compromises/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/wmeter.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;YouTube, like the Internet, has its plusses and minuses. On the plus side, you can find information on just about anything. On the minus side, you don&amp;#8217;t always know if that information is of any value. On the plus side, you can connect to experts who have an uncanny knack for explaining things. On the negative side, you can find people who &amp;#8212; let&amp;#8217;s just say aren&amp;#8217;t. Lucky for us, [Kerry Wong] is very knowledgeable about test instruments, so when we see a review from him, like the one for the &lt;a href="https://www.youtube.com/watch?v=4mtBGXuJ8nI" target="_blank"&gt;ZOYI ZT-XC1 LCR meter and multimeter&lt;/a&gt;, we know we will get good information. Check out that review in the video below.&lt;/p&gt;
-&lt;p&gt;It used to be unusual to have an LCR meter that could measure inductance or capacitance in a home lab. But now it isn&amp;#8217;t a big deal, and many multimeters and testers can at least attempt to read these quantities.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1243316"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;[Kerry] noted that the charging port is on the back, which is not very handy, but he also points out it isn&amp;#8217;t a showstopper. Oddly, in multimeter mode, the device won&amp;#8217;t read capacitance or current, so that makes it less handy as a multimeter.&lt;/p&gt;
-&lt;p&gt;One of the limitations of many capacitance measurement meters is that they can&amp;#8217;t easily account for the capacitance of the test leads. This meter has two adapters that plug into the front of the meter for LCR measurements. That&amp;#8217;s great, as long as what you want to measure fits into one of those adapters. If not, then you are out of luck. One adapter fits through-hole components, and the other one is a clever jig for holding surface-mount parts.&lt;/p&gt;
-&lt;p&gt;We always enjoy listening to [Kerry] talk about &lt;a href="https://hackaday.com/2024/12/29/kerry-wong-talks-and-talks-about-a-300-mhz-oscilloscope/"&gt;oscilloscopes&lt;/a&gt;. He even dabbles in reviewing &lt;a href="https://hackaday.com/2026/04/09/kerry-wong-finds-smd-test-clips/"&gt;test clips&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">f3c3bf243d7f213f1d6fcd078e9a2eae2d5ce3884b6cd0c5ed215cd140cb8344</guid>
-      <pubDate>Mon, 19 Oct 2026 11:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Driving On the Moon at a Blistering 11.6 MPH - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/19/driving-on-the-moon-at-a-blistering-11-6-mph/</link>
-      <description>&lt;div&gt;&lt;img alt="A shiny, silver vehicle with tools on a mesh rack on the back half and a large open cab up front drives across a grassy field under blue, partly cloudy skies. A person in a black shirt stands in the background with a drone hovering above their head. Two women in white helmets are piloting the vehicle from the cab." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/Why-NASA-Is-Sending-This-Truck-To-The-Moon-0-10-01.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As NASA continues humanity&amp;#8217;s slow march back to the Moon, different pieces of the puzzle of establishing a more permanent base there are falling into place. One of these pieces is the the Lunar Terrain Vehicle (LTR), and [Cleo Abram] and [Michelle Khare] got a look at the &lt;a href="https://www.youtube.com/watch?v=qmQ_lQOBdq4" target="_blank"&gt;LTR candidate from Lunar Outpost&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Designed to help astronauts traverse the lunar surface as well as function as a semi-autonomous rover when uncrewed, the LTR will be an integral part to any future Moon base. NASA announced earlier this year that it would be moving forward with the LTR featured in this video and another from competitor Astrolab. Regardless of manufacturer, the LTR will have to deal with some wild conditions in the lunar environment.&lt;/p&gt;
-&lt;p&gt;Lunar dust is abrasive, so the LTR generates an electric current to pull the dust under the truck to prevent it from entering the cab of the vehicle as it moves along. Given the extreme temperature swings on the moon (-200˚C to 200˚C), the space truck will also be fitted with wire mesh tires as nobody wants to be changing a flat in space. The two seats in the cab are oversized and can help lift the astronauts up as &lt;a href="https://hackaday.com/2022/06/03/nasa-turns-to-commercial-partners-for-spacesuits/"&gt;space suits&lt;/a&gt; hamper their agility to a significant degree. There are compartments for storing samples, and the truck has a robot arm that can grab samples to bring back if no one is along for the ride.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve still got a few years &lt;a href="https://hackaday.com/2026/03/04/new-artemis-plan-returns-to-apollo-playbook/"&gt;before crews arrive on the moon&lt;/a&gt;, but when they do, there&amp;#8217;s a good chance they&amp;#8217;ll be using the LTR to explore the &lt;a href="https://hackaday.com/2023/08/09/humanitys-return-to-the-moon-and-the-prospect-of-south-pole-moon-bases/"&gt;lunar south pole&lt;/a&gt; in hopes of water.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1243331"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">7434e9c265a47e48373252db68a70aff2033b842c40506baba242c6b16482e1e</guid>
-      <pubDate>Mon, 19 Oct 2026 08:00:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Thunderbolt Strikes Windows98 - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/18/thunderbolt-strikes-windows98/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="560" src="https://hackaday.com/wp-content/uploads/2026/10/xhci98-tb3-nvme-98se.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If there&amp;#8217;s one thing everyone hated about Windows 98, was the lack of USB4.0 support. We remember vividly the cries of anguish at the launch party when we found out that 21 years in the future, the operating system wouldn&amp;#8217;t support the then-undreamt of speeds of the thunderbolt-based fastest USB protocol. After two decades of living with this crushing disappointment, [Yeo Kheng Meng] has delivered the goods: the most modern of &lt;a href="https://yeokhengmeng.com/2026/10/xhci98-usb3-usb4/" target="_blank"&gt;USB interfaces on some very much not modern versions of windows&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;This builds on [Yeo Kheng Meng]&amp;#8217;s work on xHCI drivers for USB2.0 support, &lt;a href="https://hackaday.com/2026/09/23/modern-usb-controllers-on-win98-and-up/"&gt;which we covered at the time&lt;/a&gt;. Like that hack, this one applies to Windows 98 through 7, and has a similar level of LLM-wrangling involved. There are actually a few parts to it&amp;#8211; one is a USB3.0 driver, which replaces the old xHCI98 driver and&lt;a href="https://github.com/yeokm1/xhci98" target="_blank"&gt; is available on GitHub.&lt;/a&gt; On Windows98, USB3.0 speed caps out around 200 MB/s, likely restricted by Windows98&amp;#8217;s maximum request limit of 64kB on USB transfers. Even with the faster bus in action, it can only gobble those tiny blocks of data so fast.&lt;/p&gt;
-&lt;p&gt;There&amp;#8217;s also experimental USB4.0/Thunderbolt support, as stated above. While not as stable as the USB3.0 portion, we&amp;#8217;re kind of impressed it runs at all. Thunderbolt is more than just a faster data bus, after all&amp;#8211; you have to support multiple protocols. To handle all that you can install &lt;code&gt;xhcicm.sys&lt;/code&gt; and have the surreal experience of accessing an docked NVMe drive from the last century&amp;#8217;s best Windows via his Stor98 driver. That&amp;#8217;s based largely on [SweetLow]&amp;#8217;s NVMe9x project, which he forked but is going to be bundled into the main repo.&lt;/p&gt;
-&lt;p&gt;What might be more helpful to the community than these drivers is [Yeo Kheng Meng]&amp;#8217;s &lt;a href="https://github.com/yeokm1/usb4-emu" target="_blank"&gt;fork of QEMU11&lt;/a&gt; that emulates USB4/Thunderbolt hosts and devices. Having a working emulator seems like it would be a huge boon for this sort of semi-automated development. That&amp;#8217;s available in its own repo.&lt;/p&gt;
-&lt;p&gt;Aside from the already-linked USB2.0 drivers, [Yao Kheng Meng] has an impressive retro-computing record, that includes &lt;a href="https://hackaday.com/2026/06/27/bringing-swift-to-the-apple-ii/"&gt;Swift on the Apple II&lt;/a&gt; and turning &lt;a href="https://hackaday.com/2025/04/19/will-it-run-llama-2-now-dos-can/"&gt;DOS into llama.c habitat&lt;/a&gt;. It should be noted that that llama.c&amp;#8217;s TinyStories is &lt;em&gt;not&lt;/em&gt; the LLM that assisted with this project.&lt;/p&gt;
-&lt;p&gt;Thanks to [Yeo Kheng Meng] for the tip!&lt;/p&gt;</description>
-      <guid isPermaLink="false">93fb025c117b0c5318597d760a612364e0893679bac934d411fee19c5fcf4751</guid>
-      <pubDate>Mon, 19 Oct 2026 05:00:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
