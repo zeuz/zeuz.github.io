@@ -5,7 +5,73 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <item>
+      <title>PyPy: PyPy v8.1.1 release - Planet Python</title>
+      <link>https://www.pypy.org/posts/2026/12/pypy-v811-release.html</link>
+      <description>&lt;h2&gt;PyPy v8.1.1: release of python 2.7 and 3.12 released 2026-12-03&lt;/h2&gt;
+&lt;p&gt;The PyPy team is proud to release version 8.1.1 of PyPy after the previous
+release on Oct 14, 2026. We have dropped 3.11. Increased compatibility with
+CPython's C API changed some of the structs exposed in the C headers, so we are
+bumping the version to 8.1. We have seen a lot of activity: people
+have been using various tools to fuzz and analyse the interpreter and this has
+led to a lot of churn for edge case compatibility and crash protection. We have
+also started passing many more tests on all platforms, and have removed the last
+vestiges of RPython unicode from the interpreter, allowing us to simplify
+RPython. This becomes important as the long-term effort to make RPython
+compatible with python3 (&lt;a class="reference external" href="https://github.com/pypy/pypy/issues/5601"&gt;rpython3&lt;/a&gt; )has move forward.&lt;/p&gt;
+&lt;p&gt;The release includes two different interpreters:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;PyPy2.7, supporting the syntax and the features of
+Python 2.7 including the stdlib for CPython 2.7.18+ (the &lt;code class="docutils literal"&gt;+&lt;/code&gt; is for
+backported security updates)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;PyPy3.12, supporting the syntax and features of Python 3.12, including the
+stdlib for CPython 3.12.16.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The interpreters are based on much the same codebase, thus the double
+release.&lt;/p&gt;
+&lt;p&gt;We recommend updating. You can find links to download the releases here:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;a class="reference external" href="https://pypy.org/download.html"&gt;https://pypy.org/download.html&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;We would like to thank our donors for the continued support of the PyPy
+project. If PyPy is not quite good enough for your needs, we are available for
+&lt;a class="reference external" href="https://www.pypy.org/pypy-sponsors.html"&gt;direct consulting&lt;/a&gt; work. If PyPy is helping you out, we would love to hear
+about it and encourage submissions to our &lt;a class="reference external" href="https://pypy.org/blog"&gt;blog&lt;/a&gt; via a pull request
+to &lt;a class="reference external" href="https://github.com/pypy/pypy.org"&gt;https://github.com/pypy/pypy.org&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;We would also like to thank our contributors and encourage new people to join
+the project. PyPy has many layers and we need help with all of them: bug fixes,
+&lt;a class="reference external" href="https://doc.pypy.org/"&gt;PyPy&lt;/a&gt; and &lt;a class="reference external" href="https://rpython.readthedocs.org"&gt;RPython&lt;/a&gt; documentation improvements, or general &lt;a class="reference external" href="https://doc.pypy.org/project-ideas.html"&gt;help&lt;/a&gt; with
+making RPython's JIT even better.&lt;/p&gt;
+&lt;p&gt;If you are a python library maintainer and use C-extensions, please consider
+making a &lt;a class="reference external" href="https://cffi.readthedocs.io"&gt;CFFI&lt;/a&gt; version of your library that would be performant
+on PyPy. Failing that, PyPy will soon support the cp312-abi3 tag for limited
+ABI wheels.  In any case, &lt;a class="reference external" href="https://github.com/joerick/cibuildwheel"&gt;cibuildwheel&lt;/a&gt; supports building wheels for PyPy.&lt;/p&gt;
+&lt;h3&gt;What is PyPy?&lt;/h3&gt;
+&lt;p&gt;PyPy is a Python interpreter, a drop-in replacement for CPython.
+It's fast (&lt;a class="reference external" href="https://speed.pypy.org"&gt;PyPy and CPython&lt;/a&gt; performance
+comparison) due to its integrated tracing JIT compiler.&lt;/p&gt;
+&lt;p&gt;We also welcome developers of other &lt;a class="reference external" href="https://rpython.readthedocs.io/en/latest/examples.html"&gt;dynamic languages&lt;/a&gt; to see what RPython
+can do for them.&lt;/p&gt;
+&lt;p&gt;We provide binary builds for:&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;strong&gt;x86&lt;/strong&gt; machines on most common operating systems
+(Linux 32/64 bits, Mac OS 64 bits, Windows 64 bits)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;64-bit &lt;strong&gt;ARM&lt;/strong&gt; machines running Linux (&lt;code class="docutils literal"&gt;aarch64&lt;/code&gt;) and macos (&lt;code class="docutils literal"&gt;macos_arm64&lt;/code&gt;).&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;PyPy supports Windows 32-bit, Linux PPC64 big- and little-endian, Linux ARM
+32 bit, RISC-V RV64IMAFD Linux, and s390x Linux but does not release binaries.
+Please reach out to us if you wish to sponsor binary releases for those
+platforms. Downstream packagers provide binary builds for debian, Fedora,
+conda, OpenBSD, FreeBSD, Gentoo, and more.&lt;/p&gt;
+&lt;h3&gt;What else is new?&lt;/h3&gt;
+&lt;p&gt;For more information about the release, see the &lt;a class="reference external" href="https://doc.pypy.org/en/latest/release-v8.1.1.html#changelog"&gt;full changelog&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Please update, and continue to help us make PyPy better.&lt;/p&gt;
+&lt;p&gt;Cheers,
+The PyPy Team&lt;/p&gt;</description>
+      <guid isPermaLink="false">a61cd5763c63ef3063adb1066f5a19b0b161b1845d6370c9cd3cd373c3e7bbaa</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Python Show: 58 - Python Memory Graph with Bas Terwijn - Planet Python</title>
       <link>https://www.pythonshow.com/p/58-python-memory-graph-with-bas-terwijn</link>
@@ -18028,148 +18094,6 @@ shop:OrderService.place(amount=500, card='&amp;lt;redacted&amp;gt;', tenant='acm
 &lt;p&gt;That last one is where this goes next, because the shop is not really a program that runs three orders and exits. It is a web application, and a web application has a unit of work that a plain binding cannot see.&lt;/p&gt;</description>
       <guid isPermaLink="false">9998affd14a4ca4fcf7364d1c278e0ff0177b4ba9ad85e1ff6e497895b065f9d</guid>
       <pubDate>Tue, 08 Sep 2026 01:39:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Live tracing with wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/live-tracing-with-wrapture/</link>
-      <description>&lt;p&gt;When I wrote about &lt;a href="https://grahamdumpleton.me/posts/2026/09/unit-testing-with-wrapture/"&gt;unit testing with wrapture&lt;/a&gt; the pattern in every test was the same: create a binding on a method, open a &lt;code&gt;timeline()&lt;/code&gt;, run the code, and read the recorded calls off the tape. What I did not say at the time is that nothing about a binding is specific to testing. A binding observes a call site and emits events, and what happens to those events is decided by whoever is listening. In a test the listener is a tape. Take the tape away and register something else, and the same binding narrates a running program as it goes.&lt;/p&gt;
-&lt;p&gt;That is the whole idea behind the tracing side of wrapture, and this post is the minimal version of it: the shop from the testing series, three bindings, and one sink.&lt;/p&gt;
-&lt;h2&gt;The shop&lt;/h2&gt;
-&lt;p&gt;The code is the order service from the earlier posts, grown just enough to have something worth watching. A card number now travels with the order, the gateway declines cards ending in four zeros, and each order belongs to a tenant.&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;class CardDeclined(Exception):
-    pass
-class Gateway:
-    def charge(self, amount, card):
-        if card.endswith(&amp;quot;0000&amp;quot;):
-            raise CardDeclined(f&amp;quot;card ending {card[-4:]} declined&amp;quot;)
-        return {&amp;quot;id&amp;quot;: f&amp;quot;ch_{amount}&amp;quot;, &amp;quot;amount&amp;quot;: amount}
-    def refund(self, charge_id):
-        return {&amp;quot;id&amp;quot;: f&amp;quot;re_{charge_id}&amp;quot;}
-class Ledger:
-    def record(self, entry):
-        return f&amp;quot;led_{entry['id']}&amp;quot;
-class Notifier:
-    def send(self, message):
-        return True
-class OrderService:
-    def __init__(self, gateway=None, ledger=None, notifier=None):
-        self.gateway = Gateway() if gateway is None else gateway
-        self.ledger = Ledger() if ledger is None else ledger
-        self.notifier = Notifier() if notifier is None else notifier
-    def place(self, amount, card, tenant):
-        charge = self._take_payment(amount, card)
-        try:
-            self.ledger.record(charge)
-        except Exception:
-            self.gateway.refund(charge[&amp;quot;id&amp;quot;])
-            raise
-        self.notifier.send(f&amp;quot;order {charge['id']} placed&amp;quot;)
-        return charge
-    def _take_payment(self, amount, card):
-        return self.gateway.charge(amount, card)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That lives in &lt;code&gt;shop.py&lt;/code&gt;. A second module, &lt;code&gt;orders.py&lt;/code&gt;, places three orders, one of which will be declined:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;from shop import CardDeclined, OrderService
-ORDERS = [
-    (500, &amp;quot;4111-1111-1111-1111&amp;quot;, &amp;quot;acme&amp;quot;),
-    (250, &amp;quot;4000-0000-0000-0000&amp;quot;, &amp;quot;globex&amp;quot;),
-    (120, &amp;quot;5555-4444-3333-2222&amp;quot;, &amp;quot;globex&amp;quot;),
-]
-def run():
-    service = OrderService()
-    for amount, card, tenant in ORDERS:
-        try:
-            service.place(amount, card, tenant=tenant)
-        except CardDeclined:
-            pass
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The question to answer is a simple one. When an order is placed, what actually happens? Which methods run, with what, and what comes back? A log line would answer that only in the places where someone had already thought to add one, and this code has none.&lt;/p&gt;
-&lt;h2&gt;Three bindings and a sink&lt;/h2&gt;
-&lt;p&gt;The entry point applies a binding to each of the three methods that matter and registers a &lt;code&gt;Printer&lt;/code&gt;, which is the simplest sink wrapture ships: it prints each event to standard error as it happens.&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;import wrapture
-from shop import Gateway, Ledger, OrderService
-import orders
-wrapture.binding(OrderService, &amp;quot;place&amp;quot;).apply()
-wrapture.binding(Gateway, &amp;quot;charge&amp;quot;).apply()
-wrapture.binding(Ledger, &amp;quot;record&amp;quot;).apply()
-wrapture.add_sink(wrapture.Printer())
-orders.run()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;There is no &lt;code&gt;timeline()&lt;/code&gt; anywhere in that. The bindings are applied for the life of the process, the sink is registered for the life of the process, and events flow from one to the other. Running it, the output is:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;shop:OrderService.place(amount=500, card='4111-1111-1111-1111', tenant='acme')
-  shop:Gateway.charge(amount=500, card='4111-1111-1111-1111')
-  shop:Gateway.charge -&amp;gt; {'id': 'ch_500', 'amount': 500} [8us]
-  shop:Ledger.record(entry={'id': 'ch_500', 'amount': 500})
-  shop:Ledger.record -&amp;gt; 'led_ch_500' [6us]
-shop:OrderService.place -&amp;gt; {'id': 'ch_500', 'amount': 500} [239us]
-shop:OrderService.place(amount=250, card='4000-0000-0000-0000', tenant='globex')
-  shop:Gateway.charge(amount=250, card='4000-0000-0000-0000')
-  shop:Gateway.charge !! CardDeclined [5us]
-shop:OrderService.place !! CardDeclined [60us]
-shop:OrderService.place(amount=120, card='5555-4444-3333-2222', tenant='globex')
-  shop:Gateway.charge(amount=120, card='5555-4444-3333-2222')
-  shop:Gateway.charge -&amp;gt; {'id': 'ch_120', 'amount': 120} [4us]
-  shop:Ledger.record(entry={'id': 'ch_120', 'amount': 120})
-  shop:Ledger.record -&amp;gt; 'led_ch_120' [3us]
-shop:OrderService.place -&amp;gt; {'id': 'ch_120', 'amount': 120} [104us]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Each operation gets a line when it begins, indented by how deeply it is nested, and a closing line with the outcome and how long it took. A &lt;code&gt;-&amp;gt;&lt;/code&gt; marks a return value and &lt;code&gt;!!&lt;/code&gt; marks an exception, so the declined card is visible at a glance, and so is the fact that &lt;code&gt;Ledger.record&lt;/code&gt; never ran for that order. These are the real arguments and the real results, the same &lt;code&gt;-&amp;gt;&lt;/code&gt; and &lt;code&gt;!!&lt;/code&gt; markers that &lt;code&gt;tape.tree()&lt;/code&gt; uses in a test, only arriving live rather than being reconstructed afterwards.&lt;/p&gt;
-&lt;p&gt;The first thing I noticed in that output is something the trace should not contain. The card numbers are in it, in full, because the bindings captured the arguments as given. The same &lt;code&gt;redact()&lt;/code&gt; capture policy the testing series used for keeping secrets off a tape works here, since the binding is the same object:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;wrapture.binding(OrderService, &amp;quot;place&amp;quot;, capture=wrapture.redact(&amp;quot;card&amp;quot;)).apply()
-wrapture.binding(Gateway, &amp;quot;charge&amp;quot;, capture=wrapture.redact(&amp;quot;card&amp;quot;)).apply()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;With that in place the opening lines read &lt;code&gt;card='&amp;lt;redacted&amp;gt;'&lt;/code&gt; and everything else is unchanged. I have left it on for the rest of the post, since a trace that is going to be looked at, streamed to a file, or sent anywhere, is exactly the place a card number should not be.&lt;/p&gt;
-&lt;h2&gt;What it costs when nobody is listening&lt;/h2&gt;
-&lt;p&gt;The obvious worry about leaving bindings applied in a program is what they cost when nothing is being traced. The recording gate in wrapture is not &amp;quot;is there a timeline&amp;quot; but &amp;quot;is anything listening&amp;quot;. A tape scoped to a test is one kind of listener, a process sink is another, and when neither is present an applied binding constructs no event at all. The wrapped method runs with only wrapt's own dispatch on top, which the documentation puts at about half a microsecond per call on the machine it was measured on. That is what makes it reasonable to bind the interesting methods once, in the entry point, and let the sink decide whether anything is recorded.&lt;/p&gt;
-&lt;h2&gt;Seeing less&lt;/h2&gt;
-&lt;p&gt;Three orders is a readable trace. Three thousand is not, and the answer is rarely to bind fewer things, because the point of binding the layers is to have them there when a question comes up. The tools for narrowing sit either at the sink or at the binding.&lt;/p&gt;
-&lt;p&gt;At the sink, combinators wrap a sink and gate what reaches it. &lt;code&gt;Depth(1, ...)&lt;/code&gt; forwards only the roots of each tree, which turns the trace into one opening and one closing line per order:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;wrapture.add_sink(wrapture.Depth(1, wrapture.Printer()))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;shop:OrderService.place(amount=500, card='&amp;lt;redacted&amp;gt;', tenant='acme')
-shop:OrderService.place -&amp;gt; {'id': 'ch_500', 'amount': 500} [149us]
-shop:OrderService.place(amount=250, card='&amp;lt;redacted&amp;gt;', tenant='globex')
-shop:OrderService.place !! CardDeclined [33us]
-shop:OrderService.place(amount=120, card='&amp;lt;redacted&amp;gt;', tenant='globex')
-shop:OrderService.place -&amp;gt; {'id': 'ch_120', 'amount': 120} [46us]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;At the binding, &lt;code&gt;when=&lt;/code&gt; takes a predicate that is consulted before any event exists. A falsey answer means no event is constructed, no arguments are captured and nothing is delivered, which is the cheap way to narrow a hot call site. Here it records orders for one tenant only:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;def acme_only(instance, args, kwargs):
-    return kwargs.get(&amp;quot;tenant&amp;quot;) == &amp;quot;acme&amp;quot;
-place = wrapture.binding(OrderService, &amp;quot;place&amp;quot;, when=acme_only,
-                         capture=wrapture.redact(&amp;quot;card&amp;quot;)).apply()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Running the three orders again gives this:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;shop:OrderService.place(amount=500, card='&amp;lt;redacted&amp;gt;', tenant='acme')
-  shop:Gateway.charge(amount=500, card='&amp;lt;redacted&amp;gt;')
-  shop:Gateway.charge -&amp;gt; {'id': 'ch_500', 'amount': 500} [7us]
-  shop:Ledger.record(entry={'id': 'ch_500', 'amount': 500})
-  shop:Ledger.record -&amp;gt; 'led_ch_500' [6us]
-shop:OrderService.place -&amp;gt; {'id': 'ch_500', 'amount': 500} [245us]
-shop:Gateway.charge(amount=250, card='&amp;lt;redacted&amp;gt;')
-shop:Gateway.charge !! CardDeclined [5us]
-shop:Gateway.charge(amount=120, card='&amp;lt;redacted&amp;gt;')
-shop:Gateway.charge -&amp;gt; {'id': 'ch_120', 'amount': 120} [4us]
-shop:Ledger.record(entry={'id': 'ch_120', 'amount': 120})
-shop:Ledger.record -&amp;gt; 'led_ch_120' [4us]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The globex orders are gone, but their gateway and ledger calls are not. A &lt;code&gt;when=&lt;/code&gt; decline skips exactly one event, the declined operation's own, and whatever records beneath it still records, now with nothing above it, so each inner call turns up as an anonymous root with no &lt;code&gt;place&lt;/code&gt; to explain it. Sometimes that is exactly what you want, since a binding whose only job is to intervene in a call should not silence what runs beneath it. When the intent is &amp;quot;nothing from here down&amp;quot;, &lt;code&gt;tree=True&lt;/code&gt; says so:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;place = wrapture.binding(OrderService, &amp;quot;place&amp;quot;, when=acme_only, tree=True,
-                         capture=wrapture.redact(&amp;quot;card&amp;quot;)).apply()
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;shop:OrderService.place(amount=500, card='&amp;lt;redacted&amp;gt;', tenant='acme')
-  shop:Gateway.charge(amount=500, card='&amp;lt;redacted&amp;gt;')
-  shop:Gateway.charge -&amp;gt; {'id': 'ch_500', 'amount': 500} [7us]
-  shop:Ledger.record(entry={'id': 'ch_500', 'amount': 500})
-  shop:Ledger.record -&amp;gt; 'led_ch_500' [6us]
-shop:OrderService.place -&amp;gt; {'id': 'ch_500', 'amount': 500} [251us]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Now the decline covers the whole extent of the declined operation, and the trace is one tenant's orders and nothing else. The skipped calls are not simply lost, either. Each binding counts the operations it declined on &lt;code&gt;filtered_calls&lt;/code&gt;, and after this run &lt;code&gt;place&lt;/code&gt;, &lt;code&gt;charge&lt;/code&gt; and &lt;code&gt;record&lt;/code&gt; report 2, 2 and 1 respectively (the second globex order raised before reaching the ledger), so a trace shorter than expected can be explained rather than guessed at.&lt;/p&gt;
-&lt;h2&gt;Where this leaves things&lt;/h2&gt;
-&lt;p&gt;The whole intervention is a few lines in the program's entry point: bind the methods that matter, register a sink, and the program describes what it is doing as it runs, with real arguments and real results, and costs next to nothing when nothing is listening. The sink protocol itself is three notifications, so a sink that counts, samples, filters, or writes somewhere of your own is a small class, and the &lt;a href="https://wrapture.readthedocs.io/en/latest/ad-hoc-tracing.html"&gt;ad-hoc tracing page&lt;/a&gt; of the documentation covers that side, along with the other combinators and the collectors that keep numbers rather than events.&lt;/p&gt;
-&lt;p&gt;Those few lines in the entry point are still lines in the program, though. For code you cannot or would rather not edit, they can move out of the program entirely, into a file that sits next to it.&lt;/p&gt;</description>
-      <guid isPermaLink="false">e03f0ca3aa374c89b55b8355251034dd93f2bf3f7110ff83964cc25dfe921287</guid>
-      <pubDate>Mon, 07 Sep 2026 01:39:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
