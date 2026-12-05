@@ -5,7 +5,80 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 14:01:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:01:36 +0000</lastBuildDate>
+    <item>
+      <title>FreeBSD Removes i386. Will Anyone Notice? - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2025/11/FreeBSD.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;A little aside which almost passed by unnoticed in a GitHub commit message, &lt;a href="https://github.com/freebsd/freebsd-src/commit/d7deefe79cb5314f365aa16e8f96dac0258dd270" target="_blank"&gt;support for the i386 is disappearing from FreeBSD&lt;/a&gt;. If you&amp;#8217;re old enough to remember the days when &amp;#8220;i386&amp;#8221; was shorthand for &amp;#8220;32 bit Intel x86 platforms&amp;#8221; then that might come as a shock, but given that those days were about three decades ago now, perhaps it&amp;#8217;s not surprising that we&amp;#8217;re noting it only as the final passing of a long-ago era. But it does prompt us to ask the question: is there anyone outside the world of retrocomputers or ancient embedded systems still using a 386? Almost certainly not. On the Linux side of the fence they abandoned it a decade and a half ago &lt;a href="https://hackaday.com/2022/11/02/bye-bye-linux-on-the-486-will-we-miss-you/"&gt;and the 486 five years ago&lt;/a&gt;, and we&amp;#8217;re told that 32-bit support is in their sights.&lt;/p&gt;
+&lt;p&gt;So as a major OS drops the i386 it&amp;#8217;s not time for worry but celebration. At the time for most users it was simply a faster DOS or Windows PC, but for us it provided the stepping-stone to the UNIX-workstation-class experience we enjoy today. It may have finally slipped into history, but that should be an opportunity to celebrate its legacy rather than mourn its passing.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/2023/08/01/jennys-daily-drivers-freebsd-13-2/"&gt;We tried FreeBSD a few years ago, and found it a challenging but rewarding experience&lt;/a&gt;. We didn&amp;#8217;t try it on a 386 though.&lt;/p&gt;</description>
+      <guid isPermaLink="false">55b1a44ef97311ef42676f7dcd979bf59fc04b6afc3a67ea6eae0a4596951282</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix! - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/kneadix-feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are a lot of ways you can put thread together to make fabric, but in terms of mechanization it usually comes down to weaving, braiding, or knitting. Weaving, of course, is the province of the loom, while knitting and braiding machines perform their namesake functions. Kneadix, by principle author [Shuhong Wang] and a whole team of collaborators combines &lt;a href="https://techxplore.com/news/2026-11-loom-seamlessly-combines-braiding.html" target="_blank"&gt;all three actions in one versatile machine&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;At its core, it looks more like a braiding machine than any loom you might have seen before: a bed of horn gears holds the threads, like in a braiding machine. Align those gears correctly, however, and you&amp;#8217;ve got a warp and a weft that you can weave with, or you can twist the threads together to knit or braid them. Woven fabric tends to be strong, but rigid. Knits are flexible, and braids &amp;#8212; well, if you&amp;#8217;ve used a braided cable sleeve, you know the utility of braided fabric. Combining all three into one piece of fabric where you need it is very appealing indeed.&lt;/p&gt;
+&lt;p&gt;With all of this motorized &amp;#8212; including thread tensioning &amp;#8212; the programming for all those steppers is key, and that&amp;#8217;s not quite there yet. It&amp;#8217;s very much an early days, academic project at this point. Their paper, &lt;a href="https://dl.acm.org/doi/10.1145/3830398.3830677" target="_blank"&gt;which you can find here&lt;/a&gt;, was just presented at a conference last month. There&amp;#8217;s no equivalent to 3D printing&amp;#8217;s slicers that will let you describe a piece of fabric and spit out something analogous to G-code ready for download just yet. There will be, just as the whole device will be made open source and available for 3D printing.&lt;/p&gt;
+&lt;p&gt;We&amp;#8217;ve seen &lt;a href="https://hackaday.com/2023/09/12/3d-printing-a-sock-knitting-machine/"&gt;3D printed knitting machines&lt;/a&gt;, and looms &lt;a href="https://hackaday.com/2024/08/17/simple-3d-printed-table-loom-for-complex-weavings/"&gt;for weaving&lt;/a&gt;, too but the idea of one machine to rule them all, and in fabric bind them does have a certain appeal. You might think that leaves crochet exclusive to us meat machines, but &lt;a href="https://hackaday.com/2019/09/14/ai-makes-hyperbolic-brain-hats-a-reality/"&gt;AI came for that years ago.&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">b075242048a714d29cd12644012a99fa4070c398449493fe3c4eac4c73a7590e</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Magnetic Core Memory as a USB Drive - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/core-memory-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Magnetic core memory is one of those fascinating technologies from electronic computing&amp;#8217;s first couple of decades which has long ago been superseded by integrated circuits but which continues to exert a fascination. We&amp;#8217;ve seen a few projects recreating it, but we can&amp;#8217;t remember one with quite as many cores as &lt;a href="https://hackaday.io/project/207518-magnetic-core-memory-usb-external-hard-drive" target="_blank"&gt;[LCLDIY]&amp;#8217;s one&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The array has 256 cores for 32 bytes of storage, and was woven on a small loom. It&amp;#8217;s mounted on a custom PCB with all the driver circuitry and an RP2040, and in turn that goes in a box with an LED array to show the contents of the memory. The party trick though comes in the 2040 mounting those 32 bytes as a disk drive. It&amp;#8217;s possible to store tiny text strings on it and not much else, and we&amp;#8217;re not sure how it&amp;#8217;s formatted if at all. But it&amp;#8217;s cool as heck, and we like it.&lt;/p&gt;
+&lt;p&gt;All the files are in the Hackaday.io page linked above, and the build is shown in the video below the break. We even get to see a black blob chip mounting, in an early prototype. It&amp;#8217;s &lt;a href="https://hackaday.com/2026/06/29/making-a-magnetic-core-memory-usb-drive/"&gt;not the first USB drive core memory we&amp;#8217;ve seen&lt;/a&gt;, but it&amp;#8217;s the biggest.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c61affec0174e6391b020b6a69b80092e4b07129fc4df09751e0126f645c8575</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/assembly-banner.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Remi De Coster] has an interesting device that combines a LiDAR matrix sensor with a six-axis inertial measurement unit (IMU), integrating both into one low-cost board that presents as a single USB-C serial device. &lt;a href="https://github.com/RemiFM/USB-LiDAR-VL53L9" target="_blank"&gt;USB-LiDAR-VL53L9&lt;/a&gt; is small and light enough to mount on just about any hardware.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1432437" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/USB-LIDAR-anim.gif" target="_blank"&gt;&lt;img alt="" class="wp-image-1432437 size-medium" height="225" src="https://hackaday.com/wp-content/uploads/2026/12/USB-LIDAR-anim.gif?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1432437"&gt;The board tracks its own position in 3D, as well as providing depth readings over USB-C. Shown here is the web app control panel.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;A big part of the capability comes from being able to use the &lt;a href="https://www.st.com/en/imaging-and-photonics-solutions/vl53l9cx.html" target="_blank"&gt;VL53L9CX&lt;/a&gt; 3D LiDAR module, which sports a 55° x 42° field of view and can reliably sense distances from 5 cm to 8.8 meters. Combined with the IMU, the small board provides both depth sensing as well as its own position in 3D all through a single USB-C connection.&lt;/p&gt;
+&lt;p&gt;Being able to sense the physical layout of a space is a useful thing for &lt;a href="https://hackaday.com/2026/05/14/lidar-matrix-sensor-sees-in-3d/"&gt;any kind of mobile robotics&lt;/a&gt;. [Remi]&amp;#8217;s board aims for plug-and-play ease, and doesn&amp;#8217;t require interfacing with raw sensors.&lt;/p&gt;
+&lt;p&gt;It&amp;#8217;s also intended to be flexible enough to be used in different ways. &lt;a href="https://www.youtube.com/watch?v=47Pw5VhnqPw" target="_blank"&gt;The video below shows off a 3D scanner&lt;/a&gt; made by attaching this board to a mobile phone, and using the sensor readings along with the phone&amp;#8217;s camera to build a model of an apartment&amp;#8217;s interior.&lt;/p&gt;
+&lt;p&gt;The design details are all on the GitHub repository if you&amp;#8217;d like to build your own, but if you&amp;#8217;d prefer a ready-made board keep an eye on the project because [Remi] is also considering offering built and tested units.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432403"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">6b92f7064d42b0076cb3f4c5c258b2619b2e783bef67d4f2dad845543df81dfc</guid>
+      <pubDate>Sat, 05 Dec 2026 03:00:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Better Spice - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/04/a-better-spice/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/betterspice-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley, in the early 1970s. If you&amp;#8217;re old enough to have run SPICE on a minicomputer terminal you&amp;#8217;ll probably know its text-file-based interface and those ASCII graphs it used to make, but for most engineers in the 2020s it comes as the engine behind a much nicer GUI. There are plenty of SPICE derivatives and SPICE-like or compatible packages out there in this style, and a new one to us is &lt;a href="https://bspicesim.com" target="_blank"&gt;BetterSpice&lt;/a&gt;, from [Arwidcool]. It&amp;#8217;s an AGPL 3,0 licensed circuit simulator in Rust, that comes either as an in-browser tool or as standalone software.&lt;/p&gt;
+&lt;p&gt;Starting it up you can drop straight into a tutorial which takes you through the basics of creating a circuit, placing passives, changing values, and inserting probes. It&amp;#8217;s got the &amp;#8216;scope interface you&amp;#8217;d expect, and you can tweak parameters on the fly while your circuit is running. The learning curve isn&amp;#8217;t steep at all, and we had a simple circuit up and running in no time during our quick run-through.  If you&amp;#8217;re curious, everything can be found &lt;a href="https://github.com/arwidcool/BetterSPICE" target="_blank"&gt;in a GitHub repository&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Meanwhile, the circuit simulator we&amp;#8217;ve probably seen most of here over the years is &lt;a href="https://hackaday.com/2024/04/13/delays-and-timers-in-ltspice-no-555/"&gt;LTspice&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c93718f82ad4f1ec0583ebd4340a099cb177dca21fbe5d3dc5e9dce61cc253e6</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/est900-firmware-web.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;A while back we featured a project that converted a Motorola T900 pager into an ESP32 Meshtastic node, and it&amp;#8217;s since turned into a product for people who miss their beepers &amp;#8212; &lt;a href="https://est900.com/writeup" target="_blank"&gt;the EST900&lt;/a&gt;. Far beyond cramming a module into a case, creator [Ed Zarick] has designed a replacement PCB that will pair with your phone and accept arbitrary daughter boards.&lt;/p&gt;
+&lt;p&gt;His new mainboard still has an ESP32 as its heart, and makes use of its existing LCD and keyboard. This thing is so stock it even runs on a AA-lookalike 3.7 V lithium battery in the original compartment. It can connect to a nearby Android phone via Bluetooth for text messaging, or act as a Meshtastic device to reach out over the mesh. If that&amp;#8217;s not enough messaging, he&amp;#8217;s got his own pager-to-pager messaging he calls ESTNet that goes over WiFi. There&amp;#8217;s also weather, calendars, and of course the ubiquitous game of snake.&lt;/p&gt;
+&lt;p&gt;There&amp;#8217;s even room in the case &amp;#8212; and pads on the EST900 boards &amp;#8212; to create add-on daughter boards if you want to try and add more connectivity or other unique functions, limited only by the available space, power budget, and your imagination. With the right sensors, you could perhaps turn this pager into a teeny tiny tricorder. Since he&amp;#8217;s opening up the firmware, the community can build on this project as they like. A fully-populated PCB will set you back 99 USD, or [Ed] will put a pager together for you for 229 greenbacks.&lt;/p&gt;
+&lt;p&gt;[Ed Zarick] was already no stranger to Hackaday &lt;a href="https://hackaday.com/2026/10/14/pager-converted-to-meshtastic-node/"&gt;before we covered his worth with the T900&lt;/a&gt;. He&amp;#8217;s previously put together everything from &lt;a href="https://hackaday.com/2016/02/24/the-ultimate-11-bb-8-build-guide/"&gt;robot replicas&lt;/a&gt; to his hacked &lt;a href="https://hackaday.com/2013/07/05/packing-a-jeep-wrangler-full-of-hacks/"&gt;out Jeep Wrangler&lt;/a&gt; and a &lt;a href="https://hackaday.com/2015/01/18/enter-the-playbox-where-microsoft-and-sony-get-along/"&gt;chonky dual-console laptop.&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">bd578fe0f24ddc8403557c449aca9d2c69f9efa55829c6ee96dc696179a29ec4</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Optimizing an ePaper-based Device’s Software - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="405" src="https://hackaday.com/wp-content/uploads/2026/12/inkboy_power_optimisation_bo_made_it_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In his quest to make an efficient, 30 FPS-capable ePaper handheld console, [Bo Made It] found that although power usage dropped after having replaced a power-hungry backlit TFT screen with an ePaper screen, this still left &lt;a href="https://www.youtube.com/watch?v=ynIIhpHw9wI" target="_blank"&gt;a lot of room for power optimization&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The core of this handheld console is an ESP32-S3 based Waveshare ePaper board that comes with an ES8311 audio chip, a microphone and even an onboard temperature sensor in addition to the ESP32-S3. Of these even just the audio chip during idle consumed a lot of power, some of which was due to the (unused) microphone input and headphone amplifier being turned on.&lt;/p&gt;
+&lt;p&gt;As can be expected, after these early easy gains things got somewhat harder. Both cores of the MCU had to be considered when changing the core clock, also when it came to idling. While changing the amount of data being pushed to the screen this also uncovered a bug in the greyscale algorithm, as it relied on the default transfer speed for its timing. With all of that addressed, the most impressive change is probably in the idle power usage, which dropped from 72 mA to a mere 2.2 mA.&lt;/p&gt;
+&lt;p&gt;We &lt;a href="https://hackaday.com/2026/10/28/does-running-an-e-paper-display-at-30-fps-destroy-it/"&gt;previously covered&lt;/a&gt; [Bo]&amp;#8217;s quest into figuring out how long an ePaper display will last when running it at 30 FPS. Fortunately no real degradation was found so far, which makes us cautiously optimistic that ePaper displays could be a pretty solid option for low-power devices like this when even an OLED screen is pushing idle usage.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432302"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">70ac4f0d6626f6cd2b7a112caf8f725aa1e6fe40b4101cfa65e745b71a97e656</guid>
+      <pubDate>Fri, 04 Dec 2026 19:30:48 +0000</pubDate>
+    </item>
     <item>
       <title>Examining Counterfeit Micro SD Cards in Linux - Hack a Day</title>
       <link>https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/</link>
@@ -59,6 +132,140 @@
 &lt;p&gt;If the warm glow of a tube and arcade games are your thing, then you&amp;#8217;ll definitely want to check out this &lt;a href="https://hackaday.com/2026/11/08/space-invaders-on-a-vfd/"&gt;Space Invaders on VFD&lt;/a&gt;!&lt;/p&gt;</description>
       <guid isPermaLink="false">b7b04e20b6e699310f2e6fcfc7550e9da2bc700c86c400917647f6adc9f31a66</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - kelly butte - computers are bad</title>
+      <link>https://computer.rip/2026-12-04-advent-4.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Most readers will probably not readily associated Portland, Oregon with the Cold
+War, but there's more of a connection than you might think. Boeing's plants in
+the Seattle area made the Pacific Northwest a strategically important region,
+but Portland's smaller size made it more nimble and responsive to various
+federal civil defense programs. Some combination of engaged civic leadership and
+a populace with a fairly gung-ho attitude about civil defense meant that
+Portland was an early participant in several Civil Defense programs, often ones
+that never made it to more widespread adoption.&lt;/p&gt;
+&lt;p&gt;Case in point: when, in the early 1950s, the Civil Defense Administration began
+to encourage municipal governments to build hardened emergency command centers,
+Portland was one of the few cities to actually do so.&lt;/p&gt;
+&lt;p&gt;Kelly Butte is found on the east side of the city, one of the area's volcanic
+outcroppings that made ideal locations for water reservoirs and then generally
+became parks. Kelly Butte has both water reservoir and park, but it has also
+been home to a series of public safety-related facilities since the early 20th
+century establishment of a penal quarry (where convicts could, literally, serve
+their time swinging pickaxes). A small prison and police firing range solidified
+the north side of the Butte as a police installation, so when Portland voters
+approved the construction of a hardened emergency center in 1952, Kelly
+Butte offered the right combination of City ownership, existing infrastructure,
+and a quarry face into which the City could dig.&lt;/p&gt;
+&lt;p&gt;Completed in 1956, the Kelly Butte Civil Defense Center was nearly 19,000 square
+feet of floor space under a 26&amp;quot; thick arched roof of reinforced concrete. It was
+built within the excavation of the quarry and then buried, sort of restoring the
+slope to its original shape but with the bunker underneath. The overburden added
+10 to 30 feet of soil, plenty for protection from radiation and some
+considerable blast resistance.&lt;/p&gt;
+&lt;p&gt;The center would serve as an emergency command center for the city's public
+safety agencies, and as a contingency seat of government were the shit to ever
+hit the fan. In the fashion of the time, it was specified to support its
+occupants under semi-&amp;quot;buttoned up&amp;quot; conditions for two weeks. In the 1950s, this
+was the general solution to the problem of fallout: two weeks of isolation,
+which was enough for the worst of it to settle, although most post-attack plans
+still ended in a lot of question marks after that two-week time horizon. That
+would indeed be an interesting time for the up to 250 people that would shelter,
+and work, out of the side of the hill.&lt;/p&gt;
+&lt;p&gt;The center was supported by generators and water tanks, all shielded from
+blasts, and connected to the rest of the city by a 230' reinforced radio tower
+built near the top of the butte. Most of the interior of the bunker was a large
+open operations room, facing the back wall of the bunker where a big map of the
+area was painted. City records were microfilmed and stored in the corners of the
+bunker for safekeeping. A studio could be used to produce radio and TV
+announcements during wartime. &lt;/p&gt;
+&lt;p&gt;Despite its low profile even locally, Kelly Butte was, to my knowledge, among
+very few substantial hardened command centers not built by or for the federal
+government. Its construction, and the city's general fervor for civil defense,
+made Portland one of just a few cities to ever perform a partial evacuation
+drill (at this point in time, evacuation of cities was still a key plan for
+defense against nuclear attack). That evacuation drill was leveraged to get some
+of the footage for a CBS dramatization titled &amp;quot;The Day Called 'X',&amp;quot; which also
+used scripted segments in the bunker featuring real city officials who were
+clearly not real actors.&lt;/p&gt;
+&lt;p&gt;Alas, the whole thing was short lived.&lt;/p&gt;
+&lt;p&gt;Public appetite for massive defense spending took a downturn during the 1960s,
+when quite a few of the military's more ambitious plans were canceled or
+severely curtailed. Things went similarly at the municipal level, and already by
+1960 the Butte was falling out of use. It spend most of the '60s in mothballs
+with a single caretaker, and in 1968 the Civil Defense Center was formally
+decommissioned.&lt;/p&gt;
+&lt;p&gt;By that time, the Police Bureau already had an informal practice of using the
+bunker for training or when it needed a little extra space. Once it became
+surplus property, the Bureau looked to formalize that situation as part of a
+plan for a brand new dispatch center. In 1974, the city Bureau of Emergency
+Communications opened a new, state-of-the-art dispatch center in the old bunker
+operations room. Through the 1970s, this communications center expanded to cover
+police, fire, and medical dispatch. When &amp;quot;911&amp;quot; was introduced to Multnomah
+County in 1981, the Kelly Butte bunker became the Public Safety Answering Point.&lt;/p&gt;
+&lt;p&gt;The former civil defense center was not exactly popular with the dispatchers.
+It had no windows, and persistent water intrusion problems made it damp and
+musty. There were years of perennial discussions about relocating the
+communications center to an above-ground building, but of course, cost was
+always a problem with that plan. In an attempt to alleviate complaints about
+working conditions, the late '80s saw a series of minor renovations. Most were
+what you would expect, modernized lighting, repainting, floor treatments... but
+one was rather exceptional.&lt;/p&gt;
+&lt;p&gt;Notable Oregon painter, Henk Pander, was commissioned to replace the big map on
+the back wall with a new mural, something that would brighten up the room and
+make it feel a little more spacious. Pander was an interesting choice; although
+Dutch by birth he had lived in Oregon for decades and made a name there, so you
+can see how he came up, but his style was also an unusual pick for a public
+safety building. He has a bit of a fascination with destruction, ruin, and
+disaster, exactly the kind of thing the bunker was supposed to survive. His
+painting &amp;quot;Abyss&amp;quot; shows an airliner on the ocean floor, overseen by some
+aetherial spirit. &amp;quot;Vanport Vision,&amp;quot; an apartment block, tilted up on one corner,
+improbably looming over a crushed building as distressed figures carry their
+children through the water—it is, of course, a notional depiction of the
+1948 flood that washed the town of Vanport away. Abandoned and decaying
+buildings are among his favorite subjects, and he did not break topic for Kelly
+Butte.&lt;/p&gt;
+&lt;p&gt;His mural for the Emergency Communications Center is, unfortunately, poorly
+preserved. There are very few photographs, but fortunately some of the best
+appear in &lt;a href="https://henkpander.format.com/public-art"&gt;Pander's portfolio&lt;/a&gt;. It is
+titled &amp;quot;Palmyra,&amp;quot; look part way down the page. That photo of the mural is,
+incidentally, also the best photo I know of the Kelly Butte bunker in its later
+days as an emergency communications center. I find the mural to beautiful, but
+like those at DIA's baggage claim, it is perhaps not as accessible as would be
+expected of workplace beautification. Ironically, in the Cold War-era hardened
+bunker, it uses trompe-l'oeil illusion to depict the bunker itself in a state
+of decay, overgrown by vines and surrounded by the kind of vaguely roman ruins
+that would be at home in the works of Piranesi—were they not rendered under a
+sky of dramatic, technicolor hues.&lt;/p&gt;
+&lt;p&gt;For six more years, Portland's emergency dispatchers worked in the isolated,
+underground space, looking up from their monitors to a scene of destruction—the
+same kind of destruction that the bunker's 1950s users feared they might live to
+see, after their two weeks of supplies ran out. Fortunately, the dispatchers
+worked shorter shifts than that, and in 1994 the Bureau of Emergency
+Communications moved to a new building just south of the Butte, across Powell
+Boulevard, where it remains today.&lt;/p&gt;
+&lt;p&gt;The bunker was abandoned in place for years, but proved an attractive nuisance
+to urban explorers—urban explorers who, it must be noted, provided some of the
+only photos of the mural, and the bunker in general, that we have. Environmental
+remediation work was completed on the site in the late '90s, and then in the
+2000s the entrance was unceremoniously concealed by a huge mount of dirt.
+Explorers, ne'er-do-wells, and the homeless have reentered the bunker multiple
+times since, but the city fights them back with the strategic application of
+even more dirt.&lt;/p&gt;
+&lt;p&gt;On Reddit, someone objects to the city's simply covering up such an important
+piece of history. Others scoff at the suggestion that it is &amp;quot;important,&amp;quot; saying
+that they'd rather see it buried and forgotten for good. I don't know what to
+say, is anything really important? I can tell you this: it is at least
+interesting. That mural must be the most famous entry in the genre of
+underground murals, one that, between bored AT&amp;amp;T technicians and bored Air Force
+officers, has a surprising number of entries. As far as I know, it's still down
+there, no doubt worse for the wear. A mural that anticipated its own decay; I
+imagine that it has only improved with age.&lt;/p&gt;</description>
+      <guid isPermaLink="false">4df715183f2f4dd701d998ac493b3f0664e2dac33e02dc506ea10a3d842d7823</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>A Robot Dog For The Rest Of Us - Hack a Day</title>
@@ -3994,97 +4201,6 @@ impulses of one. There's nothing quite like a searchlight.&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">99f292e9d61bda1f3f48ff6a28ad8cd2d3446b66ce0a23bb22a2857fdd58b13e</guid>
       <pubDate>Sat, 24 Oct 2026 05:00:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>RepRapMicron Uses Fibre Optics To Print Tiny Benchy in Resin - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/reprapmicron-uses-fibre-optics-to-print-tiny-benchy-in-resin/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="423" src="https://hackaday.com/wp-content/uploads/2026/10/microreprap_pika-uv-head_setup.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;figure class="wp-caption alignright" id="attachment_1354468" style="width: 350px;"&gt;&lt;img alt="The 0.5 mm Benchy made with the MicroRepRap UV head." class="size-medium wp-image-1354468" height="350" src="https://hackaday.com/wp-content/uploads/2026/10/microreprap_pika-uv-head_benchy.jpg?w=350" width="350" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1354468"&gt;The 0.5 mm Benchy made with the MicroRepRap UV head.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;The RepRapMicron (also µRepRap) is pretty much the microscopic take on what RepRap did for more macroscale manufacturing, with the most recent innovation being a UV print head, called the &lt;a href="https://github.com/VikOlliver/RepRapMicron/wiki/PIKA-UV-Head" target="_blank"&gt;PIKA UV Head&lt;/a&gt;. What this does is use off-the-shelf optical fiber and UV LED modules to create 3D structures in-situ in a UV resin, allowing for pretty small structures to be printed, down to a resolution of about 9 µm.&lt;/p&gt;
-&lt;p&gt;More photos of prints can be found on &lt;a href="http://blog.reprap.org/" target="_blank"&gt;the blog page&lt;/a&gt; with links to YouTube videos. It&amp;#8217;s naturally somewhat tricky to get clean photographs of a 3D print that&amp;#8217;s small enough to lose forever if you so much as sneeze or breathe too loudly.&lt;/p&gt;
-&lt;p&gt;For the UV head assembly a single mode fiber optical cable was used in the form of a regular patch cord that got trimmed a bit with a hacksaw. This was used in combination with a &amp;#8220;3W&amp;#8221; UV LED module, which may or may not be its true rating, but it was definitely able to cure the SLA resin. The used resin was regular eSun Standard Resin.&lt;/p&gt;
-&lt;p&gt;Afterwards you have to do the typical SLA post-processing, including cleaning off of liquid resin &amp;#8211; both the part and fiber &amp;#8211; and curing the part. So far results are pretty decent, with overhangs still being a weak spot that will be addressed in future revisions.&lt;/p&gt;</description>
-      <guid isPermaLink="false">e40a8178ef762a1b9cf6cb0c0342cf32ddc65f984f1061daeec23c3fe2b25bc8</guid>
-      <pubDate>Sat, 24 Oct 2026 02:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Automatic Coil Winder Takes the Tedium out of Actuators - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/automatic-coil-winder-takes-the-tedium-out-of-actuators/</link>
-      <description>&lt;div&gt;&lt;img alt="A black 3D printed machine sits on a workbench. A coil of copper wire is suspended from one side of it, and a screen on the front of it reads &amp;quot;Homing&amp;quot;." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/coil_winder.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
-&lt;p class="wp-block-paragraph"&gt;Anyone who’s ever built their own motors knows how tedious winding the coils soon becomes; in [Larry]’s case, the issue was even worse. He’s building his own flip-dot matrix display, and each dot uses two electromagnetic coils to flip a magnet in the dot. Rather than wind each of these by hand, therefore, he built his own &lt;a href="https://www.youtube.com/watch?v=BGG2LAs_c9M" target="_blank"&gt;coil-winding machine&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The coil winder uses two stepper motors: one to wind wire onto the bobbin, and one to move the wire guide carriage back and forth, distributing the wire evenly across the bobbin. The bobbin is held in place by a retainer, which doubles as a tie point for the end of the wire. The spool of wire rotates on a pair of bearings, and the wire is fed between two pieces of foam to provide adjustable tension. The housing is mostly 3D-printed, with some metal rods, bearings, and belt drives fleshing out the structure. On the electronics side, a Teensy controls the winder, with an OLED display and a rotary encoder for control. Before beginning on a coil, it homes the guide carriage against an end-stop switch, then winds on layers, keeping track of the number of layers applied.&lt;/p&gt;
-&lt;p&gt;We’ve seen a few &lt;a href="https://hackaday.com/2021/03/24/coil-winding-machine-makes-it-easy/"&gt;coil winders&lt;/a&gt; here &lt;a href="https://hackaday.com/2023/10/21/arduino-controlled-coil-winder/"&gt;in the past&lt;/a&gt;, including a 3D printer adapted to &lt;a href="https://hackaday.com/2025/06/02/ender-3-pro-gets-a-second-job-as-a-stator-winder/"&gt;winding stators&lt;/a&gt;. For more on this winder’s application, check out &lt;a href="https://hackaday.com/2021/05/29/3d-printed-flip-dots/"&gt;[Larry]’s flip-dot design&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">b3f4bf60564bba078ff51e6dcba1419d816c51a99a050bb8df56490c086f7071</guid>
-      <pubDate>Fri, 23 Oct 2026 23:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reconstructing the Ancient Chinese Storm of Crows Weapon - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/reconstructing-the-ancient-chinese-storm-of-crows-weapon/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="459" src="https://hackaday.com/wp-content/uploads/2026/10/multi-missile_crossbow_launcher_tods_workshop_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Chinese had been using large crossbows &amp;#8211; akin to Greek and Roman ballistae &amp;#8211; for warfare for many of the same reasons that European armies loved them. Their single, large arrow was effectively unstoppable, though this also was rather useless against large groups of infantry unless they were so kind to neatly line up. Old Chinese records mention a special kind of ammunition, called a cup arrow, or &amp;#8216;storm of crows&amp;#8217;, which involves launching many smaller arrows instead of a single large one, a feat that [Tod] &lt;a href="https://www.youtube.com/watch?v=PTeqznGDYsI" target="_blank"&gt;really wanted to try and recreate&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In itself this doesn&amp;#8217;t sound too complex: just grab some arrows, loosely tie them together in a bundle and slap them on the crossbow. Yet with the immense forces applied on this bundle it clearly turns out that the engineering challenge isn&amp;#8217;t quite that straightforward, as the arrows love to scatter wildly in all directions or otherwise be rather unpredictable.&lt;/p&gt;
-&lt;p&gt;Although we can find &lt;a href="https://en.wikipedia.org/wiki/Chinese_siege_weapons#Mounted_crossbow" target="_blank"&gt;historical references&lt;/a&gt; to multiple bolt siege crossbows being used, details are sparse on how the Chinese engineers addressed these aforementioned issues, so [Tod] tries a range of approaches to try and make it work on his own siege crossbow. Unfortunately he wasn&amp;#8217;t able to make it work reliably, but he says he&amp;#8217;ll be back with a range of improvements, with the community invited to pitch in their own ideas.&lt;/p&gt;
-&lt;p&gt;These type of weapons were very commonly used in China and surrounding nations from hundreds of years BCE to around the 16th century CE, when black powder was used to launch projectiles like fire arrows from a &lt;a href="https://en.wikipedia.org/wiki/Huo_Che" target="_blank"&gt;&lt;em&gt;Huo Che&lt;/em&gt;&lt;/a&gt; or the Korean equivalent of the &lt;a href="https://en.wikipedia.org/wiki/Hwacha" target="_blank"&gt;&lt;em&gt;Hwacha&lt;/em&gt;&lt;/a&gt;, effectively multiple rocket launchers, not unlike the MLRS units seen in militaries today.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354307"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">92a383c3eb75211d9d50866368792ed99ca33a17f93221b149998127a035135f</guid>
-      <pubDate>Fri, 23 Oct 2026 20:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Running a Philips CD-i Off USB-C - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/running-a-philips-cd-i-off-usb-c/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/Running-the-Philips-CD-i-off-USB-C.-because-why-not_-14-54-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Philips CD-i is a console with many shortcomings, and those include the power supply. For whatever reason, the engineering team decided it should use an 8P8C connector just like Ethernet. Thus, just like your Ethernet cables, it has that annoying problem of the tab snapping off all the time. [MattKC] wondered if the CD-i could benefit from a USB power upgrade instead, &lt;a href="https://www.youtube.com/watch?v=uB4_3ou3KKY" target="_blank"&gt;and set about making it a reality.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The plan was simple enough—get the CD-i running off of USB-C instead of the ungainly original power supply that shipped with the unit. Given the console runs almost exclusively off of 5 V power, it should have been pretty easy. Only, the original spec adds one little detail that makes things a bit harder. The console is designed to draw up to 3 A from the 5 V line, while also having a -5 V line at 0.2 A. If not for that negative supply, it would have been easy to run the unit off any old 15 W USB-C charger spitting out 5 V. That extra negative line complicates things, because while the negative line could be created with some supporting electronics, it&amp;#8217;s hard to find that extra watt from most chargers. While there are plenty of higher-wattage USB-C chargers, the majority tend to use higher voltages to deliver the additional power, capping the 5 V output at 3 amps.&lt;/p&gt;
-&lt;p&gt;Thus, it was necessary to work a little harder. [MattKC] decided to build a board that would negotiate with a USB-C charger for 9 V operation to get the power budget necessary. This would then be stepped down to 5 V, while there would also be an inversion step to supply the -5 V line, too. A CH221K chip does the job of negotiating a 9 V USB-C power supply, while a TPSM84538 steps the voltage down to 5 V with the capacity to supply up to 5 A. An LT3580 chip then inverts this voltage for the 5 V line. There&amp;#8217;s also a power switching circuit on board because the CD-i included some of that functionality in the original power brick.&lt;/p&gt;
-&lt;p&gt;If you&amp;#8217;ve got a CD-i and you&amp;#8217;re sick of fussing with the original power supply, this could be a great upgrade. &lt;a href="https://hackaday.com/2023/01/09/all-about-usb-c-power-delivery/"&gt;We&amp;#8217;ve also explored USB Power Delivery in detail before, if you need a primer&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">1df50463b3b5d62333b00f0a7688ef912fe7b1189f1b381ea87a0c9c711dd10d</guid>
-      <pubDate>Fri, 23 Oct 2026 18:30:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>When You Can’t Pick Between Electric and Jet Power, This Buggy Has You Covered - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/when-you-cant-pick-between-electric-and-jet-power-this-buggy-has-you-covered/</link>
-      <description>&lt;div&gt;&lt;img alt="Rear view of the sand rail whizzing by." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/turbine-hybrid-feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Technically, what [Macona] built with a surplus Solar T-62 turbine is not a dune buggy, but a sand rail, but it does have the delightfully rare combination of electric and turbine drive that is absolutely worth wading through &lt;a href="https://bbs.homeshopmachinist.net/forum/general/2141294-picked-up-a-turbine-engine" target="_blank"&gt;a 53-page forum thread to learn about.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The turbine came bare as surplus, but [Marcona] used a pair of Kia/Hyundai HSG water-cooled motor-generators to turn it back into something very much like the APU it likely started out as. That&amp;#8217;s APU as in &amp;#8220;Auxiliary Power Unit&amp;#8221; in this context, the little generator that keeps the lights on when your plane is sitting on the tarmac. That went into the sort of frame you&amp;#8217;d once have put a VW bug engine in &amp;#8212; and the 150 HP off the shaft of the turbine beats anything you&amp;#8217;ll get with Wolfsburg&amp;#8217;s little boxer motor, even after losses in the generator and motors. Even better, the whole assembly, which uses the electric motor from a Mitsubishi Outlander, likely doesn&amp;#8217;t weigh any more than the internal combustion engine and transmission, so whatever you call this little off-roader it ought to move well. It certainly seems to in &lt;a href="https://www.youtube.com/watch?v=LhY5FaIXyB8" target="_blank"&gt;the demo video&lt;/a&gt; embedded below.&lt;/p&gt;
-&lt;p&gt;What it doesn&amp;#8217;t do is sip fuel, the T-62 being rated at 19.3 gallons/hr at full load. Fuel efficiency is definitely not the motivation here. He&amp;#8217;s absolutely not saving money, especially not with what jet fuel costs these days. It&amp;#8217;s one of those projects done purely for the joy of it &amp;#8212; where if you have to ask why, you&amp;#8217;re barking up the wrong tree. The vehicle isn&amp;#8217;t yet street legal, but [Marcona] is working on it.&lt;/p&gt;
-&lt;p&gt;If you do like the idea of this kind of series hybrid drive, Edison Motors of Canada is working on bringing it &lt;a href="https://hackaday.com/2025/02/18/it-works-for-locomotives-why-not-series-hybrid-semi-trucks/"&gt;both to semitrucks&lt;/a&gt; and&lt;a href="https://hackaday.com/2025/07/01/move-over-cybertruck-series-hybrids-from-edison-are-on-the-way/"&gt; heavy trucks&lt;/a&gt;, and that &lt;em&gt;is&lt;/em&gt; motivated by fuel savings. &lt;span id="more-1353797"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">d4637b6e5b59409d7a192ba44754c0aefc5167a5e08d1ea5d8f72325d461c680</guid>
-      <pubDate>Fri, 23 Oct 2026 11:00:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>DOOM Ported to a $30 Clamp Meter - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/doom-ported-to-a-30-clamp-meter/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/Playing-DOOM-running-on-a-multimeter-with-32KB-of-RAM-6-29-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;DOOM.&lt;/em&gt; Boil it, mash it, stick it in a stew, it&amp;#8217;s the game that runs on anything and everything. Now, the classic shooter is running on a rather unlikely target—a cheap clamp meter of very limited resources, &lt;a href="https://github.com/ArturBieniek4/DMC100-Doom" target="_blank"&gt;thanks to the work of [Artur Bieniek].&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The clamp meter in question is the FNIRSI DMC-100, which can be had for the low price of just $30 or so if you know where to look. It&amp;#8217;s a far cry from the many thousands of dollars you&amp;#8217;d pay for a heavy old 486-based machine back in 1993. [Artur] got the doomgeneric engine running on the Artery AT32F415 chip that runs the clamp meter.&lt;/p&gt;
-&lt;p&gt;The chip is pretty capable, with its 150 MHz clock speed, though the 32 KB of RAM posed rather a big limitation to the project. It may be one of the lowest RAM &lt;em&gt;DOOM&lt;/em&gt; ports out there. Even with this limit, [Artur] was able to get Episode 1 of Freedoom: Phase 1 loaded on to the thing, including E1M1 to E1M9 along with the title screen, intermissions, the finale, the menu, and four save slots. Color graphics are displayed on the meter&amp;#8217;s 320 x 240 screen, and there are even sound effects on the built-in buzzer. Controls are mapped to the rather curious choice of a DJI RC-N1 drone controller.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve seen &lt;em&gt;DOOM &lt;/em&gt;running on everything &lt;a href="https://hackaday.com/2026/03/03/old-desk-phone-gets-doom-port/"&gt;from desk phones&lt;/a&gt; to &lt;a href="https://hackaday.com/2026/07/23/running-doom-on-a-custom-cpu-built-from-scratch/"&gt;completely custom CPUs&lt;/a&gt;. These days you have to try pretty hard to find something it hasn&amp;#8217;t already been ported to.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354302"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">352897241f03e10951d646a2320998d663614cb6e87edf6d10b0d153ab43d7cc</guid>
-      <pubDate>Fri, 23 Oct 2026 08:00:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Restoring a Soviet ES-4001 Mainframe Control Panel - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/22/restoring-a-soviet-es-4001-mainframe-control-panel/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="455" src="https://hackaday.com/wp-content/uploads/2026/10/es-4001_control_panel_chornobyl_family_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Recently the [Chornobyl Family] got their hands on an ES-4001 control panel for a 1970s-era Soviet mainframe, with the intention &lt;a href="https://www.youtube.com/watch?v=zuj7naj6U2E" target="_blank"&gt;to restore it to full working order&lt;/a&gt;. Not just because they&amp;#8217;re really into cool old Soviet technology, but also because of the connection that this control panel holds to the Chernobyl nuclear accident that was so instrumental to the area in modern times.&lt;/p&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1354354" style="width: 400px;"&gt;&lt;img alt="The Duga-1 computer room with what's left of the ES-1060 mainframe. (Credit: Chornobyl Family, YouTube)" class="size-medium wp-image-1354354" height="303" src="https://hackaday.com/wp-content/uploads/2026/10/duga-1_computer_room_chornobyl_family_youtube.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1354354"&gt;The Duga-1 computer room with what&amp;#8217;s left of the ES-1060 mainframe. (Credit: Chornobyl Family, YouTube)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;During the 1970s the USSR felt that it could not be left behind in the race to create better digital computers. This led them to not only create a few original designs, but also effectively clone the IBM System/360 and System/370. This resulted in the &lt;a href="https://en.wikipedia.org/wiki/ES_EVM" target="_blank"&gt;ES EVM&lt;/a&gt;-series of mainframes, with an &lt;a href="https://www.computer-museum.ru/english/es_comp_family_2.php" target="_blank"&gt;ES-1060&lt;/a&gt; finding itself installed at the Duga-1 early warning radar system near what is now the Chornobyl nuclear power plant in Ukraine.&lt;/p&gt;
-&lt;p&gt;Although the radar arrays are the most well-known feature of the Duga-1, below it is the computer center where the ES-1060 was installed. It was never put into service following the ChNPP Unit-4 accident &amp;#8212; all that remains of a once pinnacle of Soviet engineering are the picked-over carcass of the mainframe and its control panel.&lt;/p&gt;
-&lt;p&gt;The control panel in question was obtained was from the early 1980s, serving a more gentle service life in a datacenter and looks to be in a mostly good condition. That said, there was still enough to be done to make it work and undo the damage of its violent removal from the mainframe. Along the way we also learn how the system was used and how the control panel works.&lt;/p&gt;
-&lt;p&gt;Although similar in some ways to the System/370, it&amp;#8217;s still very different, and with only about 300 of these mainframes produced, it&amp;#8217;s worth saving whatever elements still remain today, along with the surviving documentation.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354304"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">159ee69a7e7cdfd4fd04a4df14954fe8d9294d6742cece5c1478235bd44df0cf</guid>
-      <pubDate>Fri, 23 Oct 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NASA Batteries Survive Extreme Cold and Heat - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/22/nasa-batteries-survive-extreme-cold-and-heat/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="572" src="https://hackaday.com/wp-content/uploads/2026/10/cold-battery-main.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;One of the major limits of mass-produced batteries is the electrolyte. From lead-acid to lithium ion, there&amp;#8217;s some temperature where the electrolyte will freeze and cause all sorts of problems, from cracked casings to various non-favorable chemical changes in the battery itself. But if there&amp;#8217; a solid electrolyte available, many of the downsides of charging and discharging batteries in extreme cold disappear. &lt;a href="https://www.nasa.gov/centers-and-facilities/langley/nasa-develops-batteries-to-power-humanitys-return-to-moon/" target="_blank"&gt;These batteries developed by NASA, for example, can survive some wild temperature swings&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The electrolytes used for these batteries are either a ceramic or polymer electrolyte, both of which are solid. In testing, the batteries could meaningfully operate at temperatures of -60° C and up to 80&lt;span class="font-semibold"&gt;°&lt;/span&gt; C on the high end. Further, the solid electrolyte helps protect them even outside of these temperature ranges. Bringing the battery temperature down to -170&lt;span class="font-semibold"&gt;°&lt;/span&gt; C was not enough to damage the battery at all, and using a small heater to bring the temperature back up to its operating range showed no capacity losses or other issues.&lt;/p&gt;
-&lt;p&gt;These batteries are eventually intended for use in some of the coldest places outside of Earth still accessible to humans (in theory) such as the south pole of the Moon where the temperatures regularly get that cold and stay cold for long periods, especially in &lt;a href="https://science.nasa.gov/resource/shackleton-craters-illuminated-rim-shadowed-interior/" target="_blank"&gt;permanently-shadowed craters&lt;/a&gt; or places on the Moon &lt;a href="https://hackaday.com/2024/02/06/they-want-to-put-a-telescope-in-a-crater-on-the-moon/"&gt;we might want to put some telescopes eventually&lt;/a&gt;. There are other terrestrial situations where these batteries might be useful as well, since they don&amp;#8217;t need as much thermal management as other battery types.&lt;/p&gt;</description>
-      <guid isPermaLink="false">2a10e5c2fcb910a66c764af420a968d192304da4329bd25bcb88d9fcba3b8645</guid>
-      <pubDate>Fri, 23 Oct 2026 02:00:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
