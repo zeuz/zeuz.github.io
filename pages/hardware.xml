@@ -5,7 +5,79 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:00:43 +0000</lastBuildDate>
+    <item>
+      <title>Freaking Metal Bending Lasers - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Bending-Metal-with-Light-__-Laser-Forming-13-41-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But what if you used this warping in a controlled manner to bend your material in an automated process? [Excessive Overkill] decided to give it a try by using a &lt;a href="https://www.youtube.com/watch?v=F2mSibClyow&amp;amp;t=92s" target="_blank"&gt;laser CNC to both cut and fold&lt;/a&gt; sheet metal in one run.&lt;/p&gt;
+&lt;p&gt;Through a variety of testing, [Excessive Overkill] found a fair amount of success with the bending procedure. However, there were a few adjustments that were needed to get decent results. The CO2 laser benefited from additional airflow from the fiber laser, and there was some script automation to make the actual machine paths.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432632"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Forming the bends consisted of largely simply running the laser over the fold, heating and cooling, until the desired radius was reached. However, there were some difficulties with inconsistent airflow as the part bent, which changed the rate of cooling and the resulting bend. Even still, [Excessive Overkill] managed full circular parts that curved over themselves, which is far more than most laser CNC machines achieve.&lt;/p&gt;
+&lt;p&gt;As 2D machining goes, this is fairly dimension-breaking. Yet, in 3D printing, this bending is rarely considered useful. If you want to know what causes this phenomenon in 3D printing more in depth, check out this &lt;a href="https://hackaday.com/2024/10/14/what-actually-causes-warping-in-3d-prints/"&gt;article for specifics on the behavior&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">3d2171ad41f211572881bbce9aa064a745c8af3b8332523924234718d3c47482</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fixing a Memory Bug in Linux, for Faster Networking - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Content delivery networks are notoriously complex and finicky systems. So no one at CDN77 was terribly surprised when customers started complaining about degraded performance on their edge servers. For a few hours they would notice slower speeds, than, the bug would self-heal and normal speeds would return. But that simple complaint &lt;a href="https://www.cdn77.com/blog/debugging-nginx-linux-contribution" target="_blank"&gt;led down the road to patching a bug in the Linux kernel.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;In a sense, CDN77&amp;#8217;s edge network consists of a large number of high-memory CPU servers geographically dispersed serving nginx with a bit of magic. These are used a the last point in a chain of proxies to serve content like videos to the end-user. The usual suspects could be eliminated early on in the process. The issue was geographically disperse, eliminating ISP issues. The servers were also identically configured. Even the CPU utilization returned normal, with no reported memory pressure.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432514"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;What proved even stranger is that only nginx was affected by the bug, and it only appeared on HTTP cache misses. However, nginx appeared run as expected; no delays in syscalls or other anomalies. Finally, in the Linux kernel TCP stack, a pattern begun to emerge. The kernel was clamping the window to a quarter its maximum, a feature designed to prevent network congestion. The kernel thought there was significant pressure on the TCP stack and begun throttling connections, a strange behavior given no overall system memory pressure.&lt;/p&gt;
+&lt;p&gt;Eventually, CDN77 found that the TCP memory pressure check doesn&amp;#8217;t solely depend on system memory utilization, but also cgroup memory utilization. Systemd launched its services in their own cgroup, which provides additional memory utilization features. If less than 40% of a cgroups memory can be reclaimed, it triggers the cgroup&amp;#8217;s TCP memory pressure, and throttles all its connections. This process fails to take into account the amount of memory free on the machine. A TODO all the way back from 2013 suggests taking into account the total machine memory, and since Linux 6.19, this has been fixed.&lt;/p&gt;
+&lt;p&gt;If you are using an older version of Linux and find yourself with this bug there is a quick fix. TCP connects are only throttled in non-root cgroups, so you can simply move the process to the root cgroup! In the off chance you aren&amp;#8217;t administering a complex CDN network, it was a really fun look at the debugging process of such a complex network. &lt;a href="https://hackaday.com/2026/01/15/what-happens-when-a-bug-rears-its-head-at-mach-two/"&gt;Understanding bugs in edge cases can provide us with better tools&lt;/a&gt; to understand the diaspora of bugs that pop up in our day to day.&lt;/p&gt;</description>
+      <guid isPermaLink="false">459fa70412d0fe04a4ee1dba1764bcab0707c71d6c79bed51b5ffc3a7e14d79a</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Flying an RC Plane Controlled by an Old Smartphone Mainboard - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="524" src="https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Recently [Mountain DS Lab] finally got a chance to fly an RC plane &lt;a href="https://www.youtube.com/watch?v=JMRAZjmvgWE" target="_blank"&gt;controlled by the old smartphone&lt;/a&gt; mainboard that he had &lt;a href="https://hackaday.com/2026/10/28/turning-an-old-phones-motherboard-into-an-rc-plane-controller/"&gt;previously&lt;/a&gt; cobbled together with a regular flight controller solution. This uses a custom Android application on the smartphone to provide a video link via LTE and a way to control the RC plane as long as it&amp;#8217;s within reach of an LTE cell tower network.&lt;/p&gt;
+&lt;p&gt;Before stuffing it all into an RC plane and heading off to the local airstrip, he figured that he&amp;#8217;d test some characteristics like signal strength and overall latency. Since a smartphone&amp;#8217;s metal sides are generally used as antennae, here a replacement antenna proved to be a good idea. Even with that latency for the signal was about 400 &amp;#8211; 500 ms, which is all right for a fairly stable RC airplane, but not easy for a beginner.&lt;/p&gt;
+&lt;p&gt;To improve his chances he did practice with an RC flight simulator, but despite this the first test flight wrecked the airplane. For the second try the mainboard was also swapped out for one featuring a 5G modem, which proved to have good signal strength even without a stub antenna grafted onto it.&lt;/p&gt;
+&lt;p&gt;While landing the RC plane still isn&amp;#8217;t his strong suit, the FPV feed doesn&amp;#8217;t look too terrible at this point, showing that the only thing holding him back at this point are his own RC piloting skills.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432585"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">a5c7e57820cc19b35db6ad5984267be34c034b9f13660ad3170093f3b244c3bd</guid>
+      <pubDate>Sun, 06 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>You Need Nitrous Oxide, But All You Have Is Urine - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="476" src="https://hackaday.com/wp-content/uploads/2026/12/urea_nitrous_oxide_hyperspace_pirate_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you&amp;#8217;ll also be able to perform great party tricks that your neighbors are likely to be not very enthusiastic about. In the case of [Hyperspace Pirate]&amp;#8217;s rundown of &lt;a href="https://www.youtube.com/watch?v=wf6RFPI14pc" target="_blank"&gt;how to make urine into nitrous oxide&lt;/a&gt; &amp;#8211; great as rocket oxidizer and for feuling fast cars &amp;#8211; this latter element commences with the part where you boil down the urine.&lt;/p&gt;
+&lt;p&gt;After surviving that step, you should have fairly concentrated urea from which ammonia can be created by adding sodium hydroxide (NaOH). This NaOH can be recovered from the produced Na&lt;sub&gt;2&lt;/sub&gt;CO&lt;sub&gt;3&lt;/sub&gt;, making it a reusable additive. Next, ammonia is turned into nitric acid using the &lt;a href="https://en.wikipedia.org/wiki/Ostwald_process" target="_blank"&gt;Ostwald process&lt;/a&gt;, which passes the ammonia over a hot platinum catalyst.&lt;/p&gt;
+&lt;p&gt;The following steps involve mixing this nitric acid with more ammonia to get ammonium nitrate, which when heated to 200-250 °C turns into nitrous oxide and water vapor. Although this process works, it&amp;#8217;s quite labor-intensive, with various olfactory- and explosion-risks along the way. It&amp;#8217;s probably best to just buy your nitrous oxide, barring a societal breakdown which would warrant this kind of effort.&lt;/p&gt;
+&lt;p&gt;An interesting detail is that carbon dioxide is R744 and Nitrous Oxide R744A, which strongly suggests that there&amp;#8217;s some compatibility with tanks and even refrigeration systems, but that seems like a long bet. Although with [Hyperspace Pirate]&amp;#8217;s &lt;a href="https://hackaday.com/2023/01/01/a-diy-pulse-tube-cryocooler-in-the-quest-for-home-made-liquid-nitrogen/"&gt;past work on insane coolers&lt;/a&gt;, we&amp;#8217;re not ruling anything out.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432594"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">e5c818309ca0d3da2fe0c2d173b7122f93a74d716e22329190f669042618c5d2</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Homemade Turbopump Keeps Itself from Melting - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/</link>
+      <description>&lt;div&gt;&lt;img alt="A circular brass housing is shown in the center of the image. A circular portion in the center of one face is spinning at a high speed. Six plastic hoses lead to fittings around the edge of the housing, and a larger brass pipe leads into one side." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/turbopump.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
+&lt;p class="wp-block-paragraph"&gt;Although they get less attention than such components as engines, heat shields, and valves, turbopumps are one of the hardest parts of a rocket to design. A turbopump burns a portion of the rocket’s propellants and uses the exhaust gasses to drive a turbine, which in turn drives the propellant pumps. Despite the considerable engineering challenges associated with designing such a system, [Integza] managed to &lt;a href="https://www.youtube.com/watch?v=8vW_mddwgII" target="_blank"&gt;build a miniature turbopump&lt;/a&gt; which pumps coolant quickly enough to keep itself from melting.&lt;/p&gt;
+&lt;p&gt;The biggest difficulty with designing a high-performing turbopump is simply the temperature gradient: the turbine is in contact with the combustion exhaust gasses, while on the other side of the drive shaft, the pump is in contact with cryogenic propellants; in the case of the Saturn V’s turbopumps, the difference was approximately 1,000 ℃. In spite of the thermal expansion induced by such temperatures, the various rotors, which are spinning at thousands of RPM, need to stay centered and balanced to avoid a violent self-destruction. In [Integza]’s case, matters are slightly simplified by the fluids used: rather than pumping propellant, this only pumps cooling water, and burns propane with compressed air.&lt;/p&gt;
+&lt;p&gt;Most of the assembly, including the combustion chamber and turbine, was CNC-machined out of brass, which melts at a temperature considerably below that of the exhaust gasses; thus, the water is pumped directly through the assembly at a rate calculated to keep it well within the safe range. The assembly has four main components: the combustion chamber, a stator, the turbine, and the pump. The stator sits between the combustion chamber and the turbine, and contains a series of rocket-nozzle-shaped grooves along its outer rim, which accelerate the exhaust before it passes through the turbine. Despite the lacklustre performance of a 3D-printed prototype, the final version worked well, remaining cool enough to comfortably touch even during operation.&lt;/p&gt;
+&lt;p&gt;We’ve seen a &lt;a href="https://hackaday.com/2022/04/25/3d-printed-turbo-pump-hopes-to-propel-rockets-to-the-sky/"&gt;turbopump design&lt;/a&gt; here before, though not one actually powered by combustion. Turbopumps can power more than just rocket engines; in the Saturn V’s case, the kerosene which they pumped also &lt;a href="https://hackaday.com/2024/11/11/why-the-saturn-v-used-kerosene-for-its-hydraulics-fluid/"&gt;drove the hydraulics&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">f6e85ecc2eb1868802907e340c1af8be339647b70d3b3bf3125c97dda6ccc906</guid>
+      <pubDate>Sat, 05 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>That’s Not My Forearm, It’s My Trackpad - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/someone-dragging-their-finger-across-their-forearm-while-wearing-a-compact-transceiver-array-on-their-wrist-banner.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As personal technology progresses, so too must user interfaces evolve. &lt;a href="https://spectrum.ieee.org/smartwatch-touchpad-wearable-radar-array" target="_blank"&gt;EpiPad&lt;/a&gt; is an example of how unusual and interesting the early steps in experimental new directions can be.&lt;/p&gt;
+&lt;p&gt;&lt;figure class="wp-caption alignright" id="attachment_1432523" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/someone-wearing-a-compact-transceiver-array-on-their-wristband-thumb.png" target="_blank"&gt;&lt;img alt="" class="wp-image-1432523 size-medium" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/someone-wearing-a-compact-transceiver-array-on-their-wristband-thumb.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1432523"&gt;The prototype uses an evaluation board, but the actual sensor is very small and could easily be embedded into wearables.&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
+&lt;p&gt;EpiPad is a (thankfully) non-invasive method of making one&amp;#8217;s skin behave like a trackpad. A compact millimeter-wave radar array detects finger movements accurately enough that the forearm can be used as a touch interface. It can even track multiple fingers, and accurately detects taps and presses.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://dl.acm.org/doi/10.1145/3810191" target="_blank"&gt;The research paper&lt;/a&gt; details the whole system but it boils down to the sensor having a good view of the forearm with no clothing in the way, and good signal processing to make sense of the readings.&lt;/p&gt;
+&lt;p&gt;The prototype seems to use an &lt;a href="https://www.infineon.com/evaluation-board/DEMO-BGT60TR13C" target="_blank"&gt;Infineon BGT60TR13C evaluation board&lt;/a&gt; worn on the wrist and aimed toward the forearm, but the mmWave sensor itself is very small and could in theory be built right into a smartwatch. After all, one of the things that led to this research was the observation that people are less accurate in general and make more errors when using the relatively small area of a smartwatch as a touchscreen.&lt;/p&gt;
+&lt;p&gt;We&amp;#8217;ve seen mmWave radar used to make &lt;a href="https://hackaday.com/2023/03/23/smart-occupancy-sensor-knows-all/"&gt;smart occupancy sensors&lt;/a&gt;, but the technology has also been shown to be perfectly capable of &lt;a href="https://hackaday.com/2017/01/24/millimeter-wave-radar-tracks-gestures/"&gt;tracking small human gestures&lt;/a&gt;. EpiPad shows it&amp;#8217;s entirely possible to use a single sensor to make fingers on one&amp;#8217;s forearm feel like using a regular touchpad.&lt;/p&gt;</description>
+      <guid isPermaLink="false">5bdcc6188f157de8df07e207b1c7cce0736ce17380134c6a0f016904f4fcfec0</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:58 +0000</pubDate>
+    </item>
     <item>
       <title>FreeBSD Removes i386. Will Anyone Notice? - Hack a Day</title>
       <link>https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/</link>
@@ -56,6 +128,110 @@
 &lt;p&gt;Meanwhile, the circuit simulator we&amp;#8217;ve probably seen most of here over the years is &lt;a href="https://hackaday.com/2024/04/13/delays-and-timers-in-ltspice-no-555/"&gt;LTspice&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">c93718f82ad4f1ec0583ebd4340a099cb177dca21fbe5d3dc5e9dce61cc253e6</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - mesa verde - computers are bad</title>
+      <link>https://computer.rip/2026-12-05-advent-5.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;There are 27 UNESCO World Heritage Sites, and my local loyalties require me to
+note that there are three in New Mexico—the most of any state in the union.
+We're not talking about any of those today, though. Our subject is close to the
+state line, but still decisively in Colorado: Mesa Verde National Park.&lt;/p&gt;
+&lt;p&gt;Mesa Verde is located on a high plateau in the southwestern corner of Colorado.
+In 1854, a Mormon missionary by the name of William D. Houghton was exploring
+the region in the interest of proselytizing to the Navajo. Along the way, he
+happened across a set of ancestral Puebloan ruins. The ancestors of today's
+Pueblo people occupied the area as early as 10,000 years ago, but started to
+build structures close to 500 CE. The Four Corners region saw extensive
+construction of stone structures, often very impressive in their size and fine
+detail, around 1000 CE. Houghton's discovery was the first of many.&lt;/p&gt;
+&lt;p&gt;In 1889, ruins at Goodman Point became the first archaeological sites to receive
+protection from the federal government. The surrounding land was withdrawn from
+the homestead acts then in effect, reserving it as federally managed land for
+purposes of historical preservation. That precedent, and the motivated group of
+local archaeology advocates who had lobbied for it, opened the door to more and
+more national parks and monuments preserving ancient Southwestern history.&lt;/p&gt;
+&lt;p&gt;The many ruins on Mesa Verde were known to the Spanish by the 18th century, but
+various political and geographical happenings meant that it was not pursued as
+an archaeological site until the 1880s. Growing interest in ancient history
+combined with the inertia from the discoveries and protective measures at
+what is now Hovenweep National Monument to encourage a more systematic search
+for such historic sites. Around 1885, a few different events converged: a
+rancher became aware of a huge cliff dwelling in the area, a journalist
+discovered several ruins on the Mesa and wrote about them, and a Swedish
+explorer published a book about the Mesa.&lt;/p&gt;
+&lt;p&gt;The reporter in particular, Virginia McClurg, made a career of advocating for
+archaeological protection. She organized a considerable political campaign, one
+that became especially important as word of Mesa Verde spread. Some of the ruins
+began to disappear, piece by piece, victims of the looters that make up an
+unfortunately important part of Southwestern history. Some of these &amp;quot;curio
+merchants&amp;quot; went as far as demolishing the walls of ancient structures to gain
+access. The scale of the destruction by looters, especially clear at sites
+nearer to highways like Homolovi, motivated the 1906 Antiquities Act. This act
+was imperfect, but it did create the framework that lead to today's National
+Monuments, and to the 1979 Archaeological Resources Protection Act which
+established our modern federal criminal penalties for looting of ancient sites.&lt;/p&gt;
+&lt;p&gt;That same year, 1906, President Roosevelt established Mesa Verde National Park.
+Over the following twenty years, anthropologists and Civilian Conservation Corps
+crews came together to stabilize and protect the mesa's many ruins. It has been
+called the largest archaeological program in US history, and that was in
+reference to just one part of the park.&lt;/p&gt;
+&lt;p&gt;Mesa Verde's history becomes complex, especially politically, and I will not try
+to cover it in a thorough manner. Suffice to say that Mesa Verde was managed
+like national parks of the era, with a concessionaire and a hotel and a general
+bent towards Santa Fe Railroad-aligned tourism, which led to more than a few
+different lines of conflict with the indigenous people that had claim to the
+Mesa as not just history, but &lt;em&gt;their&lt;/em&gt; history.&lt;/p&gt;
+&lt;p&gt;That is, I think, enough of the history. Despite this being a historic site,
+indeed an &lt;em&gt;ancient&lt;/em&gt; site, much of my interest in it is grounded in the present.
+Mesa Verde has incredible cliff dwellings, mostly accessible only by
+ranger-guided tours. These are a mandatory stop for anyone visiting the area,
+and the most famous attraction.&lt;/p&gt;
+&lt;p&gt;I am most interested, though, in the &amp;quot;mesa-top&amp;quot; sites. These are not cliff
+dwellings, but fairly ordinary stone buildings, built a bit like apartment
+complexes on the level ground up top.&lt;/p&gt;
+&lt;p&gt;On Wetherill Mesa, named for the Wetherill family who both ranched there and
+played a significant role in the preservation of the ruins, there is a big
+curving parking lot leading to a small set of trails. This is a place to spend
+some time to wander: out on the mesa, along the well-maintained path, there is
+a series of tan sheet metal buildings.&lt;/p&gt;
+&lt;p&gt;These are not ancient ruins. They were built in the 1980s, repetitions of a
+standardized design developed by the Park Service to protect the ruins from the
+weather. Unlike examples at, say, Chaco Canyon, the Mesa Verde buildings used
+dirt and mud in their construction. Once exposed to the rain by excavation, and
+without their original roofs, they began to erode away. The modern shelters are,
+themselves, representative of a long history of construction. The first such
+shelters, made of wood, were erected as early as 1919. As more sites were
+covered, the designs evolved as well, with a variety of designs including
+mid-century precast concrete still on display.&lt;/p&gt;
+&lt;p&gt;To say that they are on display, of course, does an injustice to what they
+protect. The main cluster of shelters on Wetherill Mesa cover the Badger House
+community, a set of smaller buildings dated to around 650 CE. It's a
+neighborhood, essentially, of partially buried pithouses expanded by square
+rooms. They are so well preserved as to feel very material: real places, where
+real people lived. You might look out across the mesa and put yourself in their
+shoes, taking in the landscape. Or you might not: the shelters have rolling
+sheet metal walls, or heavy vinyl curtains depending on the design. They're
+closed in winter for protection from wind and driving rain, and open in summer
+to give visitors a better view.&lt;/p&gt;
+&lt;p&gt;In the early 2000s, a series of wildfires swept across the mesa. They damaged
+structures, ancient and modern alike, and killed just about every tree around.
+Wetherill Mesa is now almost completely shadeless, a situation that makes the
+original shelter architect's plans ironic: they are intentionally low slung,
+at the cost of low ceilings but the upside that they were not supposed to be
+so conspicuous, hidden behind the short trees that once dotted the mesa.&lt;/p&gt;
+&lt;p&gt;This is what fascinates me about Mesa Verde: it doesn't take a dive into its
+history to see that there is tension, interaction, &lt;em&gt;conversation&lt;/em&gt; between some
+of the most ancient architecture this continent has to offer, and the work of
+the National Park Service with conflicting goals of ready access and
+archaeological preservation.&lt;/p&gt;
+&lt;p&gt;When you walk across the mesa, it &lt;em&gt;feels&lt;/em&gt; like a strange world, one in which
+something ancient has been covered, contained, by modern engineering. And that's
+the truth, it's exactly what has happened.&lt;/p&gt;</description>
+      <guid isPermaLink="false">37aaff03448b4de9f3821dad2133078cfed2c59b5907937eee495f132423607b</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch - Hack a Day</title>
@@ -3680,527 +3856,6 @@ if v0 != 0 then jump wait
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">5020d8241375062bd6493bbebc75f2227310807a40c38e5f15eeb27b372d0fdd</guid>
       <pubDate>Sun, 25 Oct 2026 08:00:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pushing Bluetooth out to 12 Kilometers - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/24/pushing-bluetooth-out-to-12-kilometers/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/long-range-bluetooth-feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Bluetooth is a short-range protocol that&amp;#8217;s great for peripherals and finding your keys, but it&amp;#8217;s limited range is mainly a product of how it&amp;#8217;s usually implemented. A&lt;a href="https://www.youtube.com/watch?v=sOsF7us_F2I" target="_blank"&gt; recent video from [nktbuilds] demonstrates this&lt;/a&gt; by extending its range out to 12 kilometers, or around 7.5 miles.&lt;/p&gt;
-&lt;p&gt;The secret is twofold: one is the antenna, a parabolic unit that captures far more than the dinky dipole in your phone. The other is a very sensitive receiver with a much lower noise floor. What you won&amp;#8217;t see here is any extra power than you get stock out of one of those generic coin-sized Bluetooth tracker tags. It&amp;#8217;s kind of obvious, in retrospect: grab more signal, lower your noise floor, and get a better result. Still, it certainly wasn&amp;#8217;t obvious it would work out to 1200 m, and it&amp;#8217;s an impressive feat by [nktbuilds]. We&amp;#8217;re going to have to keep it in mind next time we lose our keys.&lt;/p&gt;
-&lt;p&gt;Of course this doesn&amp;#8217;t mean you should jump to Bluetooth for distance communications. You&amp;#8217;re still better off sticking with something like LoRA for that, especially since it&amp;#8217;s &lt;a href="https://hackaday.com/2023/09/15/new-lora-distance-record-830-miles/"&gt;good to hundreds of miles&lt;/a&gt; if you can get line-of-sight &amp;#8212; or &lt;a href="https://hackaday.com/2018/02/22/at-71572-km-you-wont-beat-this-lora-record/"&gt;even tens of thousands&lt;/a&gt; with the right setup.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354513"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">fa371283966b6bc6ecf4b210376342d4709c8126ce9a88e9c20c5ff5304b77de</guid>
-      <pubDate>Sun, 25 Oct 2026 05:00:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Remembering the Weirdest Nintendo DSi Accessory - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/24/remembering-the-weirdest-nintendo-dsi-accessory/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/What-if-the-DSi-Camera-was-good_-0-1-screenshot-1.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Nintendo DSi was released in November 2008, and boasted a new feature not formerly seen on the brand&amp;#8217;s handhelds—it had two cameras, inside and outside. It let the console take photos, a feature rather fitting given it was an era in which phone cameras had become the norm. Only, it wasn&amp;#8217;t so good out of the box. However, [gavff] recently found an accessory from way back when &lt;a href="https://www.youtube.com/watch?v=ISbKZG5EaN8" target="_blank"&gt;that aimed to make the DSi&amp;#8217;s camera somewhat more capable.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;For some reason, the console accessories company Nyko decided that that the Nintendo DSi deserved an 8x optical zoom lens. Never mind that the console&amp;#8217;s cameras were limited to a resolution of just 640 x 480 pixels, it was deemed important that the handheld have the ability to capture images of things that were somewhat farther away. The lens mounted to a specially-designed case that fit around the original DSi&amp;#8217;s shell. It&amp;#8217;s not particularly clear what the intended use case was, but if you wanted to expand the capability of your DSi camera, this was one way to do it. You could get some pretty sharp photos if you knew what you were doing, as [gavff] demonstrates in the video.&lt;/p&gt;
-&lt;p&gt;The video then takes things farther, putting an even larger, sillier telescopic camera lens on the DSi. [gavff] used it to capture a photo of the Moon, with the benefit that unlike modern smartphones, there&amp;#8217;s no AI faking the results. The video also touches on the goofy Mad Catz flash accessory that used the DSi&amp;#8217;s charge port.&lt;/p&gt;
-&lt;p&gt;We love seeing &lt;a href="https://hackaday.com/2025/12/19/attach-a-full-size-lens-to-a-tiny-camera/"&gt;silly lenses on cameras that were never supposed to host them&lt;/a&gt;. Also, isn&amp;#8217;t it wonderful that our ancient &amp;#8220;Nintendo DS Hacks&amp;#8221; category is getting some love again after all this time? We&amp;#8217;ve actually published &lt;a href="https://hackaday.com/2026/06/18/nintendo-ds-port-of-super-mario-64-released-with-multiplayer-support/"&gt;a &lt;em&gt;bunch&lt;/em&gt; of DS hacks this year.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354303"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">96f97c55d23616bbb6b660297cd31d4a381bf0c785827ecb20b7cbc2c1e50a64</guid>
-      <pubDate>Sun, 25 Oct 2026 02:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>lighting the skies - computers are bad</title>
-      <link>https://computer.rip/2026-10-25-searchlights.html</link>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;Someone stated in the early days of the war, a feeling that was reciprocated
-by the soldier in khaki and the sailor in blue, that a mechanical device would
-be the determining factor in ending the world conflict, favorably, of course,
-for the United States and her allies. &lt;sup class="footnote-ref" id="fnref-1"&gt;&lt;a href="#fn-1"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;One of my common topics is the history of &lt;a href="https://computer.rip/2025-06-19-hydronuclear-testing.html"&gt;nuclear&lt;/a&gt;
-&lt;a href="https://computer.rip/2023-11-04-nuclear-safety.html"&gt;weapons&lt;/a&gt;. The &amp;quot;atom bomb&amp;quot;
-is a rich vein of history because its impact has been as much cultural as
-technical. Dramatic depictions like Christopher Nolan's &lt;em&gt;Oppenheimer&lt;/em&gt; have
-recently enforced, perhaps even revived, the perception of nuclear weapons as an
-innovation that forever changed warfare. More quietly, historians and
-strategists tend to wonder if that is still true today, or if it was ever as
-true as was supposed—the conventional firebombing of Tokyo probably claimed as
-many victims as the nuclear attacks on Hiroshima and Nagasaki, for example.
-Besides, it's not unusual to hear people overstate the significance of nuclear
-weapons to WWII in a way that is obvious with a brief inspection of the
-timeline. The technology became available only very late in the war, and for
-that reason if no other, it must have had less of an impact on the outcome than
-other revolutionary wartime developments like radar.&lt;/p&gt;
-&lt;p&gt;Why is it that radar, a complex technology that fundamentally changed the
-landscape of aerial combat, seems so pedestrian? Perhaps because the technology
-has far more non-military applications, and so is more familiar to our everyday
-lives. Perhaps because the development of radar was scattered between countries
-and institutions without the involvement of such intriguing figureheads as J.
-Robert Oppenheimer (although one wonders if this is because we have not looked
-as close; certainly radar figures like Henry Tizard had colorful lives as well).
-Perhaps because radar just isn't as exciting: it does not put on anything like
-the show of a nuclear detonation.&lt;/p&gt;
-&lt;p&gt;Today, we consider another such step in military technology. This is an
-invention that forever changed the battlefield, and it's one that &lt;em&gt;does&lt;/em&gt; put on
-a show. In fact, that has become the technology's main purpose. From the 1870
-siege of Paris to the modern used car lot, searchlights have marked many of
-history's great conflicts—and great deals.&lt;/p&gt;
-&lt;p&gt;The concept of electric light has been known since the very early 19th century.
-An electric arc lamp, or at least one of their ancestors, was demonstrated in
-1806. Because of the widely known story of Thomas Edison's incandescent lamp,
-most people know that electric light had a very difficult journey from idea to
-practical device. That path was not as simple as what we are taught in schools:
-besides the several other inventors with a good claim to the lightbulb,
-incandescent lights were just one of a few technologies that developed in
-parallel.&lt;/p&gt;
-&lt;p&gt;Before controlled incandescence, the principal form of electric light was still
-an arc. Arc lamps also did not fall to incandescent bulbs as quickly as you
-might think. Arc lamps remained the preferred choice for very bright, high-CRI
-lighting into the mid-20th century, and reached what will likely remain their
-ultimate form in the late 1960s, as the 15 kW Xenon arc lamps used by &lt;a href="https://computer.rip/2025-06-08-Omnimax.html"&gt;IMAX
-projectors&lt;/a&gt;. Along the way, arc
-lamps displaced many of the early forms of artificial lights: Oxy-hydrogen
-candles, known as &amp;quot;limelights,&amp;quot; fell out of theatrical use. &amp;quot;Moonlight towers&amp;quot;
-began the displacement of gas lights for street lighting.&lt;/p&gt;
-&lt;p&gt;And the military—the military readily adopted this new form of reliable,
-practical, powerful lighting.&lt;/p&gt;
-&lt;h2&gt;Calling In Light&lt;/h2&gt;
-&lt;p&gt;The effect of artificial lighting on military tactics could fill a book. I will
-focus on one narrow part of this story, but it will be helpful to set the stage
-with a few of the earlier developments. For much of the pre-electricity era of
-military history, artificial lighting was mostly a disadvantage. Fires, torches,
-and other practical sources of light were bright enough to reveal one's location
-but not bright enough to search anyone else out. Ironically, the main interest
-that military researchers had in light was often to suppress or conceal it.&lt;/p&gt;
-&lt;p&gt;The chemical light technology developed for theaters and displays had promise,
-though. One of the first recorded uses of a powerful light for a military
-venture (and, as far as I can tell, the very first recorded use of a
-searchlight) came in the context of the American Civil War. The Union Navy
-sought to economically attack the Confederacy by maintaining a persistent
-blockade on southern ports; the Confederacy sought to maintain trade, often by
-sending out &amp;quot;blockade runners&amp;quot; under cover of night. A Union ship, perhaps
-frustrated by firing aimlessly into the dark, improvised: a theatrical light
-was mounted to a crude reflector, forming the first naval searchlight. It wasn't
-a very good one, it was dim and unfocused and the sailors struggled even to keep
-it lit under maritime conditions. It was good enough, though. By first following
-the sound, and then casting the light, the Union ship was able to engage the
-Confederate vessel even on a moonless night. Amusingly, while this incident is
-widely described in histories of military signals and lights, I have found none
-that state the outcome. Perhaps it was unfavorable to the victors.&lt;/p&gt;
-&lt;p&gt;Electric arc lamps were far more suitable to military use: simpler to operate
-(although not as simple as we might today expect), more flexible in their
-placement, and by the end of the Civil War brighter. The 1870 Siege of Paris,
-part of the Franco-Prussian War, was a bellwether in the history of military
-aviation. Cut off on the ground, the French made extensive use of balloons (a
-technology they had pioneered in the 18th century) to move people and mail. In
-the process, several records for aerial travel were set. The French enjoyed air
-superiority and had little need for air defense, but the situation on the ground
-was much more troublesome. Prussian forces mounted lengthy artillery
-bombardments, causing devastation limited mostly by the range of their cannons.
-For the soldiers manning Paris's fortifications, it was important not only to
-keep attackers outside of the city, but to keep them as far away as possible.&lt;/p&gt;
-&lt;p&gt;Paris, not for nothing known as the &amp;quot;City of Light,&amp;quot; had seen demonstrations of
-arc lamps back to 1850. The invention of the arc regulator (which advanced the
-carbon rods to keep the arc intact) and improved batteries made the lights more
-practical by 1870, and during the early days of the siege &amp;quot;electricians&amp;quot; were
-hastily recruited to the city's defense. They manned a variety of arc lamps
-installed around the city, limiting the cover of darkness for nighttime
-assaults. At the summit of Montmartre hill, a position with a clear view over
-one of the most vulnerable parts of the city's defense, they installed one of
-the most impressive lights ever built. Not only was it larger than the others,
-it could operate for longer: the power supply was not a battery, but a dynamo
-powered by a steam engine. Besides that leap into modern design, the Montmartre
-light also presents an early example of &amp;quot;tipping and cueing&amp;quot; in intelligence
-gathering. French intelligence agents, having caught wind of a surprise attack,
-sent a message to Montmartre where the light's skilled operators aimed it by
-heading and elevation before applying power to catch the enemy in quite a
-compromising position.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Searchlight demonstration at the Pan-American Exposition" src="https://computer.rip/static/img/searchlight/1.png" /&gt;&lt;/p&gt;
-&lt;p&gt;A decade later, the military searchlight had become a standard technology. The
-Royal Navy regularly equipped ships with dynamo-powered, carbon-arc searchlights
-starting around 1882. They found that, besides their role in aiming weapons,
-searchlights could be something of a weapon on their own. Aiming searchlights
-back at coast defense artillery positions not only exposed them to incoming
-fire, it also dazzled the gunners and frustrated their efforts to accurately aim
-at the ships. This principle was memorably demonstrated by a 1903 US joint
-maneuver exercise, in which the Navy's Atlantic Fleet mounted a simulated attack
-on Long Island Sound. All together, on cue, the ships trained their searchlights
-on the main defensive battery at Fort Michie. The soldiers at the fort didn't
-manage a single shot, they were so blinded by the lights—and limited in their
-ability to even move around the battlements, since they could so plainly be seen
-(and fired upon).&lt;/p&gt;
-&lt;p&gt;As the military developed searchlights, they were quickly applied to civilian
-use. Limited availability of electricity, and limited need for such powerful
-lighting, meant that searchlights wouldn't yet become part of the urban
-landscape. They were reserved for special events, especially those with an
-emphasis on technical demonstrations. Of course, such events were bounteous around
-the turn of the century in the form of various world fairs and expositions.
-Perhaps the first use of searchlights as a device for entertainment came at the
-1893 Chicago World's Fair, which was extensively lit by electricity. A total of
-17,000 horsepower of steam engines (so, yes, presumably steam horsepower, a
-curiously different unit from the one we are familiar with today) powered
-thousands of arc lights.&lt;/p&gt;
-&lt;p&gt;Most of these were for illuminating the fairgrounds and its many monuments, but
-some were installed for the sake of light itself. On the roof of the Liberal
-Arts Building, a searchlight claimed to be the most powerful yet made could
-light a newspaper well enough to comfortably read at a distance of eight miles.
-Of course, it was more than just a book light—it was a way to attract attention.
-Unlike the military context, civilian searchlights were deployed specifically to
-be seen. Rooftop searchlights became a common feature of large expositions, and
-by lazily searching the sky they established an atmosphere while guiding
-curious onlookers to the site of the event.&lt;/p&gt;
-&lt;p&gt;Even this early, it was known that searchlights could be a powerful form of
-advertising. At the Chicago World's Fair, the upstart Cloud Projector Company
-demonstrated a searchlight with a lens system that could focus a slide onto
-the cloud layer. It was literally a cloud projector, in the modern sense, and
-giant words floating ethereally in the sky announced the fair's upcoming special
-events.&lt;/p&gt;
-&lt;p&gt;In 1901, the Pan-American Exposition was underway at Niagara. Among the
-attractions was a demonstration of electrical arcs produced by a 40 kV
-transformer recently installed at the Niagara Falls power station. Alongside
-that light show, a second, more controlled form of arc was displayed:
-searchlights. These were described as an application of military technology,
-and specifically of military &lt;em&gt;signaling&lt;/em&gt; technology. Searchlights were installed
-atop the &amp;quot;Electric Tower&amp;quot; at the exposition grounds, and at a viewing tower
-erected at Niagara Falls proper. At night, the two lights—22 miles apart—were
-each plainly visible from the other tower. The military was, of course, well
-aware of this potential use and as soon as searchlights had been installed on
-Navy ships they came into use as a means of communication.&lt;/p&gt;
-&lt;p&gt;Extensive newspaper coverage of the Exposition means that we know more details
-of these machines. The searchlights used for the tower demonstrations had 30&amp;quot;
-reflectors, and consumed 80 amps at about 50 volts for 4 kW give or take. This
-was indeed a very bright light for the time, and at the Exposition, the
-searchlights were swung around among various targets. &amp;quot;As the beams of the
-projectors sweep across country,&amp;quot; &lt;em&gt;The Virginian-Pilot&lt;/em&gt; wrote, &amp;quot;the residents of
-the villages and country places will enjoy the illumination.&amp;quot; Excitement for the
-lights was such that newspapers throughout the region published Morse code
-tables, in the hope that anyone in the region could decipher news bulletins that
-were sent from the signal lights.&lt;/p&gt;
-&lt;h2&gt;Watching the Skies&lt;/h2&gt;
-&lt;p&gt;Electric light is far from the only invention to make a dual appeal to spectacle
-and the military. From the Wrights' first controlled flight in 1903, it only
-took about seven years for the Navy to envision the aircraft carrier. The 1911
-Italo-Turkish war featured armed biplanes, and as the hostilities of the First
-World War opened the US Army flew airplanes into Mexico, in pursuit of Pancho
-Villa. In 1915, the Austro-Hungarian Aviation Troops bombarded the Serbian city
-of Kragujevac from biplanes. Serbian soldiers fired on them with small arms, but
-had no success. A private, though, got a lucky shot with an artillery gun. This
-was the first instance of ground-air combat, and the first use of air defense.&lt;/p&gt;
-&lt;p&gt;By the latter part of WWI, aircraft were in routine use as both bombers and
-fighters. One tended to lead to the other: our 1915 takedown notwithstanding,
-bombers and reconnaissance planes enjoyed almost complete freedom of the skies in
-the first few years of the war, until Germany's fighters presented meaningful
-resistance. Ground-based air defense lagged behind, but in an interesting turn
-of aviation history, the held-over use of tethered balloons as observation
-posts provided a key motivation for improved anti-air artillery. These balloons
-were conspicuous and almost defenseless, so ground-based escorts accompanied
-them.&lt;/p&gt;
-&lt;p&gt;Balloons—and in the case of the Germans, Zeppelins—remained an important part of
-WWI air units. Besides their ability to hang around for an extended period of
-time, airships could carry much larger payloads than early bombers. Zeppelins
-occasionally loomed over London, raining down the era's most sophisticated
-destruction, from 1915 to 1917. These lumbering vessels had their
-vulnerabilities, though. Big, slow, and flammable, they were easy to take out
-with artillery fire if you could spot them. German air raids were conducted at
-night, and by the end of the war Zeppelins were being painted a non-reflective
-black.&lt;/p&gt;
-&lt;p&gt;By 1916, a network of 258 searchlights across England hunted the skies for
-airships. There were as many anti-aircraft guns, using the pencil-beams of the
-searchlights as aiming guides. Air defense was so new at the time that little
-military doctrine had developed around it, and Britain's first searchlight units
-were found in the Royal Engineers. As in France, the searchlight
-operators were known as electricians, specifically the Electrical Engineers.&lt;/p&gt;
-&lt;p&gt;These units had actually formed prior to the outbreak of WWI, for the purpose of
-coastal defense. None other than Chief Scout Lieutenant-General Robert
-Stephenson Smyth Baden-Powell (yes, the 1st Baron Baden-Powell) had improvised
-the use of a chemical searchlight to keep ships away from a besieged town during
-the Second Boer War; the Electrical Engineers had relieved the use of chemical
-lights in South Africa when they arrived with arc lights. By 1914, the
-Electrical Engineers had six companies in London as part of the Territorial
-Army. With the outbreak of the World War they were immediately put into service,
-as were other Anti-Aircraft Searchlight companies across Britain. Soon, other
-companies were deployed closer to the front in Europe.&lt;/p&gt;
-&lt;p&gt;1910s carbon arc search lamps were not always easy to operate. Most military
-searchlights by that time were built on the back of trucks, with combustion
-engine dynamos as a power supply. A typical WWI searchlight unit had three
-lights, five trucks, and 28 soldiers. Searchlight units became a natural home
-for other air defense technologies then under development, so that by the end of
-the war some units had acoustic reflectors (for detecting aircraft by sound) as
-well.&lt;/p&gt;
-&lt;p&gt;One of the lessons learned during the First World War was that searchlights were
-quite flexible. Portable searchlights could be used for air-defense, or could be
-positioned on a hill to light the battlefield (and even dazzle attackers). A
-technique called &amp;quot;artificial moonlight&amp;quot; took advantage of the enormous output of
-carbon arc lamps by pointing a searchlight up at clouds and letting the clouds
-reflect the light back to earth. This dim illumination could help an infantry
-unit move at night; commanders had the moon on demand.&lt;/p&gt;
-&lt;p&gt;On the other hand, searchlights were vulnerable. Experiments in mounting
-searchlights on airships to light the ground were of limited success, the
-lights made the position of the airship obvious and it would quickly be shot
-down. Similarly, as air-ground combat techniques evolved, searchlights became
-the first target for incoming enemy aircraft. Destroying the searchlights meant
-that anti-air guns were firing blind.&lt;/p&gt;
-&lt;p&gt;Even after the First World War established searchlights as a defensive
-technology—their sweeping beams portending destruction—the public didn't lose
-its affection for a bright display. In an apparent homage to the use of arc
-lamps for both stage plays and film projectors, Hollywood's Egyptian Theater
-had searchlights atop its facade from its opening day. Perhaps inspired by the
-1895 installation of an ex-Chicago World's Fair searchlight in Pasadena, the
-Egyptian Theater's lights announced premieres by sweeping the sky—promotional
-searchlights learned from air defense, and ironically, the post-WWI fashion for
-major events was to aim lights upwards, rather than downwards at terrain as had
-predominated before the war.&lt;/p&gt;
-&lt;p&gt;Grauman extended the concept to his other theaters, with both permanent and
-portable lights often used at the Chinese Theater. In 1930, for the opening of
-Howard Hughes's &amp;quot;Hell's Angels,&amp;quot; 200 searchlights lined Hollywood Boulevard.
-The scene could have easily been mistaken for a major air raid, but instead it
-became part of Hollywood culture. Three years later, 20th Century Pictures
-adopted its memorable emblem, surrounded by beams of light.&lt;/p&gt;
-&lt;p&gt;Hollywood's searchlights spread beyond just theaters. In 1931, Fisher Motors
-De Soto-Plymouth on Hollywood Boulevard opened under sweeping lights.
-Auto dealerships always wanted attention, and searchlights were the perfect
-combination of electrical modernity, show business spectacle, and mystery.&lt;/p&gt;
-&lt;h2&gt;Synchro Searchlights&lt;/h2&gt;
-&lt;p&gt;Searchlight technology advanced incrementally between the First and Second World
-Wars. Carbon-arc lamps remained the underlying technology, but features like
-automatic carbon regulators (that &amp;quot;fed&amp;quot; the carbon rods towards the arc as they
-burned away) and foot switches for easy control became standard. A common
-searchlight at the beginning of WWII might range from 8 to 24 kW, and by the
-end of the war the largest units reached over 100 kW.&lt;/p&gt;
-&lt;p&gt;The greater innovation of that war was the integration of searchlights into
-electromechanical fire control systems. New electrical technology, specifically
-a clever device called a &amp;quot;synchro&amp;quot; or &amp;quot;selsyn,&amp;quot; revolutionized searchlight
-units. A synchro is a way of electrically transmitting a position. Two devices,
-similar to AC motors, are coupled by a three-phase circuit such that rotating
-one will rotate the other in proportion. The two &amp;quot;ends&amp;quot; of the synchro will
-always have the same relative position, so that by putting a synchro transmitter
-in one place and a synchro receiver in another, you can remote control the
-position of a device like a searchlight.&lt;/p&gt;
-&lt;p&gt;Synchros were immediately applied to &amp;quot;distant electric control,&amp;quot; still a common
-term in marine searchlights. One of the main problems with the searchlight has
-always been its tendency to attract enemy fire. Early searchlights often had
-two operators sitting on chairs to the back or side, cranking wheels for azimuth
-and elevation. These two operators were often killed early in the engagement. By
-the use of distant electric control, a searchlight's operators could hide some
-distance from the searchlight or even operate it from a fortified position like
-a bunker. This turned out to be a superior way of using a searchlight anyway:
-operators directly beside later searchlights were practically blinded by the
-light reflected back by dust and vapor in the air. An operator some distance to
-the side had a much easier time seeing what was at the end of the beam.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="British Searchlight Control Radar" src="https://computer.rip/static/img/searchlight/2.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;Many US air defense searchlights offered a backup, as well: a control crank at
-the end of a metal arm, called an extended hand control. Were the electrical
-control system to fail, a searchlight operator could at least stand ten or so
-feet off to the side and be that much further from incoming fire. Practical use
-of searchlights for air defense by WWII required adaptation to the better
-ground-attack capability of aircraft. Searchlights might be stored in a concrete
-bunker and rolled out on tracks for use, by soldiers who would quickly retreat
-from the searchlight to a hidden control point. If the searchlight was struck,
-the operators at least survived, and a well-equipped unit would have a second
-light ready to go. The purpose of the concrete searchlight shelters was mostly
-to ensure that a &amp;quot;spare&amp;quot; searchlight would survive the shrapnel from an attack
-on the one in use.&lt;/p&gt;
-&lt;p&gt;The synchro could also integrate searchlights with other air defense equipment.
-Early in WWII, radar had not yet been fielded, and acoustic locators remained
-the state of the art. But they were now part of a unified system: two operators
-on a set of acoustic listening horns would spin cranks to adjust horizontal and
-vertical position until the sound of an airplane's engines was loudest. By
-synchros, this position was transferred to a searchlight control station. These
-stations resembled a large pair of binoculars on a sort of articulated mount.
-The base of the control station had readouts for the azimuth and elevation from
-the acoustic locator, and the operator started by turning wheels to aim the
-remote searchlight where the locator indicated an aircraft should be present.&lt;/p&gt;
-&lt;p&gt;Once the aircraft was caught in the beam, the searchlight operator threw a
-transfer switch that placed the searchlight under control of the synchros in the
-articulations of the binocular mount. From this point on, they tracked the
-aircraft through the binoculars, and the searchlight followed automatically.
-The azimuth and elevation from the binoculars could be sent by yet other
-synchros to readouts at an anti-air control station or even directly to a firing
-computer that aimed guns.&lt;/p&gt;
-&lt;p&gt;All of this required adjusting for the different locations of each of these
-components. A combination of old fashioned fire control techniques (placing each
-station along a common base line) and analog computers did that trick, already
-well-established technologies since similar computations were needed to aim guns
-in consideration of gravity and wind.&lt;/p&gt;
-&lt;p&gt;Speaking of a common baseline, it is also worthwhile to discuss the use of
-searchlights in coast defense during WWII. For a period of the war, the US
-feared a naval attack, particularly on the West Coast. Similar systems were
-widely deployed for firing artillery at attacking ships. A set of observation
-stations, placed along a common baseline, took azimuth readings to enemy ships.
-Those readings were reported by messenger, and later transmitted by synchros, to
-a plotting room where a mechanical and later analog computer determined the
-position of the ship. Yet other computers, at fire control points, determined
-how to aim the guns.&lt;/p&gt;
-&lt;p&gt;Because this whole system relied on baseline stations visually spotting ships
-through theodolites, it was much less effective at night. Searchlights were
-added to many installations, remote controlled by synchros from the baseline
-stations. Like the azimuth-indicating spotting scopes, two searchlights trained
-on a ship from a well-surveyed baseline gave enough information to compute a
-firing solution.&lt;/p&gt;
-&lt;p&gt;Advancing technology obsoleted the whimsical acoustic locating horns. Infrared
-heat detectors, looking much like searchlights but operating more or less in
-reverse, were the first electronic means of detecting aircraft in the night.
-They soon gave way to the first radar sets. The SCR-268, introduced in 1940, was
-the US Army's first fielded radar system. Its huge beam antenna had three
-operators on a bench hanging from the back, spinning cranks to adjust the
-antenna position until oscilloscopes showed the strongest possible return. The
-SCR-268 was a drop-in replacement for the acoustic locators in searchlight
-units, but it was far more effective. Skilled radar operators could place an
-aircraft accurately enough that it was centered in the searchlight beam before
-the light was turned on. Besides giving enemy pilots quite a surprise, this
-gave them little time to evade or return fire before anti-aircraft guns were
-zeroed in from the searchlight.&lt;/p&gt;
-&lt;p&gt;The British developed a more refined version of the SCR-268 called the
-Searchlight Control Radar. It is notable for its far more compact design, small
-enough that its antennas were mounted directly to the searchlight under control.
-The result is almost cyberpunk, a 1.5 meter light bristling with antennas,
-operators hanging from the sides. The SLC is said to have raised the chances of
-spotting an inbound aircraft with the searchlight from 1% to 90%.&lt;/p&gt;
-&lt;div class="beg"&gt;
-&lt;hr /&gt;
-&lt;p&gt;I put a lot of time into writing this, and I hope that you enjoy reading
-it. If you can spare a few dollars, consider &lt;a href="https://ko-fi.com/jbcrawford"&gt;supporting me on
-ko-fi&lt;/a&gt;. You'll receive an occasional extra,
-subscribers-only post, and defray the costs of providing artisanal, hand-built
-world wide web directly from Albuquerque, New Mexico.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;/div&gt;
-&lt;p&gt;Consider a typical World War II searchlight, the GE Model 1942, introduced the
-year that its model number suggests. This 60&amp;quot; searchlight came on a trailer,
-with a second trailer up to 600 feet away for the 12 kW diesel power plant and
-the control station up to 300 feet away. What we might now call accessory
-interfaces allowed the searchlight to receive synchro signals from a locator
-and send them to a firing computer. These searchlights still required quite a
-bit of maintenance, and they provided features to ease that work, like a work
-light inside the searchlight drum for replacing the carbon rods.&lt;/p&gt;
-&lt;p&gt;The Second World War also brought about a renaissance in aerial searchlights.
-Mostly abandoned in the First World War because of their tendency to attract
-fire, searchlights returned to aircraft for a decidedly nautical use.
-Submarines, all diesel-electric during WWII, typically surfaced at night to run
-their engines and charge their batteries. The first submarine-hunting aircraft
-used compact carbon arc searchlights to pick submarines out of the dark. The
-system was remarkably effective, and prompted a change in strategy for diesel
-submarines, which had to rely on their own anti-aircraft weapons rather than
-mere stealth.&lt;/p&gt;
-&lt;p&gt;Radar complemented the searchlight, but only for a short time. Radar locators
-for searchlights were basically an interim measure, making the best use of early
-radar sets that were sensitive enough to detect aircraft but lacked the
-spatial resolution to locate them precisely. Radar engineers, especially in
-Britain, made rapid improvements. For anti-submarine warfare, for example,
-shortwave radar systems were far more sensitive. It wasn't long before radar
-could directly guide anti-aircraft weapons, as well.&lt;/p&gt;
-&lt;p&gt;Military searchlights had a role to play all the way through the Korean War, but
-a much reduced one. Anti-aircraft detection and firing is now firmly the domain
-of electronic warfare: radio waves, not light beams, search our skies.&lt;/p&gt;
-&lt;h2&gt;Surplus Light&lt;/h2&gt;
-&lt;p&gt;The declining relevance of searchlights to the military proved an enormous boon
-to their civilian use. Searchlights were tremendously expensive, so promotional
-use had been limited to major events like world's fairs. During the war, on the
-other hand, the Army had built thousands of them. Afterwards, through the War
-Surplus Administration, it parted with most of them at bargain rates.&lt;/p&gt;
-&lt;p&gt;Entrepreneurial spirits, many of them veterans of the war, purchased secondhand
-air defense searchlights and offered them for advertising. Just about any auto
-dealership could afford to hire a searchlight for a sale, and many did. In
-California, it became traditional for dealerships to bring in searchlights to
-announce the new model year.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;There is a bit of moth in every human being, operators of giant searchlights
-have found. Whenever a searchlight is probing into the night sky, motorists
-are apt to go blocks, even miles out of their way to track down the source.
-[^2]&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Growing up in Portland, I remember seeing strange lights in the sky and
-searching for their origin. The searchlights utterly fascinated me, even if the
-source inevitably turned out to be another car lot. In New Mexico, promotional
-searchlights are rare, although not unheard of. The predominant weather may be a
-factor, since cloud cover makes searchlights more obvious. But it's mostly a
-matter of geography: the largest concentration of military searchlights was on
-the West Coast, and many overseas units were returned to West Coast ports. Los
-Angeles became the capital of the searchlight because they were cheapest there.&lt;/p&gt;
-&lt;p&gt;There are still WWII military surplus searchlights in promotional use, but far
-fewer than there once were. Parts are hard to come by, and the operation of
-carbon arc lamps is a less familiar skill. Most of these searchlights are eighty
-years old, and built to designs that would have been familiar one hundred years
-ago. Because of radar's dominance, the military has little need for such
-powerful lights and no longer buys them in quantity. Promotional searchlights
-have once again detached themselves from air defense, developing as a separate
-industry.&lt;/p&gt;
-&lt;p&gt;Modern searchlights use Xenon lamps, similar to carbon arcs in their use of an
-electrical arc as the light source, but far more refined. The arc is confined in
-an environment of Xenon gas, which practically eliminates electrode wear.
-Companies like Luminator make several-kW Xenon searchlights that can be mounted
-to aircraft, the main remaining use of searchlights for tactical purposes.
-Promotional systems have become much more specialized: Sky Tracker makes a
-popular system that mounts four 2 kW or 4 kW Xenon searchlights in the bed of a
-pickup truck. The four lights are attached to a common cam that rotates them in
-a &amp;quot;clover leaf&amp;quot; pattern, quite nonsensical for the historic application of air
-defense. Nonetheless, that clover leaf or vortex pattern is probably what most
-people now think of when searchlights are mentioned.&lt;/p&gt;
-&lt;p&gt;Fixed searchlights, of the type that graced so many World's Fairs, are now rare.
-The most famous in the US, if not the world, is the Luxor Sky Beam in Las Vegas.
-Often said to be the brightest light in the world, the tip of the Luxor pyramid
-contains 39 7 kW Xenon searchlights for a total of over a quarter of a megawatt,
-all fixed straight upwards. Even that light may be in its twilight years: since
-2008, it has operated at only half power.&lt;/p&gt;
-&lt;p&gt;Today, concerns of light pollution, impact on aviation, and a general sense that
-auto dealerships should not lay claim to the sky have led to a decline in
-searchlight advertising. We are perhaps fortunate that the Cloud Projector
-Company's plans for on-cloud advertising didn't pan out; our present advertising
-industry is dystopian enough. Still, I am but a moth, or at least I have the
-impulses of one. There's nothing quite like a searchlight.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Searchlights over Gibraltar during a military exercise" src="https://computer.rip/static/img/searchlight/3.jpg" /&gt;&lt;/p&gt;
-&lt;div class="footnotes"&gt;
-&lt;ol&gt;
-&lt;li id="fn-1"&gt;
-&lt;p&gt;&amp;quot;The Daily Item,&amp;quot; Lynn, Massachusetts, May 7 1919 p. 9.
-[^2]: &amp;quot;The Plain Dealer,&amp;quot; Cleveland, Ohio, July 11 1961 p. 46&lt;a class="footnote" href="#fnref-1"&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;/div&gt;</description>
-      <guid isPermaLink="false">9690991f71a4b43ba2739e63584e7b200a3aaeae86c33f8b74aed625babd0a68</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026 Retrocomputing Challenge: I Would Do Anything For Serial Data - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/24/2026-retrocomputing-challenge-i-would-do-anything-for-serial-data/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/meatloaf_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;These days we take high-speed networking for granted, but it can be difficult to get vintage computers talking to modern machines. &lt;a href="https://hackaday.io/project/180051-meatloaf" target="_blank"&gt;To help solve this problem [jaime] came up with Meatloaf which can provide files to a Commodore&lt;/a&gt; regardless of their location or medium of storage.&lt;/p&gt;
-&lt;p&gt;Meatloaf is an ESP32 device at its core, which plugs in to any of several Commodore computers through their IEC serial port. Many similar systems exist to bridge the gap between the modern world and the now-retro one, but this one connects to a dedicated service which points towards files no matter where they&amp;#8217;re stored. There is some local storage, but it can also retrieve files from any active URL, and Meatloaf retrieves the files and then sends them to the Commodore over that serial link.&lt;/p&gt;
-&lt;p&gt;Part of what makes this unique is that the user doesn&amp;#8217;t need to configure Meatloaf in any particular way, everything is done from the Commodore as long as the URL is known to the user. The system can even parse nested files like archive file types and send them along to the computer just like it would if they were on a period-correct floppy drive. There&amp;#8217;s &lt;a href="https://github.com/idolpx/meatloaf" target="_blank"&gt;a GitHub project page as well&lt;/a&gt; for anyone looking to get into the weeds of this serial data interface.&lt;/p&gt;
-&lt;div class="widget_text widget widget_custom_html amr_widget" id="sidebar-mobile-1"&gt;&lt;div class="textwidget custom-html-widget"&gt;&lt;div style="text-align: center; font-size: 24px; font-weight: 300; margin: 12px 0;"&gt; 
-&lt;a href="https://hackaday.io/contest/206399-retrocomputing-contest" rel="noopener" target="_blank"&gt;&lt;img alt="2026 Hackaday Retrocomputing Contest" src="https://hackaday.com/wp-content/uploads/2026/08/RetroComputing_728x90.jpg" style="width: auto; height: 99px;" /&gt;&lt;/a&gt;
-&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">4cf00884ad2d4df6bfaa3c04aeec82687408217e3cb0944f9f20cca6f96d20e2</guid>
-      <pubDate>Sat, 24 Oct 2026 20:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>That Weird 7-Pin S-Video Port on Old Laptops - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/24/that-weird-7-pin-s-video-port-on-old-laptops/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="464" src="https://hackaday.com/wp-content/uploads/2026/10/7-pin_s-video-connector_laptops_vwestlife_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Even though laptops from around the early 2000s came with just about every conceivable port on them, they still would often feature a somewhat unusual combined video output port. While at its core this was just a 4-pin analog S-video output, the three additional pins on the mini-DIN connector provided some more features. Of course, as [VWestlife] found out &lt;a href="https://www.youtube.com/watch?v=QwKEaTfCqU0" target="_blank"&gt;during his archaeological research&lt;/a&gt;, not every manufacturer used the same pinout here.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1354485 alignright" height="225" src="https://hackaday.com/wp-content/uploads/2026/10/7-pin_s-video-connector_pinout_vwestlife_youtube.jpg?w=400" width="400" /&gt;&lt;/p&gt;
-&lt;p&gt;The naming for this specific port differs, with the name &amp;#8216;S-video+&amp;#8217; appearing regularly, yet many descriptions glossing over the additional pins and only mentioning that it can be used with a 4-pin S-video connector. As it turns out, most manufacturers used roughly the same pinout, matching the shown Dell one. This adds composite output, along with two S/PDIF digital audio pins that could be routed out with an adapter into their full-sized ports.&lt;/p&gt;
-&lt;p&gt;Of course, the Apple PowerBook G4 had to be that exception again, with it omitting the audio pins and putting the composite signal on pin 5. This left the last two pins completely unused, but serving to completely confuse anyone who thought that they could get more out of the port with an adapter for those uncouth PC systems.&lt;/p&gt;
-&lt;p&gt;As to the remark at the end about how the transition to &amp;#8216;just USB ports&amp;#8217; has made everything better, we&amp;#8217;d challenge the average person to look at a random USB-C port and tell based on its appearance &lt;a href="https://hackaday.com/2019/07/29/usb-c-one-plug-to-connect-them-all-and-in-confusion-bind-them/"&gt;which standards it actually supports&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354476"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">13b3ab6deaac189fc4bfb205ea79b6c0e1aec624abe450fffc3b4f5263d2c489</guid>
-      <pubDate>Sat, 24 Oct 2026 17:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Walkie Talkie Interface For Claude - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/24/a-walkie-talkie-interface-for-claude/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="447" src="https://hackaday.com/wp-content/uploads/2026/10/en-main_94b4d2-e1792559432120.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Bookmari] had a problem &amp;#8212; working as a delivery driver, they wanted to work on various projects with Claude Code while out and about. Unfortunately, it simply wasn&amp;#8217;t practical to write prompts and read answers on the job. Thus, they whipped up Walkie Claudie, &lt;a href="https://github.com/ahn4jang27/walkie-claudie" target="_blank"&gt;so they could use their voice instead.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The concept is simple enough, it&amp;#8217;s an interface that lets you talk to Claude using speech recognition, and lets Claude talk back to you with a text-to-speech engine. It runs on a smartphone, with a direct network connection to the PC running Claude, though you can use a VPN if you&amp;#8217;re distantly located. [Bookmari] has a push-to-talk setup so that pushing a button on their Bluetooth earbuds lets them talk directly to Claude. There&amp;#8217;s also a special mode to keep the channel active during long pauses if you need a while to collect thoughts and vocalize them. Just for fun, the interface is styled like an old-school walkie LCD, and there&amp;#8217;s fun little details like synthesized squelch and channel-switch noises and so on.&lt;/p&gt;
-&lt;p&gt;If you&amp;#8217;re looking for a way to stay hooked up to your AI assistant at all times, this could prove useful to you. Alternatively, consider if maybe it&amp;#8217;s worth taking a break sometimes, &lt;a href="https://hackaday.com/2026/07/11/micropython-is-this-summers-hottest-title-for-the-snes-thanks-to-claude-fable/"&gt;or check out other Claude Code projects we&amp;#8217;ve seen of late&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354054"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">038025a7e2e3668a1f0aed57f81325cda329f7f832012c6d01ba587e86207316</guid>
-      <pubDate>Sat, 24 Oct 2026 08:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using an Unmodded GBA as a Music Synth - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/23/using-an-unmodded-gba-as-a-music-synth/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/gba-chiptune-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The style and sound of older video games is unique enough that they&amp;#8217;re still copied in relatively modern games like &lt;em&gt;Undertale&lt;/em&gt;, &lt;em&gt;Celeste&lt;/em&gt;, or &lt;em&gt;Shovel Knight&lt;/em&gt;. There&amp;#8217;s also a vibrant chiptune community making music on the older hardware directly. Often this involves hardware modding or otherwise finding chips from older gaming systems to replicate that unique retro gaming sound authentically. But disassembling older systems is not always necessary. Take a look at &lt;a href="https://computer.musicthing.co.uk/programs/108-gba/" target="_blank"&gt;this Game Boy Advance synthesizer which uses the GBA hardware&lt;/a&gt; with no modifications at all.&lt;/p&gt;
-&lt;p&gt;The key to making this work is the GBA&amp;#8217;s multiboot feature, which allowed these systems to send executable code over a link cable to other consoles which didn&amp;#8217;t have cartridges. This meant that friends could play multiplayer games without each one needing their own cartridge, but it also means that nowadays people can send their own custom software directly to the console&amp;#8217;s RAM without much extra effort. To run the synthesizer software, the GBA is connected to a computer, the software is started, and then when the GBA is powered on the snythesizer is automatically loaded into its RAM. The audio output is played over the headphone jack, and various controls are available on the computer and on the console.&lt;/p&gt;
-&lt;p&gt;In the video linked below, [Andy] is using the GBA with some other musical hardware and the sounds he&amp;#8217;s getting from the unmodified console are impressive. It could certainly be a go-to for anyone interested in getting started in this style of music or who doesn&amp;#8217;t want to do something like &lt;a href="https://hackaday.com/2017/02/17/sega-genesis-chiptunes-player-uses-original-chips/"&gt;take apart an original Sega Genesis for the audio circuitry&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1353795"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">99f292e9d61bda1f3f48ff6a28ad8cd2d3446b66ce0a23bb22a2857fdd58b13e</guid>
-      <pubDate>Sat, 24 Oct 2026 05:00:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,379 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:00:43 +0000</lastBuildDate>
+    <item>
+      <title>Glyph Lefkowitz: Don’t Panic! - Planet Python</title>
+      <link>https://blog.glyph.im/2026/12/dont-panic.html</link>
+      <description>&lt;p&gt;This week, the National Security Agency released &lt;a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"&gt;a statement advising
+“immediate transition to post-quantum
+cryptography”&lt;/a&gt;.
+&lt;a href="https://words.filippo.io/nsa-advisory/"&gt;Renowned cryptography engineer Filippo Valsorda has heroically tried to
+explain it in simple terms&lt;/a&gt;.
+Cloudflare’s CEO &lt;a href="https://www.newsweek.com/cloudflare-ceo-warning-internet-encryption-12789238"&gt;got in on the
+action&lt;/a&gt;.
+Every commentator out there is talking about how AI is breaking cryptography,
+&lt;a href="https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"&gt;crashing the Bitcoin
+market&lt;/a&gt;,
+and just generally freaking out.  Muddying the waters are &lt;em&gt;other&lt;/em&gt; things that
+Anthropic is up to; earlier in the week, the hastily-assembled Cryptography
+Incident Review Group &lt;a href="https://cirg.org/statements/1/"&gt;released their “Initial Assessment of Anthropic’s
+Findings on Lattice Cryptography”&lt;/a&gt;, which
+included sentences like “A family of structured lattices called &lt;em&gt;module
+lattices&lt;/em&gt; forms the basis of several NIST PQC standards”.&lt;/p&gt;
+&lt;p&gt;Meanwhile major publications like &lt;a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"&gt;the New York
+Times&lt;/a&gt;
+are writing about this, &lt;a href="https://youtu.be/8u6TUKCxGwA?t=2000"&gt;podcasters are joking about it being a “setting on
+your iPhone”&lt;/a&gt; and policymakers and tech
+giants alike are caught off guard and attempting to navigate public confusion
+and panic.&lt;/p&gt;
+&lt;h2 id="what-is-going-on"&gt;What Is Going On!?!?&lt;/h2&gt;
+&lt;p&gt;Here’s the one thing that I want you to internalize right away: if you’re
+wondering, “do I need to worry about this?” then &lt;strong&gt;you do not need to worry
+about this.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The problems being raised by these recent advances ought to be of little to no
+concern to the general public, and of relatively little concern even to most
+information technology professionals.&lt;/p&gt;
+&lt;p&gt;The rest of this post will be my best effort to explain, as briefly as I can,
+&lt;em&gt;why&lt;/em&gt; that is the case.&lt;/p&gt;
+&lt;p&gt;I am not a cryptographer, and I am somewhat famously bad at math.  I am not
+qualified to evaluate, &lt;em&gt;in cryptographic terms&lt;/em&gt;, the significance of these
+findings; and, in any case, half of them seem to still be secret.&lt;/p&gt;
+&lt;p&gt;However, I am an on-again, off-again informational security professional and I
+know how cryptography &lt;em&gt;interfaces&lt;/em&gt; with the rest of the technology we use.&lt;/p&gt;
+&lt;p&gt;Cryptography is a &lt;a href="https://en.wikipedia.org/wiki/Black_box"&gt;black box&lt;/a&gt; to me,
+but I know how to connect that box to the rest of the world, and I know how the
+people that make the box work amongst themselves.&lt;/p&gt;
+&lt;h2 id="what-should-i-do"&gt;What should I do!?!?&lt;/h2&gt;
+&lt;p&gt;To avoid burying the key recommendations behind lots of explanation, let me
+give you the most actionable points first, assuming you are a regular person
+with a phone and a laptop:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;strong&gt;Right now&lt;/strong&gt;, you do not &lt;strong&gt;need&lt;/strong&gt; to do &lt;strong&gt;anything&lt;/strong&gt;&lt;/em&gt;.  However, the
+discoveries in question suggest that if research continues at this pace
+throughout the upcoming year, &lt;strong&gt;you may be called upon to quickly update
+something&lt;/strong&gt; at some point within that year, maybe as soon as 100 days.&lt;/p&gt;
+&lt;p&gt;Thus, if you want to soothe your anxiety by doing something today, the thing to
+do is to &lt;em&gt;prepare&lt;/em&gt; so that the update in question is not a big deal if and when
+it does need to occur.&lt;/p&gt;
+&lt;p&gt;Update your operating system, update your applications, but most importantly,
+&lt;strong&gt;enable automatic updates for everything that supports it&lt;/strong&gt;, so that this can
+stop taking up head-space for you.  It really should not be your
+responsibility, and enabling automatic updates will place the responsibility
+onto the vendors of your network-connected technology, where it belongs.&lt;/p&gt;
+&lt;p&gt;If some urgent action is required later, it’s probably going to be “upgrade
+your web browser and your operating system to [this version]” where [this
+version] is some version that has probably already been released for a week or
+two at the point that the announcement happens.  If you’ve already enabled
+automatic updates, by the time such an announcement is issued, you’ll already
+be up to date and you won’t need to think about it.&lt;/p&gt;
+&lt;p&gt;You can check out the footnotes for more specific recommendations for
+programmers&lt;sup id="fnref:1:dont-panic-2026-12"&gt;&lt;a class="footnote-ref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fn:1:dont-panic-2026-12" id="fnref:1"&gt;1&lt;/a&gt;&lt;/sup&gt; and system administrators&lt;sup id="fnref:2:dont-panic-2026-12"&gt;&lt;a class="footnote-ref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fn:2:dont-panic-2026-12" id="fnref:2"&gt;2&lt;/a&gt;&lt;/sup&gt; if you have one of those roles,
+but before we get bogged down in the specifics, let’s just give a high-level
+overview of what Cryptography even &lt;em&gt;is&lt;/em&gt; to make sure we’re all on the same
+page.  (Cryptographers and cryptographic engineers, please stop reading here;
+the oversimplifications that follow are going to be very annoying to you.)&lt;/p&gt;
+&lt;h2 id="the-briefest-possible-explanation-of-how-cryptography-affects-you"&gt;The Briefest Possible Explanation of how Cryptography Affects &lt;em&gt;You&lt;/em&gt;&lt;/h2&gt;
+&lt;p&gt;I’ve explained what I think you should do, and hopefully those steps were
+simple enough.  But many people have already probably tried to give you various
+bits of conflicting advice, and maybe you’re still anxious.  So now I will
+explain, using some simple arithmetic, &lt;em&gt;what is happening&lt;/em&gt; that is provoking
+all these stories and what impacts it might have.&lt;/p&gt;
+&lt;p&gt;You may have already heard that your information is “protected by
+cryptography”.  But this is an incomplete sentence.  Protected from whom?
+Against what?  As you might imagine for a field so large and complex, there are
+several different answers to this question but I am going to focus on the
+biggest one that affects the general public.&lt;/p&gt;
+&lt;p&gt;When you send information over the Internet, you want to limit the number of
+people who can read it. In particular, if you transmit something like your bank
+password to your bank, you want your bank to be able to read it, and nobody
+else.  However, given the way the Internet works, &lt;em&gt;all&lt;/em&gt; information is sent to
+a bunch of intermediary computers (“routers”) that get it from you to its
+destination.&lt;/p&gt;
+&lt;p&gt;If this information were transmitted “cleartext”, then anyone with access to
+any of those routers, any of the networks that those routers are attached to,
+or indeed any of the WiFi radio signals or or &lt;em&gt;physical wires&lt;/em&gt; transmitting the
+data between you and your bank, could read all of your data. That adds up to a
+&lt;em&gt;lot&lt;/em&gt; of unwelcome potential onlookers.&lt;/p&gt;
+&lt;p&gt;Thus, to keep your password secret, the interaction must work like this: your
+computer &lt;em&gt;encrypts&lt;/em&gt; the information into “ciphertext”. In the radio signals and
+on the wires, the only thing that an observer could see cleartext is that the
+information is headed towards your bank, but the information itself appears to
+be a bunch of random 1s and 0s. It has to be literally indecipherable.  When it
+&lt;em&gt;gets&lt;/em&gt; to the bank, it must then be &lt;em&gt;decrypted&lt;/em&gt; so that the bank can check it.
+Any information the bank sends back to you (your balance, account numbers, etc)
+must be similarly obfuscated.&lt;/p&gt;
+&lt;p&gt;Thus, a cryptographic module is a black box that is mind-bendingly
+mathematically complex on the inside.  But, the outside of the box is
+&lt;em&gt;relatively&lt;/em&gt; simple: you put in a secret key and some cleartext, the box does
+some math on them, and you get ciphertext out; later, the bank puts in a secret
+key and some ciphertext and you get the cleartext.&lt;sup id="fnref:3:dont-panic-2026-12"&gt;&lt;a class="footnote-ref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fn:3:dont-panic-2026-12" id="fnref:3"&gt;3&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;However, anyone with access to those wires and radio signals I mentioned
+previously &lt;em&gt;can&lt;/em&gt; still capture the ciphertext.  The idea is that this is
+&lt;em&gt;supposed&lt;/em&gt; to be useless to them because they don’t have the secret key
+required to turn it back into cleartext.  (More on this later.)&lt;/p&gt;
+&lt;p&gt;However, a secret key is just a series of bits — zeros and ones.  Any sequence
+of 1s and 0s can be represented by an integer, and so, anyone in possession of
+the ciphertext could simply try every secret key, one at a time, by counting.
+Secret keys have a certain number of bits; 128 is a popular number.  There are
+only 340282366920938463463374607431768211456 different possible 128-bit keys,
+so, if you had a &lt;em&gt;fast enough&lt;/em&gt; computer, you could just count from zero to
+340282366920938463463374607431768211456, trying each and seeing if you got
+something that looked like cleartext back out.  Cleartext does have
+easily-identifiable patterns, after all; the wrong secret key will get you
+binary gibberish but the right one will get you things that look like English
+words.&lt;/p&gt;
+&lt;p&gt;Let’s say I captured all the data from your web browser talking to your bank
+for one banking session.  If attempting to decrypt your data took 1 second per
+key, then I would be looking at your bank password, at the latest,
+10790283070806014188970529154990 years from now.&lt;/p&gt;
+&lt;p&gt;If I had a &lt;em&gt;trillion&lt;/em&gt; computers, all doing this in parallel, then our worst
+case&lt;sup id="fnref:4:dont-panic-2026-12"&gt;&lt;a class="footnote-ref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fn:4:dont-panic-2026-12" id="fnref:4"&gt;4&lt;/a&gt;&lt;/sup&gt; would still take 10790283070806014188 years.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;This&lt;/strong&gt; is what actually what is protecting your data: &lt;em&gt;the time it takes to
+do the math&lt;/em&gt;.  The usual benchmark for a “good” cryptosystem is one where the
+earth will be consumed by the sun’s expansion into a red giant (in about
+5000000000 years) before the key can be cracked by brute force.&lt;/p&gt;
+&lt;p&gt;When we speak of cryptographic researchers finding a “weaknesses”, what we are
+talking about is a mathematical shortcut, which lets them reduce that time by
+(for example) knowing in advance some portion of the key, so there are keys
+that they can skip over.&lt;/p&gt;
+&lt;p&gt;The usefulness of the black box that does its complex math problem &lt;em&gt;rests on
+the assumption&lt;/em&gt; that the attacker in possession of our ciphertext actually
+needs to &lt;em&gt;try every key&lt;/em&gt;.  However, what if the ciphertext itself contains a
+clue about what they key is?  Consider a shortcut that lets us read a block of
+encrypted traffic, do some arithmetic, and get the first 5 bits of the key out.&lt;/p&gt;
+&lt;p&gt;Cryptographers refer to this property as &lt;em&gt;bits of security&lt;/em&gt;.  A
+properly-functioning algorithm with a 128-bit key has 128 bits of security.
+But one with this weakness has dropped 5 bits, so we now only have 123 bits of
+security.  That is worse.  The quality of our cipher has degraded.  Some
+cryptographers might even casually say that it is “broken”, because it no
+longer lives up to its 128-bits-of-security claim.&lt;/p&gt;
+&lt;p&gt;Still, this “broken” cipher is hardly a risk in the real world.  It’s still got
+10633823966279326983230456482242756608 keys you need to check.  That’s still an
+unfathomably long time.  It’s still 337196345962687943 years of worst-case
+guess time even in our trillion-computer scenario.  Nothing for you to worry
+about.&lt;/p&gt;
+&lt;p&gt;However, when a cryptographic algorithm’s strength starts getting reduced in
+this way, cryptographers start to worry.  The fact that it has a
+previously-unknown weakness where the ciphertext is slowly leaking information
+about the secret key is dangerous.  It &lt;em&gt;implies&lt;/em&gt; that if some of the bits of
+security have been lost, there might be more tricks in there which could cause
+even &lt;em&gt;more&lt;/em&gt; bits to be lost.&lt;/p&gt;
+&lt;p&gt;If the mathematicians keep pushing, it is &lt;em&gt;possible&lt;/em&gt; that they will figure out
+that you can actually get rid of &lt;em&gt;100&lt;/em&gt; bits of security, not just 5.  If &lt;em&gt;that&lt;/em&gt;
+kind of jump happens, now we are talking about 268435456 keys.  At one per
+second, that’s crackable in about &lt;em&gt;8&lt;/em&gt; years.  8 years doesn’t look like the
+heat death of the universe any more, that is a period in which your same bank
+account could quite plausibly be active.  With our trillion-computer scenario,
+we could do it in nearly real time.&lt;/p&gt;
+&lt;p&gt;This is why &lt;em&gt;totally impractical, absolutely unrealistic&lt;/em&gt; attacks are still of
+concern to cryptographers.  That little reduction in safety carries the
+implication that the assumptions that underpin &lt;em&gt;all&lt;/em&gt; of the safety the
+algorithm provides might be slowly coming undone.  Maybe one day, with years
+more work, things might actually start getting serious.  Time to start
+moving on and using stronger tools.&lt;/p&gt;
+&lt;p&gt;This is also why they &lt;em&gt;should not&lt;/em&gt; be of any concern to &lt;em&gt;you&lt;/em&gt;, if you don’t
+already know exactly why you should be concerned.&lt;/p&gt;
+&lt;p&gt;When a cryptographic algorithm gets attacked like this, it’s time &lt;em&gt;for the
+relevant mathematicians&lt;/em&gt; to start thinking about a new mathematical black box,
+based on different rules.  It’s time for the relevant engineers to start
+changing systems to use that new math.&lt;/p&gt;
+&lt;p&gt;The design of modern cryptographic &lt;em&gt;software&lt;/em&gt; explicitly allows for this
+process.  Modern protocols already support &lt;em&gt;different&lt;/em&gt; major cryptographic
+algorithms.  They all have inscrutable names.  There are so-called “asymmetric”
+algorithms like “RSA”, “ECC”, or “ML-DSA”.  There are “symmetric” ones like
+“AES-GCM”, “ChaCha20Poly1305”, and “hashes” like “sha256” and “BLAKE2b”.  And
+then there are “cipher suites” which combine these together in various
+arrangements, with charismatic and memorable names such as “X25519MLKEM768” or
+“sntrup761x25519-sha512”.&lt;/p&gt;
+&lt;p&gt;Even if you are a software engineer, &lt;em&gt;you probably do not want to learn these
+names&lt;/em&gt;.  Some expert cryptographers and highly specialized security engineers
+will get together, discuss the best current options based on recent
+developments, and make any necessary changes legible to everyone else in the
+form of a software update.  Adopting these updates promptly is the only action
+that everyone else can reasonably take, which is why my recommendations above
+are &lt;em&gt;all&lt;/em&gt; about getting ready to update more quickly, and none of them were
+about doing esoteric manual security configuration.&lt;/p&gt;
+&lt;p&gt;It is not, in fact, a setting on your iPhone.&lt;/p&gt;
+&lt;h2 id="so-why-is-all-this-happening-now"&gt;So why is all this happening &lt;em&gt;now&lt;/em&gt;?&lt;/h2&gt;
+&lt;p&gt;AI labs, OpenAI and Anthropic particularly, are presently dedicating enormous,
+unprecedented amounts of resources to abstract mathematical problems, &lt;em&gt;some&lt;/em&gt; of
+which are highly relevant to cryptography, and can present attacks on certain
+algorithms.  They have been having some apparent successes.&lt;/p&gt;
+&lt;p&gt;I say “apparent” because there is some debate about whether the results they
+are achieving are due to unprecedented capabilities of AI as a technology, or
+simply the fact that nobody’s ever spent this much money, this quickly, on
+information security research before.  There are also no &lt;em&gt;public&lt;/em&gt; results with
+real practical impact yet, and it is unclear what the NSA has seen which
+provoked them to make this statement.&lt;/p&gt;
+&lt;p&gt;However, these results do appear, at least for now, to be both convincing and
+significant (if somewhat frustrating) to relevant experts.  And, as &lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;the
+frontier labs pointed out in their own
+statement&lt;/a&gt;, if
+these results are possible to achieve with LLMs, &lt;a href="https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology"&gt;lots of other people have
+access to advanced LLMs
+too&lt;/a&gt;,
+thanks in large part &lt;a href="https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/"&gt;to the labs
+themselves&lt;/a&gt;
+and it is at least plausible that less public labs may be privately attempting
+to extend these results into practical attacks.&lt;/p&gt;
+&lt;h2 id="what-does-this-have-to-do-with-quantum"&gt;What does this have to do with &lt;em&gt;Quantum&lt;/em&gt;?&lt;/h2&gt;
+&lt;p&gt;In this context, the only thing you need to understand about quantum computers
+is that they are an extremely expensive, barely-real type of computer that can,
+&lt;em&gt;in theory&lt;/em&gt;, do the types of math that are used in cryptography much faster.&lt;/p&gt;
+&lt;p&gt;We have known that quantum computers are theoretically possible, and might one
+day be a very big problem for cryptography one day, since
+&lt;a href="https://en.wikipedia.org/wiki/Shor%27s_algorithm"&gt;1994&lt;/a&gt;. The effort to migrate
+to so-called &lt;a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography"&gt;“post-quantum”
+cryptography&lt;/a&gt;, has
+been ongoing for quite some time.&lt;/p&gt;
+&lt;p&gt;Therefore, the “better” algorithms that software vendors are now trying to
+adopt more quickly, are all referred to as “post-quantum”, because they were
+designed at a time when the big threat was quantum computers.&lt;/p&gt;
+&lt;p&gt;This is also why the NSA is talking about “accelerating” the transition to
+post-quantum cryptography, rather than “starting” it.  The transition is
+already well underway, and has been for years. There are already good
+post-quantum algorithms, they are already in use, but lots of outdated systems,
+apps, and devices are still in place that just haven’t been updated to take
+advantage of them yet.&lt;/p&gt;
+&lt;p&gt;What the NSA is saying is that you &lt;em&gt;might&lt;/em&gt; not have decades to finish this
+transition, as previously thought.  Quantum computers have been a &lt;em&gt;theoretical&lt;/em&gt;
+threat for over 30 years, &lt;a href="https://wandering.shop/@xgranade/117731298793538105"&gt;and they are still &lt;em&gt;nowhere close&lt;/em&gt; to being a real
+threat today&lt;/a&gt;, but maybe
+if there are some big advances in quantum computing &lt;em&gt;and&lt;/em&gt; some big advances in
+the underpinning mathematics, the really scary game-over scenario might happen
+sooner than we thought, in, say, 7 years rather than 50.&lt;/p&gt;
+&lt;p&gt;It’s as if we were in 1992, preparing to update all our software for &lt;a href="https://en.wikipedia.org/wiki/Year_2000_problem"&gt;the Y2K
+problem&lt;/a&gt;, and then some Time
+Researchers discovered that although we’re &lt;em&gt;pretty&lt;/em&gt; sure it’s 1992, it &lt;em&gt;might&lt;/em&gt;
+actually be 1997 already, so we should probably get a move on.  The problem is
+relatively well-understood, the solutions are already developed and known, and
+they have already been rolling out for years, but we might need to roll them
+out a &lt;em&gt;bit&lt;/em&gt; faster than anticipated.&lt;sup id="fnref:5:dont-panic-2026-12"&gt;&lt;a class="footnote-ref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fn:5:dont-panic-2026-12" id="fnref:5"&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;There is some concern that a real-life quantum computer may be a practical
+attack vector within a decade, and when that happens, we may have to worry
+about so-called “Harvest Now, Decrypt Later” or HNDL attacks, where spies may
+capture enormous databases full of Internet ciphertext that would &lt;em&gt;currently&lt;/em&gt;
+be useless to them.&lt;/p&gt;
+&lt;p&gt;However, this is not specifically a quantum phenomenon.  HNDL attacks are also
+of some concern if mathematical breakthroughs allow a &lt;em&gt;classical&lt;/em&gt; (i.e.:
+regular, not quantum) computer to break existing cryptography, and a promising
+direction for research towards a classical attack might just as well provoke
+spy agencies to start hoovering up enormous amounts of data today in the hopes
+that they might be able to do some spying on it &lt;a href="https://genius.com/Mc-frontalot-secrets-from-the-future-lyrics"&gt;in the
+future&lt;/a&gt;&lt;sup id="fnref:6:dont-panic-2026-12"&gt;&lt;a class="footnote-ref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fn:6:dont-panic-2026-12" id="fnref:6"&gt;6&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;It’s a scary time in information security and there’s a lot going on, but there
+is &lt;em&gt;no point&lt;/em&gt; in getting spooked by scary-sounding technical terminology.
+There are significant developments happening right now — none of this even
+touches on the “hacking” that the frontier labs have recently claimed to do,
+that’s a totally different subfield of information security — but in both
+cases, there’s no threat to worry about beyond needing to keep your systems up
+to date.&lt;/p&gt;
+&lt;p&gt;And you &lt;em&gt;already&lt;/em&gt; needed to do that.&lt;/p&gt;
+&lt;h2 id="acknowledgments"&gt;Acknowledgments&lt;/h2&gt;
+&lt;p class="update-note"&gt;Thank you to &lt;a href="https://glyph.twistedmatrix.com/pages/patrons.html"&gt;my patrons&lt;/a&gt; who are supporting my writing on
+this blog.  If you like what you’ve read here and you’d like to read more of
+it, or you’d like to support my &lt;a href="https://github.com/glyph/"&gt;various open-source
+endeavors&lt;/a&gt;, you can &lt;a href="https://glyph.twistedmatrix.com/pages/patrons.html"&gt;support my work as a
+sponsor&lt;/a&gt;!&lt;/p&gt;
+&lt;div class="footnote"&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id="fn:1:dont-panic-2026-12"&gt;
+&lt;p id="fn:1"&gt;Prioritize updating your dependencies and make sure that you have
+something like
+&lt;a href="https://docs.github.com/en/code-security/tutorials/secure-your-dependencies/dependabot-quickstart"&gt;Dependabot&lt;/a&gt;
+set up to make that process automatic.  Focus more on increasing the
+velocity of your release automation and improving your integration tests,
+in case you need to make a release or a deployment in a hurry, than any
+particular ciphersuite selection or cryptographic software configuration.&lt;/p&gt;
+&lt;p&gt;If you want to make some change to your developer workflow, and you’re still
+using SSH keys to access Git or GitHub, maybe switch all your remotes to
+HTTPS wherever possible.  In the past, &lt;a href="https://blog.github.com/news-insights/company-news/we-updated-our-rsa-ssh-host-key/"&gt;SSH key rotation fire
+drills&lt;/a&gt;
+have been considerably more labor-intensive and manual than the usual
+constant invisible key rotation happening with HTTPS.  WebTrust certificate
+bundle updates come along with software updates for lots of other parts of
+the system and don’t require specific manual intervention for every host.&lt;/p&gt;
+&lt;p&gt;In fact, ideally, you want to &lt;em&gt;avoid&lt;/em&gt; any ciphersuite selection.  If you
+&lt;em&gt;need&lt;/em&gt; to manually select a ciphersuite right now to check some box for
+compliance, make sure to put “&lt;a href="https://mastodon.social/@mcc/117735702769451108"&gt;remove manual ciphersuite
+selection&lt;/a&gt;” to your backlog
+immediately, so that you can re-delegate this type of decision-making to your
+server software or certbot or whatever.&lt;/p&gt;
+&lt;p&gt;The reason to avoid manually encoding ciphersuite configuration in your
+software or your systems, and leaving it up to the update agility of the
+libraries you’re using, is that the algorithm that you’re picking as “good”
+today might be one of the ones you need to move away from tomorrow.&lt;/p&gt;
+&lt;p&gt;To put a fine point on it: the NSA’s announcement has &lt;em&gt;something&lt;/em&gt; to do with
+accelerating the move to PQC ciphersuites, even if we’re not exactly sure
+what discovery they’re gesturing at.  But Anthropic’s &lt;em&gt;earlier&lt;/em&gt; announcement,
+although it is very much not a practical attack, is about weaknesses &lt;em&gt;in PQC
+ciphersuites&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;Right now, the NSA thing seems to be by far the more pressing one.  They are
+specifically prescribing action, &lt;a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/"&gt;Google is actively banning the classical
+P-256
+curve&lt;/a&gt;.
+The publicly-known lattice result is in no way practical, and thus, PQC
+suites are generally the more correct option at the moment.  But this &lt;em&gt;could&lt;/em&gt;
+change at some later point, as further research is done.&lt;/p&gt;
+&lt;p&gt;If you’ve got other software to write, you don’t want to become an expert in
+this stuff, watching for developments day-by-day.  Find a trustworthy library
+to delegate this to, and delegate it to them. &lt;a class="footnote-backref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fnref:1:dont-panic-2026-12" title="Jump back to footnote 1 in the text"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:2:dont-panic-2026-12"&gt;
+&lt;p id="fn:2"&gt;Start making an inventory of your key and credential material.  Document your
+rotation strategies for all of it.  Practice doing some rotations, ideally with
+lower-impact systems first.&lt;/p&gt;
+&lt;p&gt;Learn, and write down, where all your SSL certificates and SSH keys are.  You probably don’t need
+to bother rotating anything &lt;strong&gt;right now&lt;/strong&gt;, but if a panicked announcement
+arrives later in the year, it would be good to be ready.&lt;/p&gt;
+&lt;p&gt;If you want some suggestions about good moves to address the specific
+hypothetical vulnerabilities, do &lt;a href="https://mastodon.social/@mcc/117735667478468823"&gt;this for
+HTTPS&lt;/a&gt; and &lt;a href="https://mastodon.social/@gmasse/117737223467448239"&gt;this for
+SSH&lt;/a&gt;.  For any SSH client
+that can’t switch to at least a p384 key, &lt;a href="https://code4lib.social/@acdha/117733956057705975"&gt;just generate a 4096-bit RSA
+key&lt;/a&gt; for now, and be
+prepared to switch to ML-DSA later when it becomes available.  Again, the
+important thing is to inventory your keys persistently so that you can rotate
+them with less hassle as news arrives in the future, not to panic about
+getting them all rotated to the Good Algorithm &lt;em&gt;right now&lt;/em&gt;. &lt;a class="footnote-backref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fnref:2:dont-panic-2026-12" title="Jump back to footnote 2 in the text"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:3:dont-panic-2026-12"&gt;
+&lt;p id="fn:3"&gt;Technically speaking what I am describing here is &lt;em&gt;just&lt;/em&gt; symmetric
+private-key cryptography.  This cannot really stand on its own; you may
+have noticed, for example, that I have not described the way that you and
+your bank agree on a secret key to begin with.  There &lt;em&gt;is&lt;/em&gt; math for that
+part too, but explaining it would increase the scope of this post too much;
+suffice it to say that it works similarly.  There in fact are a bunch of
+other tools involved in the construction of a functioning internet
+cryptosystem, including public-key digital signatures, certificates, trust
+chains, and hash algorithms.  However, they are all governed by the basic
+principles I’m outlining here about computational complexity; they all
+ultimately require (or are used to construct) a similar kind of black box. &lt;a class="footnote-backref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fnref:3:dont-panic-2026-12" title="Jump back to footnote 3 in the text"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:4:dont-panic-2026-12"&gt;
+&lt;p id="fn:4"&gt;For simplicity’s sake I’m talking about “worst case” times here where we
+guess every single key and it always happens to be the last one.  Most real
+keys would lie somewhere in the middle of the distribution so on average
+you’d only end up having to guess half of these, but as the rest of the
+back-of-the-envelope math here shows, in real life you would never try this
+anyway. &lt;a class="footnote-backref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fnref:4:dont-panic-2026-12" title="Jump back to footnote 4 in the text"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:5:dont-panic-2026-12"&gt;
+&lt;p id="fn:5"&gt;Except in this metaphor the Time Researchers work for the NSA and
+everybody feels like this is a super serious national security secret, so
+they won’t actually tell anyone what year it is, just that it is “a
+somewhat later year than previously understood”. &lt;a class="footnote-backref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fnref:5:dont-panic-2026-12" title="Jump back to footnote 5 in the text"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:6:dont-panic-2026-12"&gt;
+&lt;p id="fn:6"&gt;This is a needle drop. To properly experience this blog post you actually
+need to play the song. &lt;a class="footnote-backref" href="https://glyph.twistedmatrix.com/feeds/all.atom.xml#fnref:6:dont-panic-2026-12" title="Jump back to footnote 6 in the text"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">b3ab9962a6838c62043fe65564f33cbd58074bd12f9aa5ce55837ef7a8a84230</guid>
+      <pubDate>Sun, 06 Dec 2026 08:06:00 +0000</pubDate>
+    </item>
     <item>
       <title>Mike C. Fletcher: PyOpenGL 4.0.0b3 Released - Planet Python</title>
       <link>http://blog.vrplumber.com/b/2026/12/04/pyopengl-400b3-released/</link>
@@ -17733,90 +18105,6 @@ s.__mod__(y) # Same thing, 'Hi, 3'&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/10/python-mod-modulo-for-numbers-interpolation-for-str/"&gt;Python `__mod__`: Modulo for numbers, interpolation for str&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">729f8176b1b35b37b8aac0954d765803aec5630d55ab4a5aee5614d9fa678441</guid>
       <pubDate>Thu, 10 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Finding slow code with wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/finding-slow-code-with-wrapture/</link>
-      <description>&lt;p&gt;The &lt;code&gt;/order&lt;/code&gt; endpoint of the &lt;a href="https://grahamdumpleton.me/posts/2026/09/tracing-flask-with-wrapture/"&gt;Flask shop&lt;/a&gt; is slow. The view calls the order service, the service calls the gateway and then the ledger, and the question is which of those the time is going to. To give the question a real answer for this post I put a &lt;code&gt;time.sleep(0.03)&lt;/code&gt; in &lt;code&gt;Ledger.record&lt;/code&gt;, and the rest of the post pretends I did not know that.&lt;/p&gt;
-&lt;p&gt;The usual move is a stopwatch. A &lt;code&gt;perf_counter()&lt;/code&gt; before and after the service call, a log line with the difference, another pair around the gateway, another around the ledger. Each of those is a code change in a layer that should not know it is being measured, the numbers arrive as separate log lines that you correlate by eye, and none of them are tied to the request they belong to, so one slow request among fast ones is invisible in the average. A profiler has the opposite problem: it sees every frame in the process, most of them framework internals, and cannot tell one request from the next.&lt;/p&gt;
-&lt;h2&gt;The tree with times on it&lt;/h2&gt;
-&lt;p&gt;The config from last time already prints an elapsed time on every closing line, so the first order through the server is most of the answer:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;POST /order (webshop.wsgi_app)
-  order()
-    shop:OrderService.place(amount=500, card='&amp;lt;redacted&amp;gt;', tenant='acme')
-      shop:Gateway.charge(amount=500, card='&amp;lt;redacted&amp;gt;')
-      shop:Gateway.charge -&amp;gt; {'id': 'ch_500', 'amount': 500} [8us]
-      shop:Ledger.record(entry=&amp;quot;&amp;lt;dict {'id': 'ch_500', 'amount': 500}&amp;gt;&amp;quot;)
-      shop:Ledger.record -&amp;gt; 'led_ch_500' [35.1ms]
-    shop:OrderService.place -&amp;gt; {'id': 'ch_500', 'amount': 500} [35.9ms]
-  order -&amp;gt; '&amp;lt;Response 29 bytes [200 OK]&amp;gt;' [36.3ms]
-webshop.wsgi_app -&amp;gt; '200 OK' [37.3ms, body 10us over 1 chunk]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Reading up from the bottom, the request took 37.3ms, the view 36.3ms, the service 35.9ms, and the ledger 35.1ms, with the gateway at 8us. The figures are from one run, and they vary, but the shape does not. The ledger accounts for essentially all of the service, which accounts for essentially all of the view. The service and the view are slow because of what they call. The ledger is slow in its own right.&lt;/p&gt;
-&lt;p&gt;That distinction, slow itself versus slow because of a child, is the one a wall-clock timer around the service call cannot express, and it has a name. Self time is an operation's duration minus the time its observed children account for, and wrapture computes it from the parent links as events close. In a test, &lt;code&gt;tape.tree(times=True)&lt;/code&gt; prints both figures and &lt;code&gt;tape.self_time()&lt;/code&gt; gives it for one event, so the same observation can be turned into an assertion that will catch the next regression:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;import wrapture
-from shop import Gateway, Ledger, OrderService
-from webshop import app
-def test_where_the_time_goes():
-    place = wrapture.binding(OrderService, &amp;quot;place&amp;quot;, capture=wrapture.redact(&amp;quot;card&amp;quot;))
-    charge = wrapture.binding(Gateway, &amp;quot;charge&amp;quot;, capture=wrapture.redact(&amp;quot;card&amp;quot;))
-    record = wrapture.binding(Ledger, &amp;quot;record&amp;quot;)
-    with wrapture.instrumentation(&amp;quot;flask&amp;quot;), wrapture.timeline(place, charge, record) as tape:
-        client = app.test_client()
-        response = client.post(&amp;quot;/order&amp;quot;, json={&amp;quot;amount&amp;quot;: 500, &amp;quot;card&amp;quot;: &amp;quot;4111-1111-1111-1111&amp;quot;, &amp;quot;tenant&amp;quot;: &amp;quot;acme&amp;quot;})
-        assert response.status_code == 200
-        print()
-        print(tape.tree(times=True))
-        order = place.events.assert_once()[0]
-        ledger = record.events.assert_once()[0]
-        assert tape.self_time(order) &amp;lt; 0.1 * order.duration
-        assert tape.self_time(ledger) &amp;gt; 0.9 * order.duration
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The &lt;code&gt;wrapture.instrumentation(&amp;quot;flask&amp;quot;)&lt;/code&gt; context applies the same Flask instrumentation the config file named, scoped to the block, and the timeline records what the three bindings see. Running it with &lt;code&gt;pytest -s&lt;/code&gt; prints the tree:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;shop:OrderService.place(amount=500, card='&amp;lt;redacted&amp;gt;', tenant='acme')  -&amp;gt; {'id': 'ch_500', 'amount': 500}  [31.0ms, self 173us]
-  shop:Gateway.charge(amount=500, card='&amp;lt;redacted&amp;gt;')  -&amp;gt; {'id': 'ch_500', 'amount': 500}  [7us]
-  shop:Ledger.record(entry={'id': 'ch_500', 'amount': 500})  -&amp;gt; 'led_ch_500'  [30.8ms]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The service spent 173us of its 31.0ms doing anything itself. No external profiler can produce that number for an arbitrary handful of methods, because a profiler only sees whole call stacks; wrapture can, because the events know their parents.&lt;/p&gt;
-&lt;h2&gt;Across many requests&lt;/h2&gt;
-&lt;p&gt;One request is an anecdote. The &lt;code&gt;Aggregate&lt;/code&gt; collector keeps one row per bound location, with how many operations began and completed, how many raised, and the total, self, fastest and slowest times, sorted by self time, which is the column profilers rank by. It retains no events, so its memory is bounded by the number of bindings however much traffic flows, and it asks for no argument or result values, so the recording skips capture entirely while it is the only thing listening. It can be registered as a sink in code, but the shape I wanted was a report for the whole run of the server, which is a window in the config file:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-toml"&gt;[[window]]
-name = &amp;quot;stats&amp;quot;
-report = &amp;quot;stats.txt&amp;quot;
-[[window.collect]]
-type = &amp;quot;aggregate&amp;quot;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A window with no trigger and no duration is one run for the whole process, opened when the config applies and closed at interpreter exit, one report. I ran the server under that config, sent it thirty requests from a loop (ten orders for one tenant, ten declined orders for another, and ten quotes), stopped it, and read the file:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;aggregate &amp;quot;aggregate&amp;quot; run 1, 2026-09-01 14:57:29 to 14:57:31 +10:00 (1.6s), pid 87241
-7 paths, 120 operations begun, 120 completed, 20 raised
-calls    total     self  per-call     min     max  errors  path
-   10  358.3ms  358.3ms    35.8ms  30.7ms  39.5ms          shop:Ledger.record
-   30  385.2ms   11.9ms    12.8ms   534us  40.5ms          flask.app:Flask.wsgi_app
-   20  369.8ms    5.7ms    18.5ms   296us  40.1ms          webshop:order
-   20  364.1ms    5.7ms    18.2ms   105us  39.9ms      10  shop:OrderService.place
-   10    2.2ms    2.2ms     223us    63us   1.6ms          flask:render_template
-   10    3.5ms    1.3ms     354us   188us   1.8ms          webshop:quote
-   20    106us    106us       5us     4us    11us      10  shop:Gateway.charge
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The ledger is the top row by a wide margin. The &lt;code&gt;order&lt;/code&gt; view and &lt;code&gt;place&lt;/code&gt; have large totals and small self times, which is the same story the single tree told, now over twenty orders with a minimum and maximum attached. The &lt;code&gt;errors&lt;/code&gt; column shows the ten declined cards twice, once where the gateway raised and once where the service let it escape. The same report can be produced every hour on the hour with totals reset, from the same file, by giving the window a schedule; the &lt;a href="https://wrapture.readthedocs.io/en/latest/scheduled-tracing.html"&gt;scheduled tracing page&lt;/a&gt; covers that, and I will leave it there.&lt;/p&gt;
-&lt;h2&gt;Slow for whom&lt;/h2&gt;
-&lt;p&gt;An endpoint is often slow for one tenant, one account or one request id, and the middleware cannot know which header carries that. &lt;code&gt;annotate()&lt;/code&gt; merges values into the in-flight event's &lt;code&gt;data&lt;/code&gt;, and it is unconditionally safe to call, doing nothing when nothing is recording, which makes it reasonable to leave in application code permanently. In the shop a &lt;code&gt;before_request&lt;/code&gt; hook is the natural place, since the request event is already open by the time it runs:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-python"&gt;@app.before_request
-def tag_tenant():
-    wrapture.annotate(tenant=request.headers.get(&amp;quot;X-Tenant&amp;quot;))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;This is the one edit to the application in this series, and it is the same &lt;code&gt;annotate()&lt;/code&gt; the testing series used to attach what the code knows to an event. The tag rides on the request event, so with a &lt;code&gt;jsonlines&lt;/code&gt; sink in the config beside the printer it is in the file, and the slow requests can be sliced by who they were for:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;$ jq -c 'select(.kind==&amp;quot;request&amp;quot; and .data.tenant==&amp;quot;acme&amp;quot;) | {tenant: .data.tenant, path: .data.path, ms: ((.duration*1000*10|round)/10)}' trace.jsonl
-{&amp;quot;tenant&amp;quot;:&amp;quot;acme&amp;quot;,&amp;quot;path&amp;quot;:&amp;quot;/order&amp;quot;,&amp;quot;ms&amp;quot;:35.7}
-{&amp;quot;tenant&amp;quot;:&amp;quot;acme&amp;quot;,&amp;quot;path&amp;quot;:&amp;quot;/order&amp;quot;,&amp;quot;ms&amp;quot;:32.5}
-{&amp;quot;tenant&amp;quot;:&amp;quot;acme&amp;quot;,&amp;quot;path&amp;quot;:&amp;quot;/order&amp;quot;,&amp;quot;ms&amp;quot;:35.9}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The other tenant's orders were all declined at the gateway and never reached the ledger, so they sit around a millisecond. The same expression selects the request to assert on in a test, through &lt;code&gt;events.matching()&lt;/code&gt;, and a &lt;code&gt;Filter&lt;/code&gt; around a printer narrows the live view to one tenant's requests.&lt;/p&gt;
-&lt;h2&gt;The cheaper cousin&lt;/h2&gt;
-&lt;p&gt;Everything above retained a duration. Sometimes the answer is just a number, and the &lt;code&gt;Counter&lt;/code&gt; collector counts operations as they begin and keeps nothing else, which makes it cheap enough to leave running under a whole test suite. Bind a database layer's &lt;code&gt;execute&lt;/code&gt; once, register a counter, and give every test a query budget in a fixture, and the classic N+1 regression fails with a number attached rather than slipping through as a test that merely got slower. The &lt;a href="https://wrapture.readthedocs.io/en/latest/ad-hoc-tracing.html#counting-without-retaining"&gt;collectors section&lt;/a&gt; of the ad-hoc tracing page has that example in full.&lt;/p&gt;
-&lt;p&gt;So far every trace has been rendered for a person or written to a file. The remaining step is feeding the same events to a tracing backend while the shop runs.&lt;/p&gt;</description>
-      <guid isPermaLink="false">dadf9485be1225bb7d911d89714f4d3a335b509b8b5724f0da0b5663756ec94f</guid>
-      <pubDate>Thu, 10 Sep 2026 01:39:23 +0000</pubDate>
     </item>
   </channel>
 </rss>

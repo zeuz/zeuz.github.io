@@ -5,7 +5,23 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:00:43 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
+      <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
+"The weaknesses are in the underlying mathematics and have always existed," the companies said. According to</description>
+      <guid isPermaLink="false">6f0f4c38e0429aa80698e89a3eb75e313fe3d603b39a5cd8bf170e5acc2af1ac</guid>
+      <pubDate>Sat, 05 Dec 2026 18:12:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
+      <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.</description>
+      <guid isPermaLink="false">969dd2c12e3cb12ea486085dc4595c223ece009d0feed123cdeb9ab3ce2a3c60</guid>
+      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
+    </item>
     <item>
       <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
@@ -192,6 +208,13 @@ The activity has been attributed to a temporary state-backed threat cluster Palo
       <link>http://www.vuxml.org/freebsd/426eeccc-ed3f-11f1-8ead-93299b7f89e8.html</link>
       <description/>
       <guid isPermaLink="false">ccd439840cb7ce8632fb6be16938b7337a9e41cbe8630166d9be4a7192f4908b</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>opkssh -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/d27e63a2-eef8-11f1-bda8-6ab7a97fec4b.html</link>
+      <description/>
+      <guid isPermaLink="false">f33bca135c0dcb689a58b3bacf48f455ee3e374c121278cd6acc1c26e4af4bf0</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1547,30 +1570,6 @@ Government cybersecurity agencies in Belgium, Ireland and Germany told operators
 "The '7z.dll' file was a patched version of the</description>
       <guid isPermaLink="false">5dfcb9fa14946f75f5f7dede2febfdd78032316c916b80493d97b05e85a94543</guid>
       <pubDate>Mon, 16 Nov 2026 12:33:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html</link>
-      <description>A financially motivated threat activity cluster tracked as REF3364 has been attributed to a Linux-focused cryptocurrency mining operation that tampers with the readings used to detect high GPU workloads.
-Central to the intrusion is a toolkit called SANSAR, a Rust-based orchestrator that receives commands over the TOR anonymity network to manage CPU and GPU miners. The activity was observed in</description>
-      <guid isPermaLink="false">b25c3b4ba2c8242de7a6a9a823b3100f19d3b20b9454c5c66f6c7f806335ab59</guid>
-      <pubDate>Mon, 16 Nov 2026 09:32:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mapping defensive countermeasures to each step of an AI-assisted RE workflow (open-source harness, every defense rated with a named bypass) - Reverse Engineering</title>
-      <link>https://www.reddit.com/r/ReverseEngineering/comments/1xxjool/mapping_defensive_countermeasures_to_each_step_of/</link>
-      <description>&amp;#32; submitted by &amp;#32; &lt;a href="https://www.reddit.com/user/seif_tamer_06"&gt; /u/seif_tamer_06 &lt;/a&gt; &lt;br /&gt; &lt;span&gt;&lt;a href="https://github.com/seifheakal/blue-harness"&gt;[link]&lt;/a&gt;&lt;/span&gt; &amp;#32; &lt;span&gt;&lt;a href="https://www.reddit.com/r/ReverseEngineering/comments/1xxjool/mapping_defensive_countermeasures_to_each_step_of/"&gt;[comments]&lt;/a&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">39c71fa444c81c85c531fd6fc083f6b6d8608d9260a0b88cb3ec66d96d483e95</guid>
-      <pubDate>Mon, 16 Nov 2026 07:57:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html</link>
-      <description>Attackers' AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents' own records.
-The records, which Amazon's threat intelligence team captured with decoy servers, describe stolen keys being used to run the AI models that powered the search for more keys.
-The team said this</description>
-      <guid isPermaLink="false">efbb13c0ae714e7e4a5a8d19349d2992dcb6be61e55fce24252cefbac8d964ad</guid>
-      <pubDate>Mon, 16 Nov 2026 07:34:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
