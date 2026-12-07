@@ -5,7 +5,41 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 14:00:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:00:46 +0000</lastBuildDate>
+    <item>
+      <title>Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html</link>
+      <description>Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.
+"Poland was ruled for years by an organized criminal group," Tusk wrote in an X post, referring to the Law and Justice (</description>
+      <guid isPermaLink="false">31dc20fbf0bc74e99f2e66453d2883e51026f76172dcd24a7e34fa78d0add0c4</guid>
+      <pubDate>Mon, 07 Dec 2026 11:39:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/patchwork-hackers-target-123.html</link>
+      <description>Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
+Targets of the spear-phishing attacks primarily include government entities, telecommunications</description>
+      <guid isPermaLink="false">e7607557a30ec9cab83f5d816b0dc6438ac5a91fa0e10e24b101db579ac48ce9</guid>
+      <pubDate>Mon, 07 Dec 2026 08:28:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html</link>
+      <description>Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
+A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.
+The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects</description>
+      <guid isPermaLink="false">f9e07f31330369c346ff3677a5f85637eb6d4bb81e6b4718f5f6f01b68632a45</guid>
+      <pubDate>Mon, 07 Dec 2026 06:16:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html</link>
+      <description>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
+The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication.
+At a high level, the issue allows authorization rules on the API to be bypassed,</description>
+      <guid isPermaLink="false">53dac1be3c97656a9b520684553f13489b11d87a4c2d89682f25abbed021d769</guid>
+      <pubDate>Mon, 07 Dec 2026 05:42:14 +0000</pubDate>
+    </item>
     <item>
       <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
@@ -121,6 +155,13 @@ As part of the National Cyber Action Plan due to be announced later this month, 
 The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been</description>
       <guid isPermaLink="false">bc9ca08c453607ef1a0f64e5b16ab2c0bb216a5f5c73f6b799a39fed1e7441ea</guid>
       <pubDate>Fri, 04 Dec 2026 04:19:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>stalwart -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/cfb1f804-efad-11f1-9715-3e8a5be4839f.html</link>
+      <description/>
+      <guid isPermaLink="false">7774146101a3e1f0a1935bab4d25a09ea16ee402507081469a9c7bae717f3176</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password - The Hacker News</title>
@@ -1530,46 +1571,6 @@ Describing N-central 2026.4 Hotfix 3 as a critical security update, the company 
       <description>&amp;#32; submitted by &amp;#32; &lt;a href="https://www.reddit.com/user/PassengerKnown4806"&gt; /u/PassengerKnown4806 &lt;/a&gt; &lt;br /&gt; &lt;span&gt;&lt;a href="https://iotsec.in/t/mirai-source-code-analysis-what-main-c-reveals-about-the-botnet-s-design/20"&gt;[link]&lt;/a&gt;&lt;/span&gt; &amp;#32; &lt;span&gt;&lt;a href="https://www.reddit.com/r/ReverseEngineering/comments/1xy9ya9/i_read_mirais_source_code_line_by_line_so/"&gt;[comments]&lt;/a&gt;&lt;/span&gt;</description>
       <guid isPermaLink="false">86340079961e549d3ea58a934d955e013fef07858c0adb3b579c16bbef2284e5</guid>
       <pubDate>Tue, 17 Nov 2026 03:30:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>mailpit -- Unauthenticated SMTP message crashes Mailpit - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/142f0839-e259-11f1-ab7d-10ffe07f9334.html</link>
-      <description/>
-      <guid isPermaLink="false">79ef166911211aa1bf0168cb6f742561c814533f3b3abba16e4c69572353ef23</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenSSL -- Multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/297e3635-e276-11f1-8135-8447094a420f.html</link>
-      <description/>
-      <guid isPermaLink="false">72d3136f9b8675894246ffc7dec173bdb718dc896c867f03188f58b05b2f1a75</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html</link>
-      <description>Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity.
-In tandem, threat actors are leveraging the power and capabilities of large language models (LLMs)</description>
-      <guid isPermaLink="false">c466e7eb1ae8ee938a7207d20297fad14de3381380dbea2481cad5c41af77f3e</guid>
-      <pubDate>Mon, 16 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html</link>
-      <description>Six flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over a controller without logging in, Dutch security consultancy Midnight Blue said earlier this week.
-No patch is available, and the researchers say the newest firmware, version 5.4.0, does not fix the flaws.
-Government cybersecurity agencies in Belgium, Ireland and Germany told operators this week to</description>
-      <guid isPermaLink="false">5486b51591d2c037c2f1f07135bd92cf19638f7f8422a496f1435715371a9ac3</guid>
-      <pubDate>Mon, 16 Nov 2026 12:34:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html</link>
-      <description>Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines.
-"On launch, the NSIS-based installer executable dropped a file named '7z.dll' into a temporary directory and ran it through rundll32.exe," Kaspersky said in an analysis published today.
-"The '7z.dll' file was a patched version of the</description>
-      <guid isPermaLink="false">5dfcb9fa14946f75f5f7dede2febfdd78032316c916b80493d97b05e85a94543</guid>
-      <pubDate>Mon, 16 Nov 2026 12:33:18 +0000</pubDate>
     </item>
   </channel>
 </rss>

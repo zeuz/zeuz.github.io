@@ -5,7 +5,76 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 14:00:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:00:47 +0000</lastBuildDate>
+    <item>
+      <title>Our Favorite Atompunk Nipkow Drum Wristwatch - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2174051795979057980.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Granted, we&amp;#8217;ve only ever &lt;em&gt;seen&lt;/em&gt; one atomic-age Nipkow-drum-based wristwatch, but even if we had seen plenty, we would still showcase this one. &lt;a href="https://hackaday.io/project/207451-atompunk-nipkow-display-wristwatch" target="_blank"&gt;[Sebastian Kraus]&amp;#8217;s stunning timepiece&lt;/a&gt; is a beautiful mix of aesthetics, creative mechanical and electronic design, and the cutting-edge small-scale manufacturing possibilities that we have at our fingertips these days.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/1017031796295964532.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1432883" height="225" src="https://hackaday.com/wp-content/uploads/2026/12/1017031796295964532.jpg?w=400" width="400" /&gt;&lt;/a&gt;The meat of the build is the custom Nipkow drum, which is a lot like a Nipkow disk, just wrapped around at 90°.  &lt;a href="https://hackaday.com/2017/06/28/mechanical-image-acquisition-with-a-nipkow-disc/"&gt;The Nipkow trick&lt;/a&gt; dates back to the early 1880s, and was used a few decades later in one of the first TV systems. Here, holes in the rotating drum essentially scan out each vertical column of each digit, and the timing of the LEDs behind them create the numbers as the holes spin by. The fact that this build can use a single drum and four LEDs to display all four digits of the time is especially sweet.&lt;/p&gt;
+&lt;p&gt;[Sebastian] is planning a Mark II as well, designing a custom PCB motor in place of the tiny drone motor that drives it now. If this will help with the inefficiency of the display, only time will tell. He says that while he gets a couple days of standby time, the actual display time, with the motor spinning and the LEDs blinking, is just a couple of hours. Good enough for us, but there&amp;#8217;s always room for refinement.&lt;/p&gt;
+&lt;p&gt;While the Nipkow disk and drum arrangement is old, we&amp;#8217;ve seen it recently &lt;a href="https://hackaday.com/2026/09/29/electromechanical-tv-goes-3d-with-this-light-field-display/"&gt;pushed by modern LED arrays into the 3rd dimension&lt;/a&gt;. What&amp;#8217;s old is new again!&lt;/p&gt;</description>
+      <guid isPermaLink="false">6be4c6900fe382027c1b8e4150d00623987231c8e6dcc9cb3d077ee2622002d9</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tabletop Arcade Flips For Vertical Shooters - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="503" src="https://hackaday.com/wp-content/uploads/2026/12/gatti_arcade_machine.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[ST] wrote in to let us know about [Davide Gatti]&amp;#8217;s amazing &lt;a href="https://github.com/SurvivalHacking/Galagone" target="_blank"&gt;Galagone&lt;/a&gt; arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were made for horizontal screens, and others for vertical. Arcade emulators have been stuck either letterboxing or whatever-the-vertical-equivalenting is.  It&amp;#8217;s basically the vertical video problem, but in the arcade game sphere.&lt;/p&gt;
+&lt;p&gt;The Galagone solves the problem with a rotating screen driven by a cheap stepper motor and located with two limit switches. [Davide] has maybe as much OCD as we do, because he allows for manual calibration of the horizontal and vertical positions relative to the endstops, just in case your printer tolerance or microswitch supplier differs from his.&lt;/p&gt;
+&lt;p&gt;Essentially everything about the build is comprised of modules that you can just buy and wire up. Even the screen is a one-piece affair: &lt;a href="https://www.guition.com/esp32p4-display-module/7-inch-esp32p4-display-module" target="_blank"&gt;an off-the-shelf 7&amp;#8243; display&lt;/a&gt; with built-in ESP32-P4 and all of the peripherals you want. While it&amp;#8217;s definitely complex, the physical build is really just buying the parts, printing out the plastic, and putting it all together.&lt;/p&gt;
+&lt;p&gt;The &lt;em&gt;metric ton&lt;/em&gt; of software that runs underneath is nothing if not impressive. With the vertical/horizontal problem solved, all that remained was to implement every arcade game emulator known to mankind: arcade games of all kinds, NEO-GEO, NES, PC games, and &lt;a href="https://hackaday.com/2026/10/10/the-weirdest-video-games-were-hacks/"&gt;even old-school laser disc games&lt;/a&gt; are supported.  Sure, you could do this on a Raspberry Pi setup, but this has all been ported over to the ESP32 platform, with support files for each of the games that it officially supports. Box graphics, ROMS, and other files are pulled into the custom system with Python support files.&lt;/p&gt;
+&lt;p&gt;Is it the ultimate tabletop arcade system? Of course not &amp;#8212; such a thing will never exist. But with the attention to detail and comprehensiveness of this one is worth a look, although you might have to learn some rudimentary Italian as you work through the codebase. It&amp;#8217;s Arduino, after all.&lt;/p&gt;
+&lt;p&gt;Video description embedded below. It&amp;#8217;s 90 minutes long. There&amp;#8217;s a lot to cover here.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432849"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">05338a32e43d862cc114be96447512eece065dc6148c55071415238135fab98c</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>SDR Software Running On A Microcontroller - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/p4sdr-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As microcontrollers start to blur the distinction between an embedded processor and an application processor, it&amp;#8217;s inevitable that over time we&amp;#8217;ll see applications running on them that might once have required a more substantial computer. An example is the signal processing and demodulation side of a software defined radio, as [thefatmoop] demosntrates with &lt;a href="https://github.com/thefatmoop/rf-scope-p4-c5" target="_blank"&gt;this SDR  software running on a Waveshare ESP32-P4 touchscreen panel&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The P4 isn&amp;#8217;t an SDR front end, so it requires an external radio to work. It runs with a Nooelec RTL-SDR, as well as an ESP32-C5 with suitable SDR firmware. It&amp;#8217;s not clear whether or not other RTL-SDR boards would also work, but we suspect that might be the case. As you&amp;#8217;d expect is has the usual waterfall and analogue demodulators to view and listen to analogue radio transmissions, plus a range of built-in decoders for digital ones.&lt;/p&gt;
+&lt;p&gt;Code-wise it builds on a range of other existing projects which in themselves provide an interesting rabbit hole for the curious, and because this is 2026 it also provides an interface for AI agents to use it. There&amp;#8217;s even a 3D printable enclosure for it. You can see the thing in action in the video below the break.&lt;/p&gt;
+&lt;p&gt;Meanwhile, if you weren&amp;#8217;t aware, &lt;a href="https://hackaday.com/2026/10/17/discovering-sdrs-everywhere/"&gt;we&amp;#8217;re living in exciting times in the world of affordable SDRs&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432733"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">6df943b9422f44184311760eb2dd2787914716850b1d27c7be73f273175f15ea</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making Thermal Optics from Sulfur in the Home Lab - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/</link>
+      <description>&lt;div&gt;&lt;img alt="A thermal image is shown of a torch emitting a flame. The outline of a transparent circular disk is being held by a person&amp;#039;s hand in front of the flame, which is visible through it." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/thermal_lens.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
+&lt;p class="wp-block-paragraph"&gt;One of the less-obvious difficulties with designing a thermal camera is the lens material: nearly all materials, including glass, absorb thermal infrared wavelengths much too well to be useful optical materials. The most common materials are germanium, which is expensive, or zinc selenide, which is toxic and gives worse performance. And making matters worse, both materials are difficult to machine into lenses. One potential alternative is sulfur-based polymers, such as the polymer [Tom] of [Extractions&amp;amp;Ire] &lt;a href="https://www.youtube.com/watch?v=36HlgIGPMQs" target="_blank"&gt;recently synthesized&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sulfur-rich polymers have good transmittance in the medium-wave and long-wave infrared regions, and a useful refractive index, but their real benefit is their moldability: in &lt;a href="https://www.researchgate.net/publication/364977445_Thermal_imaging_and_clandestine_surveillance_using_low-cost_polymers_with_long-wave_infrared_transparency" target="_blank"&gt;the method&lt;/a&gt; that [Tom] used, the product is initially formed as a viscous liquid, which gradually sets into the final polymer after prolonged heating. The researchers who developed the process call it inverse vulcanization: instead of adding sulfur to a soft, workable polymer to harden it, another chemical is added to sulfur to form a workable polymer.&lt;/p&gt;
+&lt;p&gt;In [Tom]’s case, the polymerizing agent is cyclopentadiene. &lt;a href="https://www.researchgate.net/publication/400900670_Thermal_imaging_using_sulfur_polymer_optics" target="_blank"&gt;There are better agents&lt;/a&gt;, but this was the easiest to acquire. He first heated some solid dicyclopentadiene, which spontaneously interconverts with cyclopentadiene, to thermally crack it to the monomer, which distilled over into another flask. He then heated two connected flasks, one containing sulfur and the other cyclopentadiene, to 140 ℃, with the goal of creating an atmosphere of hot cyclopentadiene over the sulfur, which would then react.&lt;/p&gt;
+&lt;p&gt;During the first attempt, overheating caused the product to solidify in the flask, but a second run was much more successful, producing a viscous reddish-black liquid. [Tom] poured this into a silicone mold and heated it at just under 140 ℃ for about twenty hours, after which it had solidified into a plastic-like material. Some testing with a thermal camera proved that it was indeed transparent to infrared radiation, though it did attenuate it slightly.&lt;/p&gt;
+&lt;p&gt;This provides the thermal lens material; on the other side of the equation, we’ve also seen a few thermal lens assemblies, whether for &lt;a href="https://hackaday.com/2018/03/08/adding-optics-to-a-consumer-thermal-camera/"&gt;telephoto imaging&lt;/a&gt;, &lt;a href="https://hackaday.com/2025/03/14/make-your-cheap-thermal-camera-into-a-microscope/"&gt;microscopy&lt;/a&gt;, or just &lt;a href="https://hackaday.com/2013/12/09/40-lens-hack-gives-your-flir-higher-resolution/"&gt;improved focus&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">b6ef9a90ed824f5afc56a8cf9d97f421d6018e0c1b121a34fd2b9ce6cd4aa626</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Running a Clock Alphabetically - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/06/running-a-clock-alphabetically/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/alphaclock-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The internet&amp;#8217;s great collection of memes can be a great place for finding inspiration. When [Torsten Martinsen] came across an edited image of an analog clock with the numbers ordered alphabetically instead of numerically, &lt;a href="https://www.hal9k.dk/alphaclock/" target="_blank"&gt;it was only a matter of time until one made it out of the digital and into the physical. &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The clock is a modified IKEA PLUTTIS. (Unfortunately, the PLUTTIS is no longer available, so for those of you following along at home, a TALLSPARV should do the job.) The numbers got re-ordered to one, five, four, nine, eight, six, seven, ten, two, twelve, three, eleven, which attentive readers may notice is neither alphabetical or numeric. Or at least not alphabetic for those who don&amp;#8217;t speak Danish.&lt;/p&gt;
+&lt;p&gt;To make this &amp;#8220;work&amp;#8221;, the analog mechanism got replaced with a fresh digital one controlled by an ESP32. Each hand is individually controlled by a stepper motor through a series of drive shafts and worm gears. The hands are mounted in 3D printed adapters, fitted with magnet cutout to enable homing with a Hall-effect sensor. The system can be configured over a WiFi interface, enabling NTP syncing of the time and manual setting, which is a rather nifty feature for any &lt;a href="https://hackaday.com/2024/09/13/recreating-a-popular-faux-nixie-clock/"&gt;hacker looking to build a strange clock of their very own!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;There is one catch, and that&amp;#8217;s that time doesn&amp;#8217;t move in a straight line here. This fact leads to the compromise that the hour hand moves through the alphabetical numbering system, while the minute hand and second hand follow the standard circular motion. That said, we can&amp;#8217;t think of how you could possibly do it better, given the meme&amp;#8217;s outrageous constraint. And this definitely adds one more to the virtual wall of wacky clocks.&lt;/p&gt;</description>
+      <guid isPermaLink="false">993e3067704720e94ab7cd0f89aef37f9326c4469b4049cc8723e28aa96bbd28</guid>
+      <pubDate>Sun, 06 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Open Firmware for Miniware Soldering Gear - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="389" src="https://hackaday.com/wp-content/uploads/2026/12/openware_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;For the price, Miniware&amp;#8217;s range of soldering irons and hot plates are solid enough pieces of hardware. But like so many gadgets today, their capabilities are arbitrarily limited by the software they ship with. Fortunately for us, the community has taken on the challenge of &lt;a href="https://openware-project.github.io/" target="_blank"&gt;creating open source firmware for these devices&lt;/a&gt; that improves their functionality and adds new features.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/openware_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1432711" height="200" src="https://hackaday.com/wp-content/uploads/2026/12/openware_detail.jpg?w=400" width="400" /&gt;&lt;/a&gt;Created by [Vladislav Zaytsev], OpenWare currently runs on the TS1C cordless soldering iron and MHP50 hot plate, with several other devices on the list for potential future ports. Both versions of the firmware can be run in a web-based emulator, giving users a chance to see what the project has to offer before they actually flash it onto their hardware.&lt;/p&gt;
+&lt;p&gt;For the TS1C, OpenWare offers a number of usability improvements such as the ability to &lt;a href="https://hackaday.com/2023/07/09/miniware-ts1c-a-cordless-soldering-iron-with-a-station/"&gt;charge the iron&amp;#8217;s internal supercapacitor&lt;/a&gt; from a wider range of USB power sources. The MHP50 gets support for far more complex heating profiles, which take the form of G-code files that you can create in your favorite editor and send to the hot plate over USB. Both devices can also be controlled from your phone or computer by way of Web Bluetooth.&lt;/p&gt;
+&lt;p&gt;This isn&amp;#8217;t the first open source firmware we&amp;#8217;ve seen for Miniware devices. &lt;a href="https://hackaday.com/2023/08/02/open-source-firmware-for-soldering-irons/"&gt;IronOS is another popular option&lt;/a&gt;, though at a quick glance, it doesn&amp;#8217;t appear that the two projects currently have any overlap in terms of supported hardware.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c17ea6481fb77039214a0bcd92d04086a2d85a2cbfe177bf275151b0de0c87be</guid>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Freaking Metal Bending Lasers - Hack a Day</title>
       <link>https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/</link>
@@ -52,6 +121,137 @@
 &lt;p&gt;&lt;span id="more-1432594"&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">e5c818309ca0d3da2fe0c2d173b7122f93a74d716e22329190f669042618c5d2</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - the taos gorge bridge - computers are bad</title>
+      <link>https://computer.rip/2026-12-06-advent-6.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I grew up in a bridge city. Portland has so many bridges that they form a part
+of the civic identity. I went to a bridge summer camp, twice. We toured the
+city's eclectic collection of trusses, arches, bascules. Here in Duke City, we
+have something in common with the Rose City: Albuquerque is also bisected by a
+river. What we do not share is a fondness for bridges.&lt;/p&gt;
+&lt;p&gt;I found this to be very strange when I first moved here. Albuquerque has
+surprisingly few river crossings, and they're all very low key. Every crossing
+of the Rio Grande is a simple beam bridge. None of them have names, which might
+not be so bad if one of the them didn't carry Bridge Boulevard, leading to
+the uncomfortable temptation to call it the &amp;quot;Bridge bridge&amp;quot; (this conundrum is
+usually solved by calling it the Barelas bridge). Because of a sister
+city relationship, Sasebo, in Japan, has a bridge called the Albuquerque bridge.
+Despite carrying only pedestrians, it is much finer and more interesting than
+any of the bridges we have here. I wonder how the Japanese pronounce it.&lt;/p&gt;
+&lt;p&gt;Well, our lackluster bridges are a matter of history. Even before our modern
+drought conditions, the Rio Grande spent most of the time as a wide, shallow,
+slow river. People mostly just forded it, and there were places where good
+conditions made that especially easy. This was the case at the present-day site
+of the Bridge bridge (that carries Bridge): long before there was a bridge, it
+was already a popular place to cross the river, part of the reason for the
+village of Barelas. The story of that bridge also reveals another side of the
+Albuquerque bridge mystery: bridges here are difficult. The Rio Grande was
+usually shallow and calm, but before extensive efforts by the Corps of
+Engineers, it was prone to wild floods.&lt;/p&gt;
+&lt;p&gt;The first bridge built at Bridge boulevard was a wooden structure. It was not
+all that sturdy, and both heavy wagons and cheapskates (on account of the toll)
+tended to ford the river next to it instead. It washed away in a flood. It was
+replaced. The replacement washed away in a flood. It took until 1953 for
+engineering to advance enough to come up with a bridge that would survive the
+floods, and even then, the radical reduction in floods due to the works already
+underway probably did a lot to help. The history of bridges in Albuquerque is
+not all that long, and it is littered with phrases like &amp;quot;smashed to pieces&amp;quot; and
+&amp;quot;debris found as far south as Socorro.&amp;quot;&lt;/p&gt;
+&lt;p&gt;So, here I will posit an anthropological theory of bridge development: to get
+impressive bridges, you need a deeper river that doesn't keep smashing them to
+pieces. Albuquerque just doesn't meet those conditions. Fortunately, the Rio
+Grande is long.&lt;/p&gt;
+&lt;p&gt;Further north, as it makes its closest approach to Santa Fe, the Rio Grande
+becomes a deep canyon. It may not be the Grand Canyon, but it's still
+impressive, enough so that for the last decade it has been protected as the Rio
+Grande del Norte National Monument. At its deepest point, the Rio Grande runs
+about eight hundred feet below the surrounding terrain. The walls of the canyon
+are very steep, with a prominent bench that tends to leave two sets of sheer
+cliffs on each side. The river itself can still be fordable, but it was a hell
+of a hike to get down to it and then back up the other side. If you had a wagon,
+or a motor vehicle, your option was a 40 mile or more detour to a spot where the
+canyon wasn't so deep. Taos, then a fairly significant trade center and still a
+major tourist destination, falls just east of the canyon's deepest stretch. It
+was basically cut off from access to and from the west.&lt;/p&gt;
+&lt;p&gt;By 1900, there was a bridge in place near Arroyo Hondo, but it was a wooden toll
+bridge that had its own problems with being smashed to pieces. The roads to
+reach it, carving their way down the canyon walls, presented another set of
+problems. In 1930, a fairly modern &amp;quot;highway bridge&amp;quot; was installed to the south,
+called the Taos Junction Bridge because of its placement at the convergence of
+the Rio Grande and tributary Rio Pueblo de Taos (i.e. the Taos river). This was
+an iron bridge, sturdily crossing a very narrow part of the river where the
+canyon bottom is unusually wide. It did a good job, and still does today, but
+down at the bottom of the canyon it does not solve the fundamental problem that
+the roads to reach it are formidable. The original road down to the bridge from
+the east (Taos) side has been abandoned and now makes for a steep, but very
+interesting, hiking trail. The road up the other side is still nominally a state
+road, NM-567, but is only sparsely maintained as a dirt track and may require
+a high-clearance vehicle when there have been storms since the last grading.
+It's an unremarkable bridge, but the setting is interesting enough that it makes
+for a &lt;a href="https://art.gsa.gov/artworks/22743/the-old-taos-junction-bridge"&gt;good painting&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Both the Taos Junction Bridge and John Dunn bridge are still present, as
+replacements, but these days they're only really recreational sites. It's just
+not feasible to build a highway to modern standards that descends the canyon,
+so in the 1960s the New Mexico Department of Transportation took on one of its
+most ambitious projects: a &amp;quot;high-level&amp;quot; crossing, a bridge that spanned the
+entire canyon from one rim to the other.&lt;/p&gt;
+&lt;p&gt;The Rio Grande Gorge Bridge, as it is officially called, crosses the gorge at
+nearly its deepest point. Most people here just call it the Taos bridge or the
+Gorge bridge or, you know, the big impressive bridge. It was designed by NMDOT,
+fabricated at two mills by the U. S. Steel corporation, and then delivered in
+pieces by rail and truck. Steel cables were strung across the canyon and pulled
+tight, used to support a crane trolley that delivered concrete to build two
+concrete piers on the benches of the canyon's two sides. The same cable-crane
+then delivered the steel, beam by beam, to the concrete piers where workers
+extended the bridge in both directions in a delicate balancing act. In 1965,
+the two separate structures met in the middle—and reached the canyon walls.&lt;/p&gt;
+&lt;p&gt;The Gorge Bridge is about 1200' long, and the road deck is about 200' above the
+benches where the concrete piers sit. Those benches are already about 400' above
+the canyon bottom: the Gorge Bridge is reputedly the seventh highest bridge in
+the United States, if measured to the water, although the vagaries of surveying
+and the canyon's complex shape mean the exact height is disputed.&lt;/p&gt;
+&lt;p&gt;The bridge itself is not that remarkable, although I would say the design is
+quite elegant, with a flat deck supported by two gently arched steel trusses.
+Like the Taos Junction Bridge before it, what makes it truly remarkable is the
+setting. &lt;a href="https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge#/media/File:Rio_Grande_Gorge_Bridge.jpg"&gt;Take a look&lt;/a&gt;.
+It's enough of a tourist attraction to merit an overlook/trailhead/rest area
+that always has a bit of a crowd, and often vendors. A plaque at one end,
+fittingly made of engraved steel, declares it the Most Beautiful Steel
+Bridge—Long Span. At least, according to the American Institute of Steel
+Construction in 1966.&lt;/p&gt;
+&lt;p&gt;As with many high bridges, it has a certain dark side. The sidewalks across it
+are popular with visitors, one of few places (especially in this state) that you
+can look straight down into an abyss. Perhaps that isn't something that humans
+are meant to do. In 2025, seven people jumped to their deaths. A few fell so
+close together that the state closed the bridge to pedestrians as an emergency
+measure—which did not deter several more people. It's often said that more than
+half of the suicides in Taos county occur at the bridge, although I'm not sure
+how much that statistic really says. The state has been sued several times by
+families of the deceased, on the theory that it has not done enough.&lt;/p&gt;
+&lt;p&gt;For years, now, the bridge sidewalks have had crisis phones and signage. There
+is only so much that a weatherproof speakerphone can do. The state hired private
+security to monitor the sidewalks 24/7. NMDOT is installing a temporary
+chainlink fence that's too tall to easily get over. Design studies are beginning
+for a more permanent solution, with the options including a more architectural
+tall fence or nets installed underneath. The nets are significantly more
+expensive, while 8' railings would disrupt the view.&lt;/p&gt;
+&lt;p&gt;The philosophy, politics, and practicalities of suicide prevention are a
+perpetual dark undercurrent to the stories of remarkable bridges. We aren't in
+so bad of company, our own Golden Gate has the same problem as the genuine item.
+It's often thought that beautiful bridges attract the suicidal &lt;em&gt;because&lt;/em&gt; they
+are beautiful, that the bridge's perfect placement in its dramatic setting lends
+a poignancy to the plunge. On the other hand, the NMDOT protests that we can't
+hold society's problems against our most beautiful bridges. &amp;quot;This action is
+only one component of a much larger challenge involving mental health issues and
+gaps in services for those in need,&amp;quot; their statement reads. Bridges are often
+held up as symbols of human achievement; and they so often become symbols of
+our failures.&lt;/p&gt;</description>
+      <guid isPermaLink="false">e056b553964a4257bd52645f6d71317d927f95ab72c3ee1959cc5fbe76838b93</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3776,86 +3976,6 @@ if v0 != 0 then jump wait
 &lt;p class="wp-block-paragraph"&gt;Also, if you&amp;#8217;re wondering what I&amp;#8217;m up to on Baochip, I do &lt;a href="https://discord.gg/YTCTZBTPNa"&gt;weekly updates&lt;/a&gt; on Discord in Baochip&amp;#8217;s #the-commit-log channel. I only cross-post long-read technimaterials and the monthly name that ware to the blog, keeping in line with my historical practices here.&lt;/p&gt;</description>
       <guid isPermaLink="false">c72649f977746146edc429924b90900bc8ff94ebe09d3f8eac0392bec0318468</guid>
       <pubDate>Mon, 26 Oct 2026 08:02:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hairy Armor For Combat Robot? It’s Not Terrible! - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/hairy-armor-for-combat-robot-its-not-terrible/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/I-made-a-HAIRY-combat-robot-in-48hrs-26-38-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Angus] of &lt;em&gt;Maker&amp;#8217;s Muse&lt;/em&gt; enjoys combat robotics, in which contenders zip about in an arena, attempting to disable one another with weapons that lift, spin, and smash. He got a funny idea a short while ago and wondered whether &lt;a href="https://www.youtube.com/watch?v=c0_OhAfTF-Q" target="_blank"&gt;a stiff mane of bristles could serve as lightweight, ablative, impact resistant armor&lt;/a&gt;?&lt;/p&gt;
-&lt;p&gt;Just to set the stage, [Angus]&amp;#8217;s new robot competes in the plastic antweight (or &amp;#8220;plant&amp;#8221;) division, in which robots are limited to 150 grams with both chassis and weapons made of plastic. In such circumstances, one can see how a mane of thick, rigid &amp;#8220;hairs&amp;#8221; might actually punch above its weight, so to speak.&lt;/p&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1354545" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/10/I-made-a-HAIRY-combat-robot-in-48hrs-19-53-screenshot-thumb.png" target="_blank"&gt;&lt;img alt="" class="wp-image-1354545 size-medium" height="400" src="https://hackaday.com/wp-content/uploads/2026/10/I-made-a-HAIRY-combat-robot-in-48hrs-19-53-screenshot-thumb.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1354545"&gt;The green shape at the bottom is a spinning weapon. The bristles cover the sides and rear.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;Nothing settles a question like a good experiment, so [Angus] sat down and redesigned his latest robot to replace its outer shell with a thick wad of bristles, in the style of a &lt;a href="https://hackaday.com/2017/02/13/ingenious-use-of-3d-printer-gives-simba-the-mane-he-deserves/"&gt;3D printed lion&amp;#8217;s mane&lt;/a&gt;. Filament is bridged between the model and an outer support structure, which is cut away afterwards to expose the &amp;#8220;hairs&amp;#8221;.&lt;/p&gt;
-&lt;p&gt;How well did it perform? Well enough to merit further study! Where past robots got their outer shells broken up, the hairy robot seems to have come through quite intact. It seems the idea might not be as silly as it first seemed, at least in the plastic antweight division.&lt;/p&gt;
-&lt;p&gt;3D printers have been fantastic in the field of combat robotics. First they were great because they made custom parts easier and more accessible to hobbyists, but things have evolved more since then. Now folks compete by putting motors and electronics inside almost entirely 3D printed robots. There&amp;#8217;s never been a better time to get into combat robotics, and experiment with unorthodox designs.&lt;/p&gt;
-&lt;p&gt;If you want to try a hairy robot for yourself, be sure to watch the followup in which [Angus] &lt;a href="https://www.youtube.com/watch?v=MbTFubw-354" target="_blank"&gt;improves the hair-generating process considerably&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">83cc63149b5a7dc9f3a9359aedbce6eeb2f2834429096bca03f9baea27eefbe1</guid>
-      <pubDate>Mon, 26 Oct 2026 08:00:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building a Swashplate-less Helicoper Rotor - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/25/building-a-swashplate-less-helicoper-rotor/</link>
-      <description>&lt;div&gt;&lt;img alt="A 3D-printed propeller is shown mounted on a motor on a triangular test stand. Each corner has a load cell, and wires run from it to the right." class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/10/helicopter_propeller.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
-&lt;p class="wp-block-paragraph"&gt;A helicopter blade uses a swash plate and a set of linkages to change the angle of the blades. Not only does it vary the collective pitch to increase or decrease thrust, but it varies each blade’s pitch throughout each rotation, letting it produce more lift on one side of the rotor. This presented a problem to [worked in theory] &amp;#8212; he’s building an RC helicopter from scratch, and this mechanism added both complexity and weight. Instead, he &lt;a href="https://www.youtube.com/watch?v=8z4W0IoFQ4g" target="_blank"&gt;started looking for a way to get around the problem&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;There were two options to eliminate the linkages: a linkage-less swashplate design used in Black Hornet drones, and an under-actuated design using angled hinges to control the blade angle. [worked in theory] started with the Black Hornet design, which has the end of each blade run along the swashplate on wheels, while a central spring presses them down. Friction in the hinge and wheels proved too high, and it stopped responding at higher speeds. A second, lower-friction design seemed promising, but it still required actuators, and thus weight, to control the swashplate. [worked in theory] therefore moved on to the under-actuated approach. In this design, the blades are mounted on angled hinges &amp;#8212; by varying the motor’s speed throughout each rotation, inertia causes the blades to swing backwards or forwards, changing their pitch.&lt;/p&gt;
-&lt;p&gt;[worked in theory] tested two such rotor designs: one with one hinge per rotor, and one with one hinge for both rotors. The design using a single hinge seemed less sensitive to friction, was more responsive in testing, and had a more linear control response, so he used that. To actually make the blades, [worked in theory] 3D printed them as flat blanks, then thermoformed them using printed molds. During testing, the blades needed weights added to pull them back toward the standard angle under constant rotation; fortunately, though, this had the side effect of damping out unwanted vibrations.&lt;/p&gt;
-&lt;p&gt;There’s still a long way to go before the helicopter’s finished, but this is quite an impressive start. This is the second &lt;a href="https://hackaday.com/2026/10/17/building-a-flying-drone-with-a-single-propeller/"&gt;under-actuated propeller&lt;/a&gt; we’ve seen recently, both inspired by &lt;a href="https://hackaday.com/2020/06/25/building-and-flying-a-helicopter-with-a-virtual-swashplate/"&gt;[Tom Stanton]’s original design&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1243330"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">8a19994c1e68b9661263cf2b037b090195a5428a6619b2636f9683a77cbbd429</guid>
-      <pubDate>Mon, 26 Oct 2026 05:00:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transforming a Tungsten Ditelluride Monolayer into a Transistor - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/25/transforming-a-tungsten-ditelluride-monolayer-into-a-transistor/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="501" src="https://hackaday.com/wp-content/uploads/2026/10/tmdc_mosfet_seok_young_min_et_al_science_2026.jpg?w=701" style="margin: 0 auto; margin-bottom: 15px;" width="701" /&gt;&lt;/div&gt;&lt;p&gt;In the world of silicon semiconductors, the process of creating transistors and similar structures involves various rounds of modifications and additions in order to create the requisite functional layers. A less involved approach would simply create these structures in-situ, with research the past years having focused on transition-metal dichalcogenide (TMDC) monolayers to do exactly this. Recently [Seok Young Min] et al. &lt;a href="https://www.science.org/doi/10.1126/science.aei2693" target="_blank"&gt;reported&lt;/a&gt; (paywalled, &lt;em&gt;Phys.org&lt;/em&gt; &lt;a href="https://phys.org/news/2026-10-2d-crystal-transistor-built-insulation.html" target="_blank"&gt;summary&lt;/a&gt;) on creating transistors in-situ in a tungsten ditelluride (WTe&lt;sub&gt;2&lt;/sub&gt;) monolayer.&lt;/p&gt;
-&lt;p&gt;By selectively changing parts of the top layer into tungsten oxide (WO&lt;sub&gt;x&lt;/sub&gt;) as an insulator and other sections into n-type WS&lt;sub&gt;2&lt;/sub&gt; and p-type WSe&lt;sub&gt;2&lt;/sub&gt; the researchers were able to create functional MOSFETs, without the normally requisite grafting on of different materials. An obvious advantage of this is that this can be done at an atomic scale, potentially achieving densities significantly higher than with industry standard silicon semiconductor technology.&lt;/p&gt;
-&lt;p&gt;WTe&lt;sub&gt;2&lt;/sub&gt; is not the only &lt;a href="https://en.wikipedia.org/wiki/Transition_metal_dichalcogenide_monolayers" target="_blank"&gt;TMDC&lt;/a&gt; that could be viable here, of course, with other researchers investigating the use of MoSe&lt;sub&gt;2&lt;/sub&gt; for a similar purpose, as in &lt;a href="https://arxiv.org/abs/1403.3176" target="_blank"&gt;this research&lt;/a&gt; by [N. Lu] et al. from 2014. This being the creation of &lt;a href="https://en.wikipedia.org/wiki/Two-dimensional_semiconductor" target="_blank"&gt;2D semiconductors&lt;/a&gt;, referring to the thin layers of these monolayer TMDCs, along with potentially other materials such as graphene.&lt;/p&gt;</description>
-      <guid isPermaLink="false">34374951d3e038497ee0233ad0df277089d7459fbc54ebf6ac7d0d3eeb06926d</guid>
-      <pubDate>Mon, 26 Oct 2026 02:00:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>A 3D Printed Marble Clock, but it’s Scrolling Text - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/25/a-3d-printed-marble-clock-but-its-scrolling-text/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="453" src="https://hackaday.com/wp-content/uploads/2026/10/scrolling_marble_text_ivan_miranda_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;With the topic of marble clocks having been quite well explored at this point, it raises the question of how easy it would be to take the basic principle and create a text display using black and white marbles. As [Ivan Miranda] found out in &lt;a href="https://www.youtube.com/watch?v=wKQOMW56auA" target="_blank"&gt;a recent marble text scroller project&lt;/a&gt;, this is far from easy.&lt;/p&gt;
-&lt;p&gt;The reason why a scrolling text display was picked comes down to not wanting to be limited to a fixed number of digits. This resulted in a round wheel design, with inner steel ball bearings and a stepper motor on both the wheel and an inner selector mechanism. These respectively align the marble channels and pick the right color of marbles to be dropped into any of the wheel&amp;#8217;s slots, creating the right sequence of marbles for the target text.&lt;/p&gt;
-&lt;p&gt;Perhaps the most amazing thing about it is that it&amp;#8217;s an absolutely massive structure, yet it&amp;#8217;s all 3D printed and bolted together. It took a number of trial-and-error cycles, and debugging issues like the IR sensors getting confused by daylight, but it now mostly seems to work all right.&lt;/p&gt;
-&lt;p&gt;There are still some remaining issues, such as having to manually home the wheel before starting, and the ratio of black vs white marbles can cause unexpected gaps in the final text. Despite this the text is quite legible and definitely infinite.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354588"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">d6ecd6008b6f6bd958d1856ad6e121a9a49d7a6210cbcb445f63f57d2b5bb768</guid>
-      <pubDate>Sun, 25 Oct 2026 20:00:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mesh Network Telephony Over Bluetooth on Android Phones - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/25/mesh-network-telephony-over-bluetooth-on-android-phones/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="412" src="https://hackaday.com/wp-content/uploads/2026/10/MeshLive-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Telephony is a bit of a mixed bag. On the one hand, being able to talk to people in far off places is kind of neat, at least in theory. On the other hand, you&amp;#8217;re usually reliant on a centralized network, which isn&amp;#8217;t ideal to the mindset of most hackers.[Gautam]&amp;#8217;s &lt;a href="https://github.com/MeshLive/meshlive-android" target="_blank"&gt;MeshLive project&lt;/a&gt; deals with that last one, offering a decentralized mesh network solution based on Bluetooth for Android phones that can handle both voice and video.&lt;/p&gt;
-&lt;p&gt;Rather than relying on dedicated hardware, this particular mesh piggybacks on your phone, and exists only as an Android application. Calls are end-to-end encrypted for both voice and video &amp;#8212; though two-way video calling is still experimental. More testing has gone into video broadcasting, where a stream goes out one-way. The capability is available for voice, as well.&lt;/p&gt;
-&lt;p&gt;Each user has a unique identifier that can be scanned to create contacts, but it isn&amp;#8217;t otherwise clearly identifiable to everybody. You&amp;#8217;ll only appear with a random name that changes every 15 minutes to other users in range who aren&amp;#8217;t your contacts. Range is of course the Achilles heel of this project, since it&amp;#8217;s using the Bluetooth hardware of ordinary smartphones. It&amp;#8217;s possible to &lt;a href="https://hackaday.com/2026/10/24/pushing-bluetooth-out-to-12-kilometers/"&gt;extend the range of Bluetooth significantly with the right hardware&lt;/a&gt;, but we imagine most folks aren&amp;#8217;t carrying directional antennas around with them. While every phone does forward the signal to as many others as it can, it can only do so for about 20 meters.&lt;/p&gt;
-&lt;p&gt;Of course LoRa remains the protocol of choice for mesh networking, though it&amp;#8217;s &lt;a href="https://hackaday.com/2025/12/06/lessons-learned-after-trying-meshcore-for-off-grid-text-messaging/"&gt;normally used for text messages only&lt;/a&gt;. We have seen &lt;a href="https://hackaday.com/2021/06/06/qmesh-lora-mesh-networked-voice-communications/"&gt;voice packets over LoRa,&lt;/a&gt; but anything LoRa requires dedicated hardware while this only requires an app.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354528"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">20abbdc3e8842f829d27dee7fac12c272de6f8bfad37cef5957619117ba8fe70</guid>
-      <pubDate>Sun, 25 Oct 2026 17:00:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meshtastic Pet Tracking - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/25/meshtastic-pet-tracking/</link>
-      <description>&lt;div&gt;&lt;img alt="Four black plastic devices, two with a black, stubby antenna, sit on a blue cutting mat with white guidelines. There is also a PCB and a couple grey-ish clips in the assortment. One of the devices is open, showing another PCB with various components including a GPS antenna and LoRa radio. A silhouette of a dog is screen printed next to the text &amp;quot;LIA&amp;quot; on the PCBs, and the same text and image is present in the shell of the device in the top center." class="attachment-large size-large wp-post-image" height="600" src="https://hackaday.com/wp-content/uploads/2026/10/LIA-Open-Source-Meshtastic-LoRa-Pet-Tracker.webp?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Most commercial pet trackers require a subscription or network connection to function. [Jon G Aguado] wanted a better way and designed LIA, &lt;a href="https://www.instructables.com/LIA-an-Open-Source-Off-Grid-LoRa-Pet-Asset-Tracker" target="_blank"&gt;a Meshtastic collar tracker&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;LIA uses a custom PCB containing a ESP32-S3, LoRa radio, GPS/GNSS receiver, and a charge controller for the 18650 or 5023450 pouch Li-ion cell powering the device. Everything fits inside a 3D printed enclosure, and the device is charged via a magnetic 4-pin USB pogo connector to increase weather resistance.&lt;/p&gt;
-&lt;p&gt;One of the neat features of this particular tracker is that [Aguado] gave it two different power modes. High power gets a location fix every 30 seconds and has a pair of bright LEDs for visual assistance, low power only gets a fix every minute or so, and it can also be set to off, which is something we wish more device manufacturers remembered should be an option.&lt;/p&gt;
-&lt;p&gt;We hope anyone planning on using Meshtastic and LoRa in the US is aware of the &lt;a href="https://hackaday.com/2026/09/17/fcc-ism-rules-may-shatter-lora-mesh-communities/"&gt;issues surrounding FCC compliance&lt;/a&gt;, and if you want to track your pet another way, maybe &lt;a href="https://hackaday.com/2023/06/17/kinefox-tracks-wildlife-for-a-lifetime/"&gt;KineFox is an option&lt;/a&gt;?&lt;/p&gt;</description>
-      <guid isPermaLink="false">6b9bd3c89a7ff34a3bef408b455869d39b183fe41724b80cda3e67ac63087980</guid>
-      <pubDate>Sun, 25 Oct 2026 11:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Analog TV Station For Anyone - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/25/an-analog-tv-station-for-anyone/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/tv-station-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If you&amp;#8217;re a collector of older TVs, you&amp;#8217;re probably facing the problem in some form of having no transmissions to tune in to. With many sets you can use a SCART or other A/V input, but nothing beats using the thing as it was intended. [BorisDigital] had exactly this problem, and since he worked in a TV transmitter control room in the 1990s, &lt;a href="https://www.youtube.com/watch?v=dvhU6qKurbk" target="_blank"&gt;he&amp;#8217;s made a small TV station that looks and operates like the real thing&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s a 10 inch rack stuffed with goodies, each of which replicates the function of a piece of broadcast gear which would have cost a small fortune back in the day. At the top is a transmitter, a relatively inexpensive board from China. Below it a clock and audio monitor powered by a Pi Pico, then a vectorscope, waveform monitor, and monitor powered by a set of Pi 5s with USB video digitisers, a pair of SD card video record/play units &amp;#8212; yet more Raspberry Pi &amp;#8212; and at the bottom, an automatic scheduler powered by another fruity board from Cambridge. If you&amp;#8217;re not into TV the construction may be worth a second look. Those neat looking rack front panels are 3D printed with different filaments for the lettering, and are both robust and stylish. We can already see how this could be used in our work.&lt;/p&gt;
-&lt;p&gt;We miss analogue TV, partly because it was a wonderfully intricate technology that, beautifully, &lt;em&gt;just worked&lt;/em&gt;. it&amp;#8217;s a few years now since &lt;a href="https://hackaday.com/2021/01/29/the-last-few-analogue-tv-stations-in-north-america/"&gt;we reported on the last gasp of analogue TV in the USA&lt;/a&gt;, about a decade after it was turned off where this is being written.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1354619"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">5020d8241375062bd6493bbebc75f2227310807a40c38e5f15eeb27b372d0fdd</guid>
-      <pubDate>Sun, 25 Oct 2026 08:00:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
