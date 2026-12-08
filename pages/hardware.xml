@@ -5,7 +5,80 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 14:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:01:13 +0000</lastBuildDate>
+    <item>
+      <title>Careful Cuts Hack the SwitchBot Dashboard - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/switchbot_feat2.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days it&amp;#8217;s tied into a cloud service, and that means there&amp;#8217;s always a risk of the thing getting abandoned in the future. It would seem the average consumer is unconcerned with this possibility, but since you&amp;#8217;re reading this, we&amp;#8217;ll assume the idea of liberating one of these displays is appealing to you.&lt;/p&gt;
+&lt;p&gt;It certainly was for [Rocken], and the &lt;a href="https://hackaday.io/project/207582-opening-up-the-switchbot-weather-station" target="_blank"&gt;information they collected in the process of replacing the firmware&lt;/a&gt; on the SwitchBot Dashboard should prove very valuable to others of a similar mind. The firmware used in this case &amp;#8212; OpenBeken with a bit of custom work to support the e-ink panel used in the device &amp;#8212; is only briefly mentioned, as this particular write-up is more concerned with &lt;em&gt;how&lt;/em&gt; you can get new code running on the device than what that code actually is.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/switchbot_detail2.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1433044" height="243" src="https://hackaday.com/wp-content/uploads/2026/12/switchbot_detail2.jpg?w=400" width="400" /&gt;&lt;/a&gt;The good news is that [Rocken] reports the device has an unlocked boot ROM, and that there&amp;#8217;s no encryption or other trickery that would keep you from flashing whatever you want to the Beken BK7236 SoC inside. There&amp;#8217;s even a clearly labeled header where you can connect your USB-to-serial adapter. The bad news is that the case for the device is held on with screws that go through the front, the heads of which are covered with a glued-on bezel. In other words, you can&amp;#8217;t get it open without damaging it in a very visible way.&lt;/p&gt;
+&lt;p&gt;Or at least, that would have been the case previously. But now that this particular SwitchBot Dashboard has been sacrificed to the hardware hacking gods, we know exactly where that serial header is under the plastic. By carefully measuring the position of the header relative to the outside edges of the case, [Rocken] has mapped out where you need to cut away the plastic on the back of the unit to gain access to it. It&amp;#8217;s still less ideal than being able to open the case non-destructively, but putting a small hole on the backside is at least better than having to tear off the whole front of the thing.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/2026/07/03/modern-e-ink-dashboards-kindle-and-otherwise/"&gt;From repurposed old Kindles&lt;/a&gt; to &lt;a href="https://hackaday.com/2026/05/05/e-paper-dashboard-reimagines-smart-homes-connection-with-technology/"&gt;custom large-format installations&lt;/a&gt;, dashboards that make use of e-ink panels are becoming increasingly common DIY projects as the technology becomes more accessible to hackers and makers. If you end up teaching your SwitchBot Home Dashboard some new tricks, &lt;a href="https://hackaday.com/submit-a-tip/"&gt;we&amp;#8217;d love to hear about it&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ad3321a41897ec5d22d4c0ac44e0ce9754543094b8edce6937d6b913d4dc16bc</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Drone Tracks Scents With Silk Moth Antenna Detector - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="465" src="https://hackaday.com/wp-content/uploads/2026/12/pheromone_sniffing_drone_sukekawa_et_al_2026.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone&amp;#8217;s favorite flying insect: the humble mosquito. Here male mosquitoes are easily distinguished by their bushy antennae, while females have the CO&lt;sub&gt;2&lt;/sub&gt; and other compound-sensing olfactory organs that males lack for hunting blood.&lt;/p&gt;
+&lt;p&gt;With different receptors the same functionality can also detect the pheromones emitted by the opposite sex, a feat that [Yuji Sukekawa] et al. have replicated using a quadcopter equipped with &lt;a href="https://ieeexplore.ieee.org/document/11689872" target="_blank"&gt;two antennae &amp;#8216;borrowed&amp;#8217; from silk moths&lt;/a&gt;, with &lt;a href="https://spectrum.ieee.org/moth-antenna-detector-drone" target="_blank"&gt;further reporting&lt;/a&gt; in &lt;em&gt;IEEE Spectrum&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;This follows on &lt;a href="https://ieeexplore.ieee.org/document/11331280" target="_blank"&gt;previous research&lt;/a&gt; by these researchers to use these silk moth antennae with electronics to create bioelectric sensors capable of detecting the bombykol sex pheromone emitted by female silk moths. Called electroantennography (EAG), this links the neural pathways in the antennae to create sensors which were subsequently added to a quadcopter drone to turn it in essentially the most ungainly male silk moth imaginable.&lt;/p&gt;
+&lt;p&gt;By using the difference between the two biosensors the drone was able to reliably track down the source of the pheromone. While using actual insect antennae is not intended to become standard practice for odor-sniffing drones, the knowledge gained through biomimicry may help to make robots that can more effectively track down certain odors.&lt;/p&gt;
+&lt;p&gt;This is something which one could imagine to be useful in many scenarios, including search and rescue operations, where hunting down faint sources of carbon dioxide and other compounds using small drones could save many lives.&lt;/p&gt;</description>
+      <guid isPermaLink="false">05bb82a8a9d3509247bd876061f9cc43b83deefcc38ab1b800292d35d2669107</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inside a Trojan Power Strip - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/hidden-recorder-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the bad guys. [OffSeq Cybersecurity] were handed a device that&amp;#8217;s a good example, &lt;a href="https://offseq.com/en/research/power-strip-that-listened/" target="_blank"&gt;a power strip that the client grew suspicious of&lt;/a&gt;. They were right to be suspicious, because inside was a network-connected camera. It hadn&amp;#8217;t been capturing any useful video, but its audio channel had caught months of conversation.&lt;/p&gt;
+&lt;p&gt;The hardware was surprisingly simple, a USB charger for power, and a mass-market IP camera board to do the work. It may be technically unsophisticated, but perhaps its very simplicity demonstrated how with commodity parts almost anyone can make one of these.&lt;/p&gt;
+&lt;p&gt;The analysis showed that once connected to the office network, it simply used the cloud service of whatever manufacturer made it. Dumping its SD card revealed the extent of the surveillance, while looking at the flash revealed the WiFi networks, a couple of phone hotspots, on which it had been trained. Sadly neither pointed to whoever had placed the thing.&lt;/p&gt;
+&lt;p&gt;If you expected something like this to use James Bond-style spy gadgetry it might be a surprise to find a generic module or two wrapped up in insulating tape. But that should serve as a reminder, it&amp;#8217;s now not just three letter agencies that have access to this stuff.&lt;/p&gt;</description>
+      <guid isPermaLink="false">de2d4d8326613d0e2716fc99359e34f7f921ecdb008680bda6153092ae31ec2e</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Single Atom Nuclear Magnetic Resonance With a Local Probe - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="541" src="https://hackaday.com/wp-content/uploads/2026/12/41467_2026_78801_Fig1_HTML.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance imaging (MRI) scanners. Controlling the spin of singular atoms on a surface with e.g. a scanning tunneling microscope (STM) is however significantly more complicated, with &lt;a href="https://www.nature.com/articles/s41467-026-78801-5" target="_blank"&gt;a recent article&lt;/a&gt; by [Hester G. Vennema] et al. in &lt;em&gt;Nature Communications&lt;/em&gt; covering progress here.&lt;/p&gt;
+&lt;p&gt;In their experiment they used an STM-based setup to perform NMR read-out on individual titanium atoms, as well as to address the nuclear spin. Unfortunately at this point the ability to control the spin is still limited, which the researchers hope to address in follow-up experiments.&lt;/p&gt;
+&lt;p&gt;Although reminiscent of &lt;a href="https://en.wikipedia.org/wiki/Spintronics" target="_blank"&gt;spintronics&lt;/a&gt; and potentially useful, this research is focused on the fundamental research of nuclear spins, which is where the ability to use an STM to directly manipulate individual atoms and their spin would be immensely helpful.&lt;/p&gt;</description>
+      <guid isPermaLink="false">631d85a0989a0b7f963bd1c613831c8e3497329422f117acf76867b148ae96c9</guid>
+      <pubDate>Tue, 08 Dec 2026 03:00:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Behold the All-Seeing SAO - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/saoeye_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Just a few years ago, all most people expected from a badge Simple Add-On (SAO) was a few blinking LEDs and some PCB artwork. But the state of the art has accelerated dramatically, and now the capabilities of the SAOs are starting to rival the badges they&amp;#8217;re plugged into. This is exactly the sort of arms race we can get behind.&lt;/p&gt;
+&lt;p&gt;A recent example that came our way is the &lt;a href="https://github.com/Santry1304/sao-eye-a3" target="_blank"&gt;SAO Eye A3 from [Santry]&lt;/a&gt;. The hardware design isn&amp;#8217;t terribly complex, but with an onboard Waveshare RP2040-Zero and 0.96 inch ST7735S LCD, the SAO can pull off visuals that are beyond the capabilities of most conference badges. In this case the hardware is being used to show various eyeball animations, but it wouldn&amp;#8217;t be difficult to adapt the hardware or software to whatever visual bling you&amp;#8217;d like to show off.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432956"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Beyond the aforementioned parts and the PCB to mount them on, there are a few 3D printed components to round off the build. [Santry] has also provided an optional printed mount for a cabochon that fits over the LCD to give it that convex CRT look. To save you the trouble of looking it up, a cabochon is a polished gem or piece of glass with a rounded face and flat back.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/saoeye_anim.gif" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1432967" height="215" src="https://hackaday.com/wp-content/uploads/2026/12/saoeye_anim.gif?w=400" width="400" /&gt;&lt;/a&gt;An interesting detail here is that [Santry] is removing the stock 3.3 V regulator on the Waveshare RP2040-Zero, and apparently relying on the fact that the SAO port should already be putting out a regulated 3.3 V. It doesn&amp;#8217;t appear to be explained in the documentation &amp;#8212; which is otherwise fairly extensive &amp;#8212; but we&amp;#8217;re assuming it&amp;#8217;s because the dropout voltage on the LDO would have caused issues.&lt;/p&gt;
+&lt;p&gt;Building a Simple Add-On is a &lt;a href="https://hackaday.com/2024/09/26/an-ode-to-the-sao/"&gt;fantastic way to improve your hardware skills&lt;/a&gt;, even in an age when they&amp;#8217;re not quite as simple as they once were. If you&amp;#8217;ve got an SAO you&amp;#8217;d like to virtually share with the class, &lt;a href="https://hackaday.com/submit-a-tip/"&gt;let us know&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">750edcb5c265ddf9ed3cb7b1704431f08593b5882cf93cb7941473b1cee3611a</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building a Self-Contained Paperclip-Weight Flying Robot - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/MIT-Onboard-Microbot-03-press.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although propeller-based quadcopters are quite nimble and power-efficient, if you were to scale them down to the size of an average insect you&amp;#8217;d quickly run into some major issues. While using tiny artificial muscles to flap insect-like wings are a suitable replacement for propellers, scaling down onboard electronics and sensors is a harder challenge.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1432853 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/MIT-Onboard-Microbot-Hero-press_thumb.jpg?w=400" width="400" /&gt;Researchers at MIT &lt;a href="https://www.science.org/doi/10.1126/scirobotics.aeg6618" target="_blank"&gt;recently pulled this off&lt;/a&gt; (paywalled, &lt;a href="https://arxiv.org/abs/2602.08328" target="_blank"&gt;arXiv preprint&lt;/a&gt;) with a 1.29 gram flying robot that is capable of hovering and following a trajectory. There&amp;#8217;s also a &lt;a href="https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118" target="_blank"&gt;press release&lt;/a&gt; covering this feat involving an insect-scale micro aerial (IMAV) vehicle.&lt;/p&gt;
+&lt;p&gt;To establish the weight limits the researchers first optimized the flapping wing design to get a lift-to-weight ratio of 1.9, carrying a 244 mg payload. For the final flight electronics package thin PCBs were used to hold the IMU, Time-of-Flight and optical flow sensor along with the &lt;a href="https://www.infineon.com/part/CY8C6245FNI-S3D41T" target="_blank"&gt;CY8C6245FNI-S3D41T&lt;/a&gt; MCU that has both a Cortex-M4 and -M0+ ARM core.&lt;/p&gt;
+&lt;p&gt;Even without a full-blown camera system the onboard sensors were enough to enable the IMAV to navigate cluttered environments and with some human guidance land on a sunflower.&lt;/p&gt;
+&lt;p&gt;Total flight duration is quite limited, with the artificial muscles using up about 2 Watt while hovering, resulting in flight sessions of about thirty seconds. Even if there&amp;#8217;s no heavy umbilical necessary any more for the flight controls, the next challenge is probably to find a way to power these IMAVs for extended periods of time, either through alternative power sources or by massively reducing power usage.&lt;/p&gt;</description>
+      <guid isPermaLink="false">59d4b1322f0ab16b6255107613cc72ada276d627c1413f21ca42bd606ea5b57d</guid>
+      <pubDate>Mon, 07 Dec 2026 21:00:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>LinuxRunner Brings Linux to Modern iPhones - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/linuxrunner-main.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As much as we would all enjoy a quality open source Linux phone whose functions work out-of-the-box without any hassle, we&amp;#8217;re mostly stuck with various Android phones with locked bootloaders and the notoriously closed iPhone, or otherwise a 2008-like experience on the few Linux phones that do exist. We are blessed with a few workarounds though, like Termux for Android that lets the user operate in a more traditional Linux environment and &lt;a href="https://github.com/mxhm11cr/LinuxRunner" target="_blank"&gt;now LinuxRunner which performs a similar task for iPhones&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;LinuxRunner is an iPhone app that runs ARM64 Linux userspace and desktop environments directly on iOS. Perhaps surprisingly, it doesn&amp;#8217;t require jailbreaking or a virtual machine to run without limitations on even older iPhones, although there is an optional JIT system that can be used in certain cases. LinuxRunner lets users install install distributions such as Debian, Fedora, and Alpine, and from there can run Linux applications in a traditional desktop environment. Unlike &lt;a href="https://termux.dev/en/" target="_blank"&gt;Termux&lt;/a&gt;, it uses its own ARM64 instruction interpreter and Linux compatibility layer rather than relying on a already-existing Linux environment like Android is able to do.&lt;/p&gt;
+&lt;p&gt;Although it needs a semi-modern iPhone, models from as late as 2016 with only 2 GB of RAM can be put to work as lightweight servers or performing other tasks that are easier in a Linux environment than on any artifically-restricted smartphone. The recommendations though are something like an iPhone 12 with 6 GB of RAM for heavier use. And if you really want to try out a Linux-only phone &lt;a href="https://hackaday.com/2021/09/02/pining-for-a-de-googled-smartphone/"&gt;there are a few options&lt;/a&gt; but many of those have similarly limited hardware even compared with 2016-era iPhones.&lt;/p&gt;</description>
+      <guid isPermaLink="false">12846725396fa81b4476ce68d5f6e7b7cb89ad4c074e0a68518b4315d37a8d40</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Our Favorite Atompunk Nipkow Drum Wristwatch - Hack a Day</title>
       <link>https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/</link>
@@ -54,6 +127,111 @@
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">b6ef9a90ed824f5afc56a8cf9d97f421d6018e0c1b121a34fd2b9ce6cd4aa626</guid>
       <pubDate>Mon, 07 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - sugarite canyon - computers are bad</title>
+      <link>https://computer.rip/2026-12-07-advent-7.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&amp;quot;Nearly all outdoor recreation activities are possible,&amp;quot; the Energy, Minerals,
+and Natural Resources Department says, under a bright red &amp;quot;boil water advisory.&amp;quot;
+Here in New Mexico, state parks fall under the &amp;quot;EMNRD.&amp;quot; There are 35 of them,
+with a decided bias towards lakes considering our limited supply. Many of these
+are artificial lakes, created by Corps of Engineers dams, and it has long been
+customary for the Corps of Engineers to develop recreational facilities and
+then hand them over to the state for operation. Bluewater, Brantley, Caballo,
+Clayton... just the first four of these in the alphabet. It's not a hard rule,
+though, some of the state parks are even a bit stranger.&lt;/p&gt;
+&lt;p&gt;Northeast of Raton, there is a deep canyon between a cluster of mesas. It's
+called Sugarite Canyon, pronounced like &amp;quot;sugar-eat,&amp;quot; although the etymology has
+become a matter of confusion. The history of the site is a bit difficult to
+untangle as well, in part because of its first oddity: the City of Raton owns
+it.&lt;/p&gt;
+&lt;p&gt;Sometime in the 1890s (Wikipedia confidently says &amp;quot;as early as 1891&amp;quot; but I
+cannot personally vouch for earlier than 1893), Raton's primary water supply was
+a reservoir high in the canyon. I don't think that the original reservoir exists
+today, storms &amp;quot;washed it away&amp;quot; more than once in the 1890s and 1910s. That water
+system was probably private operated, given the norms of the time, and quite
+possibly by a group with little experience in water infrastructure. More of
+Sugarite Canyon's early development came from the mines: often called the Coal
+Camp, a succession of coal mines operated in the canyon from the 1890s into the
+1940s. It was evidently one of those coal mines that built the dam that formed
+Lake Maloya, the modern reservoir.&lt;/p&gt;
+&lt;p&gt;Around 1914, the City of Raton set out to build a more modern water works. There
+was some amount of scandal: the Raton Water Works seems to have been originally
+set up as a private company with Eastern investors, but some kind of dispute
+with the city proper lead to the city building its own, separate water plant.
+The newspapers give some interesting details: the new plant would be &amp;quot;one of the
+most modern and up-to-date in the world,&amp;quot; producing water &amp;quot;as near pure as human
+ingenuity can make it.&amp;quot; The water plant would be powered by a gasoline engine,
+not by electricity, for reasons unspecified but perhaps having to do with the
+remote location. These claims must be interpreted in the light that one of the
+city's claims against the private company it had already franchised for a water
+system was the poor quality of the resulting water.&lt;/p&gt;
+&lt;p&gt;All of these water schemes pulled water from the mine-owned Lake Maloya, and
+it fell on Santa Fe judge William H. Pope to untangle the dispute between the
+two water companies that both had plans to supply the same city from the same
+lake. This leads to the amusing headline &amp;quot;Pope takes Raton water case under
+advisement,&amp;quot; unfortunately not one filed for the &lt;em&gt;Albuquerque Tribune&lt;/em&gt; from
+Vatican City. After two weeks of hearings and, it seems from the newspaper
+accounts, no small amount of headache, the case was resolved by an arrangement
+where the city assumed ownership of the Raton Water Works (including its debt to
+investors) and combined the two plants. As part of this whole arrangement, the
+city claimed eminent domain on the lake and, over what seems to be a succession
+of separate moves, the entire canyon. &lt;/p&gt;
+&lt;p&gt;Nearly a thousand people lived in the canyon when the mines were in full swing,
+making it a proper town in the context of New Mexico. As usual, the good times
+eventually came to an end. Declining demand for coal and competition from larger
+mines with better rail access led to the last of the Sugarite Canyon mines
+closing in 1944. At this point, much of the land around the mines (and thus in
+the canyon) belonged to the Santa Fe Railroad, part of the complex system of
+land swaps by which the federal government, railroads, and mines all tended to
+subsidize each other. Apparently concerned about the security of their water
+supply after the mines that had maintained the canyon's infrastructure
+shuttered, Raton bought the whole thing: 9000 acres.&lt;/p&gt;
+&lt;p&gt;Left in the unusual position of owning a substantial chunk of out-of-city-limits
+land with few plans, the Raton City Council landed on recreation. A 1949
+ordinance annexed a good part of the canyon into the city and opened the lake to
+fishing; an agreement with the Department of Game and Fish meant that the lake
+would be stocked with trout. In the 1950s, the canyon was opened for bow
+hunting. Two years later, the Council sponsored a plan that included rental
+cabins, new roads, and utilities. It didn't happen. Instead, Raton Canyon's
+scattered recreational uses never quite came together and it was largely left on
+its own. Later reporting described that era: &amp;quot;a wild and remote canyon notorious
+for partying, illegal wood cutting, and wildlife poaching.&amp;quot;&lt;/p&gt;
+&lt;p&gt;That was the situation in 1985, when the canyon was made a state park under an
+agreement by which the City of Raton would continue to own it, but EMNRD would
+operate it for recreation. Today, the canyon has been extensively developed with
+a campground, stocked lake, good roads, trails, and a very well-done historical
+interpretation of the significant mine ruins. In 2006, Camping Life Magazine
+named it &amp;quot;one of the top 10 state parks in the country.&amp;quot; Hey, that's where I get
+my travel advice!&lt;/p&gt;
+&lt;p&gt;Sugarite Canyon's status as a state park makes the unusual geography all the
+more interesting. It actually splits the state line: the southern part of the
+canyon, the mouth, is in New Mexico, while its upper parts to the north are in
+Colorado. The terrain makes it very difficult to enter the canyon from the north
+end (I'm not sure that it's practical to do so in a vehicle even today), so
+once you cross the state line you enter a sort of exclave. The City of Raton
+owns both sides, its 9000 acre holding including a substantial portion of
+Colorado, but of course only the New Mexico side is operated by EMNRD.&lt;/p&gt;
+&lt;p&gt;As soon as you cross the border, near the north tip of the lake, the road
+becomes distinctly worse. A ramshackle sign welcomes you to the Lake Dorothy
+State Wildlife Area, the state in this case being Colorado. The road continues
+only a short distance before reaching a locked gate: property of the City of
+Raton, no trespassing.&lt;/p&gt;
+&lt;p&gt;So you turn back around, and head south, noting the much improved pavement
+perfectly aligned with a &amp;quot;Welcome to New Mexico&amp;quot; sign that is far too large to
+greet people that must have just left. I'm disappointed that there is no state
+&amp;quot;hasta la vista&amp;quot; sign on the way north, since &amp;quot;la vista&amp;quot; would be much more
+definite than usual. I suppose there's no need to remind visitors to come back.&lt;/p&gt;
+&lt;p&gt;I love this spot, it has a little bit of something for everyone, at least if
+&amp;quot;everyone&amp;quot; is constrained to land use enthusiasts. A city-owned state park,
+historical intrigue between competing water utilities, old mines, an isolated
+bit of Colorado under which New Mexico maintains de facto control. Plus, it's a
+beautiful canyon. Nearly all outdoor recreation activities are possible.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c36f86f5054432a67aec36872f91a33ae009b29dfcc7aef369c35e1b6aa8ecfc</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Running a Clock Alphabetically - Hack a Day</title>
@@ -3895,87 +4073,6 @@ if v0 != 0 then jump wait
 &lt;p&gt;Header image, Douglas Englebart&amp;#8217;s prototype, Michael Hicks, &lt;a href="https://commons.wikimedia.org/wiki/File:Douglas_Engelbart%27s_prototype_mouse_-_Computer_History_Museum.jpg" target="_blank"&gt;CC BY 2.0&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">f70b96ea2b75a3766cdd468242a9ae301840d0001cd30c60d71a0b05702c0a50</guid>
       <pubDate>Tue, 27 Oct 2026 17:00:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>SIMD-accelerated Machine Vision on an ESP32-S3 - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/27/simd-accelerated-machine-vision-on-an-esp32-s3/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="251" src="https://hackaday.com/wp-content/uploads/2016/02/computersaretakingover.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Recently [shraiwi] decided to have a bit of good nerdy fun and implement &lt;a href="https://shraiwi.com/blog/simd-fast-esp32s3/" target="_blank"&gt;the FAST machine vision algorithm on an ESP32-S3&lt;/a&gt; using its SIMD ISA. This involves using the assembly instructions for the ISA, making for an exciting opportunity to become familiar with this part of this Xtensa Lx7-based twin-core MCU.&lt;/p&gt;
-&lt;p&gt;The Features from Accelerated Segment Test (&lt;a href="https://en.wikipedia.org/wiki/Features_from_accelerated_segment_test" target="_blank"&gt;FAST&lt;/a&gt;) algorithm is a corner detection method that can determine with reasonable accuracy and in real-time whether a given input frame contains said corners which thus may correspond to objects and other characteristics worthy of note. This is essential for machine vision, with machine learning able to bump up its recognition accuracy even more.&lt;/p&gt;
-&lt;p&gt;Implementing this algorithm on the ESP32-S3 proved to be a bit of a challenge due to somewhat limited SIMD ISA. Missing instructions included things like comparisons between unsigned byte values, and there is no support for direct misaligned reads.&lt;/p&gt;
-&lt;p&gt;All of these required some creative coding to work around, but in the end the ESP32-S3 running at 240 MHz was able to process a VGA stream in real-time at 30 FPS. This means about a 2x speed-up over a naive implementation using only non-SIMD instructions.&lt;/p&gt;
-&lt;p&gt;If you want to play along at home, the Platform IO project is &lt;a href="https://github.com/shraiwi/simd-fast-esp32s3" target="_blank"&gt;made available on GitHub&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">21c5a38d876497a2685cec76544703b3d683170319f38f42cb0416ee7c95d37c</guid>
-      <pubDate>Tue, 27 Oct 2026 11:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Oldest Windows App To Still Run On WIndows 11 - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/the-oldest-windows-app-to-still-run-on-windows-11/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/oldest-winapp-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In the open source world we are used to software being compiled from source for our particular distro, so while in a few cases an ancient release may still be in use, it&amp;#8217;s just going to run on the latest distro version. But in the Windows world it&amp;#8217;s rare for software to come with the source, so you&amp;#8217;re left with a binary that will only run if your Windows version has the right APIs for it. Since the more recent versions of Windows dropped 16-bit support a while back, that means there must be a hard date set on the earliest Windows GUI application that can still run today. &lt;a href="https://blog.enlyth.com/posts/oldest-windows-gui-app-win-11/" target="_blank"&gt;[Enlyth] decided to investigate&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Given that the earliest API supported in WIndows 11 is the 32-bit version, the hunt led straight to either the first Windows NT release and ancestor of Windows 11, or the Win32s extension for WIndows 3.1. Thus a 1993 Win32S version of Freecell runs happily, but that want&amp;#8217;s the end of the trail. Somewhere in the pre-release builds of Windows NT 3.1 would be the requisite binary, but there&amp;#8217;s a snag. Early Windows NT 3.1 APIs were incompatible with later ones. This led through a lot of crashing binaries to a November 1992 version of the CD player app, that ran because it called a DLL which happens to still be present. The need for another DLL to emulate a CD drive speaks volumes about the progress of the PC world, &lt;a href="https://hackaday.com/2016/11/15/medium-over-message-a-cd-rom-multimedia-bubble-survivors-tale/"&gt;back then they were the last word in storage&lt;/a&gt; but who&amp;#8217;s got one now?&lt;/p&gt;
-&lt;p&gt;That&amp;#8217;s the earliest official binary to run, but the story&amp;#8217;s not quite over. Windows 11 may not have a VDM to run 16-bit apps, but &lt;a href="https://github.com/otya128/winevdm" target="_blank"&gt;there&amp;#8217;s a WINE VDM for that&lt;/a&gt;. Behold, Reversi from Windows 1.01 in November 1985, in Windows 11. Your ancient software may yet be saved.&lt;/p&gt;</description>
-      <guid isPermaLink="false">06f467c3a875155681ed56757fe0b22bfeb8ac6a1a45454b01e302db6ebc78b3</guid>
-      <pubDate>Tue, 27 Oct 2026 05:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>In Praise Of A Legendary Power Transistor - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/in-praise-of-a-legendary-power-transistor/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/2n3055-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are some devices which achieve electronic immortality, it&amp;#8217;s likely that you have used a few of them yourself. The 555 timer of course, or the 741 op-amp. [ElectronicsNotes] &lt;a href="https://www.youtube.com/watch?v=AlKwDjhUxj8" target="_blank"&gt;is here with another candidate&lt;/a&gt; that might not have been on your mind as you read the previous sentences, and it&amp;#8217;s a transistor. The 2N3055 is an NPN power transistor, no, &lt;em&gt;THE&lt;/em&gt; NPN power transistor, that has found its way into an astounding array of devices over the last six decades or more.&lt;/p&gt;
-&lt;p&gt;For such a ubiquitous device one might imagine that there&amp;#8217;s not much new to know, but the video delivers on that front. Here as well as probably for you the 3055 has always been an epitaxial device whose quirks you likely know well, but originally it was something different. It used the hometaxial construction process on its launch in the early 1960s, but in the mid 1970s it was replaced by a version with the same capabilities but using the epitaxial process. The consequent higher Ft required modifications to circuits using the device to stop unwanted oscillation.&lt;/p&gt;
-&lt;p&gt;Where this is being written there are several 2N3055s, in the by now rather old office audio amplifier, in a bench power supply, and probably elsewhere too. It&amp;#8217;s been superseded in many ways and its TO3 case now feels antiquated, but it will probably never entirely go away. Meanwhile if you&amp;#8217;d like to read about another iconic 1960s device that never went away, &lt;a href="https://hackaday.com/2018/12/28/the-7400-quad-2-input-nand-gate-a-neglected-survivor-from-a-pre-microprocessor-world/"&gt;we have you covered&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1393869"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Header: a really early example. Eule4404, &lt;a href="https://commons.wikimedia.org/wiki/File:2N3055_RCA.JPG" target="_blank"&gt;CC BY-SA 4.0&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">f913a6e27be71e715f9ecaca766485f215944557e112942e7ccbb8a00f8ed12b</guid>
-      <pubDate>Tue, 27 Oct 2026 02:00:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Enable Resizable BAR on Unsupported Motherboards - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/enable-resizable-bar-on-unsupported-motherboards/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="459" src="https://hackaday.com/wp-content/uploads/2026/10/arc-rebar_fix_rod_burlamaqui_github.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Recently [Rod Burlamaqui] released the &lt;code&gt;arc-rebar&lt;/code&gt; project &lt;a href="https://github.com/RodBurlamaqui/Intel-ARC-Rebar" target="_blank"&gt;on GitHub&lt;/a&gt;, enabling Intel GPUs to work significantly more efficiently if the system&amp;#8217;s mainboard does not support resizable BAR. It does require a Debian or Ubuntu installation and of course a supported Intel GPU.&lt;/p&gt;
-&lt;p&gt;Although the resizable base address register (ReBAR) feature has been part of the PCIe specification for a while, its use was quite limited until Intel released its Arc series of graphic cards. These use this feature to map much more of the GPU&amp;#8217;s video RAM (VRAM) into the PC&amp;#8217;s address space than the standard 256 MB, assuming that the system is capable of decoding addresses above 4 GB, i.e. allow for 64-bit BARs.&lt;/p&gt;
-&lt;p&gt;For GPU manufacturers like AMD and Nvidia this wasn&amp;#8217;t so much of an issue as their GPU designs developed in a world where ReBAR didn&amp;#8217;t exist, while Intel&amp;#8217;s new GPU generations were designed with ReBAR as a core feature, which naturally cripples performance if the mainboard does not have it enabled during &lt;a href="https://en.wikipedia.org/wiki/PCI_configuration_space#Bus_enumeration" target="_blank"&gt;PCIe bus enumeration&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;This initramfs-based fix runs before the GPU driver loads and performs the requisite BAR configuration. In testing with an Intel Arc B580 GPU on a 2015-era Intel Xeon mainboard the difference between the default and the fixed bandwidth was a bump from a pitiful 15 GB/s to a respectable 392 GB/s, showing how this one fix can breathe new life into older systems.&lt;/p&gt;</description>
-      <guid isPermaLink="false">d8237c054c9346d01b0ddfc4cb99314bb3e77b733d8e500f6ecff645bccc0ea4</guid>
-      <pubDate>Mon, 26 Oct 2026 23:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Practice Japanese on an Inkplate 4Tempera eInk Device - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/practice-japanese-on-an-inkplate-4tempera-eink-device/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="432" src="https://hackaday.com/wp-content/uploads/2026/10/enkiplate_epaper_virpo_peter_hraska_github.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Learning a new natural language can be a daunting proposition at the best of times, with repetition and immersion generally considered to be the best ways to build up not only vocabulary but also that innate sense for grammar and cultural details that sneak into every spoken language. Flash cards are one way to help with vocabulary and sentence building, such as [Peter Hraska]&amp;#8217;s &lt;a href="https://github.com/virpo/enkiplate" target="_blank"&gt;Enkiplate project&lt;/a&gt; that uses the &lt;a href="https://soldered.com/products/inkplate-4-tempera" target="_blank"&gt;Inkplate 4Tempera&lt;/a&gt; being an  interesting alternative to lugging a stack of cards with you.&lt;/p&gt;
-&lt;p&gt;Although the software also works in the browser, using the &lt;a href="https://hackaday.com/2024/06/06/hands-on-inkplate-6-motion/"&gt;Inkplate&lt;/a&gt; or similar device means that you can keep it with you while it keeps track of your progress in learning the shown cards, with a starting pace of 12 cards per day to learn. It also shows you calendar items for that day and the weather using an online weather service.&lt;/p&gt;
-&lt;p&gt;Starting from basic kana, i.e. the two phonetic writing systems, the difficulty is slowly ramped up to cover kanji and then sentences. Due to the limitations of the 4Tempera&amp;#8217;s ESP32-WROVER-E module&amp;#8217;s local storage up to 16 flash cards can be stored at a time, with an application on a PC being necessary to obtain new cards.&lt;/p&gt;</description>
-      <guid isPermaLink="false">604783d91fe86bf39106712c36d9c4668bdba5fbab69783a7f6c9a728b3ad919</guid>
-      <pubDate>Mon, 26 Oct 2026 20:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Arduino Engine Runs Many Games - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/arduino-engine-runs-many-games/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/zx-arduino-main.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;A few years ago, [Smashcat] ported a ZX Spectrum game called &lt;em&gt;Manic Miner&lt;/em&gt; to the Arduino Uno. The Arduino has less memory than the original Spectrum did, so doing all this on an 8-bit microcontroller was no easy lift. Since then, parts of this original port have been adapted to produce a game engine, &lt;a href="https://hackaday.io/project/206949-pacman-championship-edition-on-arduino-uno-8-bit" target="_blank"&gt;allowing [Smashcat] to port several other games to the Arduino Uno as well&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The engine is able to host a 2D map with the ability to scroll, at a resolution of 256&amp;#215;256, as well as up to nine sprites at the same time. The graphics are locked to 50 FPS, but only with a real Arduino Uno that has a crystal oscillator. Some replica boards do not have a timekeeping chip accurate enough to replicate the video signal, which is done without a framebuffer. That signal, as well as two PWM audio channels, are still generated directly as well, with only a few resistors needed to hook everything up to a monitor and a controller, including the option of using an NES controller.&lt;/p&gt;
-&lt;p&gt;With all of that running on the Arduino and it hooked up to the daughterboard that provides the controller interface as well as the resistors for the video signal to function and a driver for a speaker, the system now runs the original &lt;em&gt;Manic Miner&lt;/em&gt; as well as three other games: &lt;em&gt;Scramble&lt;/em&gt;, &lt;em&gt;Space Invaders&lt;/em&gt;, and &lt;em&gt;Pac Man&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/Smashcat/UNO_Manic_Miner" target="_blank"&gt;The engine and the rest of the code are available on a GitHub page as well&lt;/a&gt;, and there&amp;#8217;s even a WebAssembly version available to run various pieces of the software without the specific hardware. The original ZX Spectrum was an interesting machine too that still inspires builds like this, &lt;a href="https://hackaday.com/2022/04/26/the-sinclair-zx-spectrum-turns-40/"&gt;despite it being well over 40 years old now&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">a89c85003ee022c60390d439adc4b45644fdad0f6ae3471c05edb9ee4de97c5e</guid>
-      <pubDate>Mon, 26 Oct 2026 17:30:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hiding Virtualization From Other Software - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/26/hiding-virtualization-from-other-software/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2017/10/computers.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Kernel-based Virtual Machine (KVM) allows Linux systems to function as hypervisors without needing any extra software, but VMs created with it don&amp;#8217;t behave exactly like real hardware does. Sometimes that&amp;#8217;s important, though, so [sandwich] built &lt;a href="https://git.archworks.co/sandwich/vfio-native" target="_blank"&gt;a tool called vfio-native that obscures the fact that software might be running in a virtual machine&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;There are plenty of the ways that virtual hardware differs from bare metal. The VM may behave slightly differently for obscure instructions in ways that are measurable, it may take slightly longer to perform some tasks, or the hypervisor may simply announce itself directly. vfio-native includes some kernel patches that solve some bugs which address the different behaviors, changes the way that the kernel identifies itself, and attempts to force the CPUs to behave in ways that real hardware would behave. With all of this applied to the virtual machine, it scores a 1/85 against a VM detection tool, with a standard KVM virtual machine scoring 10/85.&lt;/p&gt;
-&lt;p&gt;For anyone looking to test this out, it&amp;#8217;s available in the AUR for Arch Linux. Also, it&amp;#8217;s probably worth mentioning that there are more reasons to use this than cheating at &lt;em&gt;Counter-Strike&lt;/em&gt;. For example, security researchers testing malware need to know how that software behaves when it thinks its on real hardware, and some may behave in benign ways when confined to virtual machines. Some licensed software also may disable itself when it detects its running in a VM, which can be a nuisance for things like software controlling industrial tools which only run on operating systems that are no longer maintained or hardware that can&amp;#8217;t be found anymore. &lt;a href="https://hackaday.com/2025/10/27/making-a-virtual-machine-look-like-real-hardware-to-malware/"&gt;Some other tools we&amp;#8217;ve seen before perform similar tasks&lt;/a&gt; as well.&lt;/p&gt;</description>
-      <guid isPermaLink="false">b1c93f8b47d2aa051e9610acb5a3fd42cf1378a3aabac2d2120311502749762b</guid>
-      <pubDate>Mon, 26 Oct 2026 11:00:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Name that Ware, October 2026 - bunnie's blog</title>
-      <link>https://www.bunniestudios.com/blog/2026/name-that-ware-october-2026/</link>
-      <description>&lt;p class="wp-block-paragraph"&gt;The Ware for October 2026 is shown below:&lt;/p&gt;
-&lt;figure class="wp-block-image size-large"&gt;&lt;a href="https://bunniefoo.com/ntw/ntw_oct_2026_front.jpg"&gt;&lt;img alt="" src="https://bunniefoo.com/ntw/ntw_oct_2026_front_sm.jpg" /&gt;&lt;/a&gt;&lt;/figure&gt;
-&lt;p class="wp-block-paragraph"&gt;Another contribution from FETguy and &lt;a href="https://renewcomputers.com/"&gt;Renew Computers&lt;/a&gt;! I found this board to be interesting mainly because I always wondered how these things &lt;em&gt;worked&lt;/em&gt;. The construction reveals a trick which ended up as a surprise, at least to me!&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;A couple of administrative notes &amp;#8211; I am counting my blessings that this site is still up despite the heightened level of CVE&amp;#8217;s. This is an aging WordPress blog (its origins pre-date &amp;#8220;the cloud&amp;#8221; and HTML5!), which uses PHP at its core, and kudos to &lt;a href="https://www.pair.com/"&gt;Pair Networks&lt;/a&gt; for being on top of it and keeping this bit of infrastructure up and running. That being said, I don&amp;#8217;t think we&amp;#8217;re out of the thick of it so I fully expect some downtime in the near future.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Also, if you&amp;#8217;re wondering what I&amp;#8217;m up to on Baochip, I do &lt;a href="https://discord.gg/YTCTZBTPNa"&gt;weekly updates&lt;/a&gt; on Discord in Baochip&amp;#8217;s #the-commit-log channel. I only cross-post long-read technimaterials and the monthly name that ware to the blog, keeping in line with my historical practices here.&lt;/p&gt;</description>
-      <guid isPermaLink="false">c72649f977746146edc429924b90900bc8ff94ebe09d3f8eac0392bec0318468</guid>
-      <pubDate>Mon, 26 Oct 2026 08:02:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
