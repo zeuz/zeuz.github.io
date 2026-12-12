@@ -5,7 +5,70 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 14:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:53 +0000</lastBuildDate>
+    <item>
+      <title>Talk Python to Me: #572: Stario - Real-Time Hypermedia Apps in Python - Planet Python</title>
+      <link>https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python</link>
+      <description>Have you ever set out to build an app and built the framework instead? Adam Bobowski wanted an AI-powered grocery list. He started with HTMX. Then Datastar. Then he wrote Stario, a Python web framework for real-time hypermedia apps. Adam is a software engineer and co-creator of the puzzle game Quadulo. We dig into why he dropped dependency injection for plain closures. And why a Stario handler writes to the wire instead of returning a response. He also built Yard to deploy it all on one VM. Two years and five major versions later, the grocery list still isn’t built.&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode sponsors&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;a href='https://talkpython.fm/surfshark'&amp;gt;Surfshark VPN&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;a href='https://talkpython.fm/encore'&amp;gt;Encore&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;a href='https://talkpython.fm/training'&amp;gt;Talk Python Courses&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;h2 class="links-heading mb-4"&amp;gt;Links from the show&amp;lt;/h2&amp;gt;
+&amp;lt;div&amp;gt;&amp;lt;strong&amp;gt;Guest&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Quadulo&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://store.steampowered.com/app/2962090/Quadulo/?featured_on=talkpython" target="_blank" &amp;gt;store.steampowered.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;HTMX on episode 321&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/321/htmx-clean-dynamic-html-pages" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Datastar on episode 537&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/537/datastar-modern-web-dev-simplified" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Datastar&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://data-star.dev?featured_on=talkpython" target="_blank" &amp;gt;data-star.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;1.0&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/blog/stario-3-1-datastar-1-0?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;The Tao of Datastar&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://data-star.dev/guide/the_tao_of_datastar/?featured_on=talkpython" target="_blank" &amp;gt;data-star.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;datastar-py&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://pypi.org/project/datastar-py/?featured_on=talkpython" target="_blank" &amp;gt;pypi.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;A year of building, then unbuilding&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bobowski.dev/blog/a-year-of-building-then-unbuilding?featured_on=talkpython" target="_blank" &amp;gt;bobowski.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Stario&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Live pages&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/explanation/live-pages?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Relay&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/reference/relay?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Tiles&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/apps/tiles?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Game of Life&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/apps/life?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;how-tos&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/how-tos?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Structuring apps&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/how-tos/structuring-apps?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Passing dependencies&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/how-tos/injecting-dependencies?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Sessions and login&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/how-tos/authentication-sessions?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Testing with TestClient&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/how-tos/testing-with-testclient?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;User uploads&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/docs/how-tos/user-uploads-and-storage?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;a compiled core&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/blog/stario-5-is-here?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Granian&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/emmett-framework/granian?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;TonIO&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/561/tonio-a-multi-threaded-async-runtime-for-python" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;AGENTS.md&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/AGENTS.md?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;skills&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/skills/?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;stario-create&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/stariodev/stario-create?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;AGENTS.md&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://AGENTS.md?featured_on=talkpython" target="_blank" &amp;gt;AGENTS.md&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Yard&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://stario.dev/yard?featured_on=talkpython" target="_blank" &amp;gt;stario.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;a whole book&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/books/python-in-production" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Watch this episode on YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.youtube.com/watch?v=iiVOlGzuUzA" target="_blank" &amp;gt;youtube.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode #572 deep-dive&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python#takeaways-anchor" target="_blank" &amp;gt;talkpython.fm/572&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode transcripts&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python#transcript-section" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Theme Song: Developer Rap&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;🥁 Served in a Flask 🎸&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/flasksong" target="_blank" &amp;gt;talkpython.fm/flasksong&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;---==  Don't be a stranger  ==---&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/youtube" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-youtube"&amp;gt;&amp;lt;/i&amp;gt; youtube.com/@talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/talkpython.fm" target="_blank" &amp;gt;@talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @talkpython@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/mkennedy.codes?featured_on=talkpython" target="_blank" &amp;gt;@mkennedy.codes&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@mkennedy" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/mkennedy?featured_on=talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;/div&amp;gt;</description>
+      <guid isPermaLink="false">dc773433f9e95cce90335590f73ea5713c361ca8e251726794fc408c0bce7d44</guid>
+      <pubDate>Fri, 11 Dec 2026 17:39:24 +0000</pubDate>
+    </item>
     <item>
       <title>The Python Coding Stack: This Article Was Not AI-Generated - Planet Python</title>
       <link>https://notes.the-near-future.com/p/this-article-was-not-ai-generated</link>
@@ -17784,169 +17847,6 @@ d1 | d2  # {'a': 10, 'b': 10, 'c': 30}, right side wins&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/11/python-operator-bitwise-or-and-dict-merging-with-or/"&gt;Python | operator: Bitwise or and dict merging with __or__&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">b66c38f05c991992a0e550c184d61d5e254dc402bec4b948e8a3a32ca475e867</guid>
       <pubDate>Fri, 11 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: OpenTelemetry export in wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/opentelemetry-export-in-wrapture/</link>
-      <description>&lt;p&gt;Everything in the last four posts rendered a trace for a person to read or wrote it to a file for later. The other destination is a tracing backend, fed while the application runs, and OpenTelemetry is the one that the ecosystem has converged on. wrapture treats it as a first-class destination rather than something you bolt on: the &lt;code&gt;wrapture.otel&lt;/code&gt; subpackage ships in every wheel, and the &lt;code&gt;otel&lt;/code&gt; extra brings the SDK and the OTLP exporter with it.&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;$ pip install &amp;quot;wrapture[otel]&amp;quot;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A plain install pays nothing for this, since nothing in base wrapture imports the subpackage until a config asks for it.&lt;/p&gt;
-&lt;h2&gt;One table&lt;/h2&gt;
-&lt;p&gt;Export is switched on by a top-level &lt;code&gt;[otel]&lt;/code&gt; table in the same config file the &lt;a href="https://grahamdumpleton.me/posts/2026/09/tracing-flask-with-wrapture/"&gt;Flask shop&lt;/a&gt; has been using. The presence of the table opts in, a service name identifies the process, and each signal's tuning nests beneath it. I shortened the metrics export interval so the demonstration would not have to wait a minute for a data point.&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-toml"&gt;[otel]
-service_name = &amp;quot;webshop&amp;quot;
-[otel.metrics]
-export_interval = 2
-[[instrument]]
-name = &amp;quot;flask&amp;quot;
-ignore_paths = [&amp;quot;/health&amp;quot;]
-[[observe]]
-target = &amp;quot;shop:OrderService&amp;quot;
-name = &amp;quot;place&amp;quot;
-redact = [&amp;quot;card&amp;quot;]
-[[observe]]
-target = &amp;quot;shop:Gateway&amp;quot;
-name = &amp;quot;charge&amp;quot;
-redact = [&amp;quot;card&amp;quot;]
-[[observe]]
-target = &amp;quot;shop:Ledger&amp;quot;
-name = &amp;quot;record&amp;quot;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Where the spans go is decided by the standard OpenTelemetry environment variables, so with a collector listening on the usual port nothing more is needed. For a look without a collector, the console exporters print the spans and metrics to standard output instead, which is what I used here:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;$ OTEL_TRACES_EXPORTER=console OTEL_METRICS_EXPORTER=console \
-    python -m wrapture -m flask --app webshop run --port 5003
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;One event becomes one span. A request becomes a SERVER span, a call or a block becomes an INTERNAL span beneath it, and the tree the printer drew is the tree the backend receives. For the quote of an item that is not in the catalog, the view's span arrives with error status and the exception recorded on it (trimmed here to the parts that matter; the real output includes the stack trace and the resource attributes):&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-json"&gt;{
-    &amp;quot;name&amp;quot;: &amp;quot;quote&amp;quot;,
-    &amp;quot;context&amp;quot;: {
-        &amp;quot;trace_id&amp;quot;: &amp;quot;0x02f1fd262a7817d4f8b42fb0f6a30db3&amp;quot;,
-        &amp;quot;span_id&amp;quot;: &amp;quot;0x5b94b62db087bbc9&amp;quot;
-    },
-    &amp;quot;kind&amp;quot;: &amp;quot;SpanKind.INTERNAL&amp;quot;,
-    &amp;quot;parent_id&amp;quot;: &amp;quot;0xfba0a55ab3a322f0&amp;quot;,
-    &amp;quot;status&amp;quot;: {
-        &amp;quot;status_code&amp;quot;: &amp;quot;ERROR&amp;quot;,
-        &amp;quot;description&amp;quot;: &amp;quot;KeyError&amp;quot;
-    },
-    &amp;quot;attributes&amp;quot;: {
-        &amp;quot;wrapture.path&amp;quot;: &amp;quot;webshop:quote&amp;quot;,
-        &amp;quot;wrapture.kind&amp;quot;: &amp;quot;call&amp;quot;,
-        &amp;quot;wrapture.arg.item&amp;quot;: &amp;quot;missing&amp;quot;
-    },
-    &amp;quot;events&amp;quot;: [
-        {
-            &amp;quot;name&amp;quot;: &amp;quot;exception&amp;quot;,
-            &amp;quot;attributes&amp;quot;: {
-                &amp;quot;exception.type&amp;quot;: &amp;quot;KeyError&amp;quot;,
-                &amp;quot;exception.message&amp;quot;: &amp;quot;'missing'&amp;quot;,
-                &amp;quot;exception.escaped&amp;quot;: &amp;quot;True&amp;quot;
-            }
-        }
-    ]
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;And the request span it is parented under:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-json"&gt;{
-    &amp;quot;name&amp;quot;: &amp;quot;GET /quote/&amp;lt;item&amp;gt;&amp;quot;,
-    &amp;quot;context&amp;quot;: {
-        &amp;quot;trace_id&amp;quot;: &amp;quot;0x02f1fd262a7817d4f8b42fb0f6a30db3&amp;quot;,
-        &amp;quot;span_id&amp;quot;: &amp;quot;0xfba0a55ab3a322f0&amp;quot;
-    },
-    &amp;quot;kind&amp;quot;: &amp;quot;SpanKind.SERVER&amp;quot;,
-    &amp;quot;parent_id&amp;quot;: null,
-    &amp;quot;status&amp;quot;: {
-        &amp;quot;status_code&amp;quot;: &amp;quot;ERROR&amp;quot;
-    },
-    &amp;quot;attributes&amp;quot;: {
-        &amp;quot;http.request.method&amp;quot;: &amp;quot;GET&amp;quot;,
-        &amp;quot;url.path&amp;quot;: &amp;quot;/quote/missing&amp;quot;,
-        &amp;quot;http.route&amp;quot;: &amp;quot;/quote/&amp;lt;item&amp;gt;&amp;quot;,
-        &amp;quot;http.response.status_code&amp;quot;: 500,
-        &amp;quot;wrapture.data.endpoint&amp;quot;: &amp;quot;quote&amp;quot;,
-        &amp;quot;wrapture.data.remote&amp;quot;: &amp;quot;127.0.0.1&amp;quot;
-    },
-    &amp;quot;events&amp;quot;: [
-        {
-            &amp;quot;name&amp;quot;: &amp;quot;exception&amp;quot;,
-            &amp;quot;attributes&amp;quot;: {
-                &amp;quot;exception.type&amp;quot;: &amp;quot;KeyError&amp;quot;,
-                &amp;quot;exception.message&amp;quot;: &amp;quot;'missing'&amp;quot;,
-                &amp;quot;exception.escaped&amp;quot;: &amp;quot;False&amp;quot;
-            }
-        }
-    ]
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A few things in there are worth pointing at. The request span is named &lt;code&gt;GET /quote/&amp;lt;item&amp;gt;&lt;/code&gt;, by the route pattern rather than the URL, because the Flask instrumentation annotates the request with its matched route once routing has run, and the exporter reads that as the semantic-convention &lt;code&gt;http.route&lt;/code&gt;. A backend then groups by endpoint rather than seeing every URL as a distinct operation. The captured arguments and anything added with &lt;code&gt;annotate()&lt;/code&gt; become span attributes under &lt;code&gt;wrapture.arg.*&lt;/code&gt; and &lt;code&gt;wrapture.data.*&lt;/code&gt;, with the card number already redacted before it got anywhere near the exporter. And the &lt;code&gt;KeyError&lt;/code&gt; appears on both spans, once as the exception that escaped the view and once as the one noted against the request after Flask caught it, so the request span shows the 500, the error status and the reason together rather than a status with no explanation.&lt;/p&gt;
-&lt;h2&gt;One trace across two processes&lt;/h2&gt;
-&lt;p&gt;A trace within one process is only half of what a tracing backend is for. The &lt;code&gt;trace-propagation&lt;/code&gt; example in the &lt;a href="https://github.com/GrahamDumpleton/wrapture/tree/main/examples"&gt;wrapture repository&lt;/a&gt; is two processes: a client that places orders against a quote service over HTTP, and the service itself, both observed by wrapture and both writing JSON Lines files. Every tree wrapture records carries a W3C trace id, minted at its root, and on the client side an instrumentation for &lt;code&gt;urllib&lt;/code&gt; puts that id into the &lt;code&gt;traceparent&lt;/code&gt; header of each outbound request. On the server side the WSGI middleware parses the header at the boundary, so that process's trees join the client's trace instead of minting their own.&lt;/p&gt;
-&lt;p&gt;The join needs no backend at all. Printing the first eight characters of the trace id from every line of both files, with the file it came from:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;0b2ad016 server.jsonl backend:app
-8f19b8c6 client.jsonl frontend:fetch_quote
-8f19b8c6 client.jsonl frontend:fetch_quote
-8f19b8c6 client.jsonl frontend:fetch_quote
-8f19b8c6 client.jsonl frontend:place_order
-8f19b8c6 client.jsonl urllib.request:OpenerDirector.open
-8f19b8c6 server.jsonl backend:app
-8f19b8c6 server.jsonl backend:quote
-b1a416b0 client.jsonl frontend:fetch_quote
-b1a416b0 client.jsonl frontend:fetch_quote
-b1a416b0 client.jsonl frontend:place_order
-b1a416b0 client.jsonl urllib.request:OpenerDirector.open
-b1a416b0 server.jsonl backend:app
-b1a416b0 server.jsonl backend:quote
-...
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Each order is one id across both files, client half and server half of one distributed trace. The repeated &lt;code&gt;fetch_quote&lt;/code&gt; lines are the two blocks the client marks inside that function, which record under its path, and the lone server-only line at the top is a request that arrived with no &lt;code&gt;traceparent&lt;/code&gt; header, which minted an id of its own at the boundary. The whole public surface the client instrumentation needed for this was &lt;code&gt;wrapture.trace_headers()&lt;/code&gt;, which returns the pairs an outbound message made right now should carry, and is empty when nothing is being recorded, so injecting it is always safe.&lt;/p&gt;
-&lt;p&gt;Switching on &lt;code&gt;[otel]&lt;/code&gt; in both processes changes nothing about the ids. The exporter claims the identity wrapture minted rather than minting one of its own, so the JSON Lines files, the outbound headers and the exported spans all read the same trace id, and the server's request span is created with the arrived identity as a remote parent. In the console output from the same run, the server's &lt;code&gt;GET /quote/widget&lt;/code&gt; span carries the client's trace id and names the client's &lt;code&gt;urllib.open&lt;/code&gt; span as its parent:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-json"&gt;{
-    &amp;quot;name&amp;quot;: &amp;quot;GET /quote/widget&amp;quot;,
-    &amp;quot;context&amp;quot;: {
-        &amp;quot;trace_id&amp;quot;: &amp;quot;0xcdde803e61b96f52e2eb3820c7004df0&amp;quot;,
-        &amp;quot;span_id&amp;quot;: &amp;quot;0x9bb64b3bad9a6848&amp;quot;
-    },
-    &amp;quot;kind&amp;quot;: &amp;quot;SpanKind.SERVER&amp;quot;,
-    &amp;quot;parent_id&amp;quot;: &amp;quot;0x670e42eb0ac7690a&amp;quot;,
-    ...
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code class="language-json"&gt;{
-    &amp;quot;name&amp;quot;: &amp;quot;urllib.open&amp;quot;,
-    &amp;quot;context&amp;quot;: {
-        &amp;quot;trace_id&amp;quot;: &amp;quot;0xcdde803e61b96f52e2eb3820c7004df0&amp;quot;,
-        &amp;quot;span_id&amp;quot;: &amp;quot;0x670e42eb0ac7690a&amp;quot;
-    },
-    &amp;quot;kind&amp;quot;: &amp;quot;SpanKind.INTERNAL&amp;quot;,
-    &amp;quot;parent_id&amp;quot;: &amp;quot;0x0e06d5674120b1db&amp;quot;,
-    ...
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;In a viewer, each order is one distributed trace with the service's request span attached beneath the outbound call that made it. One invariant governs the header handling and it is worth stating because it is the thing that makes this safe to switch on in a service that sits between other people's systems: never break a trace you do not understand. A header wrapture parses but nothing claims is forwarded verbatim, so an upstream product sees this service as a transparent hop, and headers wrapture does not parse are never touched at all.&lt;/p&gt;
-&lt;h2&gt;Metrics for free&lt;/h2&gt;
-&lt;p&gt;The traces signal exports events individually. The metrics signal aggregates the same events instead, and both were on above since the default is all signals. Request durations go into the semantic-convention &lt;code&gt;http.server.request.duration&lt;/code&gt; histogram, attributed by method, route and status code, and observed calls go into a per-path &lt;code&gt;wrapture.call.duration&lt;/code&gt; histogram whose error series split out by exception type. From the same run, the attribute sets on the request histogram's data points were:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-json"&gt;{
-    &amp;quot;http.request.method&amp;quot;: &amp;quot;POST&amp;quot;,
-    &amp;quot;http.route&amp;quot;: &amp;quot;/order&amp;quot;,
-    &amp;quot;http.response.status_code&amp;quot;: 200
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code class="language-json"&gt;{
-    &amp;quot;http.request.method&amp;quot;: &amp;quot;GET&amp;quot;,
-    &amp;quot;http.route&amp;quot;: &amp;quot;/quote/&amp;lt;item&amp;gt;&amp;quot;,
-    &amp;quot;http.response.status_code&amp;quot;: 500,
-    &amp;quot;error.type&amp;quot;: &amp;quot;KeyError&amp;quot;
-}
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;So per-endpoint latency and error rate read straight off the histogram with no code involved. The reason the bound path is safe as a metric attribute where a raw URL would not be is that the config chose the bindings, so the set of values is closed; requests are attributed by route pattern for the same reason, never by URL. The design is the &lt;code&gt;Aggregate&lt;/code&gt; collector from the &lt;a href="https://grahamdumpleton.me/posts/2026/09/finding-slow-code-with-wrapture/"&gt;previous post&lt;/a&gt; with the aggregation handed to the SDK: bounded memory, no values captured, nothing retained.&lt;/p&gt;
-&lt;h2&gt;What it costs&lt;/h2&gt;
-&lt;p&gt;The usual objection to instrumenting Python is the overhead, so this is worth a paragraph. Exporting through wrapture costs about the same as instrumenting with the OpenTelemetry SDK directly, and on a call that raises it costs noticeably less, because the SDK's &lt;code&gt;record_exception&lt;/code&gt; formats the stack trace through &lt;code&gt;traceback.format_exception&lt;/code&gt;, which on current Pythons parses each frame's source to draw caret underlines that no backend renders, and wrapture's sink formats the same frames without them. The design point behind the rest is that the sink does not use the SDK's tracer at all. Everything a span needs is known when its event closes, so the sink builds the finished span at that moment and hands it to the SDK's own processor, skipping the tracer's mutable span object with its validated attribute store and locks, which is where most of the per-span cost used to go. The measured figures, with the methodology, are in the &lt;a href="https://wrapture.readthedocs.io/en/latest/otel-export.html#what-it-costs"&gt;cost section&lt;/a&gt; of the OpenTelemetry export page, and I would rather point there than quote numbers that will be out of date by the time anyone reads this.&lt;/p&gt;
-&lt;h2&gt;The thread from the beginning&lt;/h2&gt;
-&lt;p&gt;When I &lt;a href="https://grahamdumpleton.me/posts/2026/08/introducing-wrapture/"&gt;introduced wrapture&lt;/a&gt; I said there were two interests behind it, correctness in testing and instrumenting programs for tracing, and that underneath they wanted the same thing: a way to see the real calls as they happen. This is where the second one ends up. The three bindings on the shop have not changed since the &lt;a href="https://grahamdumpleton.me/posts/2026/09/unit-testing-with-wrapture/"&gt;first testing post&lt;/a&gt;. In a test they feed a tape and the assertions read off it. In production they feed a backend, with a request as one tree, a trace id that survives crossing to another service, and metrics aggregated from the same events. The only thing that changed along the way is who was listening.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://wrapture.readthedocs.io/en/latest/otel-export.html"&gt;OpenTelemetry export page&lt;/a&gt; has the rest of the table, including sampling, the logs signal and how wrapture's pipelines coexist with an application that already uses the OpenTelemetry API on its own account.&lt;/p&gt;</description>
-      <guid isPermaLink="false">e1910e80ae101ce0752349a1821321361dbb90b7cbb318f683e02f41292131a9</guid>
-      <pubDate>Fri, 11 Sep 2026 01:39:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

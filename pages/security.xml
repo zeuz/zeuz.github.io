@@ -5,7 +5,83 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 14:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:52 +0000</lastBuildDate>
+    <item>
+      <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
+      <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
+It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their</description>
+      <guid isPermaLink="false">3c3f2a273e8f4c735299447243e9b32530cc80bdd2aaefb653c92a9989d2cd43</guid>
+      <pubDate>Sat, 12 Dec 2026 11:48:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
+      <description>A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
+HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for</description>
+      <guid isPermaLink="false">087a0d1cc298dc7e6db02e1e5b58ced2ea79d8143f4efe4eba67325fcf995837</guid>
+      <pubDate>Sat, 12 Dec 2026 10:53:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+      <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
+On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the</description>
+      <guid isPermaLink="false">68fe54008a1a91148a6f7fdfaebd64d3b9bca4de4b8453a4b4eeb5cd182d1843</guid>
+      <pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
+      <description>Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.
+The company's threat</description>
+      <guid isPermaLink="false">d0429021c4bd5e1578aff56f0dca6dc0d5cab07a86e75fc4ba75cd3afb7c9989</guid>
+      <pubDate>Sat, 12 Dec 2026 09:44:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</link>
+      <description>Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
+The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve</description>
+      <guid isPermaLink="false">4b71f549a4a259409c81698f7671d408009e6dc34d24b093f083152870534772</guid>
+      <pubDate>Fri, 11 Dec 2026 16:41:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gitlab -- Vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/be664767-f53f-11f1-b557-2cf05da270f3.html</link>
+      <description/>
+      <guid isPermaLink="false">8bdd0ca9d4b8a423ba55f4526044e651dd0320ea6e80f745c0c432eaa5d8d595</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>gstreamer1 -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/aa923e16-b6a9-431e-af5c-aaa15a927c4b.html</link>
+      <description/>
+      <guid isPermaLink="false">0496da997a250cda00327fc2754f2f290ca1d2fac774c01b6d65a54c81fb75ab</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>traefik -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/c8bedf95-f553-11f1-8c09-5404a68ad561.html</link>
+      <description/>
+      <guid isPermaLink="false">b9d36601dda3e597d16aebb1efb1475f8aeba9438de1a9d81f043fe40cb60639</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>liboqs -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/c9c0ae1a-f4d1-11f1-9b15-8447094a420f.html</link>
+      <description/>
+      <guid isPermaLink="false">b28a4ccfebb586f33f60510e2a89300ca1d565a6b1adf82df4288773b4474f4c</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>PHP composer -- Code execution via script commands in untrusted project - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/661f38bc-f4b2-11f1-b4fe-274a4648f70a.html</link>
+      <description/>
+      <guid isPermaLink="false">15e7d2bac279f071987311e8288eaa59114f234e017e7d8370d05dd2db75af3e</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>5 AI Attacks of 2026: What to Test on Your Website Now - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
@@ -1500,76 +1576,6 @@ Google's Mandiant and Threat Intelligence Group (GTIG) said it investigated a 20
       <link>http://www.vuxml.org/freebsd/d57900fc-e311-11f1-a3e1-bc241121aa0a.html</link>
       <description/>
       <guid isPermaLink="false">ff3ec49e2936c62521dd3bb84f054e65c41b4a702678ba920e71ed985d30f767</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Kernel memory disclosure via KTLS control messages - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/8f936426-e30f-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">7375a1a29e93bb6d25ec2403fef0cdf4d9452b36236bc99264231478d4a7061c</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Kernel memory disclosure via Linuxulator extattr syscalls - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/41f92d57-e310-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">e0b97862be8a3d564d2c3f9e055c31c0813e6619293271a25add6fb04a7a4695</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Local privilege escalation via netlink heap buffer overflow - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/baab8eb5-e310-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">cc2b5fcc947e5d6ed6fdfacad29892c46fe2e3eb328d9520d4eddd2842e6d684</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Local privilege escalation via TCP MSG_OOB handling - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/a55d3c3a-e313-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">325db4be1eca98334973d790e7040d2048a5f73986b41b714e9462645a779612</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Multiple vulnerabilities in bsnmpd(1) - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/ecd494c5-e312-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">724ab5e790d90a5fdc0c67a08e40f357f0983e28285cfe8fac684a3f2b5433f6</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Multiple vulnerabilities in kevent(2) - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/42294611-e312-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">6315bac29f6a54711c32b8fabdddb3efdcb87d21cdc423e80bebb4a0e0c93904</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Multiple vulnerabilities in the ocs_fc(4) driver - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/6a6aaf64-e310-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">6fec6f67c7f7c99850a6756a2f847c48be6f5bdbfe491071e7fd6902e09199f2</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- NFSv4 server remote code execution via stateid type confusion - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/07d484a7-e311-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">66eace1f6022d4cd1886b34db8d6d8c838b457bada5e0bb0aaf04bc19555d181</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Privilege escalation via compat32 recvmsg(2) control messages - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/707d112d-e312-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">ddf9dbd520b0f8d5bdf2d33056e44a8df88882ee45aaab1d2736b3929e853698</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Privilege escalation via inotify watch descriptor wraparound - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/35d11826-e311-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">7a53be895c53f64423d93770b00969166cf0d3cc9a5c08cf6452d4f04769233d</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

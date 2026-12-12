@@ -5,7 +5,186 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 14:01:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:00:53 +0000</lastBuildDate>
+    <item>
+      <title>A Dreamy Underwater World, in a 97 kB HTML File - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Noniv]&amp;#8217;s &lt;a href="https://github.com/Noniv/abyssal-garden/tree/main" target="_blank"&gt;Abyssal Garden&lt;/a&gt; is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn&amp;#8217;t need any sort of installation and runs completely offline. It&amp;#8217;s a little browser-based underwater world one can swim though, and every bit of it from visuals to audio is generated directly in code via WebGPU.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png" target="_blank"&gt;&lt;img alt="" class="size-medium wp-image-1434155 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/shipwreck-thumb.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;a href="https://hackaday.com/2022/03/09/webgpu-better-than-webgl/"&gt;WebGPU&lt;/a&gt; is a cross-platform method of giving browser-based applications access to a local machine&amp;#8217;s graphics processing unit (GPU). It&amp;#8217;s the key to Abyssal Garden&amp;#8217;s single 97.2 kB &lt;code&gt;index.html&lt;/code&gt;file containing the entirety of the experience, by way of code that generates everything on the fly. There are no 3D models, no audio tracks or other assets, and it uses no engine or framework.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;index.html&lt;/code&gt;isn&amp;#8217;t really human-readable and wasn&amp;#8217;t crafted by hand. The demo is the product of an AI coding agent, and [Noniv] provides the (relatively simple) prompt he used to create it as well as tips on how to customize things should one feel like making it more their own. After making any desired alterations, one generates a new &lt;code&gt;index.html&lt;/code&gt; that incorporates the changes.&lt;/p&gt;
+&lt;p&gt;See it for yourself &lt;a href="https://noniv.github.io/abyssal-garden/" target="_blank"&gt;here&lt;/a&gt;. As far as experiments go, it&amp;#8217;s a very pretty one as well as a highly visual demonstration of what can technically be done in a relatively tiny HTML file that runs completely offline, so long as one can leverage WebGPU.&lt;/p&gt;</description>
+      <guid isPermaLink="false">2e66d113155468f09cb5aaee3b64c4c4ac0ea3f9ddc672ed7e874b7a4a893579</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scanning Film Negatives Starts With Tight Color Control - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it&amp;#8217;s a lot more complex, as evidenced by the high cost of commercial film scanners. [Szymon]&amp;#8217;s &lt;a href="https://github.com/BOBSONIC-LAB/Spectrilux" target="_blank"&gt;Spectrilux&lt;/a&gt; project aims to provide an open-source alternative that addresses all the challenges of scanning color film negatives, most of which are light-related.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1434137" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg" target="_blank"&gt;&lt;img alt="" class="wp-image-1434137 size-medium" height="300" src="https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-4.jpg?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1434137"&gt;A &lt;a href="https://bobsonic-lab.github.io/Spectrilux/simulator/" target="_blank"&gt;web-based simulator for the UI&lt;/a&gt; is available, so click around and get a feel for the features the system offers.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;One good example of such a challenge is the fact that negatives are slightly orange. When illuminated with plain white LEDs (a light source whose spectrum one has no real control over), you end up with a thrown-off color balance that also adds noise in the process. This is limitation that a &lt;a href="https://hackaday.com/2025/03/28/scanning-film-the-way-it-was-meant-to-be/"&gt;software white balance can&amp;#8217;t fully fix&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;To ensure a solid light and color foundation, [Szymon] designed a two-part, closed-loop system that tightly controls emitted light. One part is a flicker-free RGBW LED light panel big enough to accommodate various sizes of film negatives, and it works together in a closed loop with a spectral sensor on a separate board. By measuring light right at the film plane and communicating directly with the emitters, one can not only compensate for the orange base color of a negative without starving other color channels, but can do so with confidence that results are the same, every time.&lt;/p&gt;
+&lt;p&gt;The project&amp;#8217;s next steps are automating negative advancement, camera shutter control, and putting the whole thing into an enclosure that keeps ambient light out. Spectrilux is under active development, and the GitHub repository contains all the design information.&lt;/p&gt;
+&lt;p&gt;One can &lt;a href="https://hackaday.com/2020/06/19/scanning-analog-film-for-the-last-time/"&gt;just take a high-resolution picture of negatives&lt;/a&gt;, but even without being fussy about light and color doing it by hand gets old fast. [Szymon] hopes to create an open and automated system that allows photographers to scan color negatives as accurately as possible without having to fiddle with software.&lt;/p&gt;</description>
+      <guid isPermaLink="false">cbd8ecb93b82bea9efa2037b510e8083a58f75158dbf1883a25b1dfb94060302</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Baofeng DM-32 Radio Hacked Over-the-Air - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays &amp;#8220;PWND&amp;#8221; and it keys up the transmitter and leaves it running. Is it possessed by the devil? Nope. &lt;a href="https://github.com/MAVProxyUser/BaoFengMemoryCorruption" target="_blank"&gt;It&amp;#8217;s a buffer overflow exploit being sent over the Digital Mobile Radio (DMR) mode&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;You don&amp;#8217;t think of a handheld radio as being a computer, but of course it is. And you might not think of DMR or APRS digital-mode radio messages as being the equivalent of unsanitized user input, but that&amp;#8217;s also exactly what they are. So when a maliciously formed packet gets interpreted by a subroutine on the DM-32 that doesn&amp;#8217;t include proper bounds checking, &lt;a href="https://en.wikipedia.org/wiki/Buffer_overflow" target="_blank"&gt;it&amp;#8217;s like we are back in the 1990s&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The malicious glee with which [MAVProxyUser] torments the poor little DM-32 once they have found a way makes you wonder what the radio ever did to them, but you have to hand it to [MAV] for being thorough. Blinking LEDs, displaying graphics, transmitting, and even changing channels are all demoed.  In short, the radio is completely owned, just by playing it some sounds over the air. Wild!&lt;/p&gt;
+&lt;p&gt;While it&amp;#8217;s popular to &lt;a href="https://hackaday.com/2013/02/28/hacking-a-ham-radio/"&gt;hack on Baofeng&lt;/a&gt; (&lt;a href="https://hackaday.com/2018/09/25/buy-a-baofeng-while-you-still-can-fcc-scowls-at-unauthorized-frequency-transmitters/"&gt;in both senses of the word&lt;/a&gt;) because they&amp;#8217;re so cheap, we wonder what happens if you put other handheld radios to a similar test. Our gut says that the authors of their digital mode decoding routines are going to be as surprised at intentionally malformed packets as we were. Hold on to your handy-talkies!&lt;/p&gt;</description>
+      <guid isPermaLink="false">846d08cdaa0d0c63af97aa079db04dc940097a6c889d1aae0e5f50d1d3e655b2</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>An App Store for a Phone that Doesn’t Exist - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;For the past few weeks, it seems everyone has been talking about &lt;em&gt;Grand Theft Auto 6&lt;/em&gt;, the latest installment of the long-running crime sim game. It&amp;#8217;s set in a place that&amp;#8217;s not quite Florida, and it seems the gameplay borrows heavily from &lt;em&gt;Red Dead Redemption&lt;/em&gt;. Automotive crime sprees aside though, like previous games in the series the protagonists have cellphones. Now those iFruit phones have &lt;a href="https://github.com/hadobedo/FruitBasket/tree/main" target="_blank"&gt;FruitBasket&lt;/a&gt;. It&amp;#8217;s an app store and SDK for a phone that doesn&amp;#8217;t really exist, and you can run its apps on your in-game phone.&lt;/p&gt;
+&lt;p&gt;Of course, it&amp;#8217;s AI to the max, but the point here is not so much how it was written, but that it&amp;#8217;s a thing in the first place. It&amp;#8217;s not sanctioned by Rockstar, the developer, instead it needs a jailbroken PS5 version of the game. You can write your own apps, or it comes with a few of its own. We like the local music server client, in particular.&lt;/p&gt;
+&lt;p&gt;There is something rather immersive about the in-game phone having a real-world third party app store, and we&amp;#8217;re even surprised that the developers didn&amp;#8217;t think of it themselves as another means to push microtransactions onto teenagers who must have the Next Big Thing.&lt;/p&gt;
+&lt;p&gt;Meanwhile, the last time we saw a game in this series was &lt;a href="https://hackaday.com/2024/12/30/fan-made-dreamcast-port-of-gta-3-steals-the-show/"&gt;GTA 3 on a Dreamcast&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks [Renze] for the tip.&lt;/p&gt;</description>
+      <guid isPermaLink="false">66cbd36cfa6c8bdfc28b01a1e2da16973f40980ddaa1c87c7b56e2a83de86dcb</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mostly Reviving Ancient 22-Seg Bubble Displays - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="533" src="https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We&amp;#8217;re a little bit jealous of [Joshua Coleman]. He lives in Singapore and makes the occasional trip to an ancient electronics-parts kiosk in the basement of the Sim Lim Tower, where he visits the &amp;#8220;electronics elder&amp;#8221; who has been running Neetron Electronic Co since 1978. Some of his current stock clearly dates back from that era.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg" target="_blank"&gt;&lt;img alt="" class="size-medium wp-image-1434040 alignleft" height="265" src="https://hackaday.com/wp-content/uploads/2026/12/neetron-display-window.jpg?w=400" width="400" /&gt;&lt;/a&gt;&lt;a href="https://colemanelectronics.com/2026/12/06/sixteen-characters-from-sim-lim-tower/" target="_blank"&gt;This blog entry is about picking up some 1980s-vintage Litronix DL-3422 &amp;#8220;intelligent display&amp;#8221; modules&lt;/a&gt;, which are beautiful little 22-LED-per-character displays in red bubble style. Intelligent here means that you set two address bits, corresponding to which of the four character slots it is going to draw in, load up the character code in ASCII on seven other data lines, and then latch it in. The module takes care of remembering the characters and multiplexing them out.&lt;/p&gt;
+&lt;p&gt;[Joshua] put four of these modules in a cyberpunk RFID card reader gizmo that also told the time and weather forecast, and we think the result looks great. Some of the characters in one of the modules would drop out after a while, but what do you expect from memory modules that are 40 years old?&lt;/p&gt;
+&lt;p&gt;We love the old-dislpay aesthetic, and if you do as well, you should check out [Joshua]&amp;#8217;s &lt;a href="https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/"&gt;previous VFD clock build&lt;/a&gt; or his &lt;a href="https://hackaday.com/2026/05/12/this-pseudo-random-number-generator-does-it-with-neon/"&gt;neon random-number generator&lt;/a&gt;. If Z80s are more your speed, have a look at &lt;a href="https://hackaday.com/2022/03/25/designed-from-scratch-and-fully-handmade-the-modular-coleman-z80-computer/"&gt;his modular stripboard computer&lt;/a&gt;. The retro is strong in this one!&lt;/p&gt;
+&lt;p&gt;(The company that made these displays got bought by Siemens in the 1980s, as did Hackaday&amp;#8217;s parent company a few years back. None of them had any influence on this article.)&lt;/p&gt;</description>
+      <guid isPermaLink="false">0ec4bfa6454856eddcb805f3de3a797a4d9b58da8cd0007b8d7da55d650d6c04</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>The MCA Card You Always Wanted - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that it can emulate missing hardware on those old systems, as for example with the PicoMem universal ISA card that can emulate everything your PC needs.&lt;/p&gt;
+&lt;p&gt;But not every PC had an ISA bus, and there&amp;#8217;s no PicoMem for the MicroChannel Architecture (MCA) bus as found on IBM&amp;#8217;s PS/2 series. Until now! [Vincent Besson] has produced the &lt;a href="https://www.r3tr0.net/index.php/wondermca/" target="_blank"&gt;WonderMCA&lt;/a&gt;. In essence, it&amp;#8217;s very like the PicoMem, but for the MCA bus. Its brain is an RP2350, and the MCA glue logic is implemented on a beautifully period-accurate CPLD.&lt;/p&gt;
+&lt;p&gt;What do you get on this does-everything card? looking at the list of devices emulated, one is left wondering whether there&amp;#8217;s anything it &lt;em&gt;doesn&amp;#8217;t&lt;/em&gt; do. You get a Sound Blaster 16, Gravis Ultrasound, and Adlib sound card with Bluetooth or wired output, a joystick, joypad, mouse, and keyboard port over USB or Bluetooth, a network card, expanded memory, a real time clock, hard and floppy drive emulation, and CD-ROM emulation. There&amp;#8217;s even a remote control for the card, with an OLED display. For a period MCA machine, this would have been far beyond fully loaded.&lt;/p&gt;
+&lt;p&gt;We have to admit to never owning an MCA machine, and we&amp;#8217;re guessing that they remain fewer than their ISA counterparts. Indeed it&amp;#8217;s surprising that we can&amp;#8217;t find another MCA project in the Hackaday archive. But the existence of this board will help to keep those that do remain more useful, and for longer. We like it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/2026/05/31/modern-graphics-via-displaylink-for-your-isa-era-pc/"&gt;If you have a common ISA machine, PicoMem has you covered&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">137caf1277a2f42010bef8dae1d29c1a4f34fcde668791ce6f6d18885c8bb28b</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - the monarch pass tram - computers are bad</title>
+      <link>https://computer.rip/2026-12-11-advent-11.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;US Route 50 spans the entire country, nearly coast to coast, a 3,019 mile drive
+from Sacramento to Ocean City, Maryland. Further north than Route 66, Route 50
+is more of a mountain trek in this area than a desert adventure. It passes
+through the Rocky Mountains at Monarch Pass, an 11,300' saddle that is "widely
+considered one of the most scenic in Colorado," and claims the Colorado wind
+speed record with a 148 MPH gust.&lt;/p&gt;
+&lt;p&gt;Monarch Ski Area is just below the pass, a ski resort that dates back to 1936
+and constitutes the main tourist pull in the area. As an early ski area, Monarch
+has the usual history of interesting lift machinery: the first was a towrope
+pulled by an an old Chevy engine, the second was a T-bar bought used from a
+defunct ski resort, the third was built partly from sections of derrick tower
+brought form the Texas oilfields.&lt;/p&gt;
+&lt;p&gt;Like most US ski areas, Monarch is in a National Forest—specifically, the
+Gunnison National Forest. The Forest Service allows private interests to apply
+for leases to operate recreational amenities in national forests. That's how
+the Salida Winter Sports Club, and then a succession of private companies
+culminating in PowderMonarch LLC, have gotten into the ski business at Monarch.&lt;/p&gt;
+&lt;p&gt;Monarch operated as a small but growing local ski area until 1967, when Elmo
+Bevington became the controlling owner of its operating company. Bevington was a
+magnate in the mid-century Gunnison County tourism business, and his purchase of
+two thirds of the ski company was just another addition to his Route 50 tourism
+empire. Originally from Iowa, Elmo and his wife Etha Bevington were in the
+brewing business and apparently doing well for themselves. Some family
+connection led to regular trips to Colorado, where Elmo put money in to projects
+here and there. By 1954, the Bevingtons owned a motel and the small tourist
+town of Garfield. They started to live in Colorado full time.&lt;/p&gt;
+&lt;p&gt;The Bevington's businesses put them in touch with George Cope, a former Colorado
+highway patrolman who had only left that job because he was elected sheriff of
+Gunnison County. He knew Route 50 well, particularly the pass where there was a
+challenging climb followed by a long stretch without any services. That was a
+recipe for overheated cars, and as it turns out Greyhound buses, on the side of
+the highway with nowhere to go. The Forest Service must have noticed the same
+thing: Cope found out that the Forest Service wanted a concessionaire to operate
+a food stand, right at the very top.&lt;/p&gt;
+&lt;p&gt;With a five acre Forest Service lease and ambition, the Bevingtons and Cope
+opened Monarch Crest. The gift shop and restaurant occupied a log-cabin-style
+building, and critically landed a spot on the timetables as a rest stop for
+Greyhound buses. They had a classic roadside stop, very near the top of a ridge
+with incredible views in every direction—but not quite. They built right on the
+side of the highway for access, while the forest service lease extended to a
+peak about 700' higher.&lt;/p&gt;
+&lt;p&gt;The Bevington and Cope team bought a limousine (the typical way to move a small
+crowd at the time) and painted it in bright white and red. They graded a road up
+to the peak, and took visitors on a short drive up to the top where they could
+climb the stairs to a second-floor viewing deck on top of an octagonal log-cabin
+shelter. I think this made some extra money, but it wasn't quite the draw that
+they wanted. Bevington had a real eye for tourism, and figured that the
+restaurant could make a lot more money if it had a bigger audience than just bus
+passengers. They needed a real &lt;em&gt;attraction&lt;/em&gt;, something that would get press and
+draw visitors. A drive to the top of the peak wasn't quite it, but it did offer
+the setup for a very popular attraction, especially in the 1960s: a gondola
+lift.&lt;/p&gt;
+&lt;p&gt;A brief terminological note: there is a great deal of inconsistency in how some
+of the terms here are used, both from differences between American English and
+British English and from simple semantic drift. I prefer the term "gondola
+lift" for this type of transportation, because it's the least ambiguous. Here in
+the US, it is more common to call them "cable cars," "tramways," or "aerial
+trams." The official name of this example, as used by its operator, is the
+Monarch Pass Scenic Tramway. I'll thus proceed to call it a tramway from now on.&lt;/p&gt;
+&lt;p&gt;The Monarch Pass Aerial Tramway opened in 1966, running directly from the
+parking lot of the gift shop to the peak of South Monarch, at just over 12,000'.
+The tramway was designed by Heron Engineering Company, the Denver-based company
+of American ski lift pioneer Bob Heron. Heron built a sort of &lt;em&gt;tactical ski
+lift&lt;/em&gt; for the Army during WWII, a fascinating corner of skiing's military
+origin story that I will perhaps cover in depth one day. He also designed a
+substantial portion of the many ski lifts of 1960s Colorado.&lt;/p&gt;
+&lt;p&gt;The ride's enclosed gondolas are of a much older, lighter sort than you see on
+most gondola lifts today. They accommodate four small people in a curiously
+round fiberglass shell, which very much gives the impression that it will fall
+off the cable and roll down the hill in a twist on alpine Zorb accidents. It is
+still running today, with a major modernization in 2015. The operators are some
+of the most disaffected teenagers you have ever seen.&lt;/p&gt;
+&lt;p&gt;The lift really feels like it's from the '60s, aesthetically dated and, well,
+looking a little worse for the ware. The station smells strongly of gear oil.
+The teenager locks you into a fiberglass ball. It's a steep climb, and you can't
+really see that much out the windows. Suddenly you arrive at a small building
+at the top, where you can go upstairs for the view or step outside to... well,
+it's not clear exactly. Walk around, among the antennas. Bathe in a little
+microwave warmth. This peak is the best place around to get a microwave route
+over the mountains, so the upper station is surrounded by parabolic antennas.&lt;/p&gt;
+&lt;p&gt;The second-floor viewing platform is placed over the exact line of the
+continental divide, at least according to some survey. They have painted a line
+on the floor so you can see. Outside, a strange concrete octagon looks almost
+like a helipad. It's actually the foundation of the old octagonal viewing
+platform—this one is square, a replacement. Fortunately, the spirit of unusual
+architecture is far from dead here.&lt;/p&gt;
+&lt;p&gt;Bevington's business went well enough that, the year after building the tramway,
+he bought his controlling interest in the ski area. The business lives of the
+gift shop, tramway, and ski area thus became intertwined, as they remain today.
+Bevington sold the operation in 1976, and the Fortune family took over the gift
+shop and tramway. Their fortunes weren't so great, because in 1988, lightning
+struck the gift shop building and it burned to the ground.&lt;/p&gt;
+&lt;p&gt;The replacement, swiftly built in 1989, is a very unusual structure. Histories
+of Monarch Pass always mention the unusual rebuild, but they never seem to
+explain why. The gift shop you will see today has a roof that consists of a
+grid of concrete domes, all of which is buried under what appears to be a couple
+feet of dirt. There are plants growing on top of the wide, flat building, which
+sort of projects out of the hill. It's sort of like if you tried to harden a
+Denny's against gamma radiation, and somehow forgot about the windows. A sign
+calls it an "underground" building, but it's not really underground. It's got
+windows on three out of four sides. It's more like a proto-living-roof.&lt;/p&gt;
+&lt;p&gt;I don't have an explanation for it, besides one line about it withstanding the
+weather better (well, less likely to be struck by lightning, I suppose). You can
+get a great view of the unusual rooftop scrub, with rail fences around the two
+skylights, if you take the tramway up to the viewing platform. Tickets $22.&lt;/p&gt;</description>
+      <guid isPermaLink="false">27984ad16fe8b135c4a2f18cb7add59d2b8ac5e4fd5e8059caa5cfb9c9eb7dfa</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Careful Cuts Hack the SwitchBot Dashboard - Hack a Day</title>
       <link>https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/</link>
@@ -3996,83 +4175,6 @@ if v0 != 0 then jump wait
 &lt;p&gt;Here&amp;#8217;s to raising a dichroic glass cup to bridging the millennia with recreated luxury glass recipes.&lt;/p&gt;</description>
       <guid isPermaLink="false">aac69e2df1203dde9fe5112b0946ab6045e3b35f077902339314e7df20fe8907</guid>
       <pubDate>Thu, 29 Oct 2026 23:00:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Attempt at a Useful Desktop OS For Microcontrollers - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/29/an-attempt-at-a-useful-desktop-os-for-microcontrollers/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/sylphide-os-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We&amp;#8217;re living at an interesting time here in 2026, when microcontrollers are becoming powerful enough to surpass the capabilities of &amp;#8220;real&amp;#8221; computers from a time when those real computers were starting to become useful. We&amp;#8217;ve seen plenty of microcontrollers emulating machines from the 1990s, but what if instead they were giving all their power to the OS? It&amp;#8217;s a question [Thomas] is trying to answer with SylphideOS, &lt;a href="https://projects.freehackers.org/sylphide-os/" target="_blank"&gt;a general purpose GUI operating system aimed at multiple microcontroller platforms&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;On the surface it has a GUI that appears to owe a lot to the early Macintosh machines, but underneath it has the FreeRTOS kernel, something that has been around for quite a while. You can argue among yourselves as to whether this make it an OS in its own right or a FreeRTOS distro. Aside from driving a screen through a framebuffer it also has the hardware interfaces you&amp;#8217;d expect, for keyboard and storage. There&amp;#8217;s support for RP2350 and selected ESP32 platforms so far, as well as an emulator.&lt;/p&gt;
-&lt;p&gt;We have already seen a few operating systems for microcontrollers that provide a user interface for a binary bootloader rather than persisting under whatever programs are running, so this marks an interesting departure. Only time will tell if it becomes a success, but perhaps it&amp;#8217;s one to watch.&lt;/p&gt;</description>
-      <guid isPermaLink="false">a4ffc43e7fef43c337abb183a57baf7d496f8654d045423c917835b1d53123d8</guid>
-      <pubDate>Thu, 29 Oct 2026 20:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Emulate the 486 in Your Browser - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/28/emulate-the-486-in-your-browser/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/crt-monitor-e1793155369528.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;You might fondly remember the days of the Intel 486, but you probably don&amp;#8217;t have one on your desk anymore. If you&amp;#8217;d like to emulate that classic hardware, &lt;a href="https://github.com/jandej/e486-web" target="_blank"&gt;you can now do it in your browser, thanks to [Jan de Jager].&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;What [Jan] has built is a 100% browser-based emulator for an Intel 80486DX2-66 PC. Obviously, it&amp;#8217;s not just a CPU that&amp;#8217;s being emulated here—[Jan] has gone so far as to throw in the motherboard and ISA/VLB adapter card emulation necessary to make this a real and functioning computer that runs inside a solitary browser tab.&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s all written in ES6 JavaScript. It will happily run SeaBIOS, VGA BIOS, FreeDOS 1.3, and a whole bunch of classic games, like &lt;em&gt;Wolfenstein 3D&lt;/em&gt;, &lt;em&gt;Duke Nukem&lt;/em&gt;, and &lt;em&gt;DOOM. &lt;/em&gt;There&amp;#8217;s even a control panel where you can configure the PC how you like, from storage to expansion cards and all the rest.&lt;/p&gt;
-&lt;p&gt;Once upon a time an emulator was an application you had to download and run, hoping all the while that your new machine had enough grunt to emulate the classic hardware of your desires. These days, we have endless piles of CPU cycles to throw at everything and you can do it all within a browser. Or even on a tiny microcontroller, if you feel like it!&lt;/p&gt;</description>
-      <guid isPermaLink="false">f33f1a553b8caa0cb335fc6f97a8221e250d4c804f68819d5ac3843c69034478</guid>
-      <pubDate>Wed, 28 Oct 2026 11:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>SLAM Navigation For an Arduino Powered Car - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/28/slam-navigation-for-an-arduino-powered-car/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/4WD-SLAM-RADAR-2D-ROBOT-CAR-0-25-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are plenty of &amp;#8220;robot&amp;#8221; projects out there that are really just a small remote control platform of some sort. We often like to think of robots of having some sort of autonomy though. [Luca Fagioli] demonstrates a great example of this with his explorer robot &lt;a href="https://hackaday.io/project/207196-4wd-slam-radar-2d-robot-car" target="_blank"&gt;that uses Simultaneous Localization and Mapping (SLAM) to navigate its environment.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The robot is a built on a small plastic chassis, with one gear motor per drive wheel. Running the show is an Arduino Uno R4 Wi-Fi, paired with the Sensor Shield 5.0 and an L298N motor driver board. There&amp;#8217;s also an HC-SR04 ultrasonic sensor module onboard, mounted atop an SG-90 servo motor so it can be panned around. The ultrasonic sensor determines the range between the robot and surrounding walls, and a map is constructed at the same time as the robot is localizing itself within it. There are also infrared sensors on the bottom of the robot for detecting tape marks on the floor for checkpointing purposes.&lt;/p&gt;
-&lt;p&gt;Often, SLAM mapping is done with &lt;a href="https://hackaday.com/2019/01/22/new-part-day-small-cheap-and-good-lidar-modules/"&gt;advanced laser rangefinders&lt;/a&gt; or &lt;a href="https://hackaday.com/2019/02/10/new-part-day-mapping-with-realsense-cameras-for-200/"&gt;time of flight sensors&lt;/a&gt;, but there are many ways to go about it as this project demonstrates. We&amp;#8217;ve even seen it done &lt;a href="https://hackaday.com/2024/10/11/tiny-drones-do-distributed-mapping/"&gt;in a distributed manner with coordinated drones combining their efforts&lt;/a&gt;. Overall, it&amp;#8217;s a highly useful technique for robot navigation and wayfinding.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1396477"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">b73d6ac95dbc076696a88ca7d70f46e49edf9377399bb4287e7848c8cdb24e29</guid>
-      <pubDate>Wed, 28 Oct 2026 08:00:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacking a Marine Radio Dish - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/27/hacking-a-marine-radio-dish/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="452" src="https://hackaday.com/wp-content/uploads/2026/10/intellian_i4_roof-e1793151930376.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Having watched some fun videos on repurposed satellite dishes on YouTube, [Melan] wanted to get in on the action, managed to source an Intellian i4 &amp;#8212; a dish built for marine use &amp;#8212; &lt;a href="https://melanpan.nl/posts/hacking-a-marine-dish/" target="_blank"&gt;and set about hacking it.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[Melan] first needed to convince the antenna that it was still on a boat by using an RP2040 microcontroller and an RS-422 module to send NMEA sentences. This was necessary to tell the i4 the &amp;#8220;heading&amp;#8221; of the &amp;#8220;boat&amp;#8221;, even though [Melan] was really using the rig stationary on land. From there, a simple email to the company itself sufficed to get the Intellian software running on the antenna.&lt;/p&gt;
-&lt;p&gt;But could it be controlled without the software?. Sniff the communications between the software and the Antenna Control Unit, and decompile the code. This done, it was relatively straightforward to put together a protocol description and figure out how to command the antenna where to point simply by issuing commands for azimuth and elevation.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve featured other great bits of satellite equipment before, &lt;a href="https://hackaday.com/2024/09/13/pulling-apart-an-old-satellite-truck-tracker/"&gt;like this truck tracker teardown from a few years ago.&lt;/a&gt; If you&amp;#8217;ve got some nice equipment on the bench that listens in on (or transmits out to) birds in space, don&amp;#8217;t hesitate to let us know &lt;a href="https://hackaday.com/submit-a-tip"&gt;on the tipsline&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">0748141bd6b764caa7f06c31e15371aa780adc04238f35f28800957e3e8743e8</guid>
-      <pubDate>Wed, 28 Oct 2026 05:00:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Airborne Particle Monitoring, the BIG way - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/27/airborne-particle-monitoring-the-big-way/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/pm2.5-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Airborne micro particles can be a significant health hazard in a workshop, and thus it&amp;#8217;s important to maintain a high standard of ventilation. But monitoring their concentration is also important, and thus there exists a range of sensors to help keep you safe. &lt;a href="https://github.com/WeSpeakEnglish/realisticPM" target="_blank"&gt;[WeSpeakEnglish] has taken this idea to the MA&lt;/a&gt;X, with a PM2.5 sensor that drives a very large wall mounted display. You&amp;#8217;ll never be uncertain what the level is now!&lt;/p&gt;
-&lt;p&gt;The standout feature of this thing is a huge addressable LED seven segment display PCB, upon the back of which sits a tiny Seeed Studio Xiao board to which the particle sensor is hooked up. The software displays the particle count, and handily changes the colour as the number creeps upwards. Meanwhile should you wish to log the readings, the USB exposes a serial port upon which they are placed.&lt;/p&gt;
-&lt;p&gt;We can see this is a useful project for anywhere that is likely to have a high particle count, but it&amp;#8217;s worth noting also that a large 7-segment display with an ESP32 board attached could have plenty of other uses. Meanwhile this is a nicely finished air quality monitor, but &lt;a href="https://hackaday.com/2019/08/29/measuring-particulate-pollution-with-the-esp32/"&gt;it&amp;#8217;s certainly not the first we&amp;#8217;ve seen&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">232458024655e7397d466d86845fa49861be15d207a930b56555d7c49fd0eddb</guid>
-      <pubDate>Wed, 28 Oct 2026 02:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>How a Single University Project Started Everything - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/27/how-a-single-university-project-started-everything/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/sun1-cpu-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If we care to cast an eye over the history of ubiquitous personal computing as we know it today, we might immediately point at the original IBM PC. After all, for most of us our machines share backward compatibility in some form through multiple generations back to that original box from 1981.&lt;/p&gt;
-&lt;p&gt;But if we look at the things we use today and take for granted, from laser printers to graphics cards to the routers which power most of the Internet, they&amp;#8217;re not from IBM at all. At the recent Vintage Computing Festival Berlin, &lt;a href="https://media.ccc.de/v/vcfb26-110788-sunrise-how-a-single-unive" target="_blank"&gt;[Michael Engel] delivered a talk&lt;/a&gt; naming a surprising progenitor for much of that technology, none other than Sun Microsystems.&lt;/p&gt;
-&lt;p&gt;It all starts with [Andy Bechtolsheim], famously Sun&amp;#8217;s co-founder, when at the end of the 1970s he was a postgraduate at Stanford University. Working on the Stanford University Network &amp;#8212; SUN &amp;#8212; project he designed a computer to be used as a workstation on the network. The processor of choice then was Motorola&amp;#8217;s 68000, but it lacked the MMU that would be required to run UNIX. His design had an MMU implemented externally to the 68000, with a bank of SRAM serving as the page table. This design would form the CPU board of the first Sun workstation.&lt;/p&gt;
-&lt;p&gt;The story might end there, were it not that many other companies had the same requirement, and Sun could supply them a CPU board. Silicon Graphics, the distant ancestral progenitor of your GPU, was one of them, so the first SGI workstation also had the same CPU as the first Sun. It appeared in the early Imagen laser printers too, as well as commercial AppleTalk to Ethernet bridges. Perhaps the biggest surprise is that because the original Stanford board had also been used as a router, the software for that became part of Cisco&amp;#8217;s first product.&lt;/p&gt;
-&lt;p&gt;The video is below the break, and it&amp;#8217;s a fascinating watch.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1394036"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;</description>
-      <guid isPermaLink="false">22b4cea7af714ed345cb656516599b67e562c733843b0a51a0f5dc1cf9ad65a2</guid>
-      <pubDate>Tue, 27 Oct 2026 23:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Where Did Your Mouse Come From? - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/27/where-did-your-mouse-come-from/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/mouse-history-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Many readers will be familiar with Douglas Englebart&amp;#8217;s 1968 so-called &amp;#8220;Mother of All Demos&amp;#8221;, in which he described many of the devices and technologies we would be using two or three decades later. Among these was a primitive computer mouse, but while famous it was by no means the earliest pointing device. At the recent Vintage Computer Festival Berlin, [Dmitriy Kostiuk] delivered &lt;a href="https://media.ccc.de/v/vcfb26-110790-whats-inside-how-and-why-d#t=256" target="_blank"&gt;a fascinating lecture of the history of the pointing device&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s a long video that we&amp;#8217;ve placed below, and it&amp;#8217;s an exhaustive examination of the topic from the earliest examples to the 1990s when mice became commoditized. It&amp;#8217;s a surprise to find that the first pointing device was a trackball built for a 1950s Canadian warship, with a surprisingly modern-looking optical encoder. Englebart&amp;#8217;s 1966 wooden block with its pair of wheels and potentiometers had a less-well-known and much more stylish competitor in the same year from Telefunken.&lt;/p&gt;
-&lt;p&gt;We visit the various design iterations as the form of what we&amp;#8217;d call a mouse today took shape. It&amp;#8217;s unexpected to find that those Sun mice with the spotty mouse pad weren&amp;#8217;t from Sun at all, they were from Mouse Systems. The first mice from Microsoft and Apple make an appearance, as do some awful designs for 8-bit computrs. Remembering those in particular perhaps it&amp;#8217;s as well we didn&amp;#8217;t have the cash to buy such a disappointing product for ourselves.&lt;/p&gt;
-&lt;p&gt;The video is long, but interesting. Give it a watch.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1393991"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Header image, Douglas Englebart&amp;#8217;s prototype, Michael Hicks, &lt;a href="https://commons.wikimedia.org/wiki/File:Douglas_Engelbart%27s_prototype_mouse_-_Computer_History_Museum.jpg" target="_blank"&gt;CC BY 2.0&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">f70b96ea2b75a3766cdd468242a9ae301840d0001cd30c60d71a0b05702c0a50</guid>
-      <pubDate>Tue, 27 Oct 2026 17:00:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
