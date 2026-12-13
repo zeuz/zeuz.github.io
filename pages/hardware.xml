@@ -5,7 +5,90 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 14:00:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:00:38 +0000</lastBuildDate>
+    <item>
+      <title>Commodore 128 Ship Tracker Learns ADS-B - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="490" src="https://hackaday.com/wp-content/uploads/2026/12/c128air_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;A couple of months ago we first brought you word of AIS4CBM, a project to display real-time Automatic Identification System (AIS) data on the Commodore 128. But as impressive as it was, showing the comings and goings of ships is really only useful or even interesting to those who live by the water. We won&amp;#8217;t even hazard a guess as to what the Venn diagram looks like for folks that have a functional C128, own the necessary gear to get it connected to the Internet, and &lt;em&gt;also&lt;/em&gt; want to keep tabs on shipping traffic.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1434312" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/c128air_detail.jpg"&gt;&lt;img alt="" class="size-medium wp-image-1434312" height="266" src="https://hackaday.com/wp-content/uploads/2026/12/c128air_detail.jpg?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1434312"&gt;QR codes point to detailed flight data.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;But the recent update that &lt;a href="https://gitlab.com/janagn/adsb4cbm" target="_blank"&gt;adds support for Automatic Dependent Surveillance–Broadcast (ADS-B) aircraft data&lt;/a&gt; does open things up a bit. Given the obvious overlap between tracking ships and tracking aircraft, most of the back-end code remained the same. This new variant, known appropriately as ADSB4CBM, essentially just changes where it&amp;#8217;s pulling the information from and makes the necessary UI tweaks to display additional fields of data such as altitude. Just as with its maritime predecessor, ADSB4CBM will display a QR code which can be scanned with your phone to load a particular aircraft&amp;#8217;s page on &lt;a href="https://adsb.lol/" target="_blank"&gt;adsb.lol&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Although we imagine getting the C128 talking to some software-defined radio setup so that it can receive ADS-B over the air would technically be possible, ADSB4CBM keeps things simple by pulling it off the Internet &lt;a href="https://hackaday.com/2023/02/04/the-wic64-brings-classic-commodores-online-google-maps-included/"&gt;by way of the WiC64 wireless adapter&lt;/a&gt;. If you prefer to keep tabs on the high seas, &lt;a href="https://hackaday.com/2026/09/25/commodore-128-becomes-marine-vessel-tracker/"&gt;check out our earlier coverage of the project&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434300"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">fcd68f7ede1a38b8e4017baf2b54b74b3d70fb5a16f3d9fa2cd2a5aab1eff64a</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reviving a Mini Laptop with a Custom SSD - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/</link>
+      <description>&lt;div&gt;&lt;img alt="A small blue circuit board with two prominent black BGA integrated circuits is being held by alligator clips above a metal work surface." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/custom_SSD.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
+&lt;p class="wp-block-paragraph"&gt;The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most sub-notebook computers of the time. Unfortunately, to reach such compactness, they had to sacrifice a few features, among them a standard solid-state drive (SSD) design, as [dosdude1] discovered while trying to repair one. Fortunately, though, he was able to &lt;a href="https://www.youtube.com/watch?v=3Y8-3f8afsM" target="_blank"&gt;build his own SSD board&lt;/a&gt; and restore the Vaio to working condition.&lt;/p&gt;
+&lt;p&gt;The Vaio used a 64 GB IDE SSD with a ZIF connector, which had evidently failed and was keeping it from booting. [dosdude1] had already &lt;a href="https://hackaday.com/2022/10/30/zif-hdds-dying-out-heres-an-open-source-1-8-ssd/"&gt;created a design&lt;/a&gt; for exactly this kind of SSD. Unfortunately, the size and shape of the Vaio’s board matched neither his existing design nor any other SSD he could find. Rather than trying to repair the original SSD, he decided to adapt his design to the Vaio’s smaller board size, which would also allow him to expand its storage capacity. The circuit itself was almost unchanged, but routing on a board so much smaller was a challenge and ended up needing six layers. Since there wasn’t room for termination resistors on the interface’s leads, he had to use length-matching to make sure that the timing wouldn’t be thrown off.&lt;/p&gt;
+&lt;p&gt;The board fit on the first try, but there was a quirk with the connector: the pin configuration in the original design had been reversed, which [dosdude1] hadn’t noticed while drawing up the design. The board still worked, but it had to be installed upside-down. The SM2236 controller also gave some trouble &amp;#8212; of the two controllers he tried, neither detected more than three of the four NAND chips, and only one worked at all. It worked perfectly well, though, as a 128 GB drive using only two of its chips, and after reassembly, [dosdude1] was able to get Windows 7 installed.&lt;/p&gt;
+&lt;p&gt;In a similar vein, we’ve also seen a MacBook &lt;a href="https://hackaday.com/2022/05/31/macbook-gets-nvme-ssd-with-help-of-a-bga-imitating-pcb/"&gt;opened up to an NVMe SSD&lt;/a&gt; with the aid of a custom adapter board.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1432696"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">6d4edfb482f2ca14210731ca23fd75402be3c92147bdc8649a2d822b68051f4c</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Solid State Pump can Pump Air and Some Iron - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/A-Pump-With-No-Moving-Parts-10-53-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but useful. [Steve Mould] explores a type of &lt;a href="https://www.youtube.com/watch?v=Qltb4iDnizw" target="_blank"&gt;air pump&lt;/a&gt; that starts to break these trends.&lt;/p&gt;
+&lt;p&gt;The phenomenon that allows this mechanism is called the Knudsen pump. It&amp;#8217;s the same effect that causes the Crookes radiometer to work when exposed to warm light from a particular side. Like the Crookes radiometer, this solid-state air pump is able to pump air with a temperature difference, just instead between the sides of the aerogel. Aerogel has incredibly small holes which allow the air to create a pressure difference when under a temperature difference.&lt;/p&gt;
+&lt;p&gt;Overly simplified, when a hot surface causes air to warm and &amp;#8220;pressurize&amp;#8221;, free flowing air removes any pressure changes. Aerogel’s tiny pores don&amp;#8217;t allow free-flowing air, so it actually allows more cool air to flow through than warm air. In practice, it creates a fairly substantial pump able to fairly easily lift half a kilogram!&lt;/p&gt;
+&lt;p&gt;While a neat demonstration of cool physics, this type of pump might have limitations which reduce its effectiveness in practical applications. However, that shouldn’t stop you from thinking about the possibilities of making your own practical pumps. Check out this &lt;a href="https://hackaday.com/2023/03/22/homebrew-tire-inflator-pushes-the-limits-of-pvc-construction/"&gt;DIY tire inflator&lt;/a&gt; to push your PVC maker skills!&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434276"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">c38dd5f18e523e8eefb52425708ae283c383077e9c532c19094601d9571205bc</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Flipper Zero as a GPU Status Display - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="304" src="https://hackaday.com/wp-content/uploads/2026/12/flipperstats_feat.jpg?w=632" style="margin: 0 auto; margin-bottom: 15px;" width="632" /&gt;&lt;/div&gt;&lt;p&gt;Thanks to the active community that&amp;#8217;s developed around the handheld gadget, the Flipper Zero can be used for all sorts of tasks that are somewhat outside its original design. [Juan Quirino] has added a new capability to the list with &lt;a href="https://github.com/1quirino/flipper-nvtop" target="_blank"&gt;flipper-nvtop&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As the name implies, this lets the Flipper Zero act as an nvtop-like status display for the the GPU in your Linux machine. It can show instantaneous GPU utilization, power draw, available memory, and even includes a little graph that shows how hard your video hardware has been cranking for the last minute or so. If you&amp;#8217;ve got multiple GPUs, you can cycle through the stats on up to four of them with the Flipper&amp;#8217;s directional pad.&lt;/p&gt;
+&lt;p&gt;The project comes in two parts: the client side package that goes on the Flipper&amp;#8217;s SD card, and a Python script that runs on your Linux machine to push the stats to it over USB. But [Juan] has also documented the serial protocol the two pieces of code use to communicate with each other, so if you were so inclined you could write your own daemon implementation that speaks the same language. Because if there&amp;#8217;s one neat thing about wheels, it&amp;#8217;s how many times you can reinvent them.&lt;/p&gt;
+&lt;p&gt;Although the &lt;a href="https://hackaday.com/2026/05/22/the-team-behind-the-flipper-one-needs-your-help/"&gt;Linux-powered Flipper One&lt;/a&gt; might be getting the attention these days, there&amp;#8217;s &lt;a href="https://hackaday.com/2026/04/21/flipper-zero-transmits-aprs-with-no-extra-parts/"&gt;no shortage of interesting things&lt;/a&gt; you can &lt;a href="https://hackaday.com/2025/05/23/pov-on-the-flipper-zero/"&gt;do with the original model&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">d3181349867d9064fcaa63f120df11ec96b8e40765aa9f30e7575dc3a51ba3ba</guid>
+      <pubDate>Sun, 13 Dec 2026 03:00:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Watch That Runs on the Power of Suck - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Making-the-Worlds-First-Watch-That-Runs-on-Air-22-28-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Watchmaking is a highly traditional skill that almost always fits a standard format. However, what if we changed the manner in which we power the standard wristwatch? [Works By Design] thought it was about time to &lt;a href="https://www.youtube.com/watch?v=lO-EL0Rj8ZA" target="_blank"&gt;switch up the status quo&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;How hard could it be to make an air-powered watch after all? Take a CO2 canister and attach a small piston to drive the watch and BAM. Well, that’s what [Works By Design] thought until testing revealed how problematic the nonlinear power delivery for a watch is; time is supposed to be fairly constant after all. Most spring watches also suffer from this problem, though not to the same extent.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434172"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;The solution? If compressed air doesn’t work, what about the reverse? It turns out that a vacuum piston is able to provide a much more consistent power supply than compressed air. The only obvious trade-off of the novel sucky system is the large piston off the side of the watch. Oh, and it only lasts about 5 hours as it stands currently, but it&amp;#8217;s an impressive start!&lt;/p&gt;
+&lt;p&gt;Fine machining as shown in this project is always incredibly satisfying. So why not look at a project to help you make more? Look into this &lt;a href="https://hackaday.com/2026/11/16/making-a-universal-self-centering-tap-wrench/"&gt;self-centering tap wrench&lt;/a&gt; for your next machining project!&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Thank you Alex for the tip!&lt;/p&gt;</description>
+      <guid isPermaLink="false">d4da8cfa5482f3ff2be112c6a1057b86bf6941826dbe2eab207001b60a2e4b6d</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Demonstrating Quantum Memory Based on a Waveguide Cavity - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="560" src="https://hackaday.com/wp-content/uploads/2026/12/quantum_memory_setup_liu_et_al_phys_rev_lett_2026.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although quantum processors are slowly coming along, it would be very convenient if quantum states could also be stored in special memory rather than having to make the messy round trip between classical and quantum circuits to retain information. It can also be considered essential for a proper quantum computer, as well as quantum networking, but so far making reliable quantum memory has proven to be elusive.&lt;/p&gt;
+&lt;p&gt;In a &lt;a href="https://journals.aps.org/prl/abstract/10.1103/28st-q915" target="_blank"&gt;recent study&lt;/a&gt; (paywalled, &lt;a href="https://arxiv.org/abs/2611.40456" target="_blank"&gt;arXiv preprint&lt;/a&gt;) by [Pei-Xi Liu] et al. as published in &lt;em&gt;Physical Review Letters&lt;/em&gt; an integrated photonic quantum memory is demonstrated with a storage-and-retrieval efficiency of roughly 90% for single-photon-level weak coherent pulses and 77.5% for time-bin qubits.&lt;/p&gt;
+&lt;p&gt;This is achieved using a waveguide cavity created using a doped Pr&lt;sup&gt;3+&lt;/sup&gt;:Y&lt;sup&gt;2&lt;/sup&gt;SiO&lt;sup&gt;5&lt;/sup&gt; crystal as the substrate with the waveguide laser etched into its surface and mirror coating added at select locations. The total device has a volume of 1.2 × 10&lt;sup&gt;−3&lt;/sup&gt; mm&lt;sup&gt;3&lt;/sup&gt;, which is rather small compared to competitive gas-based designs according to the authors.&lt;/p&gt;
+&lt;p&gt;Overall this type of quantum memory is reminiscent of &lt;a href="https://en.wikipedia.org/wiki/Delay-line_memory" target="_blank"&gt;delay-line memory&lt;/a&gt;, with the stored value being retained by constantly transmitting it along the delay-line, which here is represented by the waveguide.&lt;/p&gt;</description>
+      <guid isPermaLink="false">bc5e9e3f1875645f8ecc80a06a48ac5dd88a6ed2df505c1d3510b2f895637c1b</guid>
+      <pubDate>Sat, 12 Dec 2026 21:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="465" src="https://hackaday.com/wp-content/uploads/2026/12/mini_srn4_hovercraft_projectair_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Saunders-Roe Nautical 4 (SR.N4) hovercraft was an absolute behemoth of a hovercraft, which regularly crossed the English Channel at a blistering pace of up to 130 km/h (81 mph) to get passengers and their vehicles across the Channel faster than with sluggish ship ferries. Even so, their operating costs were such that they eventually lost out to ferries and the Channel Tunnel.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1434209 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/mini_srn4_hovercraft_loading_projectair_youtube.jpg?w=400" width="400" /&gt;To honor these marvelous machines, the [ProjectAir] channel &lt;a href="https://www.youtube.com/watch?v=5sBzTTpLB4c" target="_blank"&gt;recently created a 1:12 scale model of the craft&lt;/a&gt; that&amp;#8217;s fully functional, remote-controlled, and capable of taking a whole fleet of RC vehicles and 1:12 scale passengers onboard. Naturally the latter is a bit harder to achieve, so only RC cars are demonstrated using the folding-out ramp into the hovercraft cargo bay.&lt;/p&gt;
+&lt;p&gt;Most of the RC hovercraft is constructed from insulation foam panels and wood, making it quite light-weight for its size. With the large size 60 1:12 size RC cars can fit inside. Unlike the original SR.N4 with its gas turbines, here 90 mm ducted fans were used to provide lift, with additional fans for propulsion. The skirt was made from a massive sheet of polyurethane fabric and a lot of stitching, though omitting the &amp;#8216;fingers&amp;#8217; for ease of construction, which was a decision that would backfire.&lt;/p&gt;
+&lt;p&gt;With the propulsion and steering system kept basically the same as the real hovercraft, it&amp;#8217;s little surprise that it controls pretty well. They even added the spinning radar on top of the navigation deck, albeit sadly not a functional one. With a gaggle of RC cars onboard the hovercraft seemed to barely notice the weight, which is a promising sight for upcoming tests involving going over water like the real SR.N4.&lt;/p&gt;
+&lt;p&gt;Today only one of these hovercraft still exists, in the form of the GH-2007 &lt;em&gt;Princess Anne&lt;/em&gt; which is on display at the Hovercraft Museum in Lee-on-the-Solent in Hampshire. Despite the ignominious end to the SR.N4&amp;#8217;s legacy, hovercraft &lt;a href="https://hackaday.com/2024/12/11/the-hovercraft-revolution-and-finding-the-right-niche-for-a-technology/"&gt;are still widely used today&lt;/a&gt;, as you simply cannot beat their advantages in certain situations, even if it wasn&amp;#8217;t mass passenger transport.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434187"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">ff7ae8df7493555a7b9ad39df4c8bee56d5daf7c9ae575265dc5dd45385f376b</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:32 +0000</pubDate>
+    </item>
     <item>
       <title>A Dreamy Underwater World, in a 97 kB HTML File - Hack a Day</title>
       <link>https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/</link>
@@ -59,6 +142,102 @@
 &lt;p&gt;(The company that made these displays got bought by Siemens in the 1980s, as did Hackaday&amp;#8217;s parent company a few years back. None of them had any influence on this article.)&lt;/p&gt;</description>
       <guid isPermaLink="false">0ec4bfa6454856eddcb805f3de3a797a4d9b58da8cd0007b8d7da55d650d6c04</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - the vermilion plains - computers are bad</title>
+      <link>https://computer.rip/2026-12-12-advent-12.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Canada's Kootenay National Park has an odd history in which it was founded as an
+excuse to build a road. Well, it's not just Canada, Shenandoah National Park in
+the US is a bit like that. Kootenay is especially road-centric, though, in that
+the plan for the road predated the plan for the park. The park just became
+convenient to serve the interest of building the road. Fair enough—it's a
+spectacular road.&lt;/p&gt;
+&lt;p&gt;Kootenay opened in 1923, with Radium Hot Springs as a major attraction. The
+amount of actual Radium in the springs is fortunately negligible, but claims of
+radiation have always gone well with hot springs. The springs now feature an
+impressive bathing pool, cut out of a hillside next to the highway. It's worth
+a visit just for the peculiar architecture. There are other springs at
+Kootenay, though, stranger ones: the ochre springs.&lt;/p&gt;
+&lt;p&gt;At the trail called "paint pots," also called the "ochre fields," you can take a
+beautiful walk through a stretch of woods where the ground is so saturated by
+spring water that the trail sometimes gives way to planks laid through the mud
+pits. All around, the ground is a strange shade of yellow.&lt;/p&gt;
+&lt;p&gt;The springs here bring up iron oxide with them, also known as yellow ochre. This
+fine powder looks more yellow when wet, and red when dried and fully oxidized by
+roasting over a fire. Indigenous people used the paint pots as a source of
+pigment since time immemorial, but they came to the knowledge of settlers when
+the Palliser Expedition came across them in 1858. The five members of that
+survey, which included a man by the delightful title of "magnetic observer,"
+were the first to survey much of western Canada. Like Lewis and Clark south of
+the border, the Palliser party hoped to identify better transpiration routes and
+economic resources, with the goal of facilitating expansion into the
+foreboding wilderness.&lt;/p&gt;
+&lt;p&gt;They found a lot of things, among them mineral resources, which became a core of
+the region's economy. The ochre fields were a mineral resource of an unusual
+sort. The expedition's geologist, James Hector, wrote that:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;A mile further on we arrived at a sudden bend which the river (Vermilion)
+makes to the southeast, changing its course at right angles. Here in a corner
+of the valley on the right side is the Vermilion Plain, which is about a mile
+in extent, with a small stream flowing through it. Its surface is entirely
+covered with yellow ochre, washed down from the ferruginous shales in the
+mountains.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I am so enchanted by the name "Vermilion Plane," which sounds like a place you'd
+be sent in a Fallout game. The article I found that quote in goes on to describe
+the area as an "oozing yellow bog." How picturesque. Still, to some, it looked
+like money. Calgary-based entrepreneur R. W. McDonald filed a mining claim on the
+Vermilion Plain... or actually several. It seems that R. W. McDonald filed at
+least three claims using the names of various family members, which at least in
+the US was a fairly common practice at the time.&lt;/p&gt;
+&lt;p&gt;Despite the McDonald claims and many histories mentioning "decades" of mining at
+the site prior to the formation of the National Park, it seems like the mining
+history may be overstated. There definitely was some commercial extraction of
+the ochre prior to the 1920 establishment of the National Park, but it was
+probably very small scale. It was not until after the park's founding that
+McDonald set out to build a serious mill to process the ochre and then ship it
+out as pigment, and that project was quickly mired in problems. The
+superintendent of the national park had misgivings about an open-air ore
+roasting operation in his forest, and McDonald and the superintendent spent
+several years in a protracted back-and-forth over the details.&lt;/p&gt;
+&lt;p&gt;It seems that McDonald's ochre mill was never built, and that he may never have
+shipped more than just a couple of railcars of ore from the site. The extent of
+mine remains present during a 1971 historical survey were some mounds of
+unshipped ore and the remains of a track and winch used to dump ore into wagons.
+You can still see some of those remains today: a dramatically yellow-stained bit
+of rusting apparatus on the side of the trail is, I think, the winch mentioned
+in the '71 report. Even that equipment seems to have gone mostly disused,
+McDonald later recounted that they dug, bagged, and hauled what ore they did
+sell entirely by hand. By 1958, the mining claim had been formally abandoned.&lt;/p&gt;
+&lt;p&gt;The water forced up by the springs contains quite a few minerals, some of which
+precipitate out, building up a rim around the spot where the water seeps to the
+surface. The resulting effect looks more like a field of craters than a spring,
+squat cones in bright yellow and orange dotting a muddy clearing. When the cones
+get tall enough, the spring doesn't have enough pressure to push water over the
+edge. These cones dry out, the end stage in an odd sort of lifecycle.&lt;/p&gt;
+&lt;p&gt;Conditions in the springs are highly acidic and heavy in metals, not exactly
+friendly to flora and fauna. One paper says the pH (about 3) and high levels of
+zinc, lead, and arsenic are "anomalous and greatly exceed health limits."
+Nonetheless, there are "14 species of algae, one liverwort, and one moss" that
+make their home in the springs. These plants have
+adapted to the conditions which, biologists say, are similar to those on Mars.
+Where the ochre has dried, leaving a craggy tessellation of orange dirt, it even
+looks like Mars. Study of the microbial community in the springs might one day
+reveal more about potential exobiology, or so thought a team at the University
+of Calgary and the Geological Survey.&lt;/p&gt;
+&lt;p&gt;One section of the trail is a boardwalk, taking you by a set of pools that
+appear as striking gradients from green, to brown, to yellow. The fine silt
+makes everything cloudy, and the mud sucks at your boots with every step. It's
+hard not to get filthy, but the eventually the loop trail reaches the Vermilion
+River. It's actually not vermilion at all, it's a striking arctic blue, freezing
+cold and crystal clear. A long steel bridge takes you over the river, and you're
+back at a parking lot on the side of the road—the road that is, remember, the
+whole point of this national park.&lt;/p&gt;</description>
+      <guid isPermaLink="false">fd5651e65ba2fb28bd3cd009b41af4883298f34f875499280ccbd54779f4194d</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The MCA Card You Always Wanted - Hack a Day</title>
@@ -4055,126 +4234,6 @@ if v0 != 0 then jump wait
 &lt;p&gt;If you&amp;#8217;re a fan of the form factor but would like something with a bit more power, we&amp;#8217;ve seen a &lt;a href="https://hackaday.com/2020/04/09/a-fantastic-raspberry-pi-handheld-just-got-better/"&gt;UMPC inspired by the Hiptop/Sidekick&lt;/a&gt; a few years back.&lt;/p&gt;</description>
       <guid isPermaLink="false">fcbbe3185b1ba5682f0e3980f6530fc6307bebef1b08ba8c951f3f744a170a7d</guid>
       <pubDate>Tue, 10 Nov 2026 09:00:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Robotic Car Charger Locks On With Suction - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/09/robotic-car-charger-locks-on-with-suction/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/Tesla-Robotic-Car-Charger-2-42-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Not only does [Mew463]&amp;#8217;s &lt;a href="https://github.com/Mew463/roboticcarcharger" target="_blank"&gt;robotic car charger&lt;/a&gt; take care of plugging in his vehicle for him, it has some really clever features that are great to see in action.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/11/Tesla-Robotic-Car-Charger-3-47-screenshot-thumb.png" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1424340" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/Tesla-Robotic-Car-Charger-3-47-screenshot-thumb.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;a href="https://hackaday.com/2023/04/11/truckla-gets-an-open-source-charging-buddy/"&gt;We&amp;#8217;ve seen a rover-platform-based robotic car charger before&lt;/a&gt;, but what&amp;#8217;s different here is that [Mew463]&amp;#8217;s robot isn&amp;#8217;t particularly husky. It&amp;#8217;s designed to be low-profile, snug right up against the vehicle during use, and park itself against the wall when not.&lt;/p&gt;
-&lt;p&gt;As an added touch, one doesn&amp;#8217;t even have to manually open the car&amp;#8217;s charge port door. The robot uses API calls that &amp;#8212; once it confirms the vehicle is parked and not in use &amp;#8212; unlocks and opens the charge port remotely. People used to be able to pop the charge port with a &lt;a href="https://hackaday.com/2022/04/08/just-in-case-you-want-to-charge-your-neighbors-tesla/"&gt;plain old wireless replay attack&lt;/a&gt;, but an API is the better way to go about it.&lt;/p&gt;
-&lt;p&gt;Four Mecanum wheel and LiDAR get the robot into more or less the right position, then fine-tuning happens with the help of an onboard camera and a &lt;a href="https://docs.opencv.org/3.4.20/df/d4a/tutorial_charuco_detection.html" target="_blank"&gt;ChARuco board pattern&lt;/a&gt; on the car just under the charging port.&lt;/p&gt;
-&lt;p&gt;Once things are lined up just right, the charger moves forward to plug into the car. Here&amp;#8217;s where [Mew463] had to get clever, because plugging in a car charger actually takes a decent amount of force, and the robot is not particularly heavy. The solution is two suction cups that anchor the robot to the car as a gear assembly pushes the charger home. We really like how the robot snugs right up, so while the car is charging there isn&amp;#8217;t a big &lt;em&gt;thing&lt;/em&gt; in the way.&lt;/p&gt;
-&lt;p&gt;Disconnecting is the reverse of the process, and for the robot to park itself again it simply swivels the camera backward so it can see the marker on the wall without the whole robot having to turn around. It&amp;#8217;s all very slick, and you can watch it in action in the video embedded below.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424334"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">0ce302eaff27382d7c72a02bc139aec3f527538d9f3ee03acd95341f4a3f4206</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Free Your Harley From The Dealer - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/09/free-your-harley-from-the-dealer/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/harley-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Vehicles have come with diagnostic ports for many years now, and there are a host of easily available tools to interrogate them. Despite that, there are still proprietary aspects that remain out of reach. For one of them there may be a way to know more though, as [Daniel Henzulea] has made what he describes to us as &lt;a href="https://github.com/zulea1/ESP32-HD" target="_blank"&gt;a dealer-grade diagonostic tool for Harley-Davidson motorcycles&lt;/a&gt;. These machines don&amp;#8217;t come with the familiar OBD-II port.&lt;/p&gt;
-&lt;p&gt;The Harley diagnostic port is a custom six-pin socket that carries a CAN bus. Into this is plugged a CAN transceiver, and to that is connected one of the Xtensa-based ESP32s. The magic then is in the software, which exposes and makes accessible every function. What used to be closed source and prohibitively expensive, is now open to all.&lt;/p&gt;
-&lt;p&gt;You might not be surprised to read that this isn&amp;#8217;t the first time we&amp;#8217;ve featured &lt;a href="https://hackaday.com/2017/05/08/a-digital-tacho-for-a-harley/"&gt;a project diving into a Harley-Davidson&amp;#8217;s data bus&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Header: Reinhold Möller, &lt;a href="https://commons.wikimedia.org/wiki/File:W%C3%BCrgauer_Bergrennen_Harley-Davidson_Sportster-20220911-RM-111422.jpg" target="_blank"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">639dae68dee42ea2cc181bef3de02c9336cbd4ff2976aa38eb8f8637507f53ea</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Phone, To SDR, No Extra Hardware - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/09/from-phone-to-sdr-no-extra-hardware/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/lg-sdr-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;One of the more exciting recent developments has been the discovery that many radio chips used in common and cheap wireless network interfaces, microcontrollers, LoRa interfaces and others can be persuaded to give access to their baseband data streams This gives them full SDR functionality, which on cheap devices is hugely interesting. Continuing that trend and taking it to a new height is [Logan Zarov], &lt;a href="https://github.com/loganzarov-alt/D325f-SDR" target="_blank"&gt;who&amp;#8217;s converted an LG D325 Android phone into a wideband receiver&lt;/a&gt; with very minor modification indeed.&lt;/p&gt;
-&lt;p&gt;The phone is rooted and runs LineageOS as you might expect, and there&amp;#8217;s a modem firmware update to supply the SDR baseband magic. There&amp;#8217;s also a mod for an antenna wire. Where this becomes especially interesting is in its receive frequency range. The modem talks in the GHz, but this radio receives in the MHz, it can pick up shortwave. This is achieved by using the Bluetooth radio as a local oscillator, oddly in a similar manner &lt;a href="https://hackaday.com/2026/10/15/so-you-want-to-make-your-sdr-work-on-other-frequencies/"&gt;to that we suggested a few weeks ago&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;This is hackery at its most epic, we love it, and look forward to the similar hacks which will certainly follow. There&amp;#8217;s a video below the break, and you can see it doing its thing.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1398673"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">099021afe0a9fb64123928f4b263ed8992b84252dfb6d4e120caff2fc9527317</guid>
-      <pubDate>Mon, 09 Nov 2026 21:00:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>UDP Broadcasting Meets the More Focused Multicasting - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/09/udp-broadcasting-meets-the-more-focused-multicasting/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;After previously exploring the &lt;a href="https://hackaday.com/2026/07/01/udp-broadcasting-and-easily-finding-network-services/"&gt;basics of UDP broadcasting&lt;/a&gt;, why IPv4 subnets &lt;a href="https://hackaday.com/2026/07/14/udp-broadcasting-and-the-joys-of-ipv4-subnetting/"&gt;are an exciting feature&lt;/a&gt; that you really want to dive into, as well as the &lt;a href="https://hackaday.com/2026/09/24/udp-broadcasting-and-the-brave-new-world-of-ipv6/"&gt;contentious topic of IPv6&lt;/a&gt;, there are still plenty of elephants to admire and cans of sardines to crack open. One of them being the topic of broadcasting versus multicasting, which at first glance sounds rather similar and may even have some wondering why you&amp;#8217;d even bother with multicasting if you can just send-and-forget with IPv4 broadcast address.&lt;/p&gt;
-&lt;p&gt;Of course, we already found out that IPv4 broadcast addresses come in a few flavors, and that&amp;#8217;s before you start even considering the implications of subnets and routing limits. When we then consider that in IPv6 broadcast addresses were dropped completely in favor of link-local multicast addresses, and that IPv4 also supports multicast, then this raises the question whether using IPv4 multicast&amp;#8217;s own take on &amp;#8216;link-local&amp;#8217; doesn&amp;#8217;t make more sense.&lt;/p&gt;
-&lt;p&gt;Or perhaps more succinctly put, is IPv4&amp;#8217;s take on link-local broadcasting as straightforward as IPv6&amp;#8217;s?&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1125024"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;CIDR&lt;/h2&gt;
-&lt;p&gt;Before diving into multicasting, there is one important topic that has been absent from the IPv4 discussions so far. This being that of &lt;a href="https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing" target="_blank"&gt;CIDR&lt;/a&gt;, which stands for Classless Inter-Domain Routing. This forms part of IPv4&amp;#8217;s evolution, with CIDR in 1993 replacing the previous &lt;a href="https://en.wikipedia.org/wiki/Classful_network" target="_blank"&gt;classful network&lt;/a&gt; architecture, with the goal to slow the growth of routing tables and with it IPv4 address exhaustion on the Internet. It&amp;#8217;s also the reason for some of IPv4&amp;#8217;s quirks.&lt;/p&gt;
-&lt;figure class="wp-caption aligncenter" id="attachment_1396611" style="width: 800px;"&gt;&lt;img alt="The classful networking legacy of IPv4. (Source: Wikipedia)" class="wp-image-1396611 size-large" height="215" src="https://hackaday.com/wp-content/uploads/2026/07/ipv4_classes_wikipedia.png?w=800" width="800" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1396611"&gt;The classful network legacy of IPv4. (Source: &lt;a href="https://en.wikipedia.org/wiki/Classful_network" target="_blank"&gt;Wikipedia&lt;/a&gt;)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;The most obvious implication of CIDR is that it is the reason why we write IPv4 addresses the way that we do today, yet the classes from &lt;a href="https://en.wikipedia.org/wiki/Classful_network" target="_blank"&gt;classful networking&lt;/a&gt; have left their traces to this day, including the reason why some companies hold large chunks of classful allocations. This is where Class A, B and C addresses come from, with Class D address being the multicast range.&lt;/p&gt;
-&lt;p&gt;A lot of IPv4 addresses were incidentally wasted with the classful system because the three available classes provide blocks that are effectively always unfortunately sized. CIDR addresses this with subnets, creating CIDR blocks that can thus be more appropriately sized to the target application or customer instead of handing a company a small 8-bit Class A or a very large (2&lt;sup&gt;16&lt;/sup&gt;) Class B block.&lt;/p&gt;
-&lt;p&gt;Although I would never claim to be an expert on this subject matter, CIDR would seem to be a solid improvement here that probably postponed the death of IPv4 to &amp;#8211; at this rate &amp;#8211; probably a few days after the heat death of the universe. It&amp;#8217;s apparently such a good idea that even IPv6 uses CIDR.&lt;/p&gt;
-&lt;h2&gt;IPv4 Multicast&lt;/h2&gt;
-&lt;p&gt;&lt;img alt="" class="alignright wp-image-1396626 size-medium" height="370" src="https://hackaday.com/wp-content/uploads/2026/07/ipv4_multicast_ranges_wikipedia.png?w=400" width="400" /&gt;&lt;/p&gt;
-&lt;p&gt;If we now look at the IPv4 &lt;a href="https://en.wikipedia.org/wiki/Multicast_address" target="_blank"&gt;multicast addresses&lt;/a&gt;, a lot becomes suddenly clear. The main thing probably why IPv4 multicast addresses all are in the &lt;code&gt;224.*.*.*&lt;/code&gt; to &lt;code&gt;239.*.*.*&lt;/code&gt; range, as this is the pre-CIDR multicast range.&lt;/p&gt;
-&lt;p&gt;Next it&amp;#8217;s important to note that these multicast address are sub-divided into blocks, either with a specific function or left as simply &lt;code&gt;Reserved&lt;/code&gt;. Unless we have any pressing business outside of doing multicast things outside of a local subnetwork, the multicast address range we are interested in is thus the &lt;code&gt;224.0.0.0&lt;/code&gt; to &lt;code&gt;224.0.0.255&lt;/code&gt; range.&lt;/p&gt;
-&lt;p&gt;The next question then is what we can do with all of these addresses, essentially what the special meaning is that has been assigned to each of these.&lt;/p&gt;
-&lt;p&gt;That too is defined in the above referenced Wikipedia page, though one&amp;#8217;s eyes may slide casually over to the Pv6 side to see how different it is. At first glance it would seem that in either case you can just mash in the &amp;#8216;all hosts&amp;#8217; multicast group address, or &lt;code&gt;link-local&lt;/code&gt; as IPv6 calls it. For IPv4 this thus means that sending a message to the &lt;code&gt;224.0.0.1&lt;/code&gt; multicast address should reach every single node on the same network, with routers happily not routing it to other network segments.&lt;/p&gt;
-&lt;h2&gt;To Broadcast Or To Multicast&lt;/h2&gt;
-&lt;p&gt;With these findings in mind, this then leaves us with the question of why we&amp;#8217;d bother with IPv4 broadcasting at all. Is this simply an archaic legacy from a time before multicasting became fully implemented by IPv4 software stacks, considering that it&amp;#8217;s a technically optional feature?&lt;/p&gt;
-&lt;p&gt;Looking around for an overview of why to prefer one over the other I could not find any direct comparisons, with multicast on IPv4 seemingly almost always being used for sending to a specific group of receivers using the Internet Group Management Protocol (&lt;a href="https://en.wikipedia.org/wiki/Internet_Group_Management_Protocol" target="_blank"&gt;IGMP&lt;/a&gt;). This is quite useful for e.g. video streaming to multiple receivers and similar applications where it&amp;#8217;s much more efficient to just duplicate the same packet a few times as it&amp;#8217;s being routed.&lt;/p&gt;
-&lt;p&gt;IGMP contrasts with IPv6&amp;#8217;s Multicast Listener Discovery (MLD), which is an integral part of ICMPv6 rather than an IP encapsulation protocol, so one could presume there to be some more overhead to IPv4 multicast compared to its broadcast features.&lt;/p&gt;
-&lt;h2&gt;IPv4&amp;#8217;s Three Options&lt;/h2&gt;
-&lt;p&gt;Thus, after all is said and done we end up with a grand total of three options in IPv4 if we want to do UDP broadcasting for service discovery or other purposes:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Determining the interface&amp;#8217;s broadcast address and broadcasting on that.&lt;/li&gt;
-&lt;li&gt;Use the local broadcast address &lt;code&gt;255.255.255.255&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Use the multicast address for all nodes: &lt;code&gt;224.0.0.1&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;It would seem that the first option is what most guides seem to suggest, though many also will happily tell you to always assume a &lt;code&gt;/24&lt;/code&gt; network, so your mileage will vary heavily there.&lt;/p&gt;
-&lt;p&gt;The second option is obviously braindead simple, and actually is another fun pre-CIDR legacy item as the standard broadcast address, established before directed broadcast became a thing. This is probably why there&amp;#8217;s the implicit threat that a sysadmin will kick in your door if you so much as think about using it.&lt;/p&gt;
-&lt;p&gt;Finally multicast to all nodes as the IPv4 take on link-local multicast would seem to be much closer to the local broadcast address in its basic usage. Of course, this all assumes that IGMP is supported and functioning correctly.&lt;/p&gt;
-&lt;h2&gt;Take-Away For Now&lt;/h2&gt;
-&lt;p&gt;After spending some time researching all of these options I cannot say that from a software developer point of view I feel very reassured about which option is &amp;#8216;the best&amp;#8217;. While in IPv6 it&amp;#8217;s very much a &amp;#8216;take it or leave it&amp;#8217; kind of deal with its take on broadcasting, in IPv4 you get the legacy option, the directed &amp;#8216;legacy&amp;#8217; option and the shiny new IGMP-based multicast option, all of which seem to come with their own set of issues, advantages and potential complications.&lt;/p&gt;
-&lt;p&gt;In a way I would say that a directed broadcast option is the preferred approach for something like service discovery, to which I can also add that there&amp;#8217;s been a response to &lt;a href="https://github.com/pocoproject/poco/issues/5398" target="_blank"&gt;my bug ticket&lt;/a&gt; on the Poco Project tracker regarding it not reliably returning an interface&amp;#8217;s netmask, never mind its broadcast address. This issue should be addressed in the upcoming 1.16.0 release, with a workaround possible until then.&lt;/p&gt;
-&lt;p&gt;Directed broadcast has the definite advantage that you know which interface you&amp;#8217;re sending the broadcast on, which makes it easier to sort through responses. This is also rather part of the original design of NyanSD, so retaining that feature without in-depth refactoring is a nice benefit.&lt;/p&gt;
-&lt;p&gt;Of course, it&amp;#8217;s quite possible that I misunderstood something here, and multicast in IPv4 is actually the cat&amp;#8217;s pajamas. Feel free to sound off in the comments with your thoughts on your favorite IPv4 broadcast method.&lt;/p&gt;</description>
-      <guid isPermaLink="false">28602031ea5f9dd49d48e4ae668a59614696a5589bd6f4208b621b4baf767466</guid>
-      <pubDate>Mon, 09 Nov 2026 18:00:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Sounds of the World, One Random Album at a Time - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/30/the-sounds-of-the-world-one-random-album-at-a-time/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="430" src="https://hackaday.com/wp-content/uploads/2026/10/impermanence_feat.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In the streaming era it&amp;#8217;s easy to forget that there&amp;#8217;s still &lt;em&gt;a lot&lt;/em&gt; of stuff being broadcast over the radio for anyone who cares enough to dial in their receiver. &lt;em&gt;Give me an antenna big enough and a tower on which to place it, and I shall listen to the world.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Of course, so you can&amp;#8217;t actually listen to everything being blasted out all over the planet yourself. But if you&amp;#8217;d like to at least have a little taste, check out &lt;a href="https://scorsby.us/exp/chance/" target="_blank"&gt;&lt;em&gt;Impermanence Series A&lt;/em&gt;&lt;/a&gt; &amp;#8212; a project by [Sam Scorsby] that randomly combines bits and pieces of audio pulled down from shortwave and FM broadcasts with some web streams, live microphones, and even a bit of the Internet Archive each day into a one of a kind album. We&amp;#8217;re not sure we&amp;#8217;d call it music, exactly. But it&amp;#8217;s certainly fascinating to listen to, a bit like randomly spinning the dial on a planet-wide radio receiver.&lt;/p&gt;
-&lt;p&gt;[Sam] has shared the Python scripts that pull together each day&amp;#8217;s album, and he&amp;#8217;s not shy about the fact that the project was created with the help of artificial intelligence tools. In fact, that&amp;#8217;s sort of the point. [&lt;a href="https://scorsby.us/blog/2026-10-29_the_medium,_the_mirror,_and_the_music.html" target="_blank"&gt;Sam] puts himself somewhere in the middle&lt;/a&gt; when it comes to the current debate over AI, and acknowledges that while computers are good at processing raw data, it still takes a human touch to put it all into context.&lt;/p&gt;
-&lt;p&gt;So each day [Sam] will listen to the latest computer-generated album and pick his favorite tracks, and once the project has run its course, he&amp;#8217;ll put together a human-curated &amp;#8220;Best Of&amp;#8221; collection. Man and machine working together, each doing what they do best.&lt;/p&gt;
-&lt;p&gt;We know something of opinionated folks on the Internet, and our experience tells us that &lt;em&gt;Impermanence Series A&lt;/em&gt; is unlikely to change anyone&amp;#8217;s minds when it comes to AI. But we do appreciate the thoughtful approach [Sam] has taken with the project, and look forward to hearing what he comes up with in the end.&lt;/p&gt;</description>
-      <guid isPermaLink="false">68046919745db432608efe9ad8e334669c03cb642ec197db75eea485c1b96e2b</guid>
-      <pubDate>Fri, 30 Oct 2026 11:00:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is This The Only Instrument You Need? - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/29/is-this-the-only-instrument-you-need/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/10/picolab-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;When working on an electronic project it&amp;#8217;s likely you will find yourself working with a variety of different instruments, be they logic analysers, oscilloscopes, or whatever. These can take up a lot of space, not to mention cost a bundle of cash. [Max.K] &lt;a href="https://hackaday.io/project/207129-picolab-web-gui-embedded-multitool" target="_blank"&gt;came up with PicoLab as a solution&lt;/a&gt;, it&amp;#8217;s an all-in-one box containing a four-channel oscilloscope, eight-channel logic analyser, GPIOs, a data logger, and serial, SPI, and i2C interfaces. There&amp;#8217;s even an adjustable power supply!&lt;/p&gt;
-&lt;p&gt;Behind it all is an RP2350, in its larger package with more pins, coupled to some custom interface and protection circuitry. Perhaps the cleverest part is its interface, which it serves as a web site on the network card it exposes through the USB port. Any OS that supports a web browser and USB networking can thus use this thing. You can find all the code &lt;a href="https://github.com/CoretechR/PicoLab" target="_blank"&gt;in a GitHub repository&lt;/a&gt;, should you wish to have a go at building one yourself. We like this idea.&lt;/p&gt;</description>
-      <guid isPermaLink="false">595588e723115b6ac955cac6a6f2c4d7762b89d6ae3e7af3cbedac76d4a18c5b</guid>
-      <pubDate>Fri, 30 Oct 2026 05:00:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Putting a MiSTer Marquee on a Better Display - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/29/putting-a-mister-marquee-on-a-better-display/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="461" src="https://hackaday.com/wp-content/uploads/2026/10/misterdisplay_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Some MiSTer users put a small secondary &amp;#8220;marquee&amp;#8221; display on the FPGA board that can show information about the system such as the currently loaded core and what game it happens to be running. Generally these take the form of a small monochrome OLED display, likely the one most of us have sitting in a parts bin somewhere.&lt;/p&gt;
-&lt;p&gt;But &lt;a href="https://github.com/doccaz/mister-tty2oled-esp32" target="_blank"&gt;[Erico Mendonca] wanted a something with a bit more style&lt;/a&gt;, so he&amp;#8217;s come up with a firmware for the ESP32-C3 that connects to MiSTer&amp;#8217;s existing secondary display protocol but works with slightly more visually impressive panels such as the round GC9A01 that so many hackers have been playing with as of late. If the whole circular display thing isn&amp;#8217;t your&amp;#8230;thing, you can even run the firmware on the Cheap Yellow Display for a turn-key rectangular experience.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/10/misterdisplay_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright wp-image-1396869" height="299" src="https://hackaday.com/wp-content/uploads/2026/10/misterdisplay_detail.jpg?w=400" width="349" /&gt;&lt;/a&gt;Because [Erico] didn&amp;#8217;t want to fiddle with anything on the MiSTer side of the equation, his firmware has to do the heavy lifting when it comes to the art that shows on the display. So there&amp;#8217;s a web-based editor that lets you put together your own artwork to show on the marquee based on what command the MiSTer has actually sent out. Flashing the firmware on the ESP32 can be done through the browser as well, as is becoming increasingly common these days, making it relatively easy to get this project up and running.&lt;/p&gt;
-&lt;p&gt;With this project it&amp;#8217;s also possible to control multiple client displays over WiFi from one system, just in case you wanted to show off what console you were booting up in multiple places.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/2023/10/18/2023-hackaday-supercon-badge-welcome-to-the-vectorscope/"&gt;We&amp;#8217;re fans of the round display here at Hackaday&lt;/a&gt;, so it&amp;#8217;s been great to see more folks &lt;a href="https://hackaday.com/2026/10/27/esp32-rotary-display-makes-ideal-timer/"&gt;putting them to use as of late&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1396863"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">af69a9414f8e2fd8c80351b9475425f3cfe2a5cacccf41989207d897d91e5fd5</guid>
-      <pubDate>Fri, 30 Oct 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Replicating the Color-Changing Effect of the Lycurgus Cup - Hack a Day</title>
-      <link>https://hackaday.com/2026/10/29/replicating-the-color-changing-effect-of-the-lycurgus-cup/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="411" src="https://hackaday.com/wp-content/uploads/2026/10/dichroic_glass_university_of_sheffield.jpg?w=732" style="margin: 0 auto; margin-bottom: 15px;" width="732" /&gt;&lt;/div&gt;&lt;p&gt;Although most archaeological finds from ancient civilizations aren&amp;#8217;t quite as exciting as what you might expect from the movies, occasionally you come across something that&amp;#8217;s truly special. The Lycurgus Cup is one of those, with the 3rd or 4th century CE glass cup and its incredible detail surviving likely because it ended up in church treasuries after the fall of the Western Roman Empire. Now its almost magical dichroic glass effect &lt;a href="https://sheffield.ac.uk/news/technician-cracks-1600-year-old-mystery-replicate-roman-masterpiece" target="_blank"&gt;has been recreated&lt;/a&gt; in a modern take by researchers at the University of Sheffield.&lt;/p&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1396834" style="width: 400px;"&gt;&lt;img alt="The Lycurgus cup with light shining through it. (Credit: Chappsnet, Wikimedia)" class="size-medium wp-image-1396834" height="400" src="https://hackaday.com/wp-content/uploads/2026/10/lycurgus_cup_inner_light_chappsnet_wikimedia.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1396834"&gt;The Lycurgus cup with light shining through it. (Credit: Chappsnet, &lt;a href="https://commons.wikimedia.org/wiki/File:Front_of_4th_century_CE_Roman_Lycurgus_Cup,_British_Museum_(1958,1202.1).jpg" target="_blank"&gt;Wikimedia&lt;/a&gt;)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;Dichroic glass takes on a different color depending on the lighting conditions, with the &lt;a href="https://en.wikipedia.org/wiki/Lycurgus_Cup" target="_blank"&gt;Lycurgus cup&lt;/a&gt; appearing to be green glass when lit from the front and red when light passes through it from behind. This serves to give the portrayed scene &amp;#8211; of the demise of King Lycurgus from Greek mythology &amp;#8211; an extra boost with the right lighting.&lt;/p&gt;
-&lt;p&gt;The cause of this dichroic effect in this ancient marvel of glass work was unknown for the longest time, but research on a fragment of the glass &lt;a href="https://hackaday.com/2024/01/26/nanotechnology-in-ancient-rome-there-is-evidence/"&gt;revealed that it contains nanoparticles of both gold and silver&lt;/a&gt;. Since then a number of researchers have recreated this dichroic glass, with &lt;a href="https://www.beilstein-journals.org/bjnano/articles/11/2" target="_blank"&gt;[Lars Kool] et al.&lt;/a&gt; using FDM 3D printing to create objects embedded with the same nanoparticles that also display this effect.&lt;/p&gt;
-&lt;p&gt;Where this work by the University of Sheffield differs is in that it creates the effect not only in glass, but also creating a piece of art in the form of a modified Atlas statue to use it. The resulting dichroic effect is rather similar, which isn&amp;#8217;t too shocking since unlike over 1,600 years ago we can now literally see and measure nanoparticles in glass, while adding exact amounts of each to pure glass.&lt;/p&gt;
-&lt;p&gt;Here&amp;#8217;s to raising a dichroic glass cup to bridging the millennia with recreated luxury glass recipes.&lt;/p&gt;</description>
-      <guid isPermaLink="false">aac69e2df1203dde9fe5112b0946ab6045e3b35f077902339314e7df20fe8907</guid>
-      <pubDate>Thu, 29 Oct 2026 23:00:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

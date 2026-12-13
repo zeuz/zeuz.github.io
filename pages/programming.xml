@@ -5,7 +5,42 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 14:00:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:00:38 +0000</lastBuildDate>
+    <item>
+      <title>Armin Ronacher: Debugging Routers - Planet Python</title>
+      <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
+      <description>&lt;p&gt;I have been using &lt;a href="https://pi.dev/"&gt;Pi&lt;/a&gt; quite excessively for things that are
+not coding.  In particular, troubleshooting.  Because it runs in a terminal, you
+can have it running on remote servers trivially and even in recovery consoles.&lt;/p&gt;
+&lt;p&gt;Models for a while have also been really quite good at debugging networking
+equipment.  Except that when that is your actual internet, then having it mess
+with the router often means that it loses connection to the token source, as it
+needs an internet connection to work.&lt;/p&gt;
+&lt;p&gt;Last night I asked my agent to have a look at the modem that the ISP gave me.
+The customer support was already offline, and they did not send me the
+credentials for the connection yet, but I knew they were somewhere in the rental
+modem.  Pi within a minute found the credentials hidden in plain text on the
+HTML status page of the router.&lt;/p&gt;
+&lt;p&gt;Hilariously enough though, my Netgear Orbi, on the other hand, gave me a 500
+Internal Server Error when I tried to save those credentials myself in the UI.&lt;/p&gt;
+&lt;p&gt;I then had the agent figure out what is going on.  Apparently, there were some
+invisible hidden inputs with bad data that caused the issue.  But to make all
+of this work, the trick is to use an iPhone or other device with USB tethering
+and to have it prioritize this connection over the Wi-Fi.&lt;/p&gt;
+&lt;p&gt;In &lt;strong&gt;System Settings → Network → Set Service Order&lt;/strong&gt; and drag &lt;strong&gt;iPhone USB&lt;/strong&gt;
+above &lt;strong&gt;Wi-Fi&lt;/strong&gt; or whatever you use.  That was not entirely obvious from the
+dialog.  You can, however, also have your agent do the same thing.  With that, the
+Mac uses the phone for internet access but can still talk to the router over
+Wi-Fi.  If you tell it, it will also understand what is going on and issue the
+right commands to always do the requests to the right network to validate that
+stuff works.&lt;/p&gt;
+&lt;p&gt;Also, a great use case is to have the agent just take a look at the networking
+settings and see if it can optimize something.  In my case, it definitely
+identified some rather unfortunate settings choices, and it managed to finally
+unfuck my IPv6 setup, which I just really did not have the motivation for myself.&lt;/p&gt;</description>
+      <guid isPermaLink="false">2f8f66b12025e99eee8442352d276eca1291cba4e0dc7180c487f9494c7d8014</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Talk Python to Me: #572: Stario - Real-Time Hypermedia Apps in Python - Planet Python</title>
       <link>https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python</link>
@@ -17831,22 +17866,6 @@ closed models as well, to keep up with others who do.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/11/newsprint-turning-e-mail-newsletters-into-a-personal-pdf/"&gt;Newsprint: Turning e-mail newsletters into a personal PDF&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">e3338bc23edaf7aeef9e3cc7fdfdf61297b3803f995dbdbb9c5ffb0f6f7f2cab</guid>
       <pubDate>Fri, 11 Sep 2026 15:03:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Python | operator: Bitwise or and dict merging with __or__ - Planet Python</title>
-      <link>https://lernerpython.com/2026/09/11/python-operator-bitwise-or-and-dict-merging-with-or/</link>
-      <description>&lt;img alt="Python | operator: Bitwise or and dict merging with __or__" class="wp-image-17707" height="1032" src="https://lernerpython.com/wp-content/uploads/2026/09/2026-09-11.png" width="1658" /&gt;
-&lt;p class="wp-block-paragraph"&gt;In Python, we use &amp;#8220;or&amp;#8221; for conditions. | is bitwise (not boolean) &amp;#8220;or&amp;#8221;:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;x = 10 # 0b1010
-y = 13 # 0b1101&lt;/code&gt;&lt;/pre&gt;
-&lt;p class="wp-block-paragraph"&gt;x | y  # 15, or 0b1111&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;| runs __or__. On dicts, | combines. &lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;d1 = {'a':10, 'b':2}
-d2 = {'b':10, 'c':30}
-d1 | d2  # {'a': 10, 'b': 10, 'c': 30}, right side wins&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/11/python-operator-bitwise-or-and-dict-merging-with-or/"&gt;Python | operator: Bitwise or and dict merging with __or__&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">b66c38f05c991992a0e550c184d61d5e254dc402bec4b948e8a3a32ca475e867</guid>
-      <pubDate>Fri, 11 Sep 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
