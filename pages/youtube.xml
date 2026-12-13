@@ -5,24 +5,175 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Resumen semanal de videos de YouTube</description>
     <generator>resume-to-rss.sh</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 02:00:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 02:00:01 +0000</lastBuildDate>
     <item>
-      <title>The Real Reason RAM Is So Expensive Right Now — Better Stack</title>
+      <title>Orca Bots: Always-On AI Bots on Your Own Machine — Better Stack</title>
       <link>https://zeuz.github.io/pages/</link>
       <description>&lt;article&gt;
 
 &lt;/article&gt;</description>
-      <guid isPermaLink="false">whisper-cli:Better-Stack-12-8_9-12-2026.txt:1</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">whisper-cli:Better-Stack-12-11_11-12-2026.txt:1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 -0600</pubDate>
     </item>
     <item>
-      <title>I Let QWEN 4 Run the Whole Team (No Opus This Time) — Code Bear</title>
+      <title>What If Python Was Designed for AI Agents? — ArjanCodes</title>
       <link>https://zeuz.github.io/pages/</link>
       <description>&lt;article&gt;
-
+&lt;p&gt;En el video, Arjan (ArjanCodes) se pregunta si Python y otros lenguajes deberían rediseñarse para agentes de IA, ya que él casi no escribe código a mano. Su conclusión es que los lenguajes de programación no van a desaparecer. El lenguaje natural no puede reemplazar al código fuente: los prompts no son deterministas, forman una secuencia que no se puede reproducir y no se pueden versionar ni verificar como el código. En cambio, propone que los lenguajes incorporen la intención, los efectos secundarios y las restricciones de forma explícita. Así los agentes sabrían qué deben preservar al modificar el código. También sostiene que la concisión pierde valor frente a la explicitness, los contratos y la verificación automática. Y no descarta que a futuro los agentes usen representaciones intermedias, con el código legible como una vista más.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;El código sigue siendo necesario&lt;/strong&gt; - Los prompts en lenguaje natural no son deterministas, porque el modelo, la temperatura o las APIs externas cambian el resultado. Tampoco se pueden reproducir en secuencia, ya que cambiar un prompt inicial invalida los siguientes. Por eso hace falta código que se pueda versionar, probar y analizar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La legibilidad importa más que nunca&lt;/strong&gt; - Aunque la IA escriba casi todo, los humanos deben inspeccionar y depurar el código. Los agentes también tienen que leer código escrito por otros agentes o por ellos mismos semanas atrás.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Intención y restricciones como parte del lenguaje&lt;/strong&gt; - Propone secciones de &amp;quot;intent&amp;quot; y &amp;quot;constraints&amp;quot; junto a cada función, para que el agente sepa por qué existe y qué reglas debe respetar. Esto evita buscar la razón del diseño en conversaciones, comentarios o documentación dispersa. También sugiere declarar los efectos secundarios, como el acceso a la base de datos, y reglas de arquitectura, como no importar infraestructura en el módulo de dominio.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contratos y garantías verificables automáticamente&lt;/strong&gt; - El diseño por contrato (por ejemplo, que el monto sea positivo y el saldo nunca sea negativo) permite comprobar que una modificación del agente conserva las garantías. La técnica es antigua, pero se vuelve muy valiosa cuando los agentes generan la mayor parte del código.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Explicitud antes que concisión, y posibles representaciones nuevas&lt;/strong&gt; - A los agentes les da igual ahorrar teclas, así que rasgos como las list comprehensions pierden importancia frente a la claridad. Los lenguajes optimizarían la facilidad de entender, cambiar y verificar el código, más que la de escribirlo. A futuro, los agentes podrían usar representaciones estructuradas como LLVM IR, pero Python seguiría vigente por su semántica y su ecosistema. Los modelos también se entrenaron con los lenguajes actuales, así que conviene no cambiarlos demasiado.&lt;/li&gt;
+&lt;/ol&gt;
 &lt;/article&gt;</description>
-      <guid isPermaLink="false">whisper-cli:Code-Bear-12-9_10-12-2026.txt:1</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 -0600</pubDate>
+      <guid isPermaLink="false">whisper-cli:ArjanCodes-12-11_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>Why Random Numbers In Code Are Impossible — Better Stack</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;El video de Better Stack explica por qué un programa no puede generar números verdaderamente aleatorios solo con código. Las funciones como `random` son generadores pseudoaleatorios: parten de una semilla, aplican una fórmula a un estado oculto y producen una secuencia totalmente determinada. Con ejemplos como el `rand` de PHP en Windows y el antiguo `Math.random` de Chrome, muestra que las fórmulas débiles dejan patrones visibles, y que una semilla adivinable o un estado reconstruible permiten ataques reales, como ocurrió con las claves SSH de Debian y con el servidor de archivos HFS. La verdadera aleatoriedad tiene que venir del mundo físico, como el ruido térmico de los chips, los eventos del sistema o las lámparas de lava de Cloudflare, y se combina con generadores criptográficamente seguros.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;La aleatoriedad del código es determinista&lt;/strong&gt; - El generador guarda un estado, le aplica una fórmula y entrega parte del resultado. Con la misma semilla, por ejemplo 42, siempre se obtiene la misma secuencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Las fórmulas débiles dejan patrones&lt;/strong&gt; - El `rand` de PHP en Windows solo podía producir 32,768 valores y generaba franjas visibles. Además, al graficar ternas consecutivas, todos los puntos caían en apenas 21 planos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Los algoritmos modernos son mejores, pero predecibles&lt;/strong&gt; - Chrome, Firefox y Safari adoptaron XorShift128+, que usa 128 bits de estado y en las gráficas del video no muestra patrones. Aun así, quien observe suficientes números puede reconstruir su estado interno.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Los fallos tienen consecuencias reales&lt;/strong&gt; - En Debian, un cambio en OpenSSL dejó el ID del proceso como única semilla y produjo claves SSH débiles durante casi dos años. En HFS, los atacantes reconstruyeron la clave de las cookies generada con `Math.random`, se hicieron pasar por administrador y ejecutaron código en el servidor.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Para seguridad se necesita un generador criptográficamente seguro&lt;/strong&gt; - Los generadores pseudoaleatorios sirven para juegos, simulaciones y pruebas. Para tokens, cookies o claves conviene usar `crypto.getRandomValues` en el navegador, el módulo `crypto` en Node o `secrets` en Python.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:Better-Stack-12-12_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>They Still Get It — cheapaudioman</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;El video &amp;quot;They Still Get It&amp;quot;, del canal cheapaudioman, compara las bocinas más económicas de las líneas Heritage de dos marcas estadounidenses históricas: las KLH Model Four (unos 2,000 dólares el par) y las Klipsch Rebellion (unos 2,600 dólares el par). El autor repasa la historia de Henry Kloss y Paul W. Klipsch, quienes resolvieron de forma distinta el problema de las enormes bocinas de mediados del siglo XX, y explica que las KLH usan una caja sellada de suspensión acústica con diseño de tres vías, mientras que las Klipsch combinan una trompeta para los agudos con un gabinete porteado. En las pruebas de escucha, las KLH destacan por sus medios detallados, su realismo en la percusión y su respuesta más lineal, y las Klipsch por su eficiencia, su aire, su amplitud sonora y su personalidad. La conclusión es que ambas son excelentes y que la elección depende del gusto, la música y la sala de cada persona.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Dos legados históricos&lt;/strong&gt; - KLH nació en 1957 con Henry Kloss como cofundador y regresó con la reedición de la Model Five en 2021. La Rebellion culmina un diseño que Paul Klipsch inició en los años 50 y que Roy Delgado terminó, y todavía se fabrica en Hope, Arkansas; las KLH se diseñan en Estados Unidos y se fabrican en China.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Filosofías de diseño opuestas&lt;/strong&gt; - La Model Four usa suspensión acústica para lograr graves abundantes en una caja sellada relativamente pequeña, con tweeter de aluminio, medio de 4 pulgadas y woofer de 8. La Rebellion usa un driver de compresión con trompeta Tractrix, un woofer de 8 pulgadas y caja porteada para sonar fuerte con poca potencia.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Eficiencia y características&lt;/strong&gt; - La Rebellion tiene una eficiencia de 95 dB frente a unos 88 dB de la Model Four, por lo que necesita menos potencia, y además permite bicableado. La Model Four incluye sus propias bases y un control de medios ajustable en tres posiciones.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Diferencias de sonido&lt;/strong&gt; - Las KLH ofrecen más peso y detalle en los medios bajos, una percusión muy realista y mayor profundidad en el escenario sonoro. Las Klipsch aportan más aire y reverberación, un escenario más ancho y envolvente, y voces que el autor prefirió en el rango de 1,000 a 2,000 Hz.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La elección depende del oyente&lt;/strong&gt; - Las KLH convienen a quien busca una presentación más audiófila y lineal, con buen detalle en los medios, y las Klipsch a quien prefiere un sonido con más carácter y que suene fuerte con poca potencia. Para el autor, ninguna de las dos es una mala compra, aunque no son baratas en términos absolutos.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:cheapaudioman-12-11_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra made city destruction game...and its addictive — Code Bear</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;En este video del canal Code Bear, el presentador muestra un juego de destrucción de ciudades que creó pidiéndoselo a GPT-6.3 Astra, inspirado en publicaciones que vio en X. El juego corre en el navegador e incluye una ciudad con autos, semáforos, un tren, edificios que se derrumban y varias armas, entre ellas una que levanta todo como un tornado y otra de rayos. Asegura haber usado alrededor del 15% de su plan de $100, tras indicarle al modelo que siguiera mejorando el juego hasta que lo detuviera. También pide en vivo que agregue un tanque, que aparece en dos o tres minutos, aunque todavía no puede disparar. Concluye que no es &amp;quot;slop&amp;quot; (contenido de baja calidad generado por IA), que le parece muy superior a Fable 5.2 en trabajo 3D y que quizá publique el juego en GitHub.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Desarrollo mediante instrucciones&lt;/strong&gt; - El creador pidió el juego al modelo y le indicó que continuara mejorándolo hasta que lo detuviera, usando cerca del 15% de su plan de $100.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Destrucción y armas variadas&lt;/strong&gt; - El juego permite derribar edificios, lanzar autos y usar distintas armas, como rayos y un efecto de tornado que arrasa con todo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ciudad detallada e interactiva&lt;/strong&gt; - Hay tráfico que respeta los semáforos, un tren, fugas de agua, un mapa y la posibilidad de conducir, volar y jugar en el móvil.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cambios rápidos en vivo&lt;/strong&gt; - Al pedir un tanque, el modelo lo agregó en dos o tres minutos y, tras recargar la página, ya se podía usar, aunque sin disparar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Salto frente a modelos anteriores&lt;/strong&gt; - El presentador opina que GPT-6.3 Astra supera claramente a Fable 5.2 en modelos 3D y animaciones, y que este tipo de trabajo tomaría mucho más tiempo a personas.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:Code-Bear-12-12_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>DSA vs AI in 2027: The Brutal Truth Nobody Tells You — CodeWithHarry</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;El video de CodeWithHarry plantea que, de cara a 2027, elegir entre DSA (estructuras de datos y algoritmos) e inteligencia artificial es un falso dilema, y que ambos extremos son un error: resolver cientos de problemas de memoria sin entenderlos, o llenar el currículum de proyectos que solo envuelven una API sin saber desplegarlos ni escalarlos. La estrategia depende de la empresa objetivo: las grandes tecnológicas siguen usando DSA como filtro, mientras que las startups centradas en IA buscan personas capaces de construir y lanzar productos con rapidez. El autor sostiene que DSA sigue siendo útil para revisar, depurar y optimizar el código que genera la IA, y que la IA aplicada exige una base sólida de backend y experiencia con sistemas reales. Recomienda repartir el tiempo según la etapa de cada persona y recuerda que en las entrevistas importa mucho la forma de razonar, incluso cuando no se llega a la solución.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;La estrategia depende de la empresa objetivo&lt;/strong&gt; - Empresas como Google, Amazon, Microsoft o Uber reciben miles de solicitudes y usan DSA como filtro, mientras que las startups centradas en IA valoran más los proyectos, el perfil de GitHub y la capacidad de entregar productos funcionales.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DSA sigue siendo relevante&lt;/strong&gt; - La IA escribe código en segundos, pero alguien debe detectar ineficiencias, fugas de memoria y fallos de seguridad. Además, los sistemas modernos de IA se apoyan en estructuras como grafos, árboles y cachés LRU.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;IA aplicada es más que escribir prompts&lt;/strong&gt; - Hace falta dominar el backend (Python o TypeScript, código asíncrono, bases de datos y Docker), los flujos con LLM (salidas estructuradas, llamadas a herramientas, RAG y agentes) y la evaluación, latencia y costos. En el currículum conviene mostrar dos proyectos de IA reales y desplegados.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cómo repartir el tiempo&lt;/strong&gt; - En primer y segundo año sugiere 70% DSA y fundamentos, y 30% desarrollo e IA; en tercer o último año, un equilibrio de 50-50; y para quienes ya trabajan con unos tres años de experiencia, 30% DSA y diseño de sistemas, y 70% sistemas de IA en producción.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;En la entrevista importa el razonamiento&lt;/strong&gt; - No resolver un problema no implica quedar descartado. Pensar en voz alta y explicar bien el enfoque puede convencer al entrevistador, y el autor cuenta que a él le plantearon una pregunta diseñada para no tener solución, solo para ver cómo la abordaba.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:CodeWithHarry-12-12_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>OK, Fine, The MLAstro One Is Amazing. — Cuiv, The Lazy Geek</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;Cuiv revisita la montura MLAstro One, una montura armónica (strain wave) para astrofotografía que en su primera reseña le había frustrado por lo laboriosa que fue de configurar. Ahora la ha probado varias noches desde su balcón ventoso en Tokio con un Celestron EdgeHD 8 reducido a unos 1478 mm de focal, algo que nunca había logrado guiar bien con otras monturas. Atribuye los resultados a una construcción muy sólida y sin holguras, combinada con un excelente trípode. Los registros muestran un guiado mayormente de entre 0.5 y 0.6 segundos de arco RMS, con un peor tramo de 0.77 (con las luces del balcón encendidas y algo de viento). Concluye que, al menos para este criterio, es la mejor montura que ha usado, aunque aclara que no ha podido probarla con cargas muy pesadas.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Gran capacidad de carga&lt;/strong&gt; - Sobre un trípode adecuado soporta hasta 35 kg de equipo sin contrapeso y hasta 40 kg con contrapeso, según las cifras que menciona Cuiv.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Alineación polar automatizada&lt;/strong&gt; - Cuenta con un módulo robótico con motores en azimut y altitud, y Cuiv programó con &amp;quot;vibe coding&amp;quot; una forma de automatizar el proceso desde una Raspberry Pi, ya integrada en la versión inestable de PINS.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Construcción sin holguras&lt;/strong&gt; - No presenta ningún juego en los ejes ni en la base, lo que junto con el trípode japonés le da mucha estabilidad incluso con viento.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Excelente guiado a focal larga&lt;/strong&gt; - Con unos 1478 mm de focal consiguió resultados consistentes durante varias noches y estrellas sin trazos, aunque algo cuadradas, lo que relaciona con la colimación pendiente del telescopio.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Buena relación calidad-precio&lt;/strong&gt; - Aunque 2500 USD (sin el módulo de alineación polar robótica) es bastante dinero, Cuiv considera sorprendente obtener por ese precio tanta calidad, capacidad y precisión.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:Cuiv,-The-Lazy-Geek-12-11_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>The AfD’s economic plan for Saxony-Anhalt — and beyond | DW News — DW News</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;El video de DW News analiza el plan económico de la AfD, partido de extrema derecha que por primera vez encabeza un gobierno estatal en Alemania, en Sajonia-Anhalt, y lo que este anticipa sobre sus planes para todo el país. Se centra en tres problemas: una economía debilitada, el envejecimiento de la población y las prioridades de gasto. La AfD propone frenar las energías renovables, levantar las sanciones a Rusia, apoyar a las pequeñas y medianas empresas, fomentar la natalidad y bajar impuestos mientras crea nuevos programas sociales. Sin embargo, gobierna en minoría, su postura sobre la migración calificada es ambigua y el estado enfrenta un déficit que dificulta cumplir esas promesas.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Freno a las energías renovables&lt;/strong&gt; - La AfD culpa en buena parte a las renovables del alto costo de la energía, por lo que quiere eliminar los subsidios estatales, decretar una moratoria a los aerogeneradores y detener los parques solares en tierras agrícolas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reapertura del comercio con Rusia&lt;/strong&gt; - El partido pide levantar las sanciones porque las importaciones rusas al estado cayeron de 4,400 millones de euros a 12 millones entre 2019 y 2025, aunque el gobierno estatal solo puede presionar a Berlín para cambiar esa política.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Inversión y apoyo a las pymes&lt;/strong&gt; - Quiere impulsar sobre todo a las pequeñas y medianas empresas con menores impuestos y costos de energía, pero no está claro cómo lo lograría, y esas empresas se han mostrado muy reacias a invertir en los últimos años.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Crisis demográfica y migración&lt;/strong&gt; - Ofrece bonos por nacimiento, asignaciones mensuales por hijo e incentivos a la formación profesional, mientras envía señales contradictorias sobre la migración calificada y es muy clara en su intención de deportar, lo que según algunos observadores podría desalentar la inversión.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Presupuesto difícil de cuadrar&lt;/strong&gt; - Promete no subir impuestos y a la vez ofrecer guarderías y comidas escolares gratuitas, financiándose en parte con recortes a migrantes y renovables, pese a un déficit anual estimado de entre 250 y 500 millones de euros.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:DW-News-12-12_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>Holiday Radio Deals: Save Money on Off-Grid Comms — Ham Radio 2.0</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;El video de Ham Radio 2.0, &lt;em&gt;&amp;quot;Holiday Radio Deals: Save Money on Off-Grid Comms&amp;quot;&lt;/em&gt;, repasa las ofertas navideñas de radio y comunicaciones fuera de la red. El presentador anuncia los productos disponibles en su sitio web, como los radios BTECH UV-Pro, las antenas Ed Fong y los nodos Meshtastic de Atlavox, y recorre las promociones de tiendas como GigaParts, SLNT, Buy Two Way Radios, Gazelle Tents, SharkRF, American Radio Supply y BridgeCom. También comenta que en Amazon casi no encontró descuentos en radios Baofeng, e invita a inscribirse en su lista de correo para recibir más cupones y participar en el sorteo del 18 de diciembre.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Productos en su tienda&lt;/strong&gt; - Tiene en existencia los BTECH UV-Pro en negro y café claro (tan) a $175, frente a los $197 del sitio de BTECH, además de varias antenas Ed Fong. También inició una colaboración con Atlavox para vender nodos Meshtastic, incluidos modelos solares para exteriores.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cupones destacados&lt;/strong&gt; - HR2-UVPro da 10% de descuento en BTECH, KC5HWB otorga puntos dobles en GigaParts (en línea o en la tienda de Huntsville) y Hot10 añade un 10% sobre las ofertas de Gazelle Tents. SLNT ofrece además 10% en sus bolsas y mochilas Faraday mediante el enlace del canal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ofertas con fecha límite&lt;/strong&gt; - Buy Two Way Radios mantiene su venta hasta el 13 de diciembre, con $50 de descuento en el radio GMRS KG-1000G. El cupón de American Radio Supply vence ese mismo día (se menciona como $15 y también como 15% en pedidos de $50 o más), y la venta de BridgeCom, con paquetes y accesorios incluidos, va del 8 al 15 de diciembre.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Otras promociones&lt;/strong&gt; - SharkRF tiene 20% de descuento en el openSPOT 4 y 30% en el micrófono M1KE. En Amazon prácticamente no hay rebajas en radios Baofeng, posiblemente por la alta demanda, aunque el presentador compartirá su enlace a la página de ofertas navideñas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sorteo navideño&lt;/strong&gt; - El viernes 18 de diciembre a las 7 p. m. habrá una transmisión en vivo en la que se sorteará un Yaesu FT-991 usado, en buen estado, y otros radios más pequeños. Para participar hay que inscribirse en la lista de correo del canal.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:Ham-Radio-2.0-12-11_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>This Happened While We Were Distracted By AI News.. — Low Level</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;El video de Low Level presenta una vulnerabilidad crítica en ASP.NET sobre Microsoft IIS, llamada Nemesis en la transcripción y descubierta por Adam Kues, de Searchlight Labs. Encadena tres fallos (un salto de directorios, un error al procesar la información de sesión en la URL y una inyección de código en el compilador de Visual Basic .NET) para ejecutar código arbitrario en el servidor con una sola petición HTTP. Como no depende de corrupción de memoria, el autor la considera una de las peores vulnerabilidades que han afectado a internet en mucho tiempo, y señala que ya se está explotando de forma masiva.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Impacto y explotación masiva&lt;/strong&gt; - Afecta desde Windows Server 2012 hasta Windows Server 2025. Según datos de Huntress citados en el video, en unas 12 a 24 horas ya se habían visto afectados más de 3,000 servidores dentro de las 2,000 organizaciones que monitorean.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Salto de directorios con rutas largas&lt;/strong&gt; - ASP.NET filtra las secuencias de tres puntos, válidas en Windows, que IIS no detecta. Al superar los 260 caracteres se provoca un error de ruta demasiado larga que permite evadir ese filtro.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Error al procesar la sesión en la URL&lt;/strong&gt; - El código heredado para navegadores sin cookies no actualiza correctamente un puntero al separar la ruta de la consulta. Esto permite otro salto de directorios e introducir caracteres prohibidos, como los dos puntos o las comillas.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Inyección de código en Visual Basic .NET&lt;/strong&gt; - Si una página no declara su lenguaje, ASP.NET la compila como Visual Basic e incluye el nombre del archivo en el código generado. Con una comilla Unicode de ancho completo, que evade el bloqueo de la comilla simple, se puede cerrar la cadena e insertar código propio.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ejecución remota sin técnicas de memoria&lt;/strong&gt; - La cadena completa no requiere fugas de memoria ni evadir ASLR, solo saber que el servidor es vulnerable. La demostración únicamente añade un marcador a la respuesta, pero el mismo método permitiría obtener una shell.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:Low-Level-12-11_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
+    </item>
+    <item>
+      <title>Who Actually Needs an RTX Spark? (The Local AI Laptop) — Tech With Tim</title>
+      <link>https://zeuz.github.io/pages/</link>
+      <description>&lt;article&gt;
+&lt;p&gt;Tim (canal Tech With Tim) analiza, tras unas dos semanas de uso, la laptop ASUS ProArt P14 con el chip Nvidia RTX Spark N1X y 128 GB de memoria unificada, en un video patrocinado por ASUS, que además le regaló el equipo. Explica que no es la laptop más rápida, sino una que prioriza la capacidad de memoria y la portabilidad: pesa 1.48 kg y puede mantener cargados a la vez varios modelos de IA grandes que no caben en las GPU dedicadas habituales. A cambio, su ancho de banda de 300 GB/s la hace más lenta que una GPU dedicada con modelos pequeños. La considera muy recomendable para IA local, agentes, desarrollo de aplicaciones de IA y creación de contenido, pero no para quien busca jugar en alta gama o solo hace trabajo de oficina básico.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Capacidad antes que velocidad&lt;/strong&gt; - La GPU puede usar alrededor de 111 GB de los 128 GB, mucho más que los 16 GB de una RTX 4090 de laptop. Sin embargo, con un modelo Qwen de 27 mil millones de parámetros genera unos 26 tokens por segundo, frente a unos 42 de una 4090 de escritorio y 70 de una 5090 de escritorio.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;IA local y agentes son su punto fuerte&lt;/strong&gt; - En su prueba mantuvo cargados a la vez modelos de lenguaje, visión, imagen, video y transcripción usando unos 81 GB, y generó un paquete completo para un video en menos de siete minutos sin recurrir a la nube. La ventaja principal es la privacidad y poder trabajar sin conexión, más que ahorrar dinero.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;La arquitectura ARM casi no estorba&lt;/strong&gt; - Las aplicaciones x86 funcionan mediante la emulación Prism de Windows y en su flujo de trabajo no ha notado problemas. Las excepciones son las que dependen de controladores, como algunos juegos con anticheat a nivel de kernel y ciertas herramientas de hardware o desarrollo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Comparación con la MacBook Pro M5 Max&lt;/strong&gt; - La Mac ofrece más ancho de banda, suele generar texto más rápido y tiene excelente batería. La RTX Spark destaca por el ecosistema Nvidia y CUDA, la lectura de prompts largos, la generación de imágenes, Windows, los juegos y la variedad de equipos disponibles.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Para quién conviene&lt;/strong&gt; - Si tu trabajo cabe en 16 GB de memoria gráfica y siempre estás conectado a la corriente, una GPU dedicada te dará más velocidad. Si necesitas cargar modelos grandes en un equipo portátil y silencioso, esta laptop tiene sentido, idealmente con 128 GB.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/article&gt;</description>
+      <guid isPermaLink="false">whisper-cli:Tech-With-Tim-12-11_12-12-2026.txt:1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 -0600</pubDate>
     </item>
   </channel>
 </rss>
