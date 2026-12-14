@@ -5,7 +5,77 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 14:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:00:45 +0000</lastBuildDate>
+    <item>
+      <title>Cheap Hotplate Gets Brain Transplant, New Enclosure - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="452" src="https://hackaday.com/wp-content/uploads/2026/12/hotplate_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There&amp;#8217;s no shortage of cheap hot plates on Amazon and AliExpress, and for the price, they&amp;#8217;re handy enough tools to have around for basic reflowing tasks or to quickly strip parts off of boards. Unfortunately, the simplistic controller they usually use can only maintain a single set temperature and has no provision for heating profiles. If you&amp;#8217;re doing any serious SMD work, it won&amp;#8217;t be long before you&amp;#8217;re looking for an upgrade.&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;ve got one of these basic hotplates and would like to wring a bit more functionality out of it, this &lt;a href="https://www.instructables.com/Upgrading-a-50-Amazon-Hotplate-With-an-ESP32-a-Col" target="_blank"&gt;recent project from [Loïc Daigle] may be of interest&lt;/a&gt;. It reuses the heating element, power switch, and some of the sheet metal enclosure components &amp;#8212; in other words the only parts worth keeping &amp;#8212; from a $50 Amazon hotplate, and dumps the stock controller entirely.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434513"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;The new control board is based on the ESP32, and with a 1.47 inch color ST7789 display and three buttons, it can actually show a competent user interface which lets the user do more than simply punch in a set temperature. The firmware also supports controlling the hotplate and configuring heating profiles over USB with a simple serial interface. Other components on the new board include a buzzer for feedback, and a MAX31855 for reading the K-type thermocouple in the heating element.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/hotplate_detail.jpg" target="_blank"&gt;&lt;img alt="" class="aligncenter size-full wp-image-1434518" height="486" src="https://hackaday.com/wp-content/uploads/2026/12/hotplate_detail.jpg" width="1306" /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;A second PCB plays host to a HLK-5M03 which converts mains voltage to the 3.3 VDC needed by the ESP32, while a stand-alone solid state relay (SSR) connected to one of the microcontroller&amp;#8217;s digital pins is used to control power to the heating element. [Loïc] cautions that this is one component you really don&amp;#8217;t want to cheap out on, as knock-off SSRs have a nasty habit of failing shorted.&lt;/p&gt;
+&lt;p&gt;All this new hardware needs a place to live, which is why the center section of the hotplate&amp;#8217;s sheet metal enclosure needs to be replaced. &lt;a href="https://github.com/loic-daigle/Diy-ESP32-Hotplate" target="_blank"&gt;[Loïc] provides the necessary files&lt;/a&gt; to have the new enclosure manufactured, complete with powder coat finish and silkscreened labels, though if you&amp;#8217;re not quite so picky about how it looks you could probably bend up something on your own that would fit the bill.&lt;/p&gt;
+&lt;p&gt;Given how &lt;a href="https://hackaday.com/2022/03/10/reflow-hotplate-teardown-uncovers-the-bare-minimum/"&gt;incredibly bare bones these cheap hotplates are&lt;/a&gt;, it makes sense that folks would be interested in replacing their electronics with something less&amp;#8230;terrible. If you&amp;#8217;re looking for a more capable hotplate but would rather not fiddle around with mains voltage, the &lt;a href="https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/"&gt;custom firmware route might be more to your liking&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">f2896330dd6b633f7a84f2f9804f22fd8cc5ad074f83ba638a44833195acf42f</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>RP2040 Fills in For Webcam - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/jellycam_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Video calls and meetings have become commonplace these days for many of us. But unless you&amp;#8217;re the one leading the discussion or presenting something, your visual representation is usually limited to a tiny square on the other party&amp;#8217;s screen &amp;#8212; and that assumes you haven&amp;#8217;t just turned the camera off entirely, leaving everyone else to look at a black square.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/jellycam_anim.gif" target="_blank"&gt;&lt;img alt="" class="alignright size-large wp-image-1434535" height="288" src="https://hackaday.com/wp-content/uploads/2026/12/jellycam_anim.gif?w=352" width="352" /&gt;&lt;/a&gt;Now, thanks to [Jerome Mutterer], we have a third option. &lt;a href="https://github.com/mutterer/jellycam" target="_blank"&gt;JellyCam turns an RP2040 into a virtual webcam&lt;/a&gt;, but instead of showing the feed from an actual image sensor, it displays an animation of your choosing. The default, and the namesake of the project, shows a jellyfish serenely floating around. Another option presents scrolling text which can be customized by mounting the RP2040 as a USB Mass Storage device and editing the plain text file on it.&lt;/p&gt;
+&lt;p&gt;As you can probably tell from the demonstration image above, the resolution of this &amp;#8220;camera&amp;#8221; leaves something to be desired. In its current state, the code produces a 176 × 144 video stream running at a leisurely 10 frames per second. It&amp;#8217;s not great, but then, it doesn&amp;#8217;t really need to be.&lt;/p&gt;
+&lt;p&gt;We think this is a fascinating proof of concept, and would love to see the idea expanded upon. Of course, you don&amp;#8217;t actually need any hardware to create a fake webcam, our own [Al Williams] has demonstrated &lt;a href="https://hackaday.com/2026/05/28/linux-fu-fake-webcams-have-many-uses/"&gt;how you can do it entirely in software under Linux&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">fc732805985a120177b624892b604ba8f8ddcb5125929348c5ab54341858a31a</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP32 Helps Keep IKEA Air Quality Monitor on Track - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, and will report its findings to the rest of your smart home gear via Matter over Thread if you&amp;#8217;re into that sort of thing. Unfortunately [Tobias Stanzel] discovered the temperature value reported by the ALPSTUGA didn&amp;#8217;t quite match reality, so &lt;a href="https://hackaday.io/project/207744-alpstuga-esphome-fixing-ikeas-locked-air-monitor" target="_blank"&gt;he decided to do something about it&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;ve been reading Hackaday for awhile, you might expect this is the part where [Tobias] came up with a custom firmware for the device or at least tweaked the values it was spitting out. But in this case the EFR32MG24 SoC that powers the device wasn&amp;#8217;t having it, so he had to work the problem from a different angle.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/alpstuga_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1434498" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/alpstuga_detail.jpg?w=391" width="391" /&gt;&lt;/a&gt;After researching the SEN63C sensor used by the ALPSTUGA, [Tobias] found that you could supply it with a temperature correction offset value over I2C. Tapping into the bus with an XIAO ESP32-C3 gave him a way to send the appropriate commands over the wire, but it also had the added bonus of letting him sniff the sensor values and push them out to Home Assistant.&lt;/p&gt;
+&lt;p&gt;It turns out that there&amp;#8217;s also I2C commands for calibrating the CO2 sensor and triggering a cleaning cycle on the particle counter, so [Tobias] added support for that as well. None of these new features or capabilities interfere with the normal operation of the ALPSTUGA, and if you wanted to you could always remove the ESP32 and return the whole thing back to its stock configuration. Although apparently opening the thing is tricky enough that [Tobias] ended up destroying one of them in the process, so keep an eye out for that.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/2021/07/24/esp8266-adds-wifi-logging-to-ikeas-air-quality-sensor/"&gt;We saw a very similar trick used back in 2021&lt;/a&gt; with an ESP8266 added to the IKEA VINDRIKTNING air quality monitor, although that time the sensor was speaking UART instead of I2C.&lt;/p&gt;</description>
+      <guid isPermaLink="false">0a80cc7572b8bef6a959aeb9ab465abcf4ec8b1db6ad5e2e98418ab25202afa8</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Close Approach Shines Light on Nearby Asteroids - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="438" src="https://hackaday.com/wp-content/uploads/2026/12/approach_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it&amp;#8217;s still a good idea to keep an eye on them. It&amp;#8217;s with this idea in mind that &lt;a href="https://rootkid.me/works/a-close-approach" target="_blank"&gt;[rootkid] has created &lt;em&gt;A Close Approach&lt;/em&gt;&lt;/a&gt; &amp;#8212; by projecting a beam of light that points towards nearby asteroids as they sail silently past our world, the piece provides a constant reminder that the skies are far busier than we can tell from our vantage point on the ground.&lt;/p&gt;
+&lt;p&gt;The video below goes through the design and construction of the device, which starts with the light source itself. [rootkid] wanted the piece to project an orange beam indoors, but a suitable laser would have been expensive and dangerous. So instead he scratch-built a custom illuminator that&amp;#8217;s similar to a commercial stage light but capable of an even tighter beam. It still wasn&amp;#8217;t cheap, with the aspheric lens alone setting him back $1,000 USD, but there&amp;#8217;s no question the results are impressive.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/approach_detail.png" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1434487" height="233" src="https://hackaday.com/wp-content/uploads/2026/12/approach_detail.png?w=400" width="400" /&gt;&lt;/a&gt;With the light completed, [rootkid] needed a way to point it. That involved a heavyweight pan-and-tilt mechanism comprised of bent sheet metal and 3D printed components. A Raspberry Pi performs the orbital calculations and drives a display on the front of the device which shows information about the currently targeted NEO. To provide real-time control over the NEMA 23 stepper motors, the Pi communicates with the closed-loop driver boards through a pair of microcontrollers.&lt;/p&gt;
+&lt;p&gt;Technically, you could achieve a similar result with a basic laser pointer and a couple of cheap motors. Indeed, we&amp;#8217;ve &lt;a href="https://hackaday.com/2016/12/14/real-time-planet-tracker-with-laser-point-accuracy/"&gt;seen similar projects over the years&lt;/a&gt;. But the level of craftsmanship that has gone into &lt;em&gt;A Close Approach &lt;/em&gt;is what elevates it into a piece of art. Given &lt;a href="https://hackaday.com/2026/01/29/buildling-a-light-that-reacts-to-radio-waves/"&gt;what we&amp;#8217;ve seen from [rootkid] in the past&lt;/a&gt;, we&amp;#8217;d expect nothing less.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434478"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">05f07c43fc6593569f93baed017d88ce93ce26b07842bdba21a59f16f90566d9</guid>
+      <pubDate>Mon, 14 Dec 2026 03:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Restoring a Philips PM 4422 Microcomputer Development System - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="492" src="https://hackaday.com/wp-content/uploads/2026/12/philips_pm_4422_microcomputer_development_system_rik.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1434413 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/philips_pm_4422_pm_8329_mab_rik.jpg?w=400" width="400" /&gt;Recently [Rik] got &lt;a href="https://justanotherelectronicsblog.com/?p=1550" target="_blank"&gt;another offer he could not refuse&lt;/a&gt;. Fortunately the only violence that was involved in this transaction entailed lugging a very bulky 68000-based Philips computer with built-in CRT monitor into and out of his car.&lt;/p&gt;
+&lt;p&gt;Although reminiscent of a general purpose 68000 computer, this Philips PM 4422 is a microcomputer development system, running Unix V7 and having special &lt;a href="https://en.wikipedia.org/wiki/VMEbus" target="_blank"&gt;VMEbus&lt;/a&gt; expansion cards intended to chat with an external PM 8329 debugger device.&lt;/p&gt;
+&lt;p&gt;The developer would stick the 68k-series MPU into the &amp;#8216;target microprocessor&amp;#8217; ZIF socket and the end of the rainbow cable into the socket on the target system&amp;#8217;s mainboard, to enable system-level debugging.&lt;/p&gt;
+&lt;p&gt;While the unit that [Rik] picked up seemed to be in generally good conditions, its power supply did require a recapping, and its MFM hard drive clearly was on its last legs after forty years. Fortunately the system came with installation floppies that made it a snap to do a full install on a simulated MFM HDD, leaving an attempted recovery on the original HDD for a later date.&lt;/p&gt;
+&lt;p&gt;The good news pretty much ends there, unfortunately. Upon trying to do some tantalizing debugging with the whole setup the debugger complained about &amp;#8216;missing emem&amp;#8217;, which according to the manual turned out to be related to the &amp;#8216;external memory&amp;#8217; on the external debugging device. A quick glance over at said device showed that yes, said external memory was indeed missing.&lt;/p&gt;
+&lt;p&gt;He found a photo of what this memory unit is supposed to look like, but so far no leads yet on where one could find one, or what the pin-out on its connector is to maybe emulate said memory. We hope that someone can help [Rik] here, as we&amp;#8217;d love to see this system back in again once more.&lt;/p&gt;</description>
+      <guid isPermaLink="false">20d53b1348a572892c042071c094587a4c36c6f08e41a4866c5cc624822e26e3</guid>
+      <pubDate>Sun, 13 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenSCAD Generates a Printable Pet Palace - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/scadcat_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We know OpenSCAD isn&amp;#8217;t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly powerful tool. If you want to see a practical example of what you can accomplish in the &amp;#8220;Programmers Solid 3D CAD Modeller,&amp;#8221; check out this &lt;a href="https://github.com/nijaba/cat-house" target="_blank"&gt;printable cat cottage created by [Nicolas Barcet]&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/scadcat_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1434363" height="300" src="https://hackaday.com/wp-content/uploads/2026/12/scadcat_detail.jpg?w=400" width="400" /&gt;&lt;/a&gt;As a demonstration of how OpenSCAD can be used to generate parametric multi-part assemblies, the cottage is fantastic. The entire design not only automatically scales to the dimensions of whatever cushion will eventually lie on the floor of the structure, but splits itself into pieces that will fit onto the bed of the printer.&lt;/p&gt;
+&lt;p&gt;There are also different versions of the design depending on whether it will be free-standing or mounted to a structure such as a tree or fence. [Nicolas] notes that not all of these variations have actually been printed and tested, but the fact that they even exist is impressive enough.&lt;/p&gt;
+&lt;p&gt;Beyond the OpenSCAD implementation, the thought that has been put into every element of the structure is remarkable. Looking at the exploded views that show specific details such as how the ridge beam is to be assembled, or reading about the consideration given to airflow and rain ingress, you&amp;#8217;d be forgiven for forgetting that the final product is akin to a dollhouse. It doesn&amp;#8217;t even matter if you have a pet that you&amp;#8217;d put in the thing; browsing through the extensive documentation for this design is inspiring.&lt;/p&gt;
+&lt;p&gt;Combine this with a scaled-down version of the &lt;a href="https://hackaday.com/2026/10/01/gardening-with-openscad/"&gt;garden we recently saw designed in OpenSCAD&lt;/a&gt;, and the neighborhood cats will really be living large.&lt;/p&gt;</description>
+      <guid isPermaLink="false">63f603cfc60566a26084193a6bbd8e665e6350b2e4966dc1af49a5da6115f8ef</guid>
+      <pubDate>Sun, 13 Dec 2026 18:00:37 +0000</pubDate>
+    </item>
     <item>
       <title>Commodore 128 Ship Tracker Learns ADS-B - Hack a Day</title>
       <link>https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/</link>
@@ -65,6 +135,151 @@
 &lt;p&gt;Thank you Alex for the tip!&lt;/p&gt;</description>
       <guid isPermaLink="false">d4da8cfa5482f3ff2be112c6a1057b86bf6941826dbe2eab207001b60a2e4b6d</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - sun sites - computers are bad</title>
+      <link>https://computer.rip/2026-12-13-advent-13.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Cochise County, Arizona has suffered through two proverbial gold rushes. First,
+it was silver: the Commonwealth Mine produced a million tons of ore in the first
+half of the 20th century. Second, as the mine wound down, it was real estate.
+The Horizon Land Company purchased 47,000 acres southeast of Tucson in the late
+1950s and started selling it as Arizona Sun Sites. Over time, the two words
+have tended to run together, and "Sun Sites" or "Sunsites" has become
+inconsistent.&lt;/p&gt;
+&lt;p&gt;If the Horizon Land Company is familiar to you, it is perhaps because of my past
+mentions of their failed "new city" development in New Mexico, the Rio Grande
+Communities. Sun Sites met a similar fate. Horizon Land bought undeveloped
+grazing land, platted it into residential-sized lots, and sold it to
+out-of-state buyers. An advertorial in &lt;em&gt;The Cleveland Press&lt;/em&gt; is typical of how
+Horizon promoted their land. "Homeowners here say distance from cities becomes
+unimportant when compared to the brilliant desert moonlight," reads the caption
+of a photo of an "Arizona Sun Sites" arch over the entrance road. Another photo
+shows "happy former Clevelander" Tony Duroso, posing at his new Sun Sites home.
+"Dampness is worth dollars in the desert," the text reads in part. "Be sure
+about water supply. When you can see water sprinklers running and green grass
+all around, you can feel fairly sure you are not buying in a 'critical water
+area.'"&lt;/p&gt;
+&lt;p&gt;Today, there is little in the way of grass to be seen. The "Arizona Sun Sites"
+arch has given way to a diamond yellow road sign reading "Earth Fissures
+Possible." There is an advisory speed of 25 MPH, apparently to give you more of
+a chance to dodge said fissures. "In land sales, not only are location and
+planning important, but also the strength and integrity of the developing
+company," Horizon president Joseph Timan says in the advertorial. Integrity did
+indeed prove to be important: by 1974, several state attorneys general had sued
+Horizon, and in 1975 the FTC joined up. Horizon, they alleged, had deceived
+buyers by claiming that undeveloped rural lots in far-away places were lucrative
+claims on bustling communities.&lt;/p&gt;
+&lt;p&gt;Horizon, courts found, had spent the last decade selling empty land for far more
+than it was worth. They'd sold it to a group of buyers that were intentionally
+selected—via channels like magazine ads in New York City—to have no idea what
+they were actually buying. Inspections were discouraged. In the most brazen
+cases, Horizon had presented photos of golf courses over an hour's drive away as
+if they were neighborhood parks.&lt;/p&gt;
+&lt;p&gt;Horizon's court losses, and perhaps even more so the negative press coverage
+they engendered, brought about the end of the company. Once lucrative, Horizon
+reported a net loss in 1976 and then faded away into obscurity, leaving their
+mostly empty expanses of acre lots behind them. The Southeast Arizona Economic
+Development Group now works to pick up the pieces.&lt;/p&gt;
+&lt;p&gt;The other thread of the advertorial worth pulling on is water. Sun Sites is not
+exactly in a verdant wonderland, although a strong late-summer monsoon brings
+average precipitation up to about 12". There's a surprising amount of
+agriculture considering the growing months with less than 1/2" precipitation
+typical. The secret, of course, is an extensive system of wells.&lt;/p&gt;
+&lt;p&gt;Sun Sites sits over the Willcox Basin, a 2,000 square mile groundwater reserve
+surrounded by mountains. Those mountains cut off surface water, so the Willcox
+is replenished entirely by rainfall. Since the 1910s, it is depleted primarily
+by wells, particularly for a large dairy operation. Arizona is unusual among
+Western states in that groundwater reuse remained unregulated much later than
+usual, with it first material restrictions on groundwater pumping not
+implemented until 1945. The Willcox Basin is full of wells, many predating any
+kind of approval requirement, that have depleted the basin to an alarming
+extent.&lt;/p&gt;
+&lt;p&gt;The Arizona Department of Water Resources (ADWR) started a monitoring program in
+the 1990s. Since then, at every one of the 26 wells the ADWR measures, the
+water level has fallen. The most fortunate well only saw a 2' change, but
+another saw the water recede by over 140 feet. Over roughly that period of time,
+the ADWR has seen 71 wells run dry, 29 of them between 2011 and 2021. Shrinking
+groundwater reserves are already a critical problem, with new and existing
+residents struggling to reach water on a reasonable drilling budget.&lt;/p&gt;
+&lt;p&gt;It's not just a matter of water availability, though. Water makes up a
+significant portion of the soil underneath the saturation level, filling the
+spaces between grains and balancing out the crushing weight of the soil above.
+When you remove that water, the ground shrinks slightly. When you do so for
+decades in a confined desert basin like the Willcox, the ground shrinks so much
+that the soil starts to recede like the groundwater. The result is called the
+"West Valley Land Subsidence Feature."&lt;/p&gt;
+&lt;p&gt;Arizona has the nation's most acute problem with land subsidence related to
+groundwater extraction, a long-term trend that threatens the Phoenix metro area.
+Since 2006, the Arizona Geological Survey has measured land subsidence and
+produced regular maps of the extent and rate of the problem, which has greatly
+accelerated since it was first observed in the 1930s. The Sun Sites are is now
+almost 12' below where it was in 1969, and it subsides nearly 3" more each year.
+Survey benchmarks throughout the region are not reliable, they are all moving.
+Land subsidence, the Geological Survey notes, is "almost entirely inelastic and,
+therefore, irrecoverable." Sun Sites is on the way down, and it cannot be
+helped.&lt;/p&gt;
+&lt;p&gt;The subsidence might not be so bad (Louisiana is sinking too, for example), were
+it not for the fissures. The particular geology of Arizona's wide basins means
+that subsidence is fast and uneven, some areas sinking faster than others and
+pulling material in with them. This leads to the formation of fissures, ranging
+in size from cracks to chasms, that grow in width and length as more groundwater
+is pumped. The Geological Survey finds and tracks these fissures, with almost
+50 miles of them currently mapped in the Willcox basin. Commercial synthetic
+aperture radar (SAR) satellites create heatmaps of the valley showing where the
+ground is moving the fastest. The Geological Survey publishes these maps, they
+are considered an important disclosure in real estate transactions.
+Fast-subsiding land may be impossible to ensure: the growing fissures break
+apart roads and crack open foundations. Some are large enough to swallow cars:
+near the intersection of two highways, a fissure has reached ten feet wide and
+thirteen feet deep. Others are narrower but growing in length. If a fissure
+comes for your house, there isn't much you can do besides accept that our time
+here on earth, like our water supply, is limited.&lt;/p&gt;
+&lt;p&gt;In 2024, the Arizona Department of Water Resources used the biggest tool that
+Arizona law gives it. The Willcox Basin was declared an Active Management Area
+(AMA), a status that allows ADWR to actually license and regulate wells in the
+area. In 2022, a proposal to create the AMA by ballot measure failed, but two
+years later the ADWR established the AMA through a separate statutory authority
+that does not require a voter approval. The acrimonious politics of the
+situation show through in the public comments on the 2024 unilateral
+order:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;What you are doing is unconscionable. An AMA was on the ballot two years ago
+and lost. Were you appointed by our current governor? If so that explains it.
+I hope big ag and big ranches sue the state.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I cannot capture in this article format how some of the text in that email is
+much bigger than the text around it, but if you have read public comments of
+this style before I'm sure you can imagine. These emails are a constant in any
+kind of regulatory work, and the threat on the end of this one is charmingly
+civil. Still, even in Arizona, most of the received comments were positive,
+often reflecting the submitter's personal struggles with subsidence.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;A few years ago my well went dry again and I did not have the money to lower
+my well. My property also now has quite a few areas where the ground has
+collapsed. Due this problem the Property is abandoned. I do however continue
+to pay my taxes on the property but it is worthless as a place to live.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;A lawyer writes in with a lengthy introduction (about how they are a lawyer
+&lt;em&gt;and&lt;/em&gt; a wine collector, truly a double threat) before threatening to move to
+Washington if the AMA goes through. A handwritten letter of support from a local
+farmer says that "it is a new and brighter day as we all seek to preserve
+agriculture in our valley." There are over a hundred instances of a form letter
+in support, circulated by an advocacy group.&lt;/p&gt;
+&lt;p&gt;It's a microcosm of American crisis: the ground is sinking, fissures are
+opening, and this opening of the veritable gates of Hell plays out in the inbox
+of some state official. Each email, letter, call is dutifully copied into a
+docket. Monitoring is introduced, there is a moratorium on new wells, it is not
+clear what if anything the ADWR can do about the existing agricultural use.
+The DOT puts up a sign: earth fissures may exist, I guess you should slow down?
+Nearby, a fissure grows longer. "Arizona's Affordable Retirement Community
+Southeast Of Tucson Is Near Mountain Views, Outdoor Adventures, And Wineries"
+is a headline in "Islands" this year. It focuses on the vineyards. It does not
+mention the fissures. Lots in the Sun Sites range from $4 to $13 thousand.&lt;/p&gt;</description>
+      <guid isPermaLink="false">30534cbd1a18daffb0a85cab6c7c12c6a654ef7bed1a9434602ff800d6319d1f</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Demonstrating Quantum Memory Based on a Waveguide Cavity - Hack a Day</title>
@@ -4131,109 +4346,6 @@ if v0 != 0 then jump wait
 &lt;p&gt;Thanks to [robidev] for the tip!&lt;/p&gt;</description>
       <guid isPermaLink="false">a00d173fb6f4beb1104dda9ba3d5a2215b719cdae17919c5f92d3f12eb3cca73</guid>
       <pubDate>Wed, 11 Nov 2026 06:00:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Print &amp; Place: Add Embedded Electronics While FDM Printing - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/print-place-add-embedded-electronics-while-fdm-printing/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="327" src="https://hackaday.com/wp-content/uploads/2026/11/print_and_place_oliver_child_et_al_uist_2026.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1424468 alignright" height="277" src="https://hackaday.com/wp-content/uploads/2026/11/print_and_place_embedded_parts_oliver_child_et_al_uist_2026.jpg?w=277" width="277" /&gt;Although combining electronics and 3D-printed structures is fairly common, this usually entails some level of manual assembly. This contrasts strongly with the Print &amp;amp; Place approach demonstrated by [Oliver Child] et al. in &lt;a href="https://dl.acm.org/doi/10.1145/3830398.3830564" target="_blank"&gt;their research article&lt;/a&gt; titled &lt;em&gt;Print &amp;amp; Place: Using a 3D printer for Continuous Assembly of Electronic Devices&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;An &lt;a href="https://www.youtube.com/watch?v=Dke9QhgUCbQ" target="_blank"&gt;accompanying video&lt;/a&gt; is also provided which covers all the basics and showing a few ways in which a regular FDM printer can be used without modifications to embed these components. Rather than requiring a custom tool head the thermoplastic is used as a temporary adhesive to pick up parts that are placed in a printed tray elsewhere on the build plate.&lt;/p&gt;
-&lt;p&gt;This parts tray is created parametrically before being printed. Following this an operator has to populate this tray with the requisite parts so that the print head can pick them up when they are needed. This is done during the printing of the actual parts, with regular G-code added to move the head over to the needed part before using a bit of extruded plastic to adhere to it and lift it to its new home.&lt;/p&gt;
-&lt;p&gt;Subsequently these parts can be printed over to fully embed them, with this method supporting a range of parts. In the three demonstrations everything from small pre-populated PCBs to strips of conductive wire and braid were used together with rivets to provide paths between conductive traces.&lt;/p&gt;
-&lt;p&gt;Of course, with this being an open loop system you can expect many of the typical issues here, ranging from pick failures, placement misalignment and contact inconsistencies, as the authors encountered during their experiments. Here one could conceivably pitch adding a camera system as on typical pick &amp;amp; place machines to add a feedback loop that the firmware could then use for adjustments and to signal the human operator to assist.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424434"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">99a7fc81ddf2e5102bb07dd277dc618ff7010c4d79fddc8c48798ae7663d4cf0</guid>
-      <pubDate>Wed, 11 Nov 2026 03:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Watching the Watchers - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/watching-the-watchers/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/satellite-tracker-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although it used to be a much more rare event, now almost any time at dawn or dusk, provided clear weather, a human observer can walk outside, look up, and spot an artificial satellite passing overhead. This has caused some consternation among astronomers who have another source of pollution to deal with in their data, but has benefited society in other ways such as more reliable internet and better weather predictions. To keep an eye on what exactly is passing overhead, &lt;a href="https://www.watched.earth/" target="_blank"&gt;take a look at this tool built by [Armaan]&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The browser-based satellite tracker uses &lt;a href="https://en.wikipedia.org/wiki/Simplified_perturbations_models" target="_blank"&gt;simplified perturbations models&lt;/a&gt; (SGP4) to model the passes of every satellite that has passed a given location on Earth in the past seven days. The modeling is all done locally within the user&amp;#8217;s browser, and can even be self-hosted through a fairly simple method that involves forking the project with a tool called Vercel. Not only does this tool find the satellite passes for that given location, though, but it also automatically downloads any imagery that those satellites sent back down to Earth.&lt;/p&gt;
-&lt;p&gt;The project itself &lt;a href="https://github.com/dev-Armaan/satellites" target="_blank"&gt;is open source&lt;/a&gt;, so users can engage with the code without using Vercel if they choose. Beyond just checking out what happened to fly overhead in the last few days and checking out weather data without needing &lt;a href="https://hackaday.com/2026/10/20/going-whole-hog-on-a-first-satellite-ground-station/"&gt;your own satellite dish to download the data yourself&lt;/a&gt;, this could also be useful for radio operators &lt;a href="https://hackaday.com/2025/06/10/skyroof-a-new-satellite-tracker-for-hams/"&gt;looking to make contacts with satellite repeaters&lt;/a&gt; or those wanting to keep tabs on crewed satellites like the International Space Station while it still remains in orbit.&lt;/p&gt;</description>
-      <guid isPermaLink="false">fcdf643bcaeb1dca938727a4044dc9201d8cea267da5122827d7a56c6a11feb7</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gesture Controls With Only a Camera - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/gesture-controls-with-only-a-camera/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/gesture-controls-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Back in 2002, [Takahiro Yonemura] and others built a system that used a single webcam-like device to track a user&amp;#8217;s hand and generate inputs for a computer. Given that this was more than 20 years ago, the technological limitations were much greater than they are today. It wasn&amp;#8217;t until nearly a decade later that we got something like the Microsoft Kinect, and even now many VR and gesture controls require something more than a simple camera. Although [Takahiro Yonemura]&amp;#8217;s &lt;a href="https://www.jstage.jst.go.jp/article/jsgs1967/36/4/36_4_3/_article/-char/ja/" target="_blank"&gt;original paper&lt;/a&gt; (Japanese, &lt;a href="https://www-jstage-jst-go-jp.translate.goog/article/jsgs1967/36/4/36_4_3/_article/-char/ja/?_x_tr_sl=auto&amp;amp;_x_tr_tl=en&amp;amp;_x_tr_hl=en&amp;amp;_x_tr_pto=wapp" target="_blank"&gt;Google Translate link&lt;/a&gt;) is now many decades old, &lt;a href="https://store.steampowered.com/app/5398150/Battle_SHIRYU/" target="_blank"&gt;he&amp;#8217;s recently picked the project back up and used it to develop this game&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The original system worked by attempting to automatically identify the user&amp;#8217;s fingers and head. The team had focused on user inputs for standard PCs, drawing characters in the air and allowing the software to interpret them and pass them to a computer. In the modern iteration the scope is slimmed down a bit. The system instead detects an open or closed hand, and can recognize when it leaves the camera&amp;#8217;s view. For the game built around this concept, the player controls a dragon who whips his tail around a map. Closing and opening a hand generates a click in the game, and moving a hand off-screen pauses the game.&lt;/p&gt;
-&lt;p&gt;Although the game has relatively simple controls, these types of games can be quite fun and popular. From the video clip on the Steam page it looks like [Takahiro] is having plenty of fun playing it. Although we&amp;#8217;d prefer it be open source so others can experiment with his gesture controls, we can also experiment with other camera-only gesture controls &lt;a href="https://hackaday.com/2024/10/25/diy-3d-hand-controller-using-a-webcam-and-scripting/"&gt;like this project which allows the user to move and interact with 3D objects in a virtual space&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">292a9d6512bf59c1defa8394c3bda65db5801ea548c869a02e5cbf2c49cb7252</guid>
-      <pubDate>Tue, 10 Nov 2026 21:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>How CRISPR Could Mark Mutated Cancer Cells for Termination - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/how-crispr-could-mark-mutated-cancer-cells-for-termination/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2020/11/DNAscissors.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Over the past decades CRISPR, short for &amp;#8220;clustered regularly interspaced short palindromic repeats&amp;#8221;, has become somewhat of a household name, holding the promise of directly addressing genetic mutations by effectively removing, silencing, or even fixing them. Yet the original purpose of CRISPR is slightly less cute and cuddly: the evolutionary origin of these DNA sequences is that of a core component of the prokaryotic immune system.&lt;/p&gt;
-&lt;p&gt;In most medical applications today we only try to use CRISPR to detect sequences and then apply enzymes such as the well-known Cas9 to cut DNA at specific locations in the process of gene-editing. In &lt;a href="https://www.nature.com/articles/s41586-026-10738-7" target="_blank"&gt;a recent study&lt;/a&gt; (paywalled, &lt;a href="https://www.biorxiv.org/content/10.64898/2026.05.08.723607v1" target="_blank"&gt;bioRxiv pre-print&lt;/a&gt;) by Jingkun Zheng et al. in &lt;em&gt;Nature&lt;/em&gt; such benign enzymes are dropped for Cas12a2, which turns a detection event into the release of a DNA-destroy enzyme as the molecular equivalent of a guided missile.&lt;/p&gt;
-&lt;p&gt;The pitched use case here is the detection of cancer-cell specific mutations in the DNA, following which the tumor cells will be instantly shredded from the inside. This could theoretically provide a cure for many cancer types, but should we expect to see this kind of therapy approved any time soon?&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1117305"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;The Original CRISPR&lt;/h2&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1398653" style="width: 400px;"&gt;&lt;img alt="CRISPR-based immunity overview. (Credit: Guido4, Wikimedia)" class="size-medium wp-image-1398653" height="284" src="https://hackaday.com/wp-content/uploads/2026/08/12_Hegasy_Cas9_Immun_Wiki_E_CCBYSA.png?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1398653"&gt;CRISPR-based immunity overview. (Credit: Guido4, &lt;a href="https://commons.wikimedia.org/wiki/File:12_Hegasy_Cas9_Immun_Wiki_E_CCBYSA.png" target="_blank"&gt;Wikimedia&lt;/a&gt;)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;What we call CRISPR is quite literally what the name says: clustered occurrences of repeats with spacers made of genetic code fragments in the prokaryotic DNA. These can be considered to be the memory of the prokaryotic immune system, with genetic sequences from e.g. invasive viruses and bacteriophages embedded in the organism&amp;#8217;s own DNA as these spacers.&lt;/p&gt;
-&lt;p&gt;In prokaryotic organisms like bacteria these CRISPR arrays are accompanied by multiple CRISPR-associated systems (CAS, or Cas): genes that are translated into proteins which are associated with these CRISPR arrays.  Of these, CRISPR-associated protein 9 (&lt;a href="https://en.wikipedia.org/wiki/Cas9" target="_blank"&gt;Cas9&lt;/a&gt;) is a protein that that performs double-strand DNA cutting action when provided with a transcribed RNA copy (crRNA) of the CRISPR spacer in question after it has been attached to a protospacer adjacent motif (&lt;a href="https://en.wikipedia.org/wiki/Protospacer_adjacent_motif" target="_blank"&gt;PAM&lt;/a&gt;). This PAM ensures that the original sequence in the CRISPR locus is not attacked.&lt;/p&gt;
-&lt;p&gt;Directly attacking the genetic material of an intruder in this manner is somewhat more aggressive than the comparable system eukaryotes called &lt;a href="https://en.wikipedia.org/wiki/RNA_interference" target="_blank"&gt;RNA interference&lt;/a&gt;. This merely silences target mRNA genes, which incidentally is a problem with &lt;a href="https://hackaday.com/2021/07/26/rna-therapeutics-and-fighting-diseases-by-working-with-the-immune-system/"&gt;mRNA-based vaccines&lt;/a&gt; and thus require a special coating of the mRNA particles.&lt;/p&gt;
-&lt;h2&gt;Cas12a2&lt;/h2&gt;
-&lt;p&gt;Although we could conceivably use Cas9 for an anti-cancer therapy as well by damaging the DNA with a double-strand DNA break and pray it&amp;#8217;s enough, the &lt;a href="https://en.wikipedia.org/wiki/Cas12a" target="_blank"&gt;Cas12a&lt;/a&gt; protein lineage offers us an even more suitable protein, since it&amp;#8217;s less complex and yet much more versatile than Cas9. The first step remains the same, with a transcription of the target RNA fragment containing the mutated gene&amp;#8217;s signature with PAM used to track down any affected cells in the patient&amp;#8217;s body.&lt;/p&gt;
-&lt;figure class="wp-caption aligncenter" id="attachment_1424301" style="width: 767px;"&gt;&lt;img alt="Abortive infection strategy compared with uncontained infection in bacterial colony. (Credit: Lopatina et al. Annu Rev Virol. 2020)" class="wp-image-1424301 size-large" height="396" src="https://hackaday.com/wp-content/uploads/2026/08/abortive_infection_compared_lopatina_et_al_anu_rev_virol_2020.jpg?w=767" width="767" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1424301"&gt;Abortive infection strategy compared with uncontained infection in bacterial colony. (Credit: &lt;a href="https://pubmed.ncbi.nlm.nih.gov/32559405/" target="_blank"&gt;Lopatina et al.&lt;/a&gt;, Annu Rev Virol. 2020)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;The variant of Cas12a that has received a lot of attention lately is Cas12a2, which as Oleg Dmytrenko et al. &lt;a href="https://www.nature.com/articles/s41586-022-05559-3" target="_blank"&gt;reported in 2023&lt;/a&gt; induces cell death. This effectively means that the infected bacteria commits suicide if it detects via Cas12a2 that it has become infected, &lt;a href="https://pubmed.ncbi.nlm.nih.gov/32559405/" target="_blank"&gt;destroying itself&lt;/a&gt; before it can be used by e.g. a bacteriophage to replicate itself and infect the rest of the colony.&lt;/p&gt;
-&lt;p&gt;How Cas12a2 exactly achieves the shredding of the host cell&amp;#8217;s DNA is elucidated in a &lt;a href="https://www.nature.com/articles/s41586-026-10466-y" target="_blank"&gt;2026 study&lt;/a&gt; by Paul Scholz et al. in &lt;em&gt;Nature&lt;/em&gt;. The simple version is that rather than performing a targeted cut of double-stranded DNA (dsDNA), Cas12a2 continues making cuts to the host&amp;#8217;s dsDNA and &lt;a href="https://en.wikipedia.org/wiki/Chromatin" target="_blank"&gt;chromatin&lt;/a&gt; until said cell enters apoptosis.&lt;/p&gt;
-&lt;p&gt;Crucial here in the context of using Cas12a2 for cancer treatments is that it accurately recognizes the crRNA sequence and does not have a high off-target activation rate. In this study by Scholz et al. in human cells they found minimal off-target activation. This finding makes sense in that bacteria wouldn&amp;#8217;t want to needlessly self-terminate due to a Cas12a2 nuclease having a bad day.&lt;/p&gt;
-&lt;h2&gt;TP53&lt;/h2&gt;
-&lt;p&gt;With the above background information we can now understand the June 2026 study by Jingkun Zeng et al., with the most interesting aspect of their study being the chosen target gene for an anti-cancer treatment. This being the tumor protein 53 (&lt;a href="https://en.wikipedia.org/wiki/P53" target="_blank"&gt;TP53&lt;/a&gt;) gene, also known as p53.&lt;/p&gt;
-&lt;p&gt;This particular gene is a regulatory transcription factor that is classified as a tumor-suppressing gene. It does this through multiple mechanisms, including:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Activating DNA repair proteins in case of DNA damage.&lt;/li&gt;
-&lt;li&gt;Halting the cell cycle upon damage to allow for repairs.&lt;/li&gt;
-&lt;li&gt;Initiating apoptosis if the damage is too severe.&lt;/li&gt;
-&lt;li&gt;Pushing cells into senescence once the telomeres have become too short.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;It&amp;#8217;s known that this particular gene is mutated in a variety of ways in about half of all analyzed cancers, making it a solid target once you know the specific mutation via a biopsy or such method. In this study an in-vivo study was also performed using mice models featuring lung tumors.&lt;/p&gt;
-&lt;figure class="wp-caption aligncenter" id="attachment_1424308" style="width: 800px;"&gt;&lt;img alt="In-vivo anti-tumor test. (Credit: Jingkun Zeng et al. 2026, Nature)" class="wp-image-1424308 size-large" height="343" src="https://hackaday.com/wp-content/uploads/2026/08/in-vivo_anti-tumor_test_jingkun_zeng_et_al_2026_nature.jpg?w=800" width="800" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1424308"&gt;In-vivo anti-tumor test. (Credit: &lt;a href="https://www.biorxiv.org/content/10.64898/2026.05.08.723607v1.full" target="_blank"&gt;Jingkun Zeng et al.&lt;/a&gt; 2026, Nature)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;By using the same liquid nanoparticles (LNPs) encapsulation method referenced earlier for e.g. SARS-CoV-2 mRNA vaccines, the Cas12a2 protein was encoded as mRNA and injected into the mice, with the designed target on TP53 packaged alongside it in the LNP. Theoretically the LNPs would deliver the mRNA to the cells, whose cellular machinery would then assemble the Cas12a2 protein, following which the targeting information would then allow the protein to scan and assess the cell for the particular TP53 mutation.&lt;/p&gt;
-&lt;h2&gt;Not Quite Prime Time&lt;/h2&gt;
-&lt;p&gt;Few things are easy or straightforward in medical sciences, with this being sadly no exception. Although in the in-vivo experiment the mouse tumors got suppressed compared to the controls &amp;#8211; indicating that the Cas12a2 mRNA and tagging payload were being delivered and working &amp;#8211; the ultimate effect was more suppressive than curative.&lt;/p&gt;
-&lt;p&gt;Especially for advanced tumors the lung tumor burden wasn&amp;#8217;t noticeably reduced, which could be due to a variety of reasons. For this reason this study should probably be treated as yet another step forward in what could one day become another very effective anti-cancer treatment, right along with e.g. &lt;a href="https://hackaday.com/2025/07/01/in-vivo-car-t-cell-generation-for-cancer-and-auto-immune-treatments/"&gt;immunotherapy&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Perhaps the biggest take-away here is that within the realm of molecular biology there are many fascinating constructs and mechanisms that are just waiting for us to discover and use them, whether it is to cure diseases or to &lt;a href="https://hackaday.com/2026/07/23/targeting-allele-specific-faulty-mrna-in-scna2-mutation-patients/"&gt;fix genetic defects&lt;/a&gt; including &lt;a href="https://hackaday.com/2025/05/27/fixing-a-fatal-genetic-defect-in-babies-with-a-bit-of-genetic-modification/"&gt;very lethal ones&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">2e6b96c5d99e165898a74b478248dcd8980d2e4828e28e71ab0ce47e315f4d28</guid>
-      <pubDate>Tue, 10 Nov 2026 18:00:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simulating and Visualising the Central Limit Theorem - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/simulating-and-visualising-the-central-limit-theorem/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="571" src="https://hackaday.com/wp-content/uploads/2026/07/unnamed-chunk-6-1.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Statistics is one of those fields which people tend to love or hate when they&amp;#8217;re confronted with it during their school time. Although incredibly useful and even essential in many fields, including finance and engineering, it&amp;#8217;s not always easy to grasp even the basics such as those pertaining to distributions. The Central Limit Theorem (CLT) is an essential element there, which [Greg Foletta] tried to make easier to comprehend &lt;a href="https://blog.foletta.net/post/2025-07-14-clt/" target="_blank"&gt;using some code samples and visualizations&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The essential summary of the CLT is that if you take the mean of each sample in a set, once you have enough (&amp;gt;30) samples, the distribution of the sample means approaches a normal distribution. This is quite the theorem to put out there, with the supporting proof and explanations on &lt;a href="https://en.wikipedia.org/wiki/Central_limit_theorem" target="_blank"&gt;e.g. Wikipedia&lt;/a&gt; being very mathematics-heavy.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;d be remiss not to also mention the excellent &lt;a href="https://www.youtube.com/watch?v=zeJD6dqJ5lo" target="_blank"&gt;[3Blue1Brown] video&lt;/a&gt; on the topic, which has even snazzier visualizations if you&amp;#8217;re more into learning in that fashion. Even if you don&amp;#8217;t think that you need to learn statistics and how distributions work, chances are that you&amp;#8217;ll come across a situation where it could have come in handy, or at least have deepened your understanding of a topic like the probability of something happening.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-803976"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">87752f0b37553fd33a09e7f462b5cb2ed26792576da1edeb5a78f651e64d7874</guid>
-      <pubDate>Tue, 10 Nov 2026 16:30:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Have You Ever Heard Of the Lobo MAX-80? - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/have-you-ever-heard-of-the-lobo-max-80/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/The-Lobo-MAX-80_-A-cool-computer-that-came-and-went-in-a-flash.-0-56-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Adrian Black]&amp;#8217;s enthusiasm is palpable as he shows off something truly unusual: a &lt;a href="https://www.youtube.com/watch?v=mzohxCT8kEo" target="_blank"&gt;Lobo MAX-80 computer from 1982&lt;/a&gt;. To call this machine rare would be an understatement, as the company folded soon after its release. The one shown here is the first one [Adrian] has ever seen, never mind that he had never even &lt;em&gt;heard&lt;/em&gt; of it before.&lt;/p&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1424360" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/11/The-Lobo-MAX-80_-A-cool-computer-that-came-and-went-in-a-flash.-13-37-screenshot-thumb.png" target="_blank"&gt;&lt;img alt="" class="wp-image-1424360 size-medium" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/The-Lobo-MAX-80_-A-cool-computer-that-came-and-went-in-a-flash.-13-37-screenshot-thumb.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1424360"&gt;Aggressively priced and only around for a short time, it&amp;#8217;s unknown how many were actually built.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;The MAX-80 was a Z80-based computer that was CP/M and LDOS compatible. As [Adrian] puts it, many companies and innovative products came and went during this time period. There was so much, and most of it has simply disappeared.&lt;/p&gt;
-&lt;p&gt;He was able to find information about the Lobo MAX-80 from advertisements, media coverage, reviews, and more (and he has thoughtfully uploaded everything, see the video description for links) and even pieced together a short history of a company that got its start making &lt;a href="https://hackaday.com/2025/05/08/hacky-shack-the-trs-80-model-i-story/"&gt;TRS-80&lt;/a&gt; and Apple II disk drives before transitioning to producing their own machine. The MAX-80 was released in 1982, but sadly the company didn&amp;#8217;t last much longer.&lt;/p&gt;
-&lt;p&gt;After sharing what history he was able to dig up, [Adrian] opens the unit he has and goes through diagnostics. It&amp;#8217;s actually in remarkably good shape, and he&amp;#8217;s eventually able to get it to actually boot into CP/M.&lt;/p&gt;
-&lt;p&gt;There&amp;#8217;s still more work needed before he can put it through its paces, but getting a formerly completely unknown machine from the 80s operational is pretty wild. Watch the whole thing in the video below.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424350"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">ea451808d4ca0e3d977e7bb3c09ceff91da79f128f61dbf0588b9a46107ac74e</guid>
-      <pubDate>Tue, 10 Nov 2026 12:00:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacking the Sidekick in 2026 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/hacking-the-sidekick-in-2026/</link>
-      <description>&lt;div&gt;&lt;img alt="A T-mobile Sidekick 3 phone. It has an LCD screen that swings up above a backlit QWERTY keyboard sitting between a joystick and illuminated call start and end buttons on the right and a directional pad on the left. The screen shows the selected application, a visual novel called &amp;quot;Class of 09.&amp;quot;" class="attachment-large size-large wp-post-image" height="625" src="https://hackaday.com/wp-content/uploads/2026/11/danger-hiptop-tmobile-sidekick-3-classof09.webp?w=794" style="margin: 0 auto; margin-bottom: 15px;" width="794" /&gt;&lt;/div&gt;&lt;p&gt;The early 2000s saw a Cambrian Explosion of form factors for mobile devices, and one of the most feature-rich phones of the time was the Danger Hiptop, better known as the T-Mobile Sidekick. [ashe] wanted to get the phone going again, which &lt;a href="https://x86.cx/blog/redanger" target="_blank"&gt;took some sleuthing&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;While not advertised as such at the time, the Hiptop was primarily a client for web apps from the Danger servers. So, when Danger was shuttered, so were most of the phone&amp;#8217;s features. [ashe] was able to track down the SDK for the device&amp;#8217;s Java-based OS, but to get any programs running on an actual device, they needed a developer key. After finding a few more clues, they were able to use CADO-NFS, a general number sieve, to crack the 512-bit encryption scheme for the system&amp;#8217;s developer key and generate a new one for their device.&lt;/p&gt;
-&lt;p&gt;[ashe] ported a visual novel to their Sidekick 3 with their new key, saying &amp;#8220;Endings arrive as real Sidekick text notifications, using an emulated modem.&amp;#8221; Work continues on the Re:Danger server to bring other functionality back, including plans to spin up a GSM network to connect an actual Sidekick. The server replication only works with an emulated Sidekick so far. They did include a Sidekick emulator on their site if you&amp;#8217;d like to try it yourself.&lt;/p&gt;
-&lt;p&gt;If you&amp;#8217;re a fan of the form factor but would like something with a bit more power, we&amp;#8217;ve seen a &lt;a href="https://hackaday.com/2020/04/09/a-fantastic-raspberry-pi-handheld-just-got-better/"&gt;UMPC inspired by the Hiptop/Sidekick&lt;/a&gt; a few years back.&lt;/p&gt;</description>
-      <guid isPermaLink="false">fcbbe3185b1ba5682f0e3980f6530fc6307bebef1b08ba8c951f3f744a170a7d</guid>
-      <pubDate>Tue, 10 Nov 2026 09:00:48 +0000</pubDate>
     </item>
   </channel>
 </rss>

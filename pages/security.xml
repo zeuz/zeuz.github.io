@@ -5,7 +5,71 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 14:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:00:45 +0000</lastBuildDate>
+    <item>
+      <title>Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
+      <description>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.
+The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of</description>
+      <guid isPermaLink="false">910cdeb5d527a8eebc6da7b8689721f8178099296130e48b680bc28c4f6778d8</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
+      <description>Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.
+"Zotero-mcp-server" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research</description>
+      <guid isPermaLink="false">9ee0b932e479668df69945bd4e2b18d98fa43c8133570e81eed648827662679b</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your CI/CD Pipeline Has Production Access. Who Controls It? - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
+      <description>CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.
+A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component</description>
+      <guid isPermaLink="false">024883d8248b357be9d3af27352ce171af961b31e9eca5b8d6667d3ba5e4fd15</guid>
+      <pubDate>Mon, 14 Dec 2026 11:40:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
+      <description>Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.
+The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so</description>
+      <guid isPermaLink="false">a1f60685c62a9c4f1cc66256d204adf0322903ec4c46eab4304ee88048a6aa85</guid>
+      <pubDate>Mon, 14 Dec 2026 10:59:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
+      <description>Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.
+"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)</description>
+      <guid isPermaLink="false">333024b632bb300dca5ed10ed490fc387dcf8d464c2c2b60efbdc9a4e540b031</guid>
+      <pubDate>Mon, 14 Dec 2026 10:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027 - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
+      <description>The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.
+"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner</description>
+      <guid isPermaLink="false">339dfe28c38515784fc0002af75910e255a866800879c1b658fad01be462851a</guid>
+      <pubDate>Mon, 14 Dec 2026 09:28:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+      <description>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.
+The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability</description>
+      <guid isPermaLink="false">e325f093ee83ebd3a401379e4137a8c9a8391ef853f344eec9e5afb15cf996cb</guid>
+      <pubDate>Mon, 14 Dec 2026 07:57:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
+      <description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.
+"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should</description>
+      <guid isPermaLink="false">454ed67514e051c52c7e61bf35b3fd4ce0beeef01b58f0d402e3fe5033d3ab7b</guid>
+      <pubDate>Mon, 14 Dec 2026 07:48:35 +0000</pubDate>
+    </item>
     <item>
       <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
@@ -13,6 +77,27 @@
 The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,</description>
       <guid isPermaLink="false">0ef35aca49a40b2c77517c9161e04db12af8521ce408c81f6b290d995a6b2cb8</guid>
       <pubDate>Sun, 13 Dec 2026 06:14:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>fluidsynth -- out-of-bounds write via SoundFont modulator destination - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/86dbbfc1-f6c2-11f1-8ead-93299b7f89e8.html</link>
+      <description/>
+      <guid isPermaLink="false">fe623332ab331bc76ac308602f445d21418b5a7fcf4cd0f8e84c533eb3b641e1</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>mailpit -- Unbounded memory amplification in `/proxy` CSS rewriting via long stylesheet URLs enables single-request OOM DoS - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/01ed9906-f6f3-11f1-9eec-58d812477294.html</link>
+      <description/>
+      <guid isPermaLink="false">0d70920de61e09b8db827d607e545b39729978f28ccfd645ad8e9f78f578ac55</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WeeChat -- Out of bounds read - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/d36fde7e-f6d7-11f1-abde-8447094a420f.html</link>
+      <description/>
+      <guid isPermaLink="false">0cd62ffe8e0c0da8907e6762e5058a279addb8395c087b52937515c4641e28b4</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps - The Hacker News</title>
@@ -1487,97 +1572,6 @@ The release is scheduled for November 19, 2026, between 2 and 2:30 p.m. UTC.
 "These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions," the maintainers said.</description>
       <guid isPermaLink="false">543fa566d350cc879aa22764d19007e7f61aa072ed1deb4eeb65eddacdfce802</guid>
       <pubDate>Thu, 19 Nov 2026 04:33:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html</link>
-      <description>A flaw in NGINX's HTTP/2 support can allow an attacker to run code on servers with HTTP/2 enabled, without needing to log in.
-The decade-old flaw, CVE-2026-123007, dubbed "nginx2root," has been present in NGINX's open-source code since version 1.9.5, released on September 22, 2015. Fixed versions 1.31.9 and 1.30.7 came out today.
-F5, the company behind NGINX, says attackers can run code where</description>
-      <guid isPermaLink="false">287b452ff2b2ebef1ceba3c522dac70f5d2b3ed0245d8d0c5554b07892129a87</guid>
-      <pubDate>Wed, 18 Nov 2026 18:31:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html</link>
-      <description>Six critical vulnerabilities in F5 BIG-IP allow an attacker to crash the Traffic Management Microkernel (TMM) without logging in, disrupting traffic until the TMM restarts.
-Each flaw needs a specific setup on a virtual server: an iRule that uses a particular command, or an APM policy that includes two particular kinds of agent.
-F5, which makes BIG-IP, disclosed the flaws today and says they</description>
-      <guid isPermaLink="false">6dc2cbff42e7b0778a618b8b2775109b1935e4af8f721892fe3847926d3f8b29</guid>
-      <pubDate>Wed, 18 Nov 2026 18:15:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html</link>
-      <description>A critical security flaw in Apache Roller, an open-source, Java-based blogging platform, has come under active exploitation in the wild, according to the Apache Software Foundation (ASF)
-The vulnerability, tracked as CVE-2026-129448 (CVSS score: 9.8), is a case of unauthenticated deserialization in the XML-RPC endpoint that could lead to remote code execution.
-"Deserialization of Untrusted</description>
-      <guid isPermaLink="false">b17a0d6a7ce703ded04d06101fd90a0ff14d2a3f927133a3659ccbd166907794</guid>
-      <pubDate>Wed, 18 Nov 2026 17:10:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html</link>
-      <description>The suspected Chinese advanced persistent threat (APT) group behind the sophisticated EggStreme malware has rebuilt its toolkit as it continues to target government organizations in the Philippines.
-"When attackers are exposed, the cheap response is to rotate," Bitdefender said in a technical report shared with The Hacker News. "A file hash changes with every recompile, a domain costs a few</description>
-      <guid isPermaLink="false">553da40216a3b354eb6eb1448bfa6e7990b98273546c2dc7f651b2bfff6b8215</guid>
-      <pubDate>Wed, 18 Nov 2026 14:11:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html</link>
-      <description>On AMD-based PCs and some Intel PCs, the TPM lockout for Windows Hello and BitLocker PINs can be reset by someone who opens the PC's case, researchers at Technische Universität Berlin say.
-That leaves short PINs open to guessing. In lab tests, the researchers found a four-digit Hello PIN on an AMD laptop and a 6-digit BitLocker PIN on an Intel laptop this way.
-Both PINs were set by the</description>
-      <guid isPermaLink="false">bd2e6a34c69a9dc6c9947066e666e2bd85251652957e7543293c543f3022aeff</guid>
-      <pubDate>Wed, 18 Nov 2026 12:28:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html</link>
-      <description>A Java flaw called Java4Shell can let attackers without an account run their own code on Jira, Jenkins, Keycloak, and three other widely used applications, says Calif, the security research firm that disclosed it this week.
-The flaw is present in Java 17.0.6 and later, and the vulnerable code runs only on x86-64 Intel and AMD chips that support the AVX-512 VBMI feature.
-Tracked as</description>
-      <guid isPermaLink="false">7cfcfa9f75e7e78660515e8107ca687cbda68f4378f3b8dc8b929472a211b4a6</guid>
-      <pubDate>Wed, 18 Nov 2026 11:55:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Exploiting Critical Puppet RCE Flaw Affecting Enterprise Management Servers - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical security flaw impacting Perforce Puppet, an enterprise infrastructure-as-code (IaC) and configuration management platform, to its Known Exploited Vulnerabilities (KEV) catalog, citing reports of active exploitation.
-The vulnerability, tracked as CVE-2026-115731 (CVSS score: 9.4), is a case of</description>
-      <guid isPermaLink="false">c017f21637fb3213ec72b2d9dedf5eac3b13516b99d5781ee9424a59f1ca1653</guid>
-      <pubDate>Wed, 18 Nov 2026 08:24:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html</link>
-      <description>Threat actors have compromised Microsoft's agent-framework package to push a credential stealer, according to reports from Aikido, Chainguard, Endor Labs, OX Security, SafeDep, Socket, StepSecurity, and Google-owned Wiz.
-The malicious versions, 1.26.1 and 1.26.2, were published 33 minutes apart on November 17, 2026, and are designed to run a credential stealer on every Python start. As of</description>
-      <guid isPermaLink="false">9ce5ba942af5172006d0410efb9d811a52240505293312689d360660d1327648</guid>
-      <pubDate>Wed, 18 Nov 2026 06:45:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html</link>
-      <description>The Russia-linked cyber espionage group known as Cold Relic (formerly COLDRIVER and UNC4057) has been observed weaponizing a single cloud compromise into a launchpad for a series of linked intrusions resulting in third-party compromise.
-Google's Mandiant and Threat Intelligence Group (GTIG) said it investigated a 2026 compromise at a U.S.-based organization in which the adversary leveraged</description>
-      <guid isPermaLink="false">16487b4c1afd181213ac2dc58a7ca964903d55a57b6e884eec4d75a5b5237e61</guid>
-      <pubDate>Wed, 18 Nov 2026 05:58:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- bhyve guests can panic the host on Intel CPUs - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/21b00ba9-e312-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">566ce8e8b41b88a09ea77d4251725b597d4d375c806640b92b9d8601615e4c29</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Capsicum and O_RESOLVE_BENEATH bypass at mount roots - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/b1803084-e311-11f1-a3e1-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">c03aa0cae4694ef0bb6e93a84e125c37e9a05230c43dc02b95160d3a0834a62c</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

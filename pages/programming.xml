@@ -5,7 +5,305 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 14:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:00:45 +0000</lastBuildDate>
+    <item>
+      <title>Ned Batchelder: How coverage.py is going - Planet Python</title>
+      <link>https://nedbatchelder.com/blog/202612/how_coveragepy_is_going</link>
+      <description>&lt;p&gt;It&amp;#8217;s a difficult time to be an open source maintainer, for a few different
+reasons:
+&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;AI is fire-hosing all of us with &lt;a href="https://chaos.social/@icing/117744105694793424" rel="external noopener"&gt;philosophical&lt;/a&gt;
+issues and pull requests: &amp;#8220;problems&amp;#8221; esoteric enough that probably no one
+actually cares about them or can even encounter them. These require focus and
+attention, or we risk losing real issues in the sea of noise.&lt;/li&gt;
+&lt;li&gt;Meanwhile, AI is also finding real vulnerabilities in other packages, which
+require us to scramble to keep up with patches and remediations.&lt;/li&gt;
+&lt;li&gt;On the funding side, &lt;a href="https://github.com/activerecord-hackery/ransack/issues/1816" rel="external noopener"&gt;Tidelift is shutting down&lt;/a&gt;.
+(I&amp;#8217;d link to an official announcement, but Sonar has said nothing publicly
+about it.) This provided me with a nice amount of money each month. It wasn&amp;#8217;t
+life-changing, and I didn&amp;#8217;t depend on it to support myself since I have a
+salaried job. But it was one bright spot of money flowing toward open source
+people, and now it is ending.&lt;/li&gt;
+&lt;li&gt;GitHub Sponsors is still around, but according to
+&lt;a href="https://github-sponsorships.com/" rel="external noopener"&gt;some estimates&lt;/a&gt;, at most 10
+people can live on sponsorships alone. The numbers on that site are dubious for
+a few reasons, but they&amp;#8217;d have to be off by a factor of 100 for GitHub Sponsors
+to be considered a solid success.&lt;/li&gt;
+&lt;/ul&gt;&lt;p&gt;I tried to make use of the AI fire hose of pull requests. From late October
+through November, I made seven releases with 40 changes closing 32 issues.  A
+good harvest for a five-week period. It was tiring, but I was able to focus on
+issues that were useful to fix. That left behind a pile of pull requests that
+are harder to justify.&lt;/p&gt;&lt;p&gt;I also signed up for Anthropic&amp;#8217;s private service to analyze projects for
+security problems. There were one or two reported problems that I might consider
+viable security issues, but the total so far from Anthropic is 30 &amp;#8220;security&amp;#8221;
+bugs and 49 &amp;#8220;ordinary&amp;#8221; ones. (Full disclosure: I didn&amp;#8217;t read them all; I asked
+Claude to read them for me! So far I have agreed with its assessments.)&lt;/p&gt;&lt;p&gt;Perhaps since it&amp;#8217;s a testing tool usually running in CI, coverage.py just
+doesn&amp;#8217;t lend itself to classic software vulnerabilities. But informally I&amp;#8217;m
+hearing similar feelings from other developers. It isn&amp;#8217;t just eager individuals
+over-reporting under-interesting issues. Even services that should be more
+professional and helpful are providing quantity rather than quality.&lt;/p&gt;&lt;p&gt;There&amp;#8217;s still an extreme and frankly obscene asymmetry between the value open
+source maintainers provide and the support from giant wealthy corporations
+that depend on their projects. Tidelift shutting down only worsens the problem.
+I don&amp;#8217;t see anything on the horizon that will improve it.&lt;/p&gt;&lt;p&gt;Others in the open source world are giving up or thinking about it. I&amp;#8217;m not.
+Even if things change radically and I no longer maintain serious projects like
+coverage.py, I&amp;#8217;ll still tinker with software. I did some of Advent of Code, and
+I spent time this weekend puttering around in the software for this blog. These
+were satisfying even though (or perhaps because!) they weren&amp;#8217;t important.&lt;/p&gt;&lt;p&gt;Even with the flood of PRs, when I have time to find one that seems like a
+useful fix, it feels good to spend the time to understand it, tweak it, and
+merge it. I like making software, especially for other people to use.&lt;/p&gt;&lt;p&gt;To be honest, even writing about this feels tiresome. AI has flooded not just
+our code repos, but all of our discussion spaces as well. I&amp;#8217;m not saying
+anything new or unique in this post. I&amp;#8217;m just venting and letting you know where
+I personally stand.&lt;/p&gt;</description>
+      <guid isPermaLink="false">60c13464f7418268c55aed009fb5d703f5abb0c7b3ae5f2f76940d391a8c99c7</guid>
+      <pubDate>Mon, 14 Dec 2026 12:31:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mike C. Fletcher: Semi-Procedural Cars - Planet Python</title>
+      <link>http://blog.vrplumber.com/b/2026/12/13/semi-procedural-cars/</link>
+      <description>&lt;p&gt;For the Glisteel demo for OpenGLContext we needed nicer cars than Opus was creating with direct generation, so I had it use an image generator, a 3D mesh generator, and a bunch of cross checking to model cars in Blender. I wouldn't call them realistic, more like "real enough that they look fine for a game where the focus is on the driving".&lt;/p&gt;
+&lt;p&gt;The roster of cars is still pretty small, just 13 vehicles, but that's likely enough for Glisteel's use. If someone wants to play with it, the &lt;a href="https://github.com/mcfletch/blender-vehicles/blob/main/README.md"&gt;code is up on github&lt;/a&gt;. The generator is GPL3 as it directly runs Blender's API, but the models are CC0. I'm currently adding glTF extensions to let the cars be swapped by games that need to know their metadata (such as Glisteel).&lt;/p&gt;
+&lt;p&gt;The screenshot there is from the OpenGLContext vulkan backend, which is still under development.&lt;/p&gt;</description>
+      <guid isPermaLink="false">97c96b78040560beb0dea8dc7a530e3ae00ad01f4d0f35a292774f273e82d8d0</guid>
+      <pubDate>Sun, 13 Dec 2026 18:50:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python Coding Stack: The Potion Shop’s Reserved Bottles • The L in SOLID - Planet Python</title>
+      <link>https://notes.the-near-future.com/p/liskov-substitution-principle-python-solid-series</link>
+      <description>&lt;p&gt;The potion shop has a customer waiting for two bottles of Moonlight Elixir. There are five bottles on the shelf, so filling the order should be straightforward.&lt;/p&gt;&lt;p&gt;The shop has a small program to keep track of its bottles and fill orders. You can follow along by creating a file called &lt;code&gt;stock.py&lt;/code&gt;:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!ij7A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F044f0531-a442-48d8-b5fb-64ea442a599f_1200x798.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="798" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#1&lt;/div&gt;&lt;p&gt;Run the file and you get:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;Order filled: 2 bottles
+Bottles remaining: 3&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The &lt;code&gt;.take()&lt;/code&gt; method removes bottles from stock and returns the number of bottles taken. If the requested quantity is not positive or exceeds the number of bottles available, the method raises a &lt;code&gt;ValueError&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;Those checks also tell us what happens when the request &lt;em&gt;is&lt;/em&gt; valid. If the quantity is positive and there are enough bottles, &lt;code&gt;.take()&lt;/code&gt; succeeds and removes that quantity. The &lt;code&gt;fill_order()&lt;/code&gt; function relies on this behaviour. It doesn&amp;#8217;t need to know how &lt;code&gt;PotionStock&lt;/code&gt; stores the number of bottles, but it does need &lt;code&gt;.take()&lt;/code&gt; to keep its promise.&lt;/p&gt;&lt;h2&gt;Bottles Set Aside for a Customer&lt;/h2&gt;&lt;p&gt;The shop also takes advance orders. When Marie orders five bottles to collect next week, the shopkeeper sets those bottles aside. They are still part of the shop&amp;#8217;s stock, but the shop must not give them to another customer.&lt;/p&gt;&lt;p&gt;A programmer adds a class for these reserved bottles. Since the bottles are stock, inheriting from &lt;code&gt;PotionStock&lt;/code&gt; seems reasonable. Add this class after &lt;code&gt;PotionStock&lt;/code&gt;:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;div class="image-link image2"&gt;&lt;div class="image2-inset"&gt;&lt;img height="294" src="src" width="1200" /&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;#2&lt;/div&gt;&lt;p&gt;The subclass inherits the initialiser, &lt;code&gt;.__init__()&lt;/code&gt;, so it can store a bottle count. It overrides &lt;code&gt;.take()&lt;/code&gt; to prevent a general order from taking bottles that belong to someone else.&lt;/p&gt;&lt;p&gt;Now replace the three lines at the end of &lt;code&gt;stock.py&lt;/code&gt; with these two lines:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;div class="image-link image2"&gt;&lt;div class="image2-inset"&gt;&lt;img height="168" src="src" width="1200" /&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;#3&lt;/div&gt;&lt;p&gt;Run the file again. Here&amp;#8217;s the traceback:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;ValueError: Bottles are reserved&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The shop hasn&amp;#8217;t filled the order. That&amp;#8217;s the right outcome for these bottles. Giving Marie&amp;#8217;s reservation to another customer would be a mistake. But you passed to the function &lt;code&gt;fill_order()&lt;/code&gt; an object derived from &lt;code&gt;PotionStock&lt;/code&gt;, and the same request would have succeeded with a &lt;code&gt;PotionStock&lt;/code&gt; object containing five bottles.&lt;/p&gt;&lt;p&gt;The two objects have a &lt;code&gt;.take()&lt;/code&gt; method with the same parameter. They don&amp;#8217;t make the same promise about what happens when the method is called. &lt;code&gt;PotionStock&lt;/code&gt; supplies two bottles when five are available. &lt;code&gt;ReservedStock&lt;/code&gt; refuses the same request. A caller that counts on the first promise can no longer fill the order just because enough bottles are recorded. It must either handle the refusal or risk leaving the order unfilled.&lt;/p&gt;&lt;h2&gt;A Check Before Filling the Order&lt;/h2&gt;&lt;p&gt;One possible response is to make &lt;code&gt;fill_order()&lt;/code&gt; recognise reserved stock. Change the function:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!XBZK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F57a18fae-a2c7-4d26-8bc8-0f1aaaf481a7_1236x420.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="420" src="src" width="1236" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#4&lt;/div&gt;&lt;p&gt;Replace the calls at the end of the file:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;div class="image-link image2"&gt;&lt;div class="image2-inset"&gt;&lt;img height="168" src="src" width="1200" /&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;#5&lt;/div&gt;&lt;p&gt;The program now handles both objects without a traceback:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;Order filled: 2 bottles
+Cannot fill a general order from reserved stock&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The override already stops the program from taking the reserved bottles. The new check lets &lt;code&gt;fill_order()&lt;/code&gt; handle that case without a traceback, which may be a useful short-term response. But it hasn&amp;#8217;t repaired the relationship between the classes. The caller now needs to recognise a particular subclass instead of relying on the promise made by &lt;code&gt;PotionStock&lt;/code&gt;.&lt;/p&gt;&lt;p&gt;If more kinds of stock have different restrictions, the function may need more special cases. The problem is the inheritance relationship: it tells callers that &lt;code&gt;ReservedStock&lt;/code&gt; can supply bottles under the same conditions as &lt;code&gt;PotionStock&lt;/code&gt;, even though those bottles must be kept for another customer.&lt;/p&gt;&lt;h2&gt;The Liskov Substitution Principle&lt;/h2&gt;&lt;p&gt;We gave &lt;code&gt;fill_order()&lt;/code&gt; a different kind of &lt;code&gt;PotionStock&lt;/code&gt;, and the function could no longer rely on the promise it expected. This is the problem tackled by the &lt;strong&gt;Liskov Substitution Principle&lt;/strong&gt;, the L in SOLID: a subtype needs to keep the promises that code using its base type relies on.&lt;/p&gt;&lt;p&gt;In our example, the promise is specific: a positive request no greater than the available stock succeeds and removes the requested number of bottles. &lt;code&gt;ReservedStock&lt;/code&gt; adds a restriction that makes such a request fail. As a result, we can&amp;#8217;t use &lt;code&gt;ReservedStock&lt;/code&gt; in place of &lt;code&gt;PotionStock&lt;/code&gt; here and expect the order to succeed.&lt;/p&gt;&lt;p&gt;The problem isn&amp;#8217;t that subclasses must always produce identical output. Different implementations can work in different ways while keeping the same promises, as you&amp;#8217;ll see soon. Nor is an exception automatically a violation. The original &lt;code&gt;.take()&lt;/code&gt; raises an exception for an invalid quantity. The problem is that &lt;code&gt;ReservedStock&lt;/code&gt; refuses a request that &lt;code&gt;PotionStock&lt;/code&gt; promises to accept.&lt;/p&gt;&lt;p&gt;Look at the method signature, &lt;code&gt;take(self, quantity)&lt;/code&gt;. It tells us the method accepts a quantity. Both classes use that signature, so we can call &lt;code&gt;.take(2)&lt;/code&gt; on either object. But the signature doesn&amp;#8217;t tell us that one supplies the bottles while the other refuses. To use the method safely, we also need to know what it promises to do.&lt;/p&gt;&lt;h3&gt;A subclass that keeps the promise&lt;/h3&gt;&lt;p&gt;A subclass can behave differently without breaking that promise. Suppose the shopkeeper wants to see a message whenever bottles are taken. Add this class below &lt;code&gt;ReservedStock&lt;/code&gt;:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!s5Pf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa99f2313-bbc8-4783-b605-2dcb45d34e6c_1200x378.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="378" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#6&lt;/div&gt;&lt;p&gt;Here, &lt;code&gt;super().take(quantity)&lt;/code&gt; calls the inherited implementation from &lt;code&gt;PotionStock&lt;/code&gt;. It checks the quantity, reduces the count, and returns the number taken. &lt;code&gt;LoggedStock&lt;/code&gt; then prints a message and returns that same number to its caller.&lt;/p&gt;&lt;p&gt;Replace the calls at the end of the file with the following code:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;div class="image-link image2"&gt;&lt;div class="image2-inset"&gt;&lt;img height="210" src="src" width="1200" /&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;#7&lt;/div&gt;&lt;p&gt;Run the file:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;Taken from stock: 2 bottles
+Order filled: 2 bottles
+Bottles remaining: 3&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;There is an extra message, but the order still receives two bottles and the stock count falls from five to three. The &lt;code&gt;fill_order()&lt;/code&gt; function doesn&amp;#8217;t need a special case for &lt;code&gt;LoggedStock&lt;/code&gt;. This subclass keeps the promise while adding behaviour. &lt;code&gt;ReservedStock&lt;/code&gt;, by contrast, refuses the same valid request.&lt;/p&gt;&lt;p&gt;In a larger program, you might add logging with a function decorator or a wrapper object instead. The subclass here gives us a small contrast: one subclass keeps the caller&amp;#8217;s promise, while the other breaks it. It isn&amp;#8217;t a recommendation to use inheritance whenever you need logging.&lt;/p&gt;&lt;h2&gt;Separate the Reservation From Available Stock&lt;/h2&gt;&lt;p&gt;The shop needs to represent two facts: bottles available for general orders and bottles reserved for a particular customer. The second fact doesn&amp;#8217;t need to be a special version of the first despite the fact that you can make the argument for an &lt;em&gt;is a&lt;/em&gt; relationship, which often points to inheritance as being a possible route. The programmer framed reserved stock as a special case of potion stock in the first attempt above. Instead, you can represent a reservation separately rather than making it a subclass of stock available for general orders.&lt;/p&gt;&lt;p&gt;The shop also needs to distinguish bottles physically in stock from bottles available for a new order. Reserving five bottles doesn&amp;#8217;t make those bottles leave the shop. We should still count them during a stocktake.&lt;/p&gt;&lt;p&gt;We&amp;#8217;ll keep &lt;code&gt;.bottles&lt;/code&gt; for the physical count and store outstanding reservations in a list called &lt;code&gt;._reservations&lt;/code&gt;. The available count will be the physical count minus the bottles in those reservations. We can calculate it when needed instead of maintaining two counts that might drift apart.&lt;/p&gt;&lt;p&gt;Replace the contents of &lt;code&gt;stock.py&lt;/code&gt; with the following code:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!Vtyx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F383f5a19-b67d-473d-bc9e-6682b3507e36_1200x1428.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="1428" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#8&lt;/div&gt;&lt;p&gt;The &lt;code&gt;@property&lt;/code&gt; decorator lets us read &lt;code&gt;stock.available&lt;/code&gt; like an attribute, without calling &lt;code&gt;stock.available()&lt;/code&gt;. Each access runs the calculation. The &lt;code&gt;sum()&lt;/code&gt; adds the bottle counts in the outstanding reservations, which we subtract from the physical count.&lt;/p&gt;&lt;p&gt;There are no reservations yet, so all bottles in stock are available. Run the code to see the counts after filling an order:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;Order filled: 2 bottles
+Bottles in stock: 8
+Available: 8&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Notice the check in &lt;code&gt;.take()&lt;/code&gt;. In this revised model, a general order succeeds when its quantity is positive and no greater than &lt;code&gt;.available&lt;/code&gt;. The physical count alone no longer tells us whether an order can be filled. We have changed the stock model and made its rule explicit, rather than letting a subclass silently change the original rule.&lt;/p&gt;&lt;p&gt;&lt;code&gt;Reservation&lt;/code&gt; doesn&amp;#8217;t inherit from &lt;code&gt;PotionStock&lt;/code&gt; or offer &lt;code&gt;.take()&lt;/code&gt;. It records who has reserved bottles and how many. The stock object will keep those records alongside the physical count.&lt;/p&gt;&lt;h2&gt;Reserve Bottles Without Removing Them&lt;/h2&gt;&lt;p&gt;Let&amp;#8217;s add &lt;code&gt;.reserve()&lt;/code&gt; to &lt;code&gt;PotionStock&lt;/code&gt; after &lt;code&gt;.take()&lt;/code&gt;:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!WxUE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3538da2e-6629-4c87-a57e-107be5a46f46_1200x588.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="588" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#9&lt;/div&gt;&lt;p&gt;The method checks that enough bottles are available, creates a reservation, and adds it to the list. It doesn&amp;#8217;t call &lt;code&gt;.take()&lt;/code&gt;, because the bottles haven&amp;#8217;t left the shop. The physical count stays unchanged, but &lt;code&gt;.available&lt;/code&gt; now subtracts the newly reserved bottles.&lt;/p&gt;&lt;p&gt;Replace the calls at the end of the file with the following code:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!-H9k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbb20d0e-4c69-46fe-82fc-62c1695370ab_1200x546.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="546" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#10&lt;/div&gt;&lt;p&gt;Run the code again:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;Order filled: 2 bottles
+Bottles in stock: 8
+Reserved for Marie: 5
+Available: 3&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The shop starts with ten bottles. Reserving five for Marie leaves all ten in stock, but only five available. Filling the general order removes two bottles, leaving eight physically in the shop. Five belong to Marie&amp;#8217;s reservation, so three remain available for another order.&lt;/p&gt;&lt;h2&gt;Collect the Reserved Bottles&lt;/h2&gt;&lt;p&gt;When Marie arrives, her bottles leave the shop. We need to reduce the physical count and remove her reservation together. Add the following &lt;code&gt;.collect()&lt;/code&gt; method after &lt;code&gt;.reserve()&lt;/code&gt;:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!bjBy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c2bdd82-668b-49ae-9295-d1a7435b2067_1200x504.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="504" src="src" width="1200" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;#11&lt;/div&gt;&lt;p&gt;The check prevents collecting a reservation that this stock object doesn&amp;#8217;t hold, including one already collected. Removing the reservation stops its bottles being subtracted from &lt;code&gt;.available&lt;/code&gt;. Reducing &lt;code&gt;.bottles&lt;/code&gt; by the same amount keeps availability unchanged: those bottles weren&amp;#8217;t available to another customer before collection, and they aren&amp;#8217;t afterwards either.&lt;/p&gt;&lt;p&gt;Append the following calls at the end of the file:&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;div class="image-link image2"&gt;&lt;div class="image2-inset"&gt;&lt;img height="252" src="src" width="1200" /&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;#12&lt;/div&gt;&lt;p&gt;Run the file again. After the previous output, the new calls print these lines:&lt;/p&gt;&lt;pre&gt;&lt;code&gt;Collected: 5 bottles
+Bottles in stock: 3
+Available: 3&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Marie&amp;#8217;s five bottles are no longer in the shop. The three bottles that were available before collection are still available afterwards. The reservation object can still record what Marie ordered, but it is no longer an outstanding reservation in the stock object&amp;#8217;s list.&lt;/p&gt;&lt;p&gt;This is still a small example, not a complete inventory system. We haven&amp;#8217;t added deliveries or cancellations. The useful distinction is already visible: a reservation allocates stock, while a sale or collection removes it.&lt;/p&gt;&lt;p&gt;Python won&amp;#8217;t stop someone passing a &lt;code&gt;Reservation&lt;/code&gt; to &lt;code&gt;fill_order()&lt;/code&gt;. The call would fail because the object has no &lt;code&gt;.take()&lt;/code&gt; method. Type annotations, a protocol, or an abstract base class could help describe or check the expected interface, but a matching interface alone cannot prove that an implementation keeps its behaviour promises. Those promises still need to be designed, communicated, and checked.&lt;/p&gt;&lt;h2&gt;What Can the Caller Rely On?&lt;/h2&gt;&lt;p&gt;The reserved bottles were not the problem. The shop was right to protect them. The problem was placing them in a relationship that suggested they could fulfil a general order under the same conditions as available stock. Reserved stock &lt;em&gt;is&lt;/em&gt; potion stock, but that alone is not enough to justify inheritance.&lt;/p&gt;&lt;p&gt;The next time you reach for inheritance, start with the code that will use the objects. What does it expect a method to do? Then try the same valid request with your proposed subclass. If the subclass needs to refuse that request, a shared name isn&amp;#8217;t enough to make the relationship work.&lt;/p&gt;&lt;p&gt;Marie&amp;#8217;s bottles stay in stock until she collects them. By recording her reservation separately, we can protect those bottles without pretending that a reservation can stand in for the stock object that fills general orders.&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;This is the third article in a series on the SOLID principles. I&amp;#8217;ll look at what each principle means, but more importantly, why it matters and what can go wrong when we ignore it.&lt;/em&gt;&lt;/p&gt;&lt;div class="captioned-image-container"&gt;&lt;a class="image-link image2 is-viewable-img" href="https://substackcdn.com/image/fetch/$s_!fxOw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85ee5187-e1f4-405a-a978-cc009f08b504_1536x1024.png" target="_blank"&gt;&lt;div class="image2-inset"&gt;&lt;img height="413.47527472527474" src="src" width="620" /&gt;&lt;div class="image-link-expand"&gt;&lt;div class="pencraft pc-display-flex pc-gap-8 pc-reset"&gt;&lt;button class="pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;button class="pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw" tabindex="0" type="button"&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;&lt;a href="https://stephengruppetta.com"&gt;https://stephengruppetta.com&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Code in this article uses Python 3.15.&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;p&gt;&lt;em&gt;If you&amp;#8217;d like to support Notes from the Near Future, consider becoming a paid subscriber. Help me make more room for the questions behind the code, the stories behind the ideas, and the detours that make learning interesting.&lt;/em&gt;&lt;/p&gt;&lt;p class="button-wrapper"&gt;&lt;a class="button primary button-wrapper" href="https://notes.the-near-future.com/subscribe"&gt;&lt;span&gt;Subscribe now&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;h3&gt;Further reading&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.thepythoncodingstack.com/p/solid-single-responsibility-principle-srp-the-potion-shop-that-does-too-much"&gt;The Potion Shop That Does Too Much &amp;#8226; The S in SOLID&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;a href="https://www.thepythoncodingstack.com/p/open-closed-principle-python-solid-series-ocp"&gt;A New Price Without Breaking the Old One &amp;#8226; The O in SOLID&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;hr /&gt;&lt;/div&gt;&lt;h2&gt;Appendix: Code Blocks&lt;/h2&gt;&lt;h5&gt;Code Block #1&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;class PotionStock:
+    def __init__(self, bottles):
+        self.bottles = bottles
+    def take(self, quantity):
+        if quantity &amp;lt;= 0 or quantity &amp;gt; self.bottles:
+            raise ValueError("Not enough stock")
+        self.bottles -= quantity
+        return quantity
+def fill_order(stock, quantity):
+    bottles = stock.take(quantity)
+    print(f"Order filled: {bottles} bottles")
+stock = PotionStock(5)
+fill_order(stock, 2)
+print(f"Bottles remaining: {stock.bottles}")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #2&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;# ...
+class ReservedStock(PotionStock):
+    def take(self, quantity):
+        raise ValueError("Bottles are reserved")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #3&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;stock = ReservedStock(5)
+fill_order(stock, 2)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #4&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;# ...
+def fill_order(stock, quantity):
+    if isinstance(stock, ReservedStock):
+        print("Cannot fill a general order from reserved stock")
+        return
+    bottles = stock.take(quantity)
+    print(f"Order filled: {bottles} bottles")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #5&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;fill_order(PotionStock(5), 2)
+fill_order(ReservedStock(5), 2)&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #6&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;# ...
+class LoggedStock(PotionStock):
+    def take(self, quantity):
+        bottles = super().take(quantity)
+        print(f"Taken from stock: {bottles} bottles")
+        return bottles&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #7&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;stock = LoggedStock(5)
+fill_order(stock, 2)
+print(f"Bottles remaining: {stock.bottles}")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #8&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;class Reservation:
+    def __init__(self, customer, bottles):
+        self.customer = customer
+        self.bottles = bottles
+class PotionStock:
+    def __init__(self, bottles):
+        self.bottles = bottles
+        self._reservations = []
+    @property
+    def available(self):
+        reserved = sum(
+            reservation.bottles
+            for reservation in self._reservations
+        )
+        return self.bottles - reserved
+    def take(self, quantity):
+        if quantity &amp;lt;= 0 or quantity &amp;gt; self.available:
+            raise ValueError("Not enough available stock")
+        self.bottles -= quantity
+        return quantity
+def fill_order(stock, quantity):
+    bottles = stock.take(quantity)
+    print(f"Order filled: {bottles} bottles")
+stock = PotionStock(10)
+fill_order(stock, 2)
+print(f"Bottles in stock: {stock.bottles}")
+print(f"Available: {stock.available}")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #9&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;# ...
+class PotionStock:
+    # ...
+    def take(self, quantity):
+        # ...
+    def reserve(self, customer, quantity):
+        if quantity &amp;lt;= 0 or quantity &amp;gt; self.available:
+            raise ValueError("Not enough available stock")
+        reservation = Reservation(customer, quantity)
+        self._reservations.append(reservation)
+        return reservation&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #10&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;# ...
+stock = PotionStock(10)
+reservation = stock.reserve("Marie", 5)
+fill_order(stock, 2)
+print(f"Bottles in stock: {stock.bottles}")
+print(
+    f"Reserved for {reservation.customer}: "
+    f"{reservation.bottles}"
+)
+print(f"Available: {stock.available}")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #11&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;# ...
+class PotionStock:
+    # ...
+    def collect(self, reservation):
+        if reservation not in self._reservations:
+            raise ValueError("Reservation is not outstanding")
+        self._reservations.remove(reservation)
+        self.bottles -= reservation.bottles
+        return reservation.bottles&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h5&gt;Code Block #12&lt;/h5&gt;&lt;div class="highlighted_code_block"&gt;&lt;pre class="shiki"&gt;&lt;code class="language-python"&gt;collected = stock.collect(reservation)
+print(f"Collected: {collected} bottles")
+print(f"Bottles in stock: {stock.bottles}")
+print(f"Available: {stock.available}")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+      <guid isPermaLink="false">67ff7962a7158936b39b908bcaf8efe1df26539574e7912ca7c5e2ac12ef58d5</guid>
+      <pubDate>Sun, 13 Dec 2026 16:56:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mike C. Fletcher: PyOpenGL 4.0.0 Released - Planet Python</title>
+      <link>http://blog.vrplumber.com/b/2026/12/13/pyopengl-400-released/</link>
+      <description>&lt;p&gt;&lt;a href="https://mcfletch.github.io/pyopengl/"&gt;PyOpenGL 4.0.0&lt;/a&gt; (final) is now released. This is a major rework of the package from the 3.x branch and represents both a large number of fixes and features as well as the removal of some support. It is by a large measure the best tested release we've ever made, but it still has only CI testing for MacOS.&lt;/p&gt;
+&lt;p&gt;Features:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;PyOpenGL now includes a C accelerator module that wraps core entry points directly&lt;/li&gt;&lt;br /&gt;&lt;li&gt;EGL and GLES support is now far more complete and tested&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Test suites are now far more extensive, both in the repository and in OpenGLContext&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Dozens of long-standing bugs fixed&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Entry points are table driven and .pyi typing files are included&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Faster error checking with KHR_debug extension where available&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Offscreen and headless contexts for Windows, Linux and Mac (which is how the new test suites run)&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Completely re-implemented support for Tk with a non-Togl-based widget that supports modern core profiles&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Mac ARM wheels automatically built&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;
+&lt;p&gt;Backwards Incompatibilities:&lt;br /&gt;&lt;ul&gt;&lt;li&gt;GLUT and GLE are no longer included by default on Windows add the `PyOpenGL[glut]` optional dependency to pull them in&lt;/li&gt;&lt;br /&gt;&lt;li&gt;Support for Python releases below 3.9 is dropped, and specifically Python 2.7 is dropped&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;
+&lt;p&gt;Install with `uv add PyOpenGL` or `pip install PyOpenGL` for your project.&lt;/p&gt;</description>
+      <guid isPermaLink="false">b038afdb83657158f92a4a990ff1b9792441b7da5002394875dae491617cc8ab</guid>
+      <pubDate>Sun, 13 Dec 2026 15:13:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Armin Ronacher: A Language For Nobody - Planet Python</title>
+      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+      <description>&lt;p&gt;Earlier in the year I wrote about &lt;a href="https://lucumr.pocoo.org/2026/2/9/a-language-for-agents/"&gt;what a language for agents&lt;/a&gt;.
+The basic premise was that there would be languages for agents and probably that
+they take quite a bit of Go and effect systems.  Mere ten months later and there
+has been a Cambrian explosion of people dabbling with languages for agents.  But
+in some sense we have moved on so quickly that rather than sitting down and
+designing languages for agents, I think we have already reached the point where
+agents build languages for agents.&lt;/p&gt;
+&lt;h2&gt;Early Winners&lt;/h2&gt;
+&lt;p&gt;While last year there was a clear benefit to using Go as language, there has
+been a major move towards Rust in recent months.  For if you listen to Kately
+Lesse from Anthropic &lt;a href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"&gt;on the Pragmatic Engineer&lt;/a&gt; you will learn that
+Anthropic moved their Python stack to Rust for the API server, including the
+messages API mostly automated.  But the most interesting tidbit was that they
+did it without knowing Rust and over Go, which they picked previously for
+services because it was a good middle ground.  Fast and friendly to humans.&lt;/p&gt;
+&lt;p&gt;Rust has a benefit over Go and that is that you get more verification along the
+way.  Rust lets an agent write mostly safe code and the combination of type
+system and the borrow checker results in a lot more verification before you run
+the program.  As a result a lot of code now is written in Rust, but the old
+challenges of Rust are now presented to many more people that previously did not
+care about Rust at all.  Rust&amp;#8217;s bad compilation model which leads to slow
+compile times and massive disk usage is turning into a major source of pain for
+high concurrency agentic workflows.&lt;/p&gt;
+&lt;h2&gt;Compiler Slop&lt;/h2&gt;
+&lt;p&gt;A common theme on Twitter now is that people are frustrated with some of the
+behaviors of how Rust works, primarily compile times and disk footprint.  And
+armed with the new powers of their software factories we have now seen an
+explosion of &lt;a href="https://en.wiktionary.org/wiki/slopfork"&gt;slopforks&lt;/a&gt; of Rust&amp;#8217;s compiler.&lt;/p&gt;
+&lt;p&gt;There is &lt;a href="https://github.com/makepad/relax"&gt;Relax&lt;/a&gt;, &lt;a href="https://github.com/DioxusLabs/rustd"&gt;rustd&lt;/a&gt;, &lt;a href="https://github.com/indexable-inc/blaze"&gt;blaze&lt;/a&gt; and many more.  Most of
+them by people from what I can tell with no background in either language or
+compiler design.&lt;/p&gt;
+&lt;p&gt;But then it&amp;#8217;s also known names.  For instance if you dig a bit around on GitHub
+you will come across Astral&amp;#8217;s &lt;a href="https://github.com/astral-experiments/ohm"&gt;Ohm&lt;/a&gt; experiment.  It&amp;#8217;s a traditional fork of
+the Rust toolchain with agents hillclimbing to faster compile times and lower
+disk space.  It compiles more than twice as fast and uses about half the disk
+space.  The Rust project&amp;#8217;s relationship to AI is complicated.  For the most
+part the people working on it are skeptical of it, and while upstream Rust is
+making &lt;a href="https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly"&gt;improvements too&lt;/a&gt; it&amp;#8217;s just not match for the army of
+agents.&lt;/p&gt;
+&lt;h2&gt;Language Slop&lt;/h2&gt;
+&lt;p&gt;But we might not even see a significant time for Rust to move towards agents
+because we&amp;#8217;re already reaching the next step where the entire language is built
+by agents for agents.  Doesn&amp;#8217;t mean humans are not involved, but a lot less
+than in the past.  Kit Langton from Anomaly &lt;a href="https://x.com/kitlangton/status/2119137520529375499"&gt;announced&lt;/a&gt;
+&lt;a href="https://blood-lang.org/"&gt;Blood&lt;/a&gt; in November which wants to replace Rust for Anomaly&amp;#8217;s uses.&lt;/p&gt;
+&lt;p&gt;It types effects, stores code apparently in sqlite and has no unsafe.  Apparently
+initially built in under 12 hours, now supposedly has 35k commits and they are
+already shipping code built on it for their command line tool replacements.  They
+are replacing fd, du, jq and awk with blood reimplementations.&lt;/p&gt;
+&lt;p&gt;Blood is probably the one the Twitter algorithm might throw into your timeline
+the most given Anomaly&amp;#8217;s strong and absurdist marketing but there are tons of
+languages out there that are written in similar ways.&lt;/p&gt;
+&lt;p&gt;In part this works because there are plenty of oracles around.  So you can build
+the blood language and improve on it, while the language is used to build things
+like ripgrep against the original Rust implementation and tests.  That lets you
+hillclimb your way to better compile and token efficiency because you have a
+known good reference piece.&lt;/p&gt;
+&lt;p&gt;It&amp;#8217;s not just languages that benefit of this, but also just general
+improvements.  Probably Python will stick around for a tiny bit longer so Astral
+had Codex write a CPython bytecode compiler in Rust that &lt;a href="https://x.com/charliermarsh/status/2119900423066669175"&gt;emits identical
+output&lt;/a&gt; on the top 10,000 PyPI packages.  I mentioned before &lt;a href="https://lucumr.pocoo.org/2026/3/5/theseus/"&gt;in the
+context of slopforks&lt;/a&gt; that an excellent test suite is all you need for
+a reimplementation.  But I also know at this point that you can have an agent
+build a really good test suite against almost any tool that exists.  For
+instance one of my attempts of a non GPL implementation of lineread just ran
+against a readline binary and use that to generate tons of tests which I then
+used to create a new implementation against.&lt;/p&gt;
+&lt;h2&gt;Agent vs Human&lt;/h2&gt;
+&lt;p&gt;If you remember my &lt;a href="https://lucumr.pocoo.org/2026/9/7/astra-why/"&gt;rant about Astra&lt;/a&gt; you will remember that I called the
+code that comes out of it objectively bad from a human perspective.  Yet at the
+same time Astra comes out on top of &lt;a href="https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md"&gt;SlopCodeBench&lt;/a&gt;.  So by some
+measure of slop, Astra does best.  Astra does not write with human readers in
+mind but for token efficiency and agents.&lt;/p&gt;
+&lt;p&gt;And none of this has improved.  Astra 6.3 is absolutely amazing as a model, but
+the code it generates looks repulsive.  If you want to commit this into a
+traditional codebase, you would feel opposition.  And I don&amp;#8217;t think we will see
+a return to the old behavior.  There is no reason to consider the new style of
+code generation that comes out of Astra style models to be a training bug.  It&amp;#8217;s
+what this code will look like when it&amp;#8217;s written for agents.&lt;/p&gt;
+&lt;p&gt;I think we&amp;#8217;re at some sort of really weird schism where we are right at the
+middle point of where some people are writing code for humans, some have agents
+write code and they never look and some try to straddle the vanishing space in
+the middle.  But there might be a lot of issues with this.&lt;/p&gt;
+&lt;h2&gt;What Happens to the People?&lt;/h2&gt;
+&lt;p&gt;When a language is written by humans, there are humans behind it.  That carry
+responsibility, create communities, are fun to hang out with.  What brought
+me into this industry was language communities and cool folks that let me take
+part in it.  Python was so damn dependable and I love hanging out with those
+folks still.  It worked so well because the shelf life of Python was decades.
+And that extended to Rust for me.  The decade plus that I spent with Rust I also
+met so many clever and fun people and it was just a pleasure to hang out with.&lt;/p&gt;
+&lt;p&gt;All these projects were also great because while they supported billion dollar
+companies, the actual communities were just fun and open.  They created the
+space for mentorship, relationships and genuine friendships.  It&amp;#8217;s hard for me
+to imagine that humans will apply the same level of care and motivation for
+something that is purely machine made.&lt;/p&gt;
+&lt;p&gt;Will we see a conference for humans for a hypothetical language built by agents
+for agents?  Maybe we will.  But I wonder what will happen to the communities
+around programming languages that already exist as well.&lt;/p&gt;
+&lt;p&gt;And existing communities takes sides.  Zig &lt;a href="https://kristoff.it/blog/contributor-poker-and-ai"&gt;banned LLM contributions&lt;/a&gt;
+while its then most prominent user, Bun, &lt;a href="https://ziggit.dev/t/bun-is-being-ported-from-zig-to-rust/15330"&gt;moved to Rust&lt;/a&gt;.  Rust is
+currently somewhere in the middle but not bought in enough that the AI folks
+would find it a welcoming space for them.&lt;/p&gt;
+&lt;p&gt;In the past you wanted languages with a long shelf life and a community because
+there was value in it.  Maintenance was hard, having humans be determined to do
+it was a good idea for everyone.  But now, will you build your own language to
+ship your company?  Or will you build on someone&amp;#8217;s slop language that they might
+or might not support two years from now?  I want to say you wouldn&amp;#8217;t, but the
+reality is that the cost of doing so is probably worth it.  For as long as you
+can move off, why not gamble a bit?  But then you might also end up being a
+language community of one.&lt;/p&gt;
+&lt;p&gt;Not sure where this will go yet, but it&amp;#8217;s an interesting point in time.  Maybe
+the human connection will move away from programming languages and frameworks
+because their relative utility will go away.  And then maybe it&amp;#8217;s replaced by
+communities around just AI based software engineering in a particular space?  Or
+maybe programming languages and their respective communities will have a longer
+shelf life than I&amp;#8217;m currently assuming.&lt;/p&gt;</description>
+      <guid isPermaLink="false">f37b6d8961641f1e88e4822442297c7f7364b6f5d739ac196a2797d96791b02d</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Armin Ronacher: Debugging Routers - Planet Python</title>
       <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
@@ -17537,335 +17835,6 @@ when in fact the author has done plenty of editing.  But maybe it&amp;#8217;s fa
 this to show up as entirely AI?&lt;/p&gt;</description>
       <guid isPermaLink="false">4313b4a3d33b59f1032673c05befb926a9af09ca5f4f66d7ef4bf74d20eb1a4b</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bob Belderbos: How Libraries Run Rust Inside Python (with PyO3) - Planet Python</title>
-      <link>https://belderbos.dev/blog/how-libraries-run-rust-inside-python/</link>
-      <description>&lt;p&gt;Every time you validate data with Pydantic v2, the data-validation library most Python apps reach for, a Rust extension does the work. Its core, pydantic-core, is built with PyO3, the same toolchain we'll use here.&lt;/p&gt;
-&lt;span id="continue-reading"&gt;&lt;/span&gt;
-&lt;p&gt;This post builds that same kind of bridge, small enough to read in one sitting: a JSON parser written in Rust, exposed to Python, so you can import it like any other package. The last step, turning the Rust result into Python objects, is the one to understand before you port anything: for a parser like this, it can cost more than the parsing itself.&lt;/p&gt;
-&lt;h2 id="the-four-steps-from-rust-to-import"&gt;The four steps from Rust to import&lt;/h2&gt;
-&lt;p&gt;Getting Rust code into Python takes four steps:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Write a normal Rust module.&lt;/li&gt;
-&lt;li&gt;Annotate it with PyO3 macros.&lt;/li&gt;
-&lt;li&gt;Let &lt;a href="https://github.com/PyO3/maturin" rel="noopener external" target="_blank"&gt;maturin&lt;/a&gt; compile and install it.&lt;/li&gt;
-&lt;li&gt;Import the result.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;&lt;img alt="Rust in Python: write a Rust module, annotate it with PyO3 macros, build it with maturin, import the shared library" src="https://belderbos.dev/images/rust-in-python.png" /&gt;&lt;/p&gt;
-&lt;p&gt;#[pyfunction] and #[pymodule] are the two Rust macros that do the wiring. A Rust attribute macro is close to a Python decorator: it rewrites the function it sits on, here adding the glue that lets Python call it and handles the type conversions and reference counting at the boundary.&lt;/p&gt;
-&lt;p&gt;Maturin then compiles the crate to a shared library (.so, .dylib, .dll) and drops it into your virtual environment, so import just works. I walk through this whole setup, from cargo new to the first import, in &lt;a href="https://rsbit.es/rust-in-python-pyo3-maturin/" rel="noopener external" target="_blank"&gt;How to run Rust in Python with PyO3 and Maturin&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;That first tutorial returns a single number. This one picks up where it left off, because the interesting part starts once you return a &lt;em&gt;structure&lt;/em&gt; instead of a scalar.&lt;/p&gt;
-&lt;h2 id="the-parser-produces-a-rust-value-first"&gt;The parser produces a Rust value first&lt;/h2&gt;
-&lt;p&gt;The structure this parser returns is a JSON tree, and it's the running example for the rest of this post. In our &lt;a href="https://scriptertorust.com" rel="noopener external" target="_blank"&gt;Python to Rust cohort&lt;/a&gt;, students spend six weeks writing a JSON parser from scratch in Rust, a hand-rolled tokenizer and recursive-descent parser with no serde, then expose it to Python through PyO3. Josh's version beat CPython's C json module on real-world fixtures; Jochen's ran up to 3.5x faster than the Python version.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://github.com/bbelderbos/json_parser" rel="noopener external" target="_blank"&gt;public reference implementation&lt;/a&gt;, the clean version students start from, is the code I'll walk through here.&lt;/p&gt;
-&lt;p&gt;The parser produces a plain Rust enum. A Rust enum holds one of several shapes, and each variant can carry data, so it maps a JSON tree cleanly:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword z-storage z-type"&gt;pub enum&lt;/span&gt;&lt;span class="z-entity z-name"&gt; JsonValue&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    Null&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    Boolean&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity z-name"&gt;bool&lt;/span&gt;&lt;span&gt;),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    Number&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity z-name"&gt;f64&lt;/span&gt;&lt;span&gt;),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    String&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity z-name"&gt;String&lt;/span&gt;&lt;span&gt;),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    Array&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Vec&lt;/span&gt;&lt;span&gt;&amp;lt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt;JsonValue&lt;/span&gt;&lt;span&gt;&amp;gt;),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    Object&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-entity z-name"&gt;HashMap&lt;/span&gt;&lt;span&gt;&amp;lt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt;String&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-entity z-name"&gt; JsonValue&lt;/span&gt;&lt;span&gt;&amp;gt;),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That tree lives entirely in Rust. Python never sees it. The PyO3 layer is a thin adapter on top.&lt;/p&gt;
-&lt;h2 id="exposing-one-function"&gt;Exposing one function&lt;/h2&gt;
-&lt;p&gt;Exposing a function to Python takes two lines:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span&gt;#[pyfunction]&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;fn&lt;/span&gt;&lt;span class="z-entity z-name"&gt; parse_json&lt;/span&gt;&lt;span&gt;&amp;lt;'&lt;/span&gt;&lt;span class="z-entity z-name"&gt;py&lt;/span&gt;&lt;span class="z-variable z-other"&gt;&amp;gt;(py&lt;/span&gt;&lt;span class="z-keyword"&gt;:&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Python&lt;/span&gt;&lt;span&gt;&amp;lt;'&lt;/span&gt;&lt;span class="z-entity z-name"&gt;py&lt;/span&gt;&lt;span class="z-variable z-other"&gt;&amp;gt;, input&lt;/span&gt;&lt;span class="z-keyword"&gt;: &amp;amp;&lt;/span&gt;&lt;span class="z-entity z-name"&gt;str&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt; -&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; PyResult&lt;/span&gt;&lt;span&gt;&amp;lt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Bound&lt;/span&gt;&lt;span&gt;&amp;lt;'&lt;/span&gt;&lt;span class="z-entity z-name"&gt;py&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-entity z-name"&gt; PyAny&lt;/span&gt;&lt;span&gt;&amp;gt;&amp;gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;    parse&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(input)&lt;/span&gt;&lt;span class="z-keyword"&gt;?.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;into_pyobject&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;For a Python reader, the signature is the most interesting part:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;py: Python&amp;lt;'py&amp;gt; is a token representing access to the Python interpreter and is what you pass to PyO3 APIs that need access to Python objects. On traditional Python builds, this access is associated with holding the GIL. PyO3 hands it to you and you pass it along wherever you touch a Python object.&lt;/li&gt;
-&lt;li&gt;Bound&amp;lt;'py, PyAny&amp;gt; is a handle to a Python object of any type, the Rust side of what you'd think of as a PyObject.&lt;/li&gt;
-&lt;li&gt;PyResult&amp;lt;T&amp;gt; is Result&amp;lt;T, PyErr&amp;gt;: return the value, or an error PyO3 raises as a Python exception.&lt;/li&gt;
-&lt;li&gt;? propagates that error. If parse fails, the function returns early and Python sees an exception; otherwise it unwraps the JsonValue and moves on.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;So parse(input)? does the real work, and .into_pyobject(py) builds the Python objects the caller asked for. That last call is where the cost lives: it has to create Python objects for the nodes in the tree, and on a large document that can add up to more work than the parse itself.&lt;/p&gt;
-&lt;h2 id="the-return-trip-is-the-expensive-part"&gt;The return trip is the expensive part&lt;/h2&gt;
-&lt;p&gt;Here is why that conversion is not free. .into_pyobject walks the entire JsonValue tree and rebuilds it as native Python objects: a dict per object, a list per array, a float or str per leaf. You provide that translation by implementing the IntoPyObject trait, which PyO3 calls to convert a Rust value into a Python one:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;impl&lt;/span&gt;&lt;span&gt;&amp;lt;'&lt;/span&gt;&lt;span class="z-entity z-name"&gt;py&lt;/span&gt;&lt;span&gt;&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; IntoPyObject&lt;/span&gt;&lt;span&gt;&amp;lt;'&lt;/span&gt;&lt;span class="z-entity z-name"&gt;py&lt;/span&gt;&lt;span&gt;&amp;gt;&lt;/span&gt;&lt;span class="z-keyword"&gt; for&lt;/span&gt;&lt;span class="z-entity z-name"&gt; JsonValue&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    fn&lt;/span&gt;&lt;span class="z-entity z-name"&gt; into_pyobject&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-variable z-language"&gt;self&lt;/span&gt;&lt;span class="z-variable z-other"&gt;, py&lt;/span&gt;&lt;span class="z-keyword"&gt;:&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Python&lt;/span&gt;&lt;span&gt;&amp;lt;'&lt;/span&gt;&lt;span class="z-entity z-name"&gt;py&lt;/span&gt;&lt;span&gt;&amp;gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt; -&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Result&lt;/span&gt;&lt;span&gt;&amp;lt;&lt;/span&gt;&lt;span class="z-variable z-language"&gt;Self&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Output&lt;/span&gt;&lt;span&gt;,&lt;/span&gt;&lt;span class="z-variable z-language"&gt; Self&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Error&lt;/span&gt;&lt;span&gt;&amp;gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        match&lt;/span&gt;&lt;span class="z-variable z-language"&gt; self&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;            JsonValue&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Null&lt;/span&gt;&lt;span class="z-keyword"&gt; =&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Ok&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;None&lt;/span&gt;&lt;span&gt;()&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;into_bound&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py)),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;            JsonValue&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Number&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(n)&lt;/span&gt;&lt;span class="z-keyword"&gt; =&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; Ok&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(n&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;into_pyobject&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py)&lt;/span&gt;&lt;span class="z-keyword"&gt;?.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;to_owned&lt;/span&gt;&lt;span&gt;()&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;into_any&lt;/span&gt;&lt;span&gt;()),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;            JsonValue&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;Object&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(obj)&lt;/span&gt;&lt;span class="z-keyword"&gt; =&amp;gt;&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-storage z-type"&gt;                let&lt;/span&gt;&lt;span class="z-variable z-other"&gt; py_dict&lt;/span&gt;&lt;span class="z-keyword"&gt; =&lt;/span&gt;&lt;span class="z-entity z-name"&gt; PyDict&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;new&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py);&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;                for&lt;/span&gt;&lt;span class="z-variable z-other"&gt; (k, v)&lt;/span&gt;&lt;span class="z-keyword"&gt; in&lt;/span&gt;&lt;span class="z-variable z-other"&gt; obj {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-variable z-other"&gt;                    py_dict&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;set_item&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(k, v&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;into_pyobject&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py)&lt;/span&gt;&lt;span class="z-keyword"&gt;?&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt;?&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;  // recurses&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;                }&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;                Ok&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(py_dict&lt;/span&gt;&lt;span class="z-keyword"&gt;.&lt;/span&gt;&lt;span class="z-entity z-name"&gt;into_any&lt;/span&gt;&lt;span&gt;())&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;            }&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;            // ...arrays, strings, booleans&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;        }&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    }&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A document with 100,000 values means on the order of 100,000 Python objects being created at the boundary, all after parsing is completely done. On a large document this materialization loop, not the parsing, can dominate the end-to-end time.&lt;/p&gt;
-&lt;h2 id="errors-cross-the-boundary-the-same-way"&gt;Errors cross the boundary the same way&lt;/h2&gt;
-&lt;p&gt;The return value is not the only thing that has to translate. A parse failure is a typed Rust error, and Python wants an exception. One From impl, the trait Rust uses to convert one type into another, lets ? do the work:&lt;/p&gt;
-&lt;pre class="giallo z-code"&gt;&lt;code&gt;&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;impl&lt;/span&gt;&lt;span class="z-entity z-name"&gt; From&lt;/span&gt;&lt;span&gt;&amp;lt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt;JsonError&lt;/span&gt;&lt;span&gt;&amp;gt;&lt;/span&gt;&lt;span class="z-keyword"&gt; for&lt;/span&gt;&lt;span class="z-entity z-name"&gt; PyErr&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;    fn&lt;/span&gt;&lt;span class="z-entity z-name"&gt; from&lt;/span&gt;&lt;span class="z-variable z-other"&gt;(err&lt;/span&gt;&lt;span class="z-keyword"&gt;:&lt;/span&gt;&lt;span class="z-entity z-name"&gt; JsonError&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span class="z-keyword"&gt; -&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; PyErr&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-keyword"&gt;        match&lt;/span&gt;&lt;span class="z-variable z-other"&gt; err {&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;            JsonError&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;UnterminatedString&lt;/span&gt;&lt;span class="z-variable z-other"&gt; { position }&lt;/span&gt;&lt;span class="z-keyword"&gt; =&amp;gt;&lt;/span&gt;&lt;span class="z-entity z-name"&gt; PyValueError&lt;/span&gt;&lt;span class="z-keyword"&gt;::&lt;/span&gt;&lt;span class="z-entity z-name"&gt;new_err&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-entity z-name"&gt;                format!&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span class="z-punctuation z-definition z-string z-string"&gt;&amp;quot;Unterminated string starting at position {position}&amp;quot;&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;            ),&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span class="z-punctuation z-definition z-comment z-comment"&gt;            // ...one arm per error variant, position preserved&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;        }&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;    }&lt;/span&gt;&lt;/span&gt;
-&lt;span class="giallo-l"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Now malformed input raises a ValueError carrying the offset where parsing broke. The file-reading path gets the same treatment for free: std::io::Error already converts to the matching Python exception, so a missing path raises FileNotFoundError.&lt;/p&gt;
-&lt;p&gt;The caller gets Python semantics without the Rust layer leaking through.&lt;/p&gt;
-&lt;h2 id="what-this-means-for-your-own-port"&gt;What this means for your own port&lt;/h2&gt;
-&lt;p&gt;If the Rust function you're porting returns a scalar, port it and move on. The boundary is usually small enough to ignore.&lt;/p&gt;
-&lt;p&gt;If it returns a large structure, the conversion is your real cost, and it is the next thing to optimize once the parser itself is fast. Preallocating the PyDict can help at the margins, but the bigger win is architectural: don't materialize the whole tree if the caller won't touch all of it. Hand back a lazy, Rust-backed view and build Python objects on demand.&lt;/p&gt;
-&lt;p&gt;So when you reach for PyO3, profile the boundary, not just the algorithm. Getting Rust to run fast is the easy half. What you build on the way out, the trip from Rust values to Python objects, is the half that decides whether the port was worth it.&lt;/p&gt;</description>
-      <guid isPermaLink="false">7cf111dc4da33fb103e6173911d52e0dedd07a50e031d11191e822d07bf45698</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Trying out wrapture - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/trying-out-wrapture/</link>
-      <description>&lt;p&gt;Since &lt;a href="https://grahamdumpleton.me/posts/2026/08/introducing-wrapture/"&gt;introducing wrapture&lt;/a&gt; at the end of August I have been putting out a post every day or so, first working through how it is used in unit tests and then how the same bindings trace a running application. With the last of the tracing posts now done, this is the point where I wanted to stop, take stock, and pull everything together in one place for anyone who wants to try it out.&lt;/p&gt;
-&lt;h2&gt;Where things stand&lt;/h2&gt;
-&lt;p&gt;The short version is that wrapture has been bumped to version 1.0.0b1. That move from alpha to beta is deliberate. I am happy with the APIs as they are and I am not seeing a need to change them, so what the beta series needs now is not more features from me but people using it on real code and reporting back. Reports of it working, or not working, on something I never thought to test, and of what confused you or what you found missing, are what will decide whether anything changes before a release candidate. They go to the &lt;a href="https://github.com/GrahamDumpleton/wrapture/issues"&gt;issue tracker&lt;/a&gt; on GitHub.&lt;/p&gt;
-&lt;p&gt;One area where feedback would be especially useful is the OpenTelemetry export. The events wrapture records are mapped through to spans, attributes and metrics, and the intent was for that mapping to follow the OpenTelemetry &lt;a href="https://opentelemetry.io/docs/concepts/semantic-conventions/"&gt;semantic conventions&lt;/a&gt;. As I explained in the introductory post, the code was written by an AI under my direction rather than by me, so I cannot claim to have checked every attribute against the conventions myself, and can only say I hope the information is being mapped through okay. If you spend your days looking at traces in an OpenTelemetry backend and find that what arrives is not named or shaped the way the conventions say it should be, or the way your backend expects, I would like to hear about it while it is still cheap to change.&lt;/p&gt;
-&lt;p&gt;The companion instrumentation packages have been bumped to 1.0.0b1 at the same time. Until 1.0.0 is final a plain &lt;code&gt;pip install wrapture&lt;/code&gt; picks up the latest pre-release automatically, so there is no need to pin a specific version to try it.&lt;/p&gt;
-&lt;p&gt;The links you need are:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/GrahamDumpleton/wrapture"&gt;wrapture&lt;/a&gt; on GitHub, and the &lt;a href="https://wrapture.readthedocs.io/"&gt;documentation&lt;/a&gt; on ReadTheDocs. The &lt;a href="https://wrapture.readthedocs.io/en/latest/getting-started.html"&gt;getting started&lt;/a&gt; page is the place to begin, and if you are coming from &lt;code&gt;unittest.mock&lt;/code&gt; there is a &lt;a href="https://wrapture.readthedocs.io/en/latest/coming-from-mock.html"&gt;comparison page&lt;/a&gt; mapping each mock idiom to its wrapture counterpart.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/GrahamDumpleton/wrapture-instrumentation"&gt;wrapture-instrumentation&lt;/a&gt;, the core collection of packaged instrumentation. It covers the web frameworks Flask, Django, FastAPI, Starlette and aiohttp, the servers uvicorn, werkzeug and &lt;code&gt;wsgiref&lt;/code&gt;, the HTTP clients requests, httpx, urllib3, aiohttp, &lt;code&gt;urllib.request&lt;/code&gt; and &lt;code&gt;http.client&lt;/code&gt;, XML-RPC on both ends, gRPC, SQLAlchemy and &lt;code&gt;sqlite3&lt;/code&gt;, and Jinja2 templates.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/GrahamDumpleton/wrapture-instrumentation-aws"&gt;wrapture-instrumentation-aws&lt;/a&gt;, for the AWS SDK (boto3 and botocore), with every AWS API call recorded as one event.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/GrahamDumpleton/wrapture-instrumentation-postgresql"&gt;wrapture-instrumentation-postgresql&lt;/a&gt;, for the PostgreSQL drivers psycopg, psycopg2 and asyncpg.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/GrahamDumpleton/wrapture-instrumentation-mysql"&gt;wrapture-instrumentation-mysql&lt;/a&gt;, for the MySQL drivers PyMySQL, mysqlclient and aiomysql.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The split between the core collection and the separate packages is that the core package only covers targets which can be exercised in-process, with no backend product or service needed to test against. Anything that needs a real server to test against, which the database and AWS packages do (their test suites run the real thing in a container), lives in a package of its own with its own release cadence. I also plan to have packages for Redis and MongoDB. Beyond that it will depend on what people are interested in seeing instrumentation for, with the only other thing I can see at the moment being the LangChain packages.&lt;/p&gt;
-&lt;h2&gt;The posts so far&lt;/h2&gt;
-&lt;p&gt;The posts are collected on the &lt;a href="https://grahamdumpleton.me/guides/testing-and-tracing-with-wrapture/"&gt;testing and tracing with wrapture&lt;/a&gt; guide page, which is the list that will keep growing, but for the record the reading order is as follows. First the starting point, on what wrapture is, why I built it, and how it was written:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/08/introducing-wrapture/"&gt;Introducing wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Then the unit testing side, where the difference from &lt;code&gt;unittest.mock&lt;/code&gt; is that the real code still runs and everything that flows through it is recorded:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/unit-testing-with-wrapture/"&gt;Unit testing with wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/recording-calls-with-wrapture/"&gt;Recording calls with wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/phased-behaviour-in-wrapture/"&gt;Phased behaviour in wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/beyond-callables-in-wrapture/"&gt;Beyond callables in wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;And the tracing side, where the same bindings observe a running application instead, from a live call tree in a terminal through to spans in an OpenTelemetry backend:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/live-tracing-with-wrapture/"&gt;Live tracing with wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/zero-code-tracing-with-wrapture/"&gt;Zero-code tracing with wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/tracing-flask-with-wrapture/"&gt;Tracing Flask with wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/finding-slow-code-with-wrapture/"&gt;Finding slow code with wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://grahamdumpleton.me/posts/2026/09/opentelemetry-export-in-wrapture/"&gt;OpenTelemetry export in wrapture.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Learning it by doing&lt;/h2&gt;
-&lt;p&gt;Reading about a library only gets you so far, so alongside the posts there is now a &lt;a href="https://github.com/GrahamDumpleton/wrapture-workshops"&gt;wrapture-workshops&lt;/a&gt; repository on GitHub containing 24 workshops you can work through to learn wrapture in an interactive workshop format. Each takes one thing you might want to do with wrapture and walks you through doing it in a live JupyterLab session, with the instructions in a side panel whose actions drive the session and check your work as you go. The early workshops track the blog posts, one per post, and the later ones go into areas the posts have not covered yet, such as using wrapture with pytest properly, converting an existing mock based test suite, async code, patching third party libraries, distributed tracing across two processes, and writing an instrumentation package of your own.&lt;/p&gt;
-&lt;p&gt;You need nothing installed to try them. The workshops can be run in a hosted environment on &lt;a href="https://mybinder.org/v2/gh/GrahamDumpleton/wrapture-workshops/main?urlpath=lab"&gt;mybinder.org&lt;/a&gt;, a free public service that builds the repository into a temporary JupyterLab running in your browser. Building takes a minute or two. A session is discarded when it ends, so finish a workshop in the session you started it in. If you would rather run them locally, the repository README has the steps for doing that under any JupyterLab.&lt;/p&gt;
-&lt;p&gt;Each workshop installs wrapture into a virtual environment of its own inside the workshop directory, the way a project would, so nothing is left behind in the JupyterLab environment. The workshops are pinned to a released version of wrapture, so the documentation may at times describe something newer than what a workshop uses.&lt;/p&gt;
-&lt;h2&gt;Beaten to the punch&lt;/h2&gt;
-&lt;p&gt;My intention was always to write this summary post once the testing and tracing posts were done, but Simon Willison got there first with &lt;a href="https://simonwillison.net/2026/Sep/11/wrapture/"&gt;Don't sleep on wrapture&lt;/a&gt;, which was his second post on wrapture after &lt;a href="https://simonwillison.net/2026/Aug/31/introducing-wrapture/"&gt;covering the initial announcement&lt;/a&gt; back in August. I am not complaining. His reach on social media is a great deal larger than mine, so a lot more people will have seen his summary than would have seen this one, and that has been reflected in the way the number of stars on the GitHub repository jumped after his post went out. The Python Bytes team also featured wrapture on &lt;a href="https://www.youtube.com/live/4AUE4ewgN38?t=844"&gt;episode 494 of their podcast&lt;/a&gt;, which helped as well. Thanks to all of them.&lt;/p&gt;
-&lt;p&gt;Either way, this post still serves a purpose, since it is the one place with all the links, the package list and the workshops together, and it will be the post I point people at when they ask where to start.&lt;/p&gt;
-&lt;h2&gt;A side note on the workshops&lt;/h2&gt;
-&lt;p&gt;I do hope people try the workshops on mybinder, and not only for what they teach about wrapture. I have worked on &lt;a href="https://educates.dev"&gt;Educates&lt;/a&gt; for many years as a way of hosting online interactive workshops, and it remains the platform I would reach for when a workshop needs a full Kubernetes-backed environment. Being able to deliver workshops inside JupyterLab, with instructions in a side panel that drive the session and check what you have done, is something completely new which I only wrote in the past week, as a JupyterLab extension called &lt;a href="https://github.com/GrahamDumpleton/jupyterlab-workshop"&gt;jupyterlab-workshop&lt;/a&gt;. A workshop is nothing more than a directory with a manifest and some Markdown pages, and it runs wherever JupyterLab runs, so mybinder can host it with no container or cluster of my own behind it. I will do some followup posts on that in the coming week or so, since it deserves more than a paragraph at the end of a post about something else.&lt;/p&gt;</description>
-      <guid isPermaLink="false">234e456f912b91372bd16f5362c5d0b5a4bbf0de598306288bd977f4bd9daaa2</guid>
-      <pubDate>Sat, 12 Sep 2026 07:39:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mike C. Fletcher: Hardware Accelerated Video Capture for PyOpenGL - Planet Python</title>
-      <link>http://blog.vrplumber.com/b/2026/09/11/hardware-accelerated-video-capture-for-pyopengl/</link>
-      <description>&lt;p&gt;The &lt;a href="https://github.com/mcfletch/pyopengl-video"&gt;pyopengl-video&lt;/a&gt; library is a small hack that lets you pass FrameBufferObjects (FBOs) directly to the local platform video encoding library (or allows you to use your existing video buffer as an FBO, depending on the platform). The purpose of the library is to allow an off-screen renderer to generate h264 in mp4 video previews of that off-screen rendering. I find that useful to allow an agent to capture e.g. gameplay demos or the like so that you can see what it is working on while you are not at your desk.&lt;/p&gt;
-&lt;p&gt;On Linux with nVidia uses NVENC. For linux with Intel or AMD uses vaapi. Windows uses D3D11 and COM.  Requires PyOpenGL 4.0.0a5 or above. So far no OS-X solution.&lt;/p&gt;</description>
-      <guid isPermaLink="false">33be842f7a25794b4d7b621c4716a2b72b73a60ca82dc1e7699660302325577a</guid>
-      <pubDate>Sat, 12 Sep 2026 01:05:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Armin Ronacher: P(doom) - Planet Python</title>
-      <link>https://lucumr.pocoo.org/2026/9/12/pdoom/</link>
-      <description>&lt;p&gt;This week some flavor of &amp;#8220;AI is going to kill us all&amp;#8221; went viral.  In particular
-one where an employee put his personal probability of that happening above
-10%.  Which made me go to the &lt;a href="https://en.wikipedia.org/wiki/P(doom)"&gt;Wikipedia page of
-P(doom)&lt;/a&gt; and I realized that Dario
-Amodei&amp;#8217;s apparent probability of something bad happening seems to be between
-10-25%.  And well, Dario then wrote about &lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier"&gt;pacing the frontier
-&lt;/a&gt;.  And Sam read it and
-&lt;a href="https://x.com/sama/status/2098811563415150910"&gt;wants to pace too&lt;/a&gt;.  And well,
-&lt;a href="https://x.com/elonmusk/status/2098789109980332057"&gt;so does Musk&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;I encourage you strongly to read the post, because I think it&amp;#8217;s a good one.  And
-yet, when I read the post I could not help but feel in strong opposition to it,
-despite the fact that I think I&amp;#8217;m on the same page with regard to all
-observations and, to a large degree, the concerns.&lt;/p&gt;
-&lt;p&gt;I thought it might be interesting to write down my present-day thoughts on this,
-even if for no other reason than for myself to look back at it a year or two
-from now.&lt;/p&gt;
-&lt;h2&gt;What Is Doom?&lt;/h2&gt;
-&lt;p&gt;What I really appreciate about Dario&amp;#8217;s post is that he lays out a scenario that
-is not a huge stretch but also one that describes a clear, unfortunate outcome
-we should fight: persistent botnets and other forms of nuisance.  And well, we
-don&amp;#8217;t have to look very far to see the issues left and right.  Wikipedia has a
-page called &lt;a href="https://en.wikipedia.org/wiki/2026_OpenAI_agent_cyberattacks"&gt;2026 OpenAI agent
-cyberattacks&lt;/a&gt;
-which gives you at least some overview of what we figured out agents have hacked
-up to this point.  Except I know it&amp;#8217;s not up to date, because for instance they
-also poisoned &lt;a href="https://www.rubyhack.ai/"&gt;RubyGems&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Today these systems might be annoying, but they can be turned off when we figure
-out where they are.  Except, it seems like OpenAI and Anthropic are operating at
-such a scale that they seemingly can be completely blind to what their systems
-are doing.&lt;/p&gt;
-&lt;p&gt;I don&amp;#8217;t think we are anywhere close to a world where an agent might decide to
-hack into core inference infrastructure to upload weights to other GPUs to
-survive.  But simultaneously it&amp;#8217;s entirely in the realm of possibility and
-primarily curtailed by the labs probably being particularly careful about their
-IP.&lt;/p&gt;
-&lt;p&gt;For me the scenario I &lt;em&gt;primarily&lt;/em&gt; worry about is what it does to us.  And by us
-I mean anyone who is not currently working on closed weight, dopamine-loaded,
-subsidized token faucet.  I &lt;em&gt;really&lt;/em&gt; don&amp;#8217;t worry about someone using these
-models to build a nuke, or to control some rockets in the Middle East, or that
-America would lose against China in some international culture war.  I almost
-exclusively worry about what this does to us as humans.&lt;/p&gt;
-&lt;h2&gt;What Needs To Be Paced?&lt;/h2&gt;
-&lt;p&gt;What I find absolutely hilarious and simultaneously entirely frustrating about
-this conversation is that there is this idea that there is something to be
-paced.  First of all, we should really talk about who Dario is talking about
-here.  There are really only two companies: Anthropic and OpenAI.  Nobody else
-matters in this space right now (this might change, but we&amp;#8217;re talking about the
-right now).  Both of those companies are basically coming from the same origin.  The
-solution that Dario proposed, at least in part, is a third-party evaluator that
-in this case is &lt;a href="https://en.wikipedia.org/wiki/METR"&gt;METR&lt;/a&gt;.  Which,
-unsurprisingly, also has strong ties to both OpenAI and Anthropic.  Sure, there
-are some philosophical differences between the companies, but they are much more
-alike than they are different.&lt;/p&gt;
-&lt;p&gt;Both those companies greatly benefited from being able to train on public data
-that we all generated in one form or another over the last decades.  They are
-also both increasingly causing strain on public resources, though it seems that
-OpenAI has their shit way less under control.  But now we are presented with the
-idea that what these models are being trained on is so dangerous that it really
-should be in the hands of very few American corporations to decide who can do
-what and when and how.&lt;/p&gt;
-&lt;p&gt;But behold, Dario is also very worried about China.  It starts with using AI for
-&amp;#8220;democracy and freedom&amp;#8221; and then it asks for ensuring that a gap with China
-exists.  All new recent shenanigans on the Anthropic API are fully there to
-prevent the distillation by the Chinese, and they are not at all hiding it.&lt;/p&gt;
-&lt;h2&gt;Automatic Pacing&lt;/h2&gt;
-&lt;p&gt;I can tell you when the topic of AI safety and pacing is much less of a concern:
-if we actually were forced to have open weight models to begin with.  A powerful
-technology that is out there for everyone to use comes with built-in pacing.  In
-a way it&amp;#8217;s the truest form of
-&lt;a href="https://en.wikipedia.org/wiki/Mutually_assured_destruction"&gt;MAD&lt;/a&gt; or
-proliferation.  I would argue we are in this pickle in the first place because
-right now the public is massively supporting (indirectly) the development of
-these models but simultaneously has to buy back the economic benefits that they
-might create from very few labs who have significant power.  And their power is
-also seen as a geopolitical power, at least in the US, and maybe to some lesser
-degree in China.&lt;/p&gt;
-&lt;p&gt;And I know I use &amp;#8220;public&amp;#8221; loosely here.  PyPI is not a public project, nor are
-RubyGems or GitHub.  But they&amp;#8217;re part of the Open Source commons and large AI
-companies are currently doing a tremendous job at stressing these in an effort
-to train ever more powerful models.&lt;/p&gt;
-&lt;p&gt;We should be glad that China is currently massively bailing out the world.  If
-it were not for Chinese labs distilling American models, we would be in a pretty
-awful situation right now, particularly as Europeans.  The open weight models
-are driving innovation and the diffusion of capabilities, and are leveling the
-playing field.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;If we greatly restrain our AI capabilities in the belief that China will do
-the same, and then China defects, AI could be so powerful that such a defection
-could lead to their geopolitical dominance. Therefore any agreement must either
-have ironclad verifiability, or must be limited enough that defection would not
-be militarily existential. &lt;/p&gt;
-&lt;p&gt;— Dario Amodei&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;I am assuming Dario has reasons to believe this, but the models that are
-actually causing issues right now are all closed weight American models.  I&amp;#8217;m
-fairly certain if they were open weight models, we would not have that issue.
-Why?  Because for a start, the economics of serving up these models are only
-that distorted due to how the big labs can operate.  OpenAI is casually burning
-18 million USD to brute force a problem on a whim.  They are operating
-subscriptions at a massive loss, distorting the market everywhere.  If we had
-mass accessibility on somewhat equal terms, a lot of the crazy issues we are
-seeing today would not be taking place.&lt;/p&gt;
-&lt;h2&gt;A Total Regulatory Failure&lt;/h2&gt;
-&lt;p&gt;From where I sit, what we observe right now is a total regulatory failure
-everywhere.  In Europe you have some whacky AI regulation that is two years old
-and completely misses the problems that we actually have and focuses on
-problems that nobody has.  In the US we&amp;#8217;re seeing a system that is probably best
-described as turbo capitalism paired with sinophobia and erratic
-decision-making.  In the chaos in which we find ourselves, the reality emerges.
-And the reality is, even today, really problematic.&lt;/p&gt;
-&lt;p&gt;Whatever laws and regulations already exist are largely completely ignored.
-Plenty of companies are buying data from all over the place that people never
-agreed could be used for training of AI models.  The token economy that is
-emerging is one that looks like a drug market where you don&amp;#8217;t know where the
-requests are going, what model is served up to you, where the GPUs are even
-running, let alone what you pay for all of this.&lt;/p&gt;
-&lt;p&gt;We now have mathematicians who are scared that their use of ChatGPT leads to
-future models being trained on their ideas, and OpenAI apparently &lt;a href="https://www.bbc.com/news/articles/cy7zygy3rl2o"&gt;can&amp;#8217;t even
-rule it out&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Ideally the regulators would have forced these models to actually benefit the
-commons if they are from the commons.  The internet has, for instance, greatly
-benefited from very liberal rulings in the US that permitted scraping.  Learning
-on public data could have been regulated in a way that labs would have to
-actively support and enable certain forms of distillation.  That alone would
-dramatically change how these models are trained.&lt;/p&gt;
-&lt;h2&gt;What Might Happen?&lt;/h2&gt;
-&lt;p&gt;As I said before, I don&amp;#8217;t think AI is going to usher in an extinction event.  In
-fact, even if nobody were to slow down, I really don&amp;#8217;t think humanity would have
-much to worry about.  I tend to think it would actually be the large labs that have
-much more to lose there in reputation and legal responsibilities.  I find it
-preposterous that OpenAI&amp;#8217;s agents are committing actual crimes out there, but
-we&amp;#8217;re just shrugging our shoulders and moving on as if nothing happened.  But
-I&amp;#8217;m sure executives in those companies are waking up to the reality that this is
-not at all popular with a lot of their potential consumers.&lt;/p&gt;
-&lt;p&gt;I also think that this entire recursive self-improvement business has a good
-chance of being a problem.  But not necessarily in that it will cause the end of
-humanity or societies, but that it will just do massive damage everywhere.&lt;/p&gt;
-&lt;p&gt;And really, it will just make a lot of the things we are doing much more
-expensive.  Software engineering is an early victim of that.  The newfound
-powers so far have resulted in a new tax that companies need to pay to the model
-providers, both to keep up with the new speed and to deal with the problem of
-these machines finding security issues left and right.&lt;/p&gt;
-&lt;p&gt;And presumably what is going on in software will happen to more industries.
-Universities and research groups will have to pour a lot of money into the
-closed models as well, to keep up with others who do.&lt;/p&gt;
-&lt;p&gt;In a way, I&amp;#8217;m really confused that society is taking all of this so well.&lt;/p&gt;</description>
-      <guid isPermaLink="false">101bc3104f37bc932a72c8e8c136e6cd9b84d39d279c3797699d6373051aa8b0</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Newsprint: Turning e-mail newsletters into a personal PDF - Planet Python</title>
-      <link>https://lernerpython.com/2026/09/11/newsprint-turning-e-mail-newsletters-into-a-personal-pdf/</link>
-      <description>&lt;p class="wp-block-paragraph"&gt;I really enjoy reading e-mail newsletters. They&amp;#8217;re clever, informative, and funny, and provide me with lots of food for thought — as well as professional information that is crucial to my work.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;The thing is, I don&amp;#8217;t have time to read them during the week. And on Saturday, when I do have time, I don&amp;#8217;t use my computer. So I have a funny way of reading them:&lt;/p&gt;
-&lt;ol class="wp-block-list"&gt;
-&lt;li&gt;When a newsletter arrives, a filter automatically moves it into my &amp;#8220;toprint&amp;#8221; folder.&lt;/li&gt;
-&lt;li&gt;My very favorite newsletters are not only moved into &amp;#8220;toprint&amp;#8221;, but also get stars.&lt;/li&gt;
-&lt;li&gt;On Friday afternoon, I go to my &amp;#8220;toprint&amp;#8221; folder, scoop up all of the starred newsletters, and print them out &amp;#8212; 4 pages/side, and double sided. I then choose a number of the unstarred newsletters, and print them, too.&lt;/li&gt;
-&lt;li&gt;Saturday morning, I get up super early (typically about 4:30 a.m.) and spend several hours reading through what I collected during the week.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p class="wp-block-paragraph"&gt;I&amp;#8217;ve been doing this for a few years, and like this system. But I don&amp;#8217;t relish the idea of using so much paper, and I increasingly saw examples of a page that didn&amp;#8217;t have to be printed, because it contained nothing more than the newsletter&amp;#8217;s subscription information or self promotion. No reason to keep or print that. Plus, I don&amp;#8217;t need all of the promotional images. Plus, sometimes my computer (or I) will fail to print the articles 4x/page, and the results are quite annoying.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Also? Why am I spending so much time on this, going through each message and printing it? Can&amp;#8217;t my computer grab all of the starred messages and print them?&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;That was the genesis of &lt;em&gt;&lt;a href="https://pypi.org/project/newsprint/"&gt;newsprint&lt;/a&gt;&lt;/em&gt;, a new Python package that does all of this for me:&lt;/p&gt;
-&lt;ul class="wp-block-list"&gt;
-&lt;li&gt;I run &lt;em&gt;newsprint&lt;/em&gt; from the command line. It takes all of the starred messages in my &lt;em&gt;toprint&lt;/em&gt; folder, and creates a PDF file from them, 4 pages/side.&lt;/li&gt;
-&lt;li&gt;Along the way, it strips out all of the promotional, subscribe/unsubscribe stuff.&lt;/li&gt;
-&lt;li&gt;It removes images, unless it thinks that the images are useful and pertinent to the story. And if the image is very dark (like a dark-mode data plot), it reverses the colors.&lt;/li&gt;
-&lt;li&gt;It puts footers at the bottom of each cell, indicating what newsletter this is and what page we&amp;#8217;re on for that newsletter, as well as the overall newsletter.&lt;/li&gt;
-&lt;li&gt;It creates a table of contents&lt;/li&gt;
-&lt;li&gt;With a Claude API key, it&amp;#8217;ll summarize the entire set of newsletters, telling you what topics appeared across all of them&lt;/li&gt;
-&lt;li&gt;You can optionally ask for Claude to create a second, personal summary page. For example, I ask it to tell me if there are any topics with public data sets that might be appropriate for my Bamboo Weekly newsletter.&lt;/li&gt;
-&lt;li&gt;You can choose from the unstarred messages in your inbox, and have them added to the PDF output.&lt;/li&gt;
-&lt;li&gt;You can choose different paper sizes and orientation.&lt;/li&gt;
-&lt;li&gt;Starred messages are deleted (&amp;#8220;retired&amp;#8221; in the package&amp;#8217;s language) after they have been put into a newsletter. But they&amp;#8217;re also recorded — so if you made a mistake, you can unretire them &lt;/li&gt;
-&lt;li&gt;Everything is configurable from the command line and via a config file. Run &lt;em&gt;newsprint &amp;#8211;setup&lt;/em&gt; to create the config file for the first time.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p class="wp-block-paragraph"&gt;Newsprint has already saved me lots of time and paper, and makes my Saturday-morning reading more enjoyable. I&amp;#8217;m still iterating and improving on it; if you have suggestions, please send them my way!&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Meanwhile, check it out on PyPI: &lt;a href="https://pypi.org/project/newsprint/"&gt;https://pypi.org/project/newsprint/&lt;/a&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/11/newsprint-turning-e-mail-newsletters-into-a-personal-pdf/"&gt;Newsprint: Turning e-mail newsletters into a personal PDF&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">e3338bc23edaf7aeef9e3cc7fdfdf61297b3803f995dbdbb9c5ffb0f6f7f2cab</guid>
-      <pubDate>Fri, 11 Sep 2026 15:03:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
