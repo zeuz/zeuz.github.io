@@ -5,7 +5,181 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 14:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:01:00 +0000</lastBuildDate>
+    <item>
+      <title>Giampaolo Rodola: Playing movies from my laptop on the TV - Planet Python</title>
+      <link>https://gmpy.dev/blog/2026/play-movies-from-laptop-on-tv</link>
+      <description>&lt;p&gt;In my &lt;a href="https://gmpy.dev/blog/2026/debloat-degoogle-sony-bravia-tv"&gt;previous post&lt;/a&gt; I removed
+everything Google-related from my old Sony Bravia TV, Chromecast included
+(which I never used anyway). This made the TV much faster and more usable.&lt;/p&gt;
+&lt;p&gt;One thing still bothered me, though: every time I want to watch a movie I copy
+it onto a USB stick, then plug it into the TV. I wanted to avoid this, and use
+my laptop to stream the movie directly.&lt;/p&gt;
+&lt;h2 id="the-idea"&gt;The idea&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#the-idea" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;The TV has VLC installed. It turns out you can tell VLC to read a movie from an
+HTTP server (click on &lt;code&gt;Media&lt;/code&gt; → &lt;code&gt;Open Network Stream&lt;/code&gt;). The plan is to serve
+the movie over HTTP from the laptop, then tell VLC on the TV to play that URL
+via the &lt;code&gt;adb&lt;/code&gt; CLI tool.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="VLC Open Network Stream" src="https://gmpy.dev/images/vlc-open-network-stream.webp" /&gt;&lt;/p&gt;
+&lt;h2 id="the-http-server"&gt;The HTTP server&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#the-http-server" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Python's stdlib provides an HTTP server (&lt;code&gt;python3 -m http.server&lt;/code&gt;), but serving
+the video file is not enough. Every time you seek forward or backward, VLC
+drops the connection and asks for the movie from the new position, while
+&lt;code&gt;http.server&lt;/code&gt; always sends it from the beginning, meaning you can't seek
+(there's been an &lt;a href="https://github.com/python/cpython/issues/86809"&gt;open issue&lt;/a&gt;
+about this since 2020). This little script serves the movie from wherever VLC
+asks:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="c1"&gt;# serve.py&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;os&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;re&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;shutil&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;sys&lt;/span&gt;
+&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;http.server&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;BaseHTTPRequestHandler&lt;/span&gt;
+&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;http.server&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;ThreadingHTTPServer&lt;/span&gt;
+&lt;span class="n"&gt;PORT&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="mi"&gt;8099&lt;/span&gt;
+&lt;span class="n"&gt;FILE&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;sys&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;argv&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
+&lt;span class="k"&gt;class&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Handler&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;BaseHTTPRequestHandler&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+    &lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;do_GET&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+        &lt;span class="n"&gt;size&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;os&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;getsize&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;FILE&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="n"&gt;m&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;re&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;match&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="sa"&gt;r&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;bytes=(\d+)-&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;headers&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;get&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Range&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+        &lt;span class="n"&gt;start&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="nb"&gt;int&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;m&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;])&lt;/span&gt; &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="n"&gt;m&lt;/span&gt; &lt;span class="k"&gt;else&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;send_response&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="mi"&gt;206&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;send_header&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Content-Range&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;bytes &lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;start&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;-&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;/&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;send_header&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Content-Length&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="nb"&gt;str&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;size&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt; &lt;span class="n"&gt;start&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;end_headers&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+        &lt;span class="k"&gt;with&lt;/span&gt; &lt;span class="nb"&gt;open&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;FILE&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;rb&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt; &lt;span class="k"&gt;as&lt;/span&gt; &lt;span class="n"&gt;f&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+            &lt;span class="n"&gt;f&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;seek&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;start&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+            &lt;span class="k"&gt;try&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+                &lt;span class="n"&gt;shutil&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;copyfileobj&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;f&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;wfile&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+            &lt;span class="k"&gt;except&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="ne"&gt;BrokenPipeError&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="ne"&gt;ConnectionResetError&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+                &lt;span class="k"&gt;pass&lt;/span&gt;  &lt;span class="c1"&gt;# VLC drops the connection on every seek&lt;/span&gt;
+&lt;span class="n"&gt;addr&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;0.0.0.0&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;PORT&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="nb"&gt;print&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;serving on http://&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;addr&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;addr&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="n"&gt;ThreadingHTTPServer&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;addr&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;Handler&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;serve_forever&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Run it with:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="gp"&gt;$ &lt;/span&gt;python3&lt;span class="w"&gt; &lt;/span&gt;serve.py&lt;span class="w"&gt; &lt;/span&gt;movie.mkv
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Then, from another terminal, you can tell VLC to play the stream from the HTTP
+server:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="gp"&gt;$ &lt;/span&gt;vlc&lt;span class="w"&gt; &lt;/span&gt;http://127.0.0.1:8099/movie.mkv
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;This proves the mechanism on the laptop, with no TV involved.&lt;/p&gt;
+&lt;h2 id="setup"&gt;Setup&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#setup" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Now the TV. As explained in the
+&lt;a href="https://gmpy.dev/blog/2026/debloat-degoogle-sony-bravia-tv#setup"&gt;previous post&lt;/a&gt;, you'll need
+to enable &lt;code&gt;Debug ADB&lt;/code&gt; mode, which lets you run commands on it from the laptop
+with &lt;code&gt;adb&lt;/code&gt; (&lt;code&gt;sudo apt install adb&lt;/code&gt;). You'll also need the VLC app installed.&lt;/p&gt;
+&lt;h2 id="starting-vlc"&gt;Starting VLC&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#starting-vlc" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Let's assume the TV's IP address is 10.0.0.100, and the IP of the laptop is
+10.0.0.5. With the HTTP server running, this tells VLC on the TV to play the
+movie:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="gp"&gt;$ &lt;/span&gt;adb&lt;span class="w"&gt; &lt;/span&gt;connect&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="m"&gt;10&lt;/span&gt;.0.0.100:5555
+&lt;span class="gp"&gt;$ &lt;/span&gt;adb&lt;span class="w"&gt; &lt;/span&gt;shell&lt;span class="w"&gt; &lt;/span&gt;am&lt;span class="w"&gt; &lt;/span&gt;start&lt;span class="w"&gt; &lt;/span&gt;-n&lt;span class="w"&gt; &lt;/span&gt;org.videolan.vlc/.gui.video.VideoPlayerActivity&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="se"&gt;\&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;-a&lt;span class="w"&gt; &lt;/span&gt;android.intent.action.VIEW&lt;span class="w"&gt; &lt;/span&gt;-d&lt;span class="w"&gt; &lt;/span&gt;http://10.0.0.5:8099
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;h2 id="subtitles"&gt;Subtitles&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#subtitles" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;If you want subtitles, VLC accepts a &lt;code&gt;subtitles_location&lt;/code&gt; extra, but it wants a
+path on the TV: a URL pointing to the laptop is just ignored. So copy the
+&lt;code&gt;.srt&lt;/code&gt; file to the TV first:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="gp"&gt;$ &lt;/span&gt;adb&lt;span class="w"&gt; &lt;/span&gt;push&lt;span class="w"&gt; &lt;/span&gt;movie.srt&lt;span class="w"&gt; &lt;/span&gt;/sdcard/Download/movie.srt
+&lt;span class="gp"&gt;$ &lt;/span&gt;adb&lt;span class="w"&gt; &lt;/span&gt;shell&lt;span class="w"&gt; &lt;/span&gt;am&lt;span class="w"&gt; &lt;/span&gt;start&lt;span class="w"&gt; &lt;/span&gt;-n&lt;span class="w"&gt; &lt;/span&gt;org.videolan.vlc/.gui.video.VideoPlayerActivity&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="se"&gt;\&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;-a&lt;span class="w"&gt; &lt;/span&gt;android.intent.action.VIEW&lt;span class="w"&gt; &lt;/span&gt;-d&lt;span class="w"&gt; &lt;/span&gt;http://10.0.0.5:8099/movie.mkv&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="se"&gt;\&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;--es&lt;span class="w"&gt; &lt;/span&gt;subtitles_location&lt;span class="w"&gt; &lt;/span&gt;/sdcard/Download/movie.srt
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;h2 id="putting-it-all-together"&gt;Putting it all together&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#putting-it-all-together" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;I turned all of this into a single script. It finds the laptop's IP on the TV's
+network, starts the HTTP server, copies the subtitles to the TV if there's an
+&lt;code&gt;.srt&lt;/code&gt; file with the same name, and starts VLC. On &lt;code&gt;Ctrl+C&lt;/code&gt; it stops VLC and
+deletes the subtitles from the TV:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="c1"&gt;# tvplay.py&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;os&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;re&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;shlex&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;shutil&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;signal&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;socket&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;subprocess&lt;/span&gt;
+&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;sys&lt;/span&gt;
+&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;http.server&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;BaseHTTPRequestHandler&lt;/span&gt;
+&lt;span class="kn"&gt;from&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nn"&gt;http.server&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;ThreadingHTTPServer&lt;/span&gt;
+&lt;span class="n"&gt;TV_IP&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;10.0.0.100&amp;quot;&lt;/span&gt;  &lt;span class="c1"&gt;# &amp;lt;--- CHANGE THIS&lt;/span&gt;
+&lt;span class="n"&gt;PORT&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="mi"&gt;8099&lt;/span&gt;
+&lt;span class="n"&gt;TV_SRT&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;/sdcard/Download/tvplay.srt&amp;quot;&lt;/span&gt;
+&lt;span class="n"&gt;VLC&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;org.videolan.vlc&amp;quot;&lt;/span&gt;
+&lt;span class="n"&gt;FILE&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;os&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;abspath&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;sys&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;argv&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;])&lt;/span&gt;
+&lt;span class="n"&gt;FSIZE&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;os&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;getsize&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;FILE&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="k"&gt;class&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Handler&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;BaseHTTPRequestHandler&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+    &lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;do_GET&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+        &lt;span class="n"&gt;m&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;re&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;match&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="sa"&gt;r&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;bytes=(\d+)-&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;headers&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;get&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Range&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+        &lt;span class="n"&gt;start&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="nb"&gt;int&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;m&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;])&lt;/span&gt; &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="n"&gt;m&lt;/span&gt; &lt;span class="k"&gt;else&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;send_response&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="mi"&gt;206&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;send_header&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Content-Range&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;bytes &lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;start&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;-&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;FSIZE&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;/&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;FSIZE&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;send_header&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Content-Length&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="nb"&gt;str&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;FSIZE&lt;/span&gt; &lt;span class="o"&gt;-&lt;/span&gt; &lt;span class="n"&gt;start&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+        &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;end_headers&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+        &lt;span class="k"&gt;with&lt;/span&gt; &lt;span class="nb"&gt;open&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;FILE&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;rb&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt; &lt;span class="k"&gt;as&lt;/span&gt; &lt;span class="n"&gt;f&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+            &lt;span class="n"&gt;f&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;seek&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;start&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+            &lt;span class="k"&gt;try&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+                &lt;span class="n"&gt;shutil&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;copyfileobj&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;f&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="bp"&gt;self&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;wfile&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+            &lt;span class="k"&gt;except&lt;/span&gt; &lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="ne"&gt;BrokenPipeError&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="ne"&gt;ConnectionResetError&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+                &lt;span class="k"&gt;pass&lt;/span&gt;  &lt;span class="c1"&gt;# VLC drops the connection on every seek&lt;/span&gt;
+&lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;adb&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="n"&gt;args&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+    &lt;span class="n"&gt;subprocess&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;run&lt;/span&gt;&lt;span class="p"&gt;([&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;adb&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="n"&gt;args&lt;/span&gt;&lt;span class="p"&gt;],&lt;/span&gt; &lt;span class="n"&gt;check&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="kc"&gt;True&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;laptop_ip&lt;/span&gt;&lt;span class="p"&gt;():&lt;/span&gt;  &lt;span class="c1"&gt;# the laptop's IP on the TV's network&lt;/span&gt;
+    &lt;span class="k"&gt;with&lt;/span&gt; &lt;span class="n"&gt;socket&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;socket&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;socket&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;AF_INET&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;socket&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;SOCK_DGRAM&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt; &lt;span class="k"&gt;as&lt;/span&gt; &lt;span class="n"&gt;s&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+        &lt;span class="n"&gt;s&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;connect&lt;/span&gt;&lt;span class="p"&gt;((&lt;/span&gt;&lt;span class="n"&gt;TV_IP&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="mi"&gt;9&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+        &lt;span class="k"&gt;return&lt;/span&gt; &lt;span class="n"&gt;s&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;getsockname&lt;/span&gt;&lt;span class="p"&gt;()[&lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
+&lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;main&lt;/span&gt;&lt;span class="p"&gt;():&lt;/span&gt;
+    &lt;span class="n"&gt;ip&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;laptop_ip&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+    &lt;span class="n"&gt;server&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;ThreadingHTTPServer&lt;/span&gt;&lt;span class="p"&gt;((&lt;/span&gt;&lt;span class="n"&gt;ip&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;PORT&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt; &lt;span class="n"&gt;Handler&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+    &lt;span class="n"&gt;url&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;http://&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;ip&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;PORT&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;/&amp;quot;&lt;/span&gt;
+    &lt;span class="n"&gt;adb&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;connect&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;TV_IP&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;:5555&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+    &lt;span class="n"&gt;cmd&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;am&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;start&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;-n&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;VLC&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;/.gui.video.VideoPlayerActivity&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
+    &lt;span class="n"&gt;cmd&lt;/span&gt; &lt;span class="o"&gt;+=&lt;/span&gt; &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;-a&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;android.intent.action.VIEW&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;-d&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;url&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
+    &lt;span class="n"&gt;srt&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;os&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;splitext&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;FILE&lt;/span&gt;&lt;span class="p"&gt;)[&lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt; &lt;span class="o"&gt;+&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;.srt&amp;quot;&lt;/span&gt;
+    &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="n"&gt;os&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;isfile&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;srt&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;  &lt;span class="c1"&gt;# push subtitles&lt;/span&gt;
+        &lt;span class="n"&gt;adb&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;push&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;srt&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;TV_SRT&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="n"&gt;cmd&lt;/span&gt; &lt;span class="o"&gt;+=&lt;/span&gt; &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;--es&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;subtitles_location&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;TV_SRT&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
+    &lt;span class="n"&gt;adb&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;shell&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;shlex&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;join&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;cmd&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;  &lt;span class="c1"&gt;# start VLC on the tv&lt;/span&gt;
+    &lt;span class="nb"&gt;print&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;playing &lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;FILE&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;, Ctrl+C to stop&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+    &lt;span class="c1"&gt;# closing the terminal window sends SIGHUP&lt;/span&gt;
+    &lt;span class="n"&gt;signal&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;signal&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;signal&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;SIGHUP&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="k"&gt;lambda&lt;/span&gt; &lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="n"&gt;_&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="n"&gt;sys&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;exit&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+    &lt;span class="k"&gt;try&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+        &lt;span class="n"&gt;server&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;serve_forever&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+    &lt;span class="k"&gt;except&lt;/span&gt; &lt;span class="ne"&gt;KeyboardInterrupt&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+        &lt;span class="k"&gt;pass&lt;/span&gt;
+    &lt;span class="k"&gt;finally&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+        &lt;span class="n"&gt;adb&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;shell&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;am force-stop &lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;VLC&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+        &lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="n"&gt;os&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;isfile&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;srt&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+            &lt;span class="n"&gt;adb&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;shell&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="sa"&gt;f&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;rm &lt;/span&gt;&lt;span class="si"&gt;{&lt;/span&gt;&lt;span class="n"&gt;TV_SRT&lt;/span&gt;&lt;span class="si"&gt;}&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="k"&gt;if&lt;/span&gt; &lt;span class="vm"&gt;__name__&lt;/span&gt; &lt;span class="o"&gt;==&lt;/span&gt; &lt;span class="s2"&gt;&amp;quot;__main__&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+    &lt;span class="n"&gt;main&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Save it as &lt;code&gt;~/bin/tvplay.py&lt;/code&gt; and run it with:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="gp"&gt;$ &lt;/span&gt;python3&lt;span class="w"&gt; &lt;/span&gt;~/bin/tvplay.py&lt;span class="w"&gt; &lt;/span&gt;movie.mkv
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;h2 id="dolphin-right-click-menu"&gt;Dolphin right-click menu&lt;a class="headerlink" href="https://gmpy.dev/feeds/atom.tag.python.xml#dolphin-right-click-menu" title="Permalink to this headline"&gt;¶&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Since I use KDE, I also added a "Play on TV" entry to Dolphin's right-click
+menu for video files. Save this as
+&lt;code&gt;~/.local/share/kio/servicemenus/tvplay.desktop&lt;/code&gt;, and make it executable
+(&lt;code&gt;chmod +x&lt;/code&gt;), otherwise Dolphin
+&lt;a href="https://develop.kde.org/docs/apps/dolphin/service-menus/"&gt;ignores it&lt;/a&gt;:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="k"&gt;[Desktop Entry]&lt;/span&gt;
+&lt;span class="na"&gt;Type&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;Service&lt;/span&gt;
+&lt;span class="na"&gt;MimeType&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;video/*&lt;/span&gt;&lt;span class="c1"&gt;;&lt;/span&gt;
+&lt;span class="na"&gt;Actions&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;tvplay&lt;/span&gt;&lt;span class="c1"&gt;;&lt;/span&gt;
+&lt;span class="na"&gt;X-KDE-Priority&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;TopLevel&lt;/span&gt;
+&lt;span class="k"&gt;[Desktop Action tvplay]&lt;/span&gt;
+&lt;span class="na"&gt;Name&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;Play on TV&lt;/span&gt;
+&lt;span class="na"&gt;Icon&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;video-television&lt;/span&gt;
+&lt;span class="na"&gt;Exec&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="s"&gt;konsole -e bash -c 'python3 ~/bin/tvplay.py &amp;quot;$1&amp;quot; || read -rp &amp;quot;press Enter to close&amp;quot;' _ %f&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;It opens a terminal window running the script: hit &lt;code&gt;Ctrl+C&lt;/code&gt; in it to stop the
+movie.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Dolphin Play on TV" src="https://gmpy.dev/images/dolphin-play-on-tv.webp" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">68ba5395e9f1d34c90660d6f254d7dce8674c3045efd9be9f0f9c2c6ab46e0eb</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Ned Batchelder: How coverage.py is going - Planet Python</title>
       <link>https://nedbatchelder.com/blog/202612/how_coveragepy_is_going</link>
@@ -56,6 +230,27 @@ anything new or unique in this post. I&amp;#8217;m just venting and letting you 
 I personally stand.&lt;/p&gt;</description>
       <guid isPermaLink="false">60c13464f7418268c55aed009fb5d703f5abb0c7b3ae5f2f76940d391a8c99c7</guid>
       <pubDate>Mon, 14 Dec 2026 12:31:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Comparing timezone-aware and naive datetimes in Python - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/</link>
+      <description>&lt;img alt="Comparing timezone-aware and naive datetimes in Python" class="wp-image-19669" height="479" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-14.png" width="1000" /&gt;
+&lt;p class="wp-block-paragraph"&gt;Can you compare tz-aware and naive datetimes in Python?&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;Comparing with == returns False. But &amp;lt; and &amp;gt; raise an exception.&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;tz = ZoneInfo('America/New_York')
+dt1 = datetime(2026, 12, 14, 13, 45, 10)
+dt2 = datetime(2026, 12, 14, 13, 45, 10, tzinfo=tz)
+dt1 == dt2 # False&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/14/comparing-timezone-aware-and-naive-datetimes-in-python/"&gt;Comparing timezone-aware and naive datetimes in Python&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c188c045206bdc26501f0a09d033d107169e3a08f499fdaed576f3e0a458a701</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python Insider: Stable ABI for Free-Threaded Builds - Planet Python</title>
+      <link>https://blog.python.org/2026/12/abi3t/</link>
+      <description/>
+      <guid isPermaLink="false">a8a8ee27ba2a422d28d37051094d15a7a1d0d9042c5e93a2387ccf9e23227ae9</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Mike C. Fletcher: Semi-Procedural Cars - Planet Python</title>
@@ -180,6 +375,19 @@ print(f"Available: {stock.available}")&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</des
 &lt;p&gt;Install with `uv add PyOpenGL` or `pip install PyOpenGL` for your project.&lt;/p&gt;</description>
       <guid isPermaLink="false">b038afdb83657158f92a4a990ff1b9792441b7da5002394875dae491617cc8ab</guid>
       <pubDate>Sun, 13 Dec 2026 15:13:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Python datetime fold: Resolving ambiguous times at DST fall back - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/</link>
+      <description>&lt;img alt="Python datetime fold: Resolving ambiguous times at DST fall back" class="wp-image-19664" height="357" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-13.png" width="1000" /&gt;
+&lt;p class="wp-block-paragraph"&gt;It&amp;#8217;s 1:30 a.m. in NYC on Nov 1, 2026. How does Python know if it&amp;#8217;s EST or EDT?&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;tz = ZoneInfo('America/New_York')
+datetime(2026, 11, 1, 1, 30, tzinfo=tz).tzname() # EDT&lt;/code&gt;&lt;/pre&gt;
+&lt;p class="wp-block-paragraph"&gt;Use fold=1, for EST (after &amp;#8220;fall back&amp;#8221;):&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;datetime(2026, 11, 1, 1, 30, fold=1, tzinfo=tz).tzname() # EST&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/13/python-datetime-fold-resolving-ambiguous-times-at-dst-fall-back/"&gt;Python datetime fold: Resolving ambiguous times at DST fall back&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">f5f32c8bd9f97b31a66f7f9dbbdc80248502fe181ebb8a0d0f60eddf60c236b7</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Armin Ronacher: A Language For Nobody - Planet Python</title>
@@ -17618,223 +17826,6 @@ straightforward while unlocking significantly faster execution.&lt;/p&gt;
 &lt;p&gt;Licensed under the MIT or Apache-2.0 License.&lt;/p&gt;</description>
       <guid isPermaLink="false">b9a3feffe4a07b7b58bf1cc45d9bf73b0e8a50b3a758090912efe933d56429c0</guid>
       <pubDate>Wed, 16 Sep 2026 07:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Python += calls __add__ and rebinds to a new object - Planet Python</title>
-      <link>https://lernerpython.com/2026/09/15/python-calls-add-and-rebinds-to-a-new-object/</link>
-      <description>&lt;img alt="Python += calls __add__ and rebinds to a new object" class="wp-image-17713" height="948" src="https://lernerpython.com/wp-content/uploads/2026/09/2026-09-15.png" width="1369" /&gt;
-&lt;p class="wp-block-paragraph"&gt;If you invoke +=, Python can use __add__.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;MyClass implements __add__ (calling print for debugging):&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;m1 = MyClass(10)
-m2 = MyClass(20)
-m1 += m2  # prints "Now in MyClass.__add__"&lt;/code&gt;&lt;/pre&gt;
-&lt;p class="wp-block-paragraph"&gt;m1 now refers to a new object, and its repr is:&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;MyClass instance, vars(self)={&amp;#8216;x&amp;#8217;: 30}&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/15/python-calls-add-and-rebinds-to-a-new-object/"&gt;Python += calls __add__ and rebinds to a new object&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">14f11b12e2738c101d3ef6b37a3a7edf9a73ce90e70105b49d63d5d20a32c349</guid>
-      <pubDate>Tue, 15 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Python in operator: How __contains__ speeds up membership tests - Planet Python</title>
-      <link>https://lernerpython.com/2026/09/14/python-in-operator-how-contains-speeds-up-membership-tests/</link>
-      <description>&lt;img alt="Python in operator: How __contains__ speeds up membership tests" class="wp-image-17710" height="1358" src="https://lernerpython.com/wp-content/uploads/2026/09/2026-09-14.png" width="1973" /&gt;
-&lt;p class="wp-block-paragraph"&gt;How does the &amp;#8220;in&amp;#8221; operator work in Python?&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;&amp;#8211; If an object defines __contains__, then its (boolean) result is returned (coerced to bool).&lt;br /&gt;&amp;#8211; If not, then Python iterates over it with __iter__&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Can you find and return a result faster than __iter__? Then define __contains__.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/14/python-in-operator-how-contains-speeds-up-membership-tests/"&gt;Python in operator: How __contains__ speeds up membership tests&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">fedaaacf23a17b034b8d8a2787f0698f45acbef91ec5667e900cbf15a1e4283b</guid>
-      <pubDate>Mon, 14 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graham Dumpleton: Hands-on learning in the age of AI - Planet Python</title>
-      <link>https://grahamdumpleton.me/posts/2026/09/hands-on-learning-in-the-age-of-ai/</link>
-      <description>&lt;p&gt;At PyCon AU 2026 I gave a talk in the DevRel track titled &amp;quot;Hands-on learning in the age of AI&amp;quot;, with the subtitle &amp;quot;Are developer workshops still relevant?&amp;quot;. The &lt;a href="https://www.youtube.com/watch?v=jsHTcAAVta8"&gt;video&lt;/a&gt; is now up on YouTube if you want to watch it. What follows is the main points I was trying to make, along with something the talk didn't cover.&lt;/p&gt;
-&lt;p&gt;That something is that a couple of weeks or so after giving the talk, I released &lt;a href="https://grahamdumpleton.me/posts/2026/09/trying-out-wrapture/"&gt;24 free workshops for wrapture&lt;/a&gt; which anyone can run in their browser. If you watch the talk you will notice I spent the last part of it explaining why that sort of workshop is the kind most under threat from AI. I don't think the two are in conflict in this case, but it takes some explaining, so I will get to it at the end.&lt;/p&gt;
-&lt;p&gt;For most of the time I have worked on mod_wsgi and wrapt, the bulk of my effort didn't go into writing code. It went into answering the same questions over and over on mailing lists, Stack Overflow and GitHub issues. Every one of those now gets answered in seconds by an AI, and a lot of the answers it gives are probably mine, since it has read everything I ever wrote. The loss of that contact with the people using what you build is a separate topic though, and not what the talk was about. I touched on it in &lt;a href="https://grahamdumpleton.me/posts/2026/02/developer-advocacy-in-2026/"&gt;Developer Advocacy in 2026&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Where AI does a better job&lt;/h2&gt;
-&lt;p&gt;Before making any case for workshops, I wanted to be straight about the things AI simply does better than we do, because some of us are still putting effort into content where our time would be better spent elsewhere.&lt;/p&gt;
-&lt;p&gt;The tutorial that walks you through configuring something, the getting-started guide, the blog post that takes you through a setup step by step. I don't think we should be writing those any more. An AI will give you the version for the release you are actually running, on your operating system, in the context of your own project, at two in the morning when there is nobody around to ask. Reference documentation still needs to exist, as that is what the AI learned from, but the walkthrough where the reader is a passive observer is done.&lt;/p&gt;
-&lt;p&gt;The thing is, explaining something clearly was never the hard part. Think about the last tutorial you read that was genuinely well written. Did you come away able to do it, or just confident that you could? Unless you sat down and worked through it, probably the second. Getting someone to actually do the thing, keeping them going when it breaks, and knowing which bit will confuse them before it does, that was always the hard part. AI has got dramatically better at the explaining, but that was the half we had already worked out.&lt;/p&gt;
-&lt;h2&gt;Why doing is different from reading&lt;/h2&gt;
-&lt;p&gt;So what does the doing actually give you? I argued three things, and that all three get more valuable as AI gets better, not less.&lt;/p&gt;
-&lt;p&gt;The first is that being wrong has to cost something. In a chat window, being wrong costs nothing. You ask, you get an answer, you nod, you move on, and half the time you never find out you were wrong at all. In a live environment, wrong means something is broken, and when something is broken you have to work out why, which means understanding what you actually did. Nobody gets paid to know the right answer. They get paid to work out why the thing in front of them isn't working, and you can't practise that by reading.&lt;/p&gt;
-&lt;p&gt;The second is that the struggle is the part that works. Think about something you genuinely know well, as opposed to something you have read about. My guess is you learned it because something went wrong and you had to sort it out. Nobody remembers the explanation that made sense at the time, but everybody remembers the bug that cost them a day. This is where it gets awkward, because an AI assistant exists to remove exactly that friction. That is the right thing when you are trying to get work done and the wrong thing when you are trying to learn, so the better these tools get at their job, the worse they are at teaching you anything.&lt;/p&gt;
-&lt;p&gt;The third is that you can't ask about what you don't know exists. An AI answers the question you asked, but it has no way of telling you about the thing you never thought to ask. Ask how to deploy your web application and you will get a good answer. What you won't get is a warning that your application isn't thread safe, because you didn't ask, and you had no reason to think you needed to. You find out in production six months later. In a workshop somebody else picked the steps, so you end up in front of the problem you would never have gone looking for.&lt;/p&gt;
-&lt;h2&gt;Where the work actually is&lt;/h2&gt;
-&lt;p&gt;That is the case for a workshop, meaning something people do rather than read. The catch is that plenty of people won't finish it, and when they don't, it is usually not the tooling that lost them.&lt;/p&gt;
-&lt;p&gt;People give up on workshops for four reasons. One is the environment. Something didn't install, the versions don't match, and twenty minutes in they have had enough. The other three are all content. The steps are too big a jump, they are told what to type but never why, or there is no way to tell whether what they just did actually worked. The environment problem can be solved with tooling. The other three, no platform will fix for you.&lt;/p&gt;
-&lt;p&gt;Step size is the one you can't feel, because you already know the answer. Write a step that says &amp;quot;now put it behind nginx&amp;quot; and to you that is one thing. For the person doing the workshop it is four. Install it, write a config file, work out why every redirect is coming back as http instead of https, and discover that &lt;code&gt;X-Forwarded-Proto&lt;/code&gt; exists, which nobody has ever told them about. That step looked reasonable when you wrote it and it looks reasonable now. The only way you find out is by watching somebody try it. It goes the other way too. If every step is trivial, people stop reading them, and when a step actually matters they have already learned not to pay attention.&lt;/p&gt;
-&lt;p&gt;How much to tell them is the second. Write &amp;quot;run this exact command&amp;quot; and they will run it, it will work, and they will learn nothing, because they were typing rather than thinking. Write &amp;quot;now configure the server for production&amp;quot; and you have lost everyone who doesn't already know what that means, which is everyone, or they wouldn't be doing your workshop. What works is in between. Give them the command, let it work, then ask them to change one thing and say what they think will happen. Start the server with four workers. Now set it to one worker, send two requests at the same time, and before you run it, what do you reckon happens? That question is the whole trick. If they are wrong they find out in about two seconds, and now they actually understand what a worker is, which no amount of me explaining would have achieved.&lt;/p&gt;
-&lt;p&gt;Verification is the third, and the one people underestimate. Picture someone on step three. They edit a config file and make a small typo. Everything still starts, nothing looks wrong, and they keep going. At step eight the login flow fails for no obvious reason. They didn't quit at step three when they made the mistake. They quit at step eight, when they can't work out what is wrong and have no way to go back and find it. The part that should bother you is that they don't conclude they made a typo. They conclude your workshop is broken. So after anything that could silently go wrong, have them verify it worked before they move on, and show them what the output should look like. It is not much work, and it is the difference between finishing and giving up.&lt;/p&gt;
-&lt;p&gt;All three of these are doing the same job. When a workshop is working there is a rhythm to it. Read a bit, do a bit, check it worked, move on. Everything above is in service of not breaking that rhythm.&lt;/p&gt;
-&lt;h2&gt;Give them somewhere to work&lt;/h2&gt;
-&lt;p&gt;The environment problem is the one where tooling does solve it. Everyone has been in the room where a third of the people still aren't running forty minutes in, and the ones who did get it working are bored. Worse than the lost time, you have no idea what state anyone is in, so everything I said about checking their work goes out the window.&lt;/p&gt;
-&lt;p&gt;The answer is to host it, so every person gets a browser tab with the environment already in it, the instructions beside the terminal rather than in a separate window, an editor and a console in the same place, and all of it running before they arrive. I work on &lt;a href="https://educates.dev"&gt;Educates&lt;/a&gt;, which is open source, but Killercoda, Strigo and Instruqt do this too, and the point is the category rather than the product. What matters is that everyone starts from the same place, which is what makes the checking possible at all.&lt;/p&gt;
-&lt;p&gt;Once you are hosting it, something more interesting opens up. You can hand someone an environment that is already broken and make them work out why, which is the only practical way to teach diagnosis, since if they build it themselves they only ever meet their own mistakes. You can start them at step seven with the first six already done, so the time goes on the part worth teaching. You can give them three services and a database with realistic data in it. The setup friction was never just a tax on the workshop. It was a limit on what the workshop could be about.&lt;/p&gt;
-&lt;h2&gt;Using AI to write it&lt;/h2&gt;
-&lt;p&gt;Yes, I see the irony. I spent the first part of the talk saying AI is why nobody needs our written walkthroughs, and I use AI to help write workshops. I don't think those are in conflict, but it pays to be specific about where it helps.&lt;/p&gt;
-&lt;p&gt;It is useful for getting a first draft down when the alternative is staring at an empty file, for generating variations on an exercise so you can pick the one that works, and for the tedious parts such as formatting, boilerplate and checking whether the commands you wrote three years ago still work. There is a pattern to that list. None of it requires knowing anything about the person who will do the workshop. All of it requires knowing the subject, because if you don't, you can't judge whether what comes back is right.&lt;/p&gt;
-&lt;p&gt;Where it falls down is exactly the three content problems, and for the same reason each time. It can't feel step size because, like you, it already knows the answer. It defaults to telling you exactly what to type because that is what documentation looks like, and documentation is what it learned from. It won't put checks in because the material it learned from doesn't have checks in it either. Some of that will change, since these tools move quickly, but the underlying cause doesn't. It has never watched anybody get stuck.&lt;/p&gt;
-&lt;p&gt;The way I think about it is that correct and teachable are different axes. AI is optimising for correct, meaning the commands work and the explanation is accurate. Teachable means paced for a real person who doesn't already know the answer, and nothing in how these tools are built is aiming at that. So let it draft, you shape it, and then you test it on an actual person. That third step is the one everyone skips and the only one that catches the problem, because the whole issue with AI-written material is that it reads fine. You can't catch it by rereading. You catch it by watching somebody try.&lt;/p&gt;
-&lt;h2&gt;Getting to the starting line&lt;/h2&gt;
-&lt;p&gt;Everything so far assumes that someone is already sitting in front of the workshop, ready to go. You can build the best workshop in the world and none of it matters if nobody starts it, and I think getting people to start is getting harder.&lt;/p&gt;
-&lt;p&gt;Workshops mostly get used in six situations. A conference booth, a conference workshop session, online and on demand, training at a customer site, a one-on-one demo for someone evaluating a product, and running it locally on their own machine. Sort those by why the person is there. At one end are the sales demo and the customer training, where there is a business reason behind attending, and that motivation doesn't disappear because AI got good. At the other end are online self-serve and the local download, where the only thing bringing someone is their own curiosity. Curiosity is exactly what a chat window satisfies, faster and for nothing. So the pressure isn't spread evenly. It is concentrated at the voluntary end.&lt;/p&gt;
-&lt;p&gt;That end has a second problem, which is that if you are an individual rather than a company, you have no way of telling anyone the workshop exists. The blogs that used to carry this sort of thing don't get read. The forums people used to hang around in have emptied out. Social media is so full of AI slop that anything real gets lost in it. Unless you already have a YouTube following, there is no route from &amp;quot;I made this&amp;quot; to &amp;quot;somebody knows about it&amp;quot;. If you work somewhere that can put money behind getting the word out, you can buy the reach an individual doesn't have. Which means these workshops don't stop existing. They end up belonging to whoever can pay to be found.&lt;/p&gt;
-&lt;p&gt;I don't know how that resolves, and this is what I have seen rather than anything I have measured, so I am not going to claim self-serve workshops are finished. But I think we have been asking the wrong question. It isn't &amp;quot;are workshops still relevant&amp;quot;. It is &amp;quot;relevant to somebody arriving how&amp;quot;.&lt;/p&gt;
-&lt;h2&gt;So why release 24 more&lt;/h2&gt;
-&lt;p&gt;Which brings me back to wrapture. As I described in &lt;a href="https://grahamdumpleton.me/posts/2026/09/trying-out-wrapture/"&gt;Trying out wrapture&lt;/a&gt;, there are now &lt;a href="https://github.com/GrahamDumpleton/wrapture-workshops"&gt;24 workshops&lt;/a&gt; which run in JupyterLab on &lt;a href="https://mybinder.org/v2/gh/GrahamDumpleton/wrapture-workshops/main?urlpath=lab"&gt;mybinder&lt;/a&gt;. Free, self-serve, click a link and start. That is precisely the end of the spectrum I just said is in trouble.&lt;/p&gt;
-&lt;p&gt;The difference is that wrapture is barely a month old. It isn't in any model's training data. Ask an AI how to use it and you will get either an admission that it doesn't know, or something confidently made up. The only way to get useful help from an AI is to deliberately feed it the documentation first, which you can do, since ReadTheDocs makes the complete wrapture documentation available as a &lt;a href="https://wrapture.readthedocs.io/_/downloads/en/latest/pdf/"&gt;single PDF&lt;/a&gt;. Short of that, the workshops are competing with a chat window that can't actually answer the question. That window will close as the models catch up, but it is open today, and while it is open a workshop is still the best way to learn wrapture by doing rather than by reading.&lt;/p&gt;
-&lt;p&gt;The other difference is one I glossed over in the talk. The AI will need material like these workshops to learn from. Whatever it can tell people about wrapture next year will be drawn in part from these posts and workshops, so even on the pessimistic reading, the effort isn't wasted. The value just shows up somewhere other than in people doing the workshops. That is a strange thing to be building for, but it is where things are.&lt;/p&gt;
-&lt;p&gt;There is a third reason as well, which is that creating the workshops was a way of further exploring how effective AI can be at producing hands-on material. I said in the talk that it fails at step size, at setting problems rather than regurgitating the documentation, and at adding verification, because it has never watched anybody get stuck. The question I wanted to test is whether it can be guided well enough to get those three right anyway. Whether that means being explicit about how big each step should be, insisting on the change one thing and predict what happens pattern, and requiring a check after anything that can silently go wrong. The wrapture workshops are the result of trying that, and by my own argument I can't yet say how well it worked, since the only way to find out is to watch people do them.&lt;/p&gt;
-&lt;p&gt;The discovery problem, this time, got partly solved by luck. Simon Willison wrote about wrapture &lt;a href="https://simonwillison.net/2026/Sep/11/wrapture/"&gt;twice&lt;/a&gt;, the Python Bytes podcast &lt;a href="https://www.youtube.com/live/4AUE4ewgN38?t=844"&gt;covered it&lt;/a&gt;, and the stars on GitHub jumped. That is the reach I said an individual doesn't have, borrowed rather than bought. Without it the workshops would most likely have sat there unnoticed.&lt;/p&gt;
-&lt;p&gt;What remains is the problem I have no solution for. Even when people know a workshop exists, sitting down and working through one is now seen as a chore next to asking an AI or watching a YouTube video. People have become accustomed to getting the answer without the doing. You do what you can. If people don't want to make use of what you provide, there isn't much more you can do about it.&lt;/p&gt;
-&lt;h2&gt;Four things to take away&lt;/h2&gt;
-&lt;p&gt;Reading and doing are different things. That hasn't changed, and it is the part AI hasn't touched. Three of the four reasons people give up are about your content rather than your tooling, and no platform fixes those. AI will make your content correct but it won't make it teachable, and that is still you. And know which channel you are building for, because whether workshops are still relevant turns out to depend entirely on who is sitting down and why they are there.&lt;/p&gt;</description>
-      <guid isPermaLink="false">10b8305fdf413f42d32a32e3e5f5dcf8cbb60346bbddcc997060830d8786e59c</guid>
-      <pubDate>Mon, 14 Sep 2026 01:39:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Armin Ronacher: Interpreting Pangram - Planet Python</title>
-      <link>https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/</link>
-      <description>&lt;p&gt;Yesterday David Sacks &lt;a href="https://x.com/DavidSacks/status/2098973625252708460"&gt;wrote a
-tweet&lt;/a&gt; and within a few
-minutes people did, what they usually do, and they asked Pangram if it was AI.
-And Pangram said it&amp;#8217;s &lt;a href="https://www.pangram.com/history/a6f16402-f194-4cc7-8315-ae8caeffbb67?ucc=c1me1lFm6Pf"&gt;entirely AI
-generated&lt;/a&gt;.
-To which David replied that these AI detectors &lt;a href="https://x.com/DavidSacks/status/2099040321351106807?s=20"&gt;are
-bogus&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Now Pangram has a pretty low false positive rate, but if you have ever used an
-LLM as a writing assitant, you will have probably noticed that it claims your
-posts 100% AI, even though you don&amp;#8217;t &lt;em&gt;feel&lt;/em&gt; like they are.&lt;/p&gt;
-&lt;p&gt;Pangram itself is a trained model, that attempts to detect segments of text as
-being definitely human, definitely AI and a mixture of the two.  If you want to
-know how it works, &lt;a href="https://arxiv.org/abs/2607.27183"&gt;they published a paper&lt;/a&gt;.
-The short summary is that they are manufacturing its own training data by
-starting from collections of known human authored text.  An LLM is then tasked
-to understand the text and write a fresh new text on the same topic.  They also
-let the LLM perform partial edits on that original human text and through that
-they can pick up on these co-authored details.  Pangram claims their model to
-have rates of 0.0041% false AI accusations and 0.34% missed AI text.&lt;/p&gt;
-&lt;p&gt;So now that we know this I figured it might be fun to have an LLM re-create
-David&amp;#8217;s tweet.  I first came up with a prompt.  And when I say I came up with
-that prompt I in fact used an LLM to propose to me from that tweet what I might
-want to say for the structure.  I&amp;#8217;m sure if you ask Pangram about if the above
-text is AI, it will probably say so, but that&amp;#8217;s not really the point.  The point
-is that I then used Opus 5 to generate a text which reads entirely AI generated.&lt;/p&gt;
-&lt;p&gt;If you are curious, this is the prompt I used:&lt;/p&gt;
-Original prompt to generate a David Sacks like tweet
-&lt;blockquote&gt;
-&lt;p&gt;Please write an 8 paragraph tweet about &amp;#8220;Pacing the Frontier&amp;#8221;, not longer than 350 words.&lt;/p&gt;
-&lt;p&gt;Context of this tweet is this post by Dario:
-&lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier"&gt;https://darioamodei.com/post/we-must-pace-the-frontier&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;And this tweet by Sam Altman: &amp;#8220;I agree with Dario that we need to pace
-the frontier. This has been a primary topic of discussions we&amp;#8217;ve had at OpenAI
-in recent weeks.&lt;/p&gt;
-&lt;p&gt;Committing to having independent evaluators with employee-like access is a
-great idea, and we will do the same. We&amp;#8217;ll have more to share soon.&amp;#8221;&lt;/p&gt;
-&lt;p&gt;Structure for the post:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Open with a concession: Note that Dario (&amp;#8220;We Must Pace the Frontier&amp;#8221;) and Sam Altman both want to slow down at the frontier. Say &amp;#8220;go ahead&amp;#8221; which reads as a surprising response.&lt;/li&gt;
-&lt;li&gt;Establish they own the frontier: Argue OpenAI and Anthropic hold a duopoly on frontier intelligence by all kind of metrics (market share, capability, revenue etc.) and that they themselves claim the lead is widening via RSI.&lt;/li&gt;
-&lt;li&gt;Concede you can&amp;#8217;t see their unreleased models, so if those are scary, being responsible is their call.&lt;/li&gt;
-&lt;li&gt;Follow with a list of a rapid-fire paragraph (&amp;#8220;stop pretending&amp;#8221;) rejecting the asks from Dario&amp;#8217;s post.&lt;/li&gt;
-&lt;li&gt;Name the commercial self-interest (Slowing down isn&amp;#8217;t purely altruistic)&lt;/li&gt;
-&lt;li&gt;Close with the challenge that pacing buys room for a smarter regulatory debate than Bernie Sanders &amp;#8220;shut it all down&amp;#8221;. Say something about China and Open Weight models.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;The text that Opus 5 then wrote, was this one:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Dario published &amp;#8220;We Must Pace the Frontier.&amp;#8221; Sam agreed, and said OpenAI will
-also commit to independent evaluators with employee-like access. My response is
-not the one they expect: go ahead. Please do.&lt;/p&gt;
-&lt;p&gt;Because you two &lt;em&gt;are&lt;/em&gt; the frontier. OpenAI and Anthropic hold a duopoly on
-frontier intelligence by every metric anyone actually uses: capability, revenue,
-enterprise share, developer mindshare. And you both keep telling us the lead is
-widening, that models are starting to improve models. If that&amp;#8217;s true, pacing
-costs you a quarter you can reclaim whenever you like.&lt;/p&gt;
-&lt;p&gt;I also can&amp;#8217;t see your unreleased checkpoints. If what&amp;#8217;s sitting behind the
-curtain genuinely scares the people who trained it, then slowing down is your
-call to make, and the right one. I&amp;#8217;m not going to second-guess a risk assessment
-I have no access to.&lt;/p&gt;
-&lt;p&gt;But stop pretending the rest of us are the problem. Stop pretending this is a
-collective action failure in which a handful of startups are the defectors.&lt;/p&gt;
-&lt;p&gt;Stop pretending open weights are the dangerous frontier while the two of you
-ship the most capable model in the world every few months. Stop pretending
-third-party evals require new law, when you both just committed to them
-voluntarily, in public, on a blog.&lt;/p&gt;
-&lt;p&gt;And stop pretending it&amp;#8217;s purely altruism. Pacing the frontier is also margin
-repair. It slows the price war, stabilizes the capex story, stretches
-depreciation schedules across a longer product cycle, and makes life
-considerably harder for fast followers who survive by distilling whatever you
-shipped last month. Safety and self-interest are pointing the same direction
-here. That&amp;#8217;s worth saying out loud.&lt;/p&gt;
-&lt;p&gt;Still, the upside is real. Pacing buys room for a smarter regulatory debate than
-the one on offer, where the loudest alternative is Bernie Sanders&amp;#8217; &amp;#8220;shut it all
-down.&amp;#8221; That&amp;#8217;s a slogan, not policy. Meanwhile China keeps shipping competitive
-open weights, and any rule that binds two American labs while the rest of the
-world downloads its capability for free isn&amp;#8217;t safety, it&amp;#8217;s theater with a very
-expensive ticket price.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;And well, Pangram agrees &lt;a href="https://www.pangram.com/history/6c189841-c4e3-4dfe-b3e7-0db39a183ef1"&gt;that this is 100%
-AI&lt;/a&gt;.  So
-far, so uninteresting.  It does read &lt;em&gt;somewhat&lt;/em&gt; like David&amp;#8217;s tweet, but obviously
-not entirely.  Given that the original prompt does not have enough information to
-re-create the tweet entirely you would expect some divergences.&lt;/p&gt;
-&lt;p&gt;The actual thing that interests me is if you can take this output at all, and
-then rewrite it from scratch, but by sticking to the general structure and
-ideas.  Will Pangram give us a AI or human rating?&lt;/p&gt;
-&lt;p&gt;I read the generated text.  Then I read each paragraph and decided to rewrite
-and rephrase it without an LLM.  According to some similarity checkers, they the
-final texts are 50% similar which seems about right.  But strictly speaking, not
-a single sentence is the same.  Here is the 100% human rewritten text of the
-above one.  No LLM was used to write it, but an LLM was used to fix up typos in
-the end.  That from my experience really does nothing to tick off an LLM
-detector.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Dario has written &amp;#8220;We Must Pace the Frontier,&amp;#8221; and Sam from OpenAI has agreed.
-My response might surprise people: go ahead, please.&lt;/p&gt;
-&lt;p&gt;You two are the frontier!  Your companies, OpenAI and Anthropic, are at the
-frontier by all metrics: revenue, developer mindshare, adoption, capabilities.
-And yet you both claim that your lead is widening as a result of recursive
-self-improvement as models are improving models.  You currently are the
-duopoly of self-improving models!&lt;/p&gt;
-&lt;p&gt;I am unable to see what unreleased models you have.  When what you have behind
-those doors really scares your folks, then you should slow down.  I&amp;#8217;m not going
-to tell you otherwise and I support you.&lt;/p&gt;
-&lt;p&gt;But please don&amp;#8217;t pretend we are the problem.  Stop pretending you need our
-permission.  Stop pretending this is all a collective issue when in reality this
-is all on you.  Stop pretending open weights are the problem here.  Stop
-pretending pulling third-party evaluators in requires lawmaker involvement.  And
-for the love of all the good things in the world: stop pretending this is all
-about altruism.&lt;/p&gt;
-&lt;p&gt;Pacing the frontier is also about your margins, and it makes it harder for fast
-followers.  And it patches up your capex story and has the potential for slowing
-down the price war ahead of the IPOs.&lt;/p&gt;
-&lt;p&gt;But yes: pacing might give us the space for a better debate than Bernie Sanders&amp;#8217;
-&amp;#8220;shut it all down.&amp;#8221;  There is no policy there.  And while we&amp;#8217;re having fights at
-home, China will keep shipping competitive open-weight models and won&amp;#8217;t adhere
-to any American agreements.&lt;/p&gt;
-&lt;p&gt;This is all regulatory capture hiding behind a safety debate, and the rest of
-the world is watching.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;So what does it say?  Well this text too comes back as &lt;a href="https://www.pangram.com/history/9106f398-e1c3-406b-bea5-127f230dfc03"&gt;100%
-slop&lt;/a&gt;.
-And it does not surprise me all that much.  I have generally noticed that if you
-rely on an LLM to give your text structure, it will score badly on Pangram even
-if you do plenty of edits over it.  In fact, it&amp;#8217;s quite unlikely you&amp;#8217;re going to
-get a post that starts out as slop into a structure that will make it appear
-that it&amp;#8217;s not.&lt;/p&gt;
-&lt;p&gt;I came to quite appreciate the existance of Pangram because at the very least it
-has made me quite aware of some of the effects that using LLMs for writing blog
-posts has.  This blog has been AI supported for about two years (as you can see
-from the &lt;a href="https://lucumr.pocoo.org/ai-transparency/"&gt;AI transparency&lt;/a&gt; link on the bottom but I did
-notice that I became both more reliant on those tools and that they have become
-much more aggressive editors and it gave me pause.&lt;/p&gt;
-&lt;p&gt;Yet, I also think that plenty of people will find a &amp;#8220;100% AI&amp;#8221; rating misleading
-when in fact the author has done plenty of editing.  But maybe it&amp;#8217;s fair to have
-this to show up as entirely AI?&lt;/p&gt;</description>
-      <guid isPermaLink="false">4313b4a3d33b59f1032673c05befb926a9af09ca5f4f66d7ef4bf74d20eb1a4b</guid>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

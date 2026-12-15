@@ -5,7 +5,80 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 14:00:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:01:00 +0000</lastBuildDate>
+    <item>
+      <title>Skip Waiting for Toasted Bread with a 12 kW Toaster - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="487" src="https://hackaday.com/wp-content/uploads/2026/12/12kw_toaster_asgeir_arnevik_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to do their thing. Meanwhile you&amp;#8217;re just sitting there with hunger pains and boredom competing for attention. The obvious solution is thus to get rid of a lowly 800 Watt or so toaster and crank it all the way up to 12. Introducing &lt;a href="https://www.youtube.com/watch?v=GZvMxorQaM0" target="_blank"&gt;[Asgeir Arnevik]&amp;#8217;s 12 kW toaster&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This is actually the second prototype, with the first 10 kW prototype having some slight issues with sagging resistive heating coils, melting heat-resistant liner and control problems. This time around he wasn&amp;#8217;t going to take any chances, and used proper heat shield fabric, four 300 W water heater elements and a completely re-engineered control circuit.&lt;/p&gt;
+&lt;p&gt;Naturally, at 12 kW even a typical European outlet is going to struggle since they generally can provide up to about 3.5 kW. If you have a three-phase 400 VAC outlet near your breakfast table you&amp;#8217;re golden, though. Like toast.&lt;/p&gt;
+&lt;p&gt;With this setup [Asgeir] was able to make some toast in very little time as hoped, with the little asterisk that after a while things began to catch on fire. This was nothing that a brief cooldown in the Swedish snow couldn&amp;#8217;t fix, of course. Perhaps some more improvements are in order, but at least it&amp;#8217;s a fun way to spend the dark December days. Just keep some friends with fire extinguishers standing nearby in case the bread gets a bit too toasty.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434790"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">ac2da46df1fa156dbbdfb6ecb028919083273443420173d0f1c879dd0eed15e0</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Graphics on a 16×2 LCD - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The 16&amp;#215;2 character LCD, complete with I2C &amp;#8220;backpack&amp;#8221; that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The displays are a great way to easily add text output to your project, and are cheap enough that you can buy a couple and hold on to them for whenever you might need to quickly throw something together. We bet you&amp;#8217;ve got at least one of them in your parts bin right now.&lt;/p&gt;
+&lt;p&gt;But if you&amp;#8217;re looking for more than just basic text, they usually won&amp;#8217;t do you any good. That is, &lt;a href="https://github.com/tooltechgeek/1602_LCD_graphics/" target="_blank"&gt;unless you take a lesson from [tooltechgeek]&lt;/a&gt;. By using &amp;#8212; or perhaps abusing &amp;#8212; the custom character function of these displays, the sample CircuitPython code is able to create a field of chunky &amp;#8220;pixels&amp;#8221; that can be used to draw rudimentary shapes.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1434778" height="103" src="https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_detail.jpg?w=400" width="400" /&gt;&lt;/a&gt;While most of the time you&amp;#8217;d just be pushing strings of text out to these displays, their ability to display custom characters does allow you to create and display some basic icons. You may have seen this used to show things like directional arrows or a tiny battery indicator. The problem with this feature, other than the limited 5&amp;#215;8 pixel resolution available for each character, is that the display can only hold eight of them at a time. They&amp;#8217;re also the sort of thing you&amp;#8217;d load up during hardware initialization, rather than swapping out on the fly at runtime.&lt;/p&gt;
+&lt;p&gt;The approach [tooltechgeek] shows off here gets around that by creating a set of six custom characters, each representing two large &amp;#8220;pixels&amp;#8221; on the display. By strategically combining them, you get what&amp;#8217;s essentially a 4&amp;#215;16 graphical display which as you can see in the video below is capable of showing&amp;#8230;something. Admittedly you won&amp;#8217;t be drawing any pretty pictures with this method, but we imagine there are some clever applications for this technique. Some kind of music visualizer comes to mind.&lt;/p&gt;
+&lt;p&gt;We&amp;#8217;ve seen a similar technique used to &lt;a href="https://hackaday.com/2023/04/07/spice-up-the-humble-16x2-lcd-with-big-digits/"&gt;display large digits on one of these displays&lt;/a&gt;, and with a bit of imagination, &lt;a href="https://hackaday.com/2024/07/24/tiny-games-challenge-a-retro-racing-game-on-a-16x2-lcd/"&gt;eight tiny sprites are technically enough to pull off some basic games&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434772"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">8ca3980701117c86026839c1214e50d21dbdc54a8d48a5002ca3428189d995c2</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Telly Boy Makes Color TV On Any Microcontroller - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/color-tv-on-almost-any-microcontroller-tellyboy-part-one-d9kgsubcqdq-webm-shot0006.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Duke Dougal] has a vintage CRT problem. And having seen the work of luminary composite-video hackers [CNLohr] and [Bitluni], he knew that he had to dive into the color TV himself. The result is the &lt;a href="https://github.com/dukedougal/tellyboy" target="_blank"&gt;Telly Boy&lt;/a&gt; and two videos describing it. embedded below.&lt;/p&gt;
+&lt;p&gt;But Telly Boy is a dirty hack. Composite video signals encode the black-and-white part as relatively waveforms that raster across the screen, and the color component in the amplitude and phase of a much higher frequency waveform that&amp;#8217;s overlaid on top. So you&amp;#8217;d think that you&amp;#8217;d need a digital-to-analog converter (DAC) to go between the digital microcontroller and the TV set. Telly Boy says no, and just sends a straight digital stream fast enough that the relatively slow circuitry inside the TV &lt;em&gt;is&lt;/em&gt; the DAC, smoothing out the essentially one-bit stream like an &lt;a href="https://en.wikipedia.org/wiki/1-bit_DAC" target="_blank"&gt;unintentional delta-sigma converter&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This means that Telly Boy has essentially no parts, other than the microcontroller. Two wires, plus ground, send both video and audio to the TV. In the second video, he gets into the application-specific details of using the CH559 chip for this project. It has a fast LED peripheral, ideal for sending out a fast bitstream. It has a USB host capability, ideal for mounting USB thumbdrives. What it doesn&amp;#8217;t have is loads of memory, so there&amp;#8217;s a lot of talk about racing the beam and other workarounds in the second video.&lt;/p&gt;
+&lt;p&gt;All together, this is a lovely minimalist hack, a deep dive into composite video signals, and a look back at the history of hacker TV projects, which [Duke] thoughtfully put together in &lt;a href="https://crowdwave.github.io/tellyboypublicfiles/HistoryOfAnalogTVfromMicrocontrollers.pdf" target="_blank"&gt;this marvelous document of all of the hackers and methods that inspired him&lt;/a&gt;. (PDF, direct link.)&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434691"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">ff1674919cdb70b5e5eaf6d9b235227256c489e2650bb07eca4078ee280b7d4f</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Metallurgical Microscope with Auto Stage for Gigapixel Images - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="438" src="https://hackaday.com/wp-content/uploads/2026/12/metallurgical_microscope_auto-stage_electronupdate_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We&amp;#8217;ve seen quite a few IC die shots from [electronupdate], with now the exact microscope setup that he uses to create those shots covered in great detail &lt;a href="https://www.youtube.com/watch?v=seUbDtrY97Y" target="_blank"&gt;in a new video&lt;/a&gt;, including instructions on how to build your own gigapixel-capable progressive imaging system.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1434596 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/metallurgical_microscope_auto-stage_table_electronupdate_youtube.jpg?w=400" width="400" /&gt;This kind of metallurgical microscope with auto stage can take any die and take highly detailed images of a small section before moving the stage automatically to the next section to allow it to be imaged. All of these individual images are then stitched together into the large die shot that we can then zoom in and out of to our heart&amp;#8217;s content. While you can buy a commercial option for this, you can also pop onto certain popular e-commerce sites and get parts for much cheaper, just with some assembly required.&lt;/p&gt;
+&lt;p&gt;Some of the elements are 3D printed, with [electronupdate] having made the &lt;a href="https://www.thingiverse.com/thing:7450355" target="_blank"&gt;models available&lt;/a&gt; on Thingiverse. When it comes to the specific type of microscope and appropriate objectives, you need to have a metallurgical microscope as these are optimized for this kind of imaging, while the used objects (LMPlan type) need to have as little distortion as possible to not mess with the image stitching process.&lt;/p&gt;
+&lt;p&gt;Throughout the video the whole parts selection process is explained, based around a $181 handheld metallurgical microscope off AliExpress, which is then equipped with suitable objectives and a camera. Linear stage actuator tables can similarly be purchased with ease. After adding the 3D printed elements there is are still the controlling electronics, which uses stepper motor controllers that are controlled by the Arduino board whose USB port controls the imaging software on the PC.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434254"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">02683e1bcfe48173e3f1dcbf5533562ac5c05346d52fd1279b3c6d18bee58bcc</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your Atari ST Can Now Speak MeshCore - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/mega-st-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As far as LoRa mesh protocols go, MeshCore is quietly establishing itself as a solid competitor to its Meshtastic rival. All you need is a companion device, usually a small microcontroller with the MeshCore firmware and a LoRa interface, and a computer to connect it to. For most users that &amp;#8220;computer&amp;#8221; happens to be a smartphone and the connection is established over Bluetooth, but of course it doesn&amp;#8217;t have to be. [The Louie] is proving that MeshCore isn&amp;#8217;t just for new computers, with &lt;a href="https://github.com/the-louie/MeSTalk" target="_blank"&gt;a chat client that runs on the Atari Mega STE&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/meshtalk_detail.png" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1434647" height="254" src="https://hackaday.com/wp-content/uploads/2026/12/meshtalk_detail.png?w=400" width="400" /&gt;&lt;/a&gt;Of course, the ST came out some years before Bluetooth made an appearance, but the useful thing about a MeshCore companion is that underneath the modern local wireless connection is a simple old-fashioned serial port. Thus the ST simply has a MAX232 level converter on a board plugged into its serial port, and the relevant wiring to the companion. Meanwhile the software side of the equation, made to work in the style of an older IRC client, eschews fashionable new development languages for C.&lt;/p&gt;
+&lt;p&gt;We don&amp;#8217;t know how many people will pull out their ST for this, but it&amp;#8217;s very cool indeed that you can. Maybe it&amp;#8217;ll remind people with other retrocomputers that they can do the same thing.&lt;/p&gt;
+&lt;p&gt;Meanwhile, &lt;a href="https://hackaday.com/2026/07/17/the-bornhack-2026-cyber-aegg-is-a-badge-with-a-life-afterwards/"&gt;the MeshCore companion on the Hackaday bench is also an event badge&lt;/a&gt;.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Header: Adam Podstawczyński, &lt;a href="https://commons.wikimedia.org/wiki/File:Atari_Mega_ST_1.jpg" target="_blank"&gt;CC BY 4.0&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">4e0843135f49caabf9935fb773effca8a395fd716c9fa756af7da33b58aa6925</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>An RCA DR2010 Numitron Clock - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/numitron-clock.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1434568 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/numitron-boxes.jpg?w=400" width="400" /&gt;While Nixie tubes get most of the attention, the seven-segment Numitron is in many ways a much more elegant design that uses incandescent filaments requiring a lower voltage and doesn&amp;#8217;t have unused digits blocking the active one. This makes for an arguably much cleaner display for something like a clock, such as the one that [Joshua Coleman] &lt;a href="https://colemanelectronics.com/2026/12/14/an-rca-numitron-clock/" target="_blank"&gt;recently built&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This clock features four RCA &lt;a href="https://display-tubes.org/numitron/rca-dr2010/" target="_blank"&gt;DR2010&lt;/a&gt; Numitron tubes, each driven by a TPIC6C596 power shift register. Originally an Arduino Nano with a DS3231 RTC formed the brains of this clock, but after its assimilation into the home IoT network it now features a Raspberry Pi Pico W which is also used to sync the clock to the local time zone.&lt;/p&gt;
+&lt;p&gt;In addition to the current time it displays the current day and month, plus the outside temperature via the OpenWeather service. All of this is put inside what is probably the stand-out feature of the clock in the form of the custom wooden enclosure with top engraving of [Salvador Dali]&amp;#8217;s very appropriate &lt;em&gt;The Persistence of Memory&lt;/em&gt;. This being the &amp;#8216;melty clocks&amp;#8217; painting, for those of us who do not regularly visit art galleries.&lt;/p&gt;
+&lt;p&gt;Although the number of Numitron projects we cover is small compared to Nixie tube ones, we still got some nice ones, including &lt;a href="https://hackaday.com/2011/12/21/numitron-tube-tutorial/"&gt;a tutorial&lt;/a&gt; for those seeking to get started with Numitrons, a very &lt;a href="https://hackaday.com/2018/08/16/a-surprisingly-practical-numitron-watch/"&gt;portable wristwatch&lt;/a&gt; using KW-104S Numitrons and a &lt;a href="https://hackaday.com/2021/11/22/simple-but-stylish-numitron-clock-can-display-time-date-and-temperature/"&gt;similar clock project&lt;/a&gt; like [Joshua]&amp;#8217;s original Arduino Nano-based configuration if you like to keep things basic.&lt;/p&gt;
+&lt;p&gt;If you do not feel like hunting down used or new-in-box Numitrons, you could conceivably use LED filament strings as a modern alternative, while still keeping the same look.&lt;/p&gt;</description>
+      <guid isPermaLink="false">eebfdcb6e2c8965b8d0821a7b45e00a080f75d5bd84d41df5e8ba63629d7d608</guid>
+      <pubDate>Mon, 14 Dec 2026 18:15:43 +0000</pubDate>
+    </item>
     <item>
       <title>Cheap Hotplate Gets Brain Transplant, New Enclosure - Hack a Day</title>
       <link>https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/</link>
@@ -52,6 +125,126 @@
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">05f07c43fc6593569f93baed017d88ce93ce26b07842bdba21a59f16f90566d9</guid>
       <pubDate>Mon, 14 Dec 2026 03:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - la merced del pueblo de chilili - computers are bad</title>
+      <link>https://computer.rip/2026-12-14-advent-14.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;As the Spanish colonized New Spain, land was managed mainly through royal
+grants. Such land grants have a long precedent in European governments, and the
+United States adopted a similar, but more tightly regulated, approach through
+the various Homestead Acts. In Spanish New Mexico, things were not so strict.
+Land grants were often for large areas, made more or less on the whim of the
+local governor.&lt;/p&gt;
+&lt;p&gt;One such grant, La Merced del Pueblo de Chilili, was made by Governor Manual
+Armijo in 1841 to Santiago Padilla and a group of 26 other people. On account of
+their "well known poverty," Armijo granted Padilla's group 38,000 acres east of
+the Manzano mountains, to be apportioned to the families based on their
+agricultural plans. Under the rules of the time, which were very similar to the
+soon-to-come US Homestead program, the new residents of the grant would have
+four years during which they were required to occupy and improve the land. After
+that, they could apply back to the governor for a patent that would make the
+land permanently theirs.&lt;/p&gt;
+&lt;p&gt;About four years later, war broke out, a war that would determine the fate of
+the entire territory. The Treaty of Guadalupe Hidalgo, which closed the
+Mexican-American War in 1848, ceded what is now New Mexico to the United States.
+It was not so simple a matter as the spoils of war, though. New Mexico's
+residents had considerable political power, in the United States as well as in
+Mexico, and negotiated for a favorable conclusion to the war. Concessions to
+these suddenly-American New Mexicans famously include Spanish as an official
+language in the modern state constitution.&lt;/p&gt;
+&lt;p&gt;They also included a recognition of the existing system of property ownership:
+Spanish land grants, such as they existed at the start of the war, would be
+honored by the United States in perpetuity.&lt;/p&gt;
+&lt;p&gt;Well, as it happened, that particular part of the treaty wasn't actually
+ratified by Congress, setting up a legal morass over the ownership and
+governance of land grants that continued into the 2000s. Still, the residents of
+New Mexico mostly had the understanding that the US was obligated to respect
+land grants, and the US sometimes did. Many of these land grants are still
+recognized today, essentially as real estate trusts.&lt;/p&gt;
+&lt;p&gt;For some reason, likely related to general legal chaos during and after the war,
+it was not until 1857 that a representative of the Chilili grantees petitioned
+the government, now the US government, for confirmation of the grant. That man,
+Ynes Armenta, provided a "certified copy of a certified copy" of the original
+letter making the grant. This had been obtained from the clerk of Bernalillo
+County (like a number of New Mexico's local governments, Bernalillo County is
+appreciably older than the state that now contains it), and a witness that
+Armenta nominated said that he had seen the original but the county had
+presumably lost it.&lt;/p&gt;
+&lt;p&gt;The Surveyor General for the New Mexico Territory, General William Pelham, found
+the grant to be consistent with Mexican law at the time it was made. While the
+original grant paperwork (called an "expediente") was missing, he was satisfied
+as to the evidence that it had once existed and was simply lost. Besides, he
+noted, there was in fact a town there, and during negotiations over the treaty
+Congress had given the general instruction that any existing communities should
+be recognized as they were before the war. General Pelham recommended that
+Congress recognize the grant, and in an act in 1858, they did. La Merced del
+Pueblo de Chilili was among the first of New Mexico's land grants to receive
+federal recognition.&lt;/p&gt;
+&lt;p&gt;This early success did not translate to later stability. Following the act of
+Congress, a surveyor was dispatched to define the boundaries of the land grant.
+That survey, carried out in the 1860s, put the grant at 38,000 acres. In 1975,
+the Commissioner of the General Land Office rejected the survey. He thought that
+the surveyor had misinterpreted the bounds in the congressional authorization
+and depicted the grant as entirely the wrong shape. The residents of the grant
+appealed this decision, but the Secretary of the Interior sided with the
+Commissioner, and a new survey went ahead.&lt;/p&gt;
+&lt;p&gt;In 1877, the next set of surveyors put the grant at 23,000 acres. Chilili
+residents, distraught about the sudden loss of 15,000 acres of their
+agricultural land, appealed again in 1880. Among their disputes was the
+contention that the second set of surveyors were working from a poorly
+translated version of the original grant. Somewhere along the way, a sentence
+identifying a ridge of hills as the border of the grant "from north to south"
+had turned into "from west to south." That's what had caused the confusion about
+the basic shape of the grant.&lt;/p&gt;
+&lt;p&gt;In 1881, the Secretary of the Interior took the side of the land grant and
+ordered yet another survey, which found the grant to be yet another shape, and
+this time over 41,000 acres. That survey, completed 1882, received few
+objections. After slow process through the machinery of federal government, the
+Town of Chilili was issued a patent for the land in 1909.&lt;/p&gt;
+&lt;p&gt;During the 1960s and 1970s, leftist Chicano organizers inspired by the farm
+labor movement created the Alianza Federal de Mercedes, or Federal Land Grant
+Alliance. The Alianza pursued a sometimes militant effort to restore land grants
+to their original owners, pushing back against the US government's pattern of
+incorporating preexisting grants into national forests and BLM land, thus
+depriving the original grantees of control. A Marxist-Leninist campaign in
+support of private land rights might seem a bit incongruous, but it made sense
+in the political context of the time. The Alianza became involved in a specific
+dispute in Chilili in 1976.&lt;/p&gt;
+&lt;p&gt;The details of the dispute are complex, so I will not try to fully explain it.
+Suffice to say that two different groups of people both claimed to be the
+rightful government of the grant, and this dispute reached a head over the
+construction of a road and power line easement through a ranch on the grant that
+had been sold (illegally, according to one of the grants claimed governments) to
+a rancher not originally of the grantees. The matter culminated in an armed
+standoff, where 20 Chilili residents physically blocked in a bulldozer that
+had been brought to start road construction for a new subdivided neighborhood.&lt;/p&gt;
+&lt;p&gt;Today, the highway that passes through Chilili is lined with signs. "La Merced
+del Pueblo de Chilili is a sovereign self-governing entity. No trespassing,
+picture taking, land sales, littering. Respect what we love." Land sales were at
+the core of the 1970s dispute: land grant boards generally take the view that
+no land on the grant can be sold without authorization of the board. That
+doesn't always stop residents of land grant land from ostensibly selling their
+holdings, setting up a title dispute that doesn't usually involve firearms but
+sometimes reaches that point.&lt;/p&gt;
+&lt;p&gt;The 1970s Chilili dispute lead to a number of arrests and a few convictions.
+Protests, including blockades of the road to the attempted subdivision,
+continued to flare up. Forty Sheriff's Deputies turned out to cut a cable
+closing the road, a DOT grader pushed a hastily build concrete blockade out of
+the way. The courts ruled that a previous form of Chilili government had indeed
+sold a large portion of the grant to private owners; as of 1976, the grant was
+only 6,000 acres. In 1981, Chilili residents voted in a compromise, a settlement
+agreement between the two ostensible governments that accepted the loss of some
+80% of the grant but at least ended the fighting.&lt;/p&gt;
+&lt;p&gt;The situation is still pretty touchy today, and there are similar situations
+throughout the Southwest. Centuries of land transfers under several distinct
+legal systems have created ample work for real estate attorneys and political
+organizers. They've also created a lot of interesting little towns, like
+Chilili.&lt;/p&gt;</description>
+      <guid isPermaLink="false">0079bf25415b3a8b73683b902923759589fe4689899b468a2558dacabf580b46</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Restoring a Philips PM 4422 Microcomputer Development System - Hack a Day</title>
@@ -4153,199 +4346,6 @@ You might assume the arrival of the Web and inexpensive search engines killed DI
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">ec634c5f81974cfae24366e72a9bbdbb2a7956a14f8b71866de811a537292d14</guid>
       <pubDate>Thu, 12 Nov 2026 12:00:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Espresso, Meet Custom-Machined Stainless Steel Boiler - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/espresso-meet-custom-machined-stainless-steel-boiler/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="421" src="https://hackaday.com/wp-content/uploads/2026/11/brewing-banner.png?w=749" style="margin: 0 auto; margin-bottom: 15px;" width="749" /&gt;&lt;/div&gt;&lt;p&gt;While pondering some repairs for his Gaggia Classic Pro espresso machine, [Hans Gaensbauer] ended up &lt;a href="https://hansgaensbauer.com/espresso.html" target="_blank"&gt;machining an entirely new boiler&lt;/a&gt; from stainless steel.&lt;/p&gt;
-&lt;p&gt;It was a nontrivial undertaking, since the boiler is an assembly that integrates not only heaters and pump connections, but one end is also the group head into which the portafilter interfaces. [Hans] had to deal with machining out the contours and pockets necessary for a portafilter to lock in securely, complete with the little screen and perforated plate responsible for even water distribution. And of course, the whole thing still has to fit into the original machine. All in all, [Hans] had some constraints to work around, making it a considerably more complex job than just milling a chamber out of a block of stainless steel.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424902"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;Overall he matches the original as much as possible, but since the original was cast from a mold and not designed with machining in mind, the operation is a bit tricky. This is a common issue when one changes manufacturing methods: a part designed to be molded will tend to have features that prove inconvenient for machining.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/11/machined_parts-banner.png" target="_blank"&gt;&lt;img alt="" class="alignleft size-large wp-image-1424928" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/machined_parts-banner.png?w=800" width="800" /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;In the end it&amp;#8217;s a success, complete with brand new seals and some upgraded electric components to address an original thermostat failure. If you want to see the insides of [Hans]&amp;#8217; espresso machine as well as loads of pictures showing the process of machining a whole new boiler and group head, check it out.&lt;/p&gt;
-&lt;p&gt;Coffee is a topic near and dear to many hackers, so there are plenty of retrofits and repairs but we&amp;#8217;ve also seen folks go right back to square one and &lt;a href="https://hackaday.com/2024/09/15/an-espresso-machine-for-the-diy-crowd/"&gt;re-imagine entire espresso machines&lt;/a&gt;, rather than just single parts.&lt;/p&gt;</description>
-      <guid isPermaLink="false">023e81af000106577a7c1eb379bffdc5cd968e8318a97988a5d7b2c901d88fa6</guid>
-      <pubDate>Thu, 12 Nov 2026 09:00:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>A LEGO 3D Printer - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/11/a-lego-3d-printer/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/Studprint-lego-3dprinter-feat.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;LEGO building blocks are a great toy, but every so often a hacker decides to take the little bricks outside of the toy room and make them an integral part of a build. [Adam Turaj] took that idea further than most with his Studprint, a &lt;a href="https://github.com/AdamTuraj/StudPrint" target="_blank"&gt;3D printer that&amp;#8217;s 92% LEGO&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;We aren&amp;#8217;t just talking LEGO bricks making up part of the frame here, or even the bed &amp;#8212; though that&amp;#8217;s obviously the case &amp;#8212; but [Adam] goes so far that even the motion system is using LEGO leadscrews to drive the axes of this printer. Is it particularly capable? Well, no. He&amp;#8217;s not boasting of a remarkable bed size or high speeds here because that&amp;#8217;s really not the point. The point is that he made a printer in LEGO and if you don&amp;#8217;t see the fun in that, we don&amp;#8217;t know what to tell you.&lt;/p&gt;
-&lt;p&gt;The whole project is open source, and includes the CAD files for the handful of non-LEGO bits you&amp;#8217;ll need to mount the electronics, steppers and such. With an unheated bed of ABS bricks, you&amp;#8217;re going to be limited in filament choices, but [Adam] has at least made a Benchy, which is all anyone really needs, right?&lt;/p&gt;
-&lt;p&gt;In light of recent work, we can might suggest that the printer is also &lt;a href="https://hackaday.com/2026/11/10/print-place-add-embedded-electronics-while-fdm-printing/"&gt;a pick-and-place machine&lt;/a&gt;. If you want to turn the phrase &amp;#8220;LEGO 3D Printer&amp;#8221; around, &lt;a href="https://hackaday.com/2024/04/30/3d-printed-macro-pad-plate-is-lego-compatible/"&gt;we have seen 3D Printed LEGO before as well&lt;/a&gt;. We&amp;#8217;d be remiss not to note that this isn&amp;#8217;t &lt;a href="https://hackaday.com/2013/07/18/is-a-lego-3d-printer-by-definition-self-replicating/"&gt;the first printer&lt;/a&gt; to use the ubiquitous building blocks we&amp;#8217;ve seen, though this one keeps with the regular filament and extruder rather than hot glue like the 2013 version.&lt;/p&gt;</description>
-      <guid isPermaLink="false">4d30bfa04006969386cd6db1cc7bdc40e169307c21ccc87a8d467ee3ad28a18b</guid>
-      <pubDate>Thu, 12 Nov 2026 06:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>It’s Elite, For The Commodore Pet - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/11/its-elite-for-the-commodore-pet/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/pet-elite-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;A few times in the life of someone interested in technology, there comes along something which after seeing it, you know the field is never going to be the same again. For a teenage future Hackaday writer this came in seeing &lt;em&gt;Elite&lt;/em&gt;, on a BBC Micro. Nowadays an open world game is normal, but in the mid-1980s it was mind-blowing. Of course, such a powerful piece of software couldn&amp;#8217;t be ported to any old computer, so owners of less capable machines were left envious of their more well-heeled friends.&lt;/p&gt;
-&lt;p&gt;It will be a surprise to Commodore Pet owners then, that over four decades later, [David Given] &lt;a href="https://github.com/davidgiven/pet-elite/" target="_blank"&gt;has ported the game to their platform&lt;/a&gt;. It&amp;#8217;s not such a leap, as the Pet has the same (albeit slower) 6502 as the BBC Micro, and the game requires the Commodore machine to have 32k of memory.&lt;/p&gt;
-&lt;p&gt;So what you get is &lt;em&gt;Elite&lt;/em&gt;, but with the Pet&amp;#8217;s block graphics rather than the higher-resolution you&amp;#8217;d have seen on the newer machines. He admits it doesn&amp;#8217;t play well and that the code is something of a mess, but we suspect 32k Pet owners in 2026 won&amp;#8217;t be too bothered by this. All the code and disk images are there in the repository, and you can see it at work in the video below the break. Meanwhile if you&amp;#8217;re curious about the &lt;em&gt;Elite&lt;/em&gt; codebase, &lt;a href="https://hackaday.com/2024/12/15/documented-source-code-for-elite-on-the-c64-bbc-micro-and-others/"&gt;you can take a look at it yourself&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424870"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Thanks [Stephen Walters] for the tip.&lt;/p&gt;</description>
-      <guid isPermaLink="false">86c4de7c18c205d0bd397730d98f9b299f3c12fcd24e8a43c0770b9aeb87205d</guid>
-      <pubDate>Thu, 12 Nov 2026 03:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Modular, 3D Printed Train Whistles For Everyone - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/11/modular-3d-printed-train-whistles-for-everyone/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/3D-printed-whistle-modular.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If the word &amp;#8220;train&amp;#8221; didn&amp;#8217;t grab your attention, you&amp;#8217;re probably not the target audience for this project. If it did, then there is no need to explain why [AeroKoi] has come up with a modular 3&amp;#8243; train whistle, &lt;a href="https://www.thingiverse.com/thing:7432815" target="_blank"&gt;available on Thingiverse&lt;/a&gt; and well explained &lt;a href="https://www.youtube.com/watch?v=GEs5LPFBVps" target="_blank"&gt;in the video&lt;/a&gt; embedded below. It&amp;#8217;s a train whistle. Who doesn&amp;#8217;t want their own train whistle?&lt;/p&gt;
-&lt;p&gt;The great part of this design&amp;#8211; aside from requiring less air than his &lt;a href="https://hackaday.com/2026/05/07/3d-printed-train-whistles-sound-out-at-full-scale/"&gt;earlier, larger-diameter iterations&lt;/a&gt;&amp;#8211;is the modularity. With adjustable bell caps, you can alter the size of the resonant chamber and thus the notes the whistle plays on the fly. That&amp;#8217;s the key difference between a train whistle, as used in the steam era, and a train horn as you find on a modern diesel or electric&amp;#8211; whistles use a resonant chamber, while a horn uses a diaphragm to create the vibrations we call sound. By using the movable chamber caps to change the resonance, you can go from a Santa Fe 5 chime to a B&amp;amp;O 3 chime whistle by matching the measurements in the &lt;a href="https://docs.google.com/spreadsheets/d/1g7Vm-dtfl4iZWgO_r81MwvOLpOF7vebeTpq_uoNbZxA/edit?gid=0#gid=0" target="_blank"&gt;handy-dandy spreadsheet&lt;/a&gt; [TrainArtisan] provided&amp;#8211; and doubling up on a couple of chimes.&lt;/p&gt;
-&lt;p&gt;One excellent tip he gives in the video is to grease all the mating surfaces of the whistles with petroleum jelly, but it&amp;#8217;s worth watching the whole thing on YouTube for both full build and tuning instructions, and to learn more than you ever thought you needed to know about whistles&amp;#8211; he gets right into the physics of sound waves to explain exactly the limitations of trying to replicate the sound of brass steam whistles with plastic and compressed air. If you just want to hear a bunch of train whistles to see how well it works, jump to the ten minute mark. The disappointing part comes later, where he explains the airflow requirements: if you don&amp;#8217;t have a compressor with a big tank, you can&amp;#8217;t expect more than one short toot at a time.&lt;/p&gt;
-&lt;p&gt;Interestingly enough it looks like most of &lt;a href="https://hackaday.com/tag/whistle/"&gt;the whistles we&amp;#8217;ve written about&lt;/a&gt; are locomotive-adjacent, including [AeroKoi]&amp;#8217;s &lt;a href="https://hackaday.com/2026/05/07/3d-printed-train-whistles-sound-out-at-full-scale/"&gt;earlier work&lt;/a&gt;, and a true cast-brass &lt;a href="https://hackaday.com/2019/01/21/to-make-reproduction-train-whistles-the-old-ways-are-best/"&gt;replica for the purists. &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424831"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&amp;nbsp;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">608a53775c1834036af0578fcd07a53cb1d4bf414c9f111debfbeb9cf882d771</guid>
-      <pubDate>Wed, 11 Nov 2026 21:00:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>CHIP 8: The Pong Game’s Afoot! - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/11/chip-8-the-pong-games-afoot/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="320" src="https://hackaday.com/wp-content/uploads/2026/10/Iconic_COSMAC_Elf_spaceship_scene.png?w=640" style="margin: 0 auto; margin-bottom: 15px;" width="640" /&gt;&lt;/div&gt;&lt;p&gt;Writing a computer game has always been hard. It is only the nature of the difficulty that changes. A modern game is as much about graphics, sound, and storytelling as it is about programming. But in the early days of computers, writing a game was a challenge because of limited graphics, slow CPUs, and tiny memory capacity. If you wanted to write a game for an early microcomputer, you generally wrote it in assembly language. BASIC was available on many machines, but it was usually too slow for anything requiring fast animation. Assembly language was fast, but it was also difficult to write, debug, and port to another machine.&lt;/p&gt;
-&lt;p&gt;RCA &amp;#8212; in particular [&lt;a href="https://hackaday.com/2026/09/04/cosmac-elf-turns-50/"&gt;Joseph Weisbecker&lt;/a&gt;], the architect of the 1802 &amp;#8212; introduced the COSMAC VIP into the primordial 1977 home video game market. In addition to using ready-made games, the idea was that you could create your own. But writing games in 1802 assembly language would be beyond most of RCA&amp;#8217;s customers. [Weisbecker] devised CHIP-8, a tiny virtual machine. It wasn&amp;#8217;t quite a programming language. Instead, it was a simple instruction set implemented by an interpreter running on a real computer. You wrote programs for the imaginary CHIP-8 processor, and the interpreter made them run on the actual hardware. CHIP-8 is perfect for the kind of games you&amp;#8217;d see in those days and still has a following among those who love retro games.&lt;/p&gt;
-&lt;h2&gt;A Different Time: Tiny Interpreters&lt;/h2&gt;
-&lt;p&gt;Today, when we think of interpreters, we often imagine something like Python, where the interpreter reads source code and figures out what to do. However, there&amp;#8217;s another approach that was particularly attractive when memory and processor cycles were precious: threaded code.&lt;/p&gt;
-&lt;p&gt;In a threaded-code interpreter, a program consists of references (like indices into a command table) to routines that perform operations. Instead of decoding complicated instructions, the interpreter follows these references, executing the corresponding routines. There are several variations, including direct threading, indirect threading, and token threading. Forth is probably the best-known example of a language that commonly uses threaded code. In a typical Forth implementation, a program is compiled into a sequence of references to words, and a compact inner interpreter executes them.&lt;/p&gt;
-&lt;p&gt;Why bother? Because the implementation can be remarkably small. Instead of generating native machine code, a compiler can produce a compact representation that is relatively easy to execute. CHIP-8 belongs to the same general family of ideas, although it is more accurately described as a bytecode interpreter than a conventional threaded-code system. Its instructions are two bytes long, and the interpreter decodes each instruction and executes the corresponding operation. The original implementation was written in RCA 1802 machine code.&lt;/p&gt;
-&lt;h2&gt;History Of CHIP-8&lt;/h2&gt;
-&lt;p&gt;&lt;figure class="wp-caption alignright" id="attachment_1397234" style="width: 311px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/10/RCA_Cosmac_VIP.jpg"&gt;&lt;img alt="" class="size-medium wp-image-1397234" height="400" src="https://hackaday.com/wp-content/uploads/2026/10/RCA_Cosmac_VIP.jpg?w=311" width="311" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1397234"&gt;The VIP ([Dave Ruske] CC-BY-SA-2.0)&lt;/figcaption&gt;&lt;/figure&gt;The &lt;a href="https://hackaday.com/2020/12/07/inside-chip-8/"&gt;COSMAC VIP&lt;/a&gt; was an interesting machine. A basic system had 2 KB of RAM, a hexadecimal keypad, and a monochrome video display. Programs were generally entered as hexadecimal bytes using the keypad, although expansion options were available. The 1802 CPU inside wasn&amp;#8217;t exactly a speed demon. It was an 8-bit processor with sixteen 16-bit registers and an unusual architecture that made it well suited to certain embedded applications. There were versions that were also well-suited for spacecraft, and so the chip is in Magellan, Galileo, and even some parts of the Hubble.&lt;/p&gt;
-&lt;p&gt;CHIP-8 made programming the VIP considerably easier, especially for games. Rather than dealing with the peculiarities of the 1802 and the VIP&amp;#8217;s display hardware, programmers could use a small, consistent instruction set designed around graphics and keypad input.&lt;/p&gt;
-&lt;p&gt;The CHIP-8 virtual machine provides sixteen 8-bit registers, conventionally named V0 through VF. It also has a 16-bit index register, a program counter, a stack for subroutine calls, and two timers.&lt;/p&gt;
-&lt;p&gt;The display is 64 pixels wide and 32 pixels high. Pixels are either on or off. There&amp;#8217;s no color, no hardware sprites, and no sophisticated graphics processor. There are, however, instructions specifically intended to make games easier to write. You can draw a sprite with a single instruction, test whether a key is pressed, generate a random number, and use timers to control animation.&lt;/p&gt;
-&lt;p&gt;A sprite is simply a sequence of bytes, with each bit representing a pixel. A typical sprite can be up to eight pixels wide and fifteen pixels high. The instruction set is tiny, with only a few dozen basic operations. Yet it is sufficient to implement games such as Pong, Breakout, and Space Invaders-like shooters.&lt;/p&gt;
-&lt;p&gt;CHIP-8 subsequently appeared on other systems, and later variants extended its capabilities. The best-known extension is Super-CHIP, which added features including higher-resolution graphics. Today, CHIP-8 survives largely because it is an excellent target for emulator projects. Writing a CHIP-8 interpreter is a manageable exercise, and there are thousands of small programs available to test one. But you don&amp;#8217;t need to write an interpreter to experiment with CHIP-8.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1397178"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;h2&gt;Modern Octo&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://johnearnest.github.io/Octo/" target="_blank"&gt;Octo&lt;/a&gt; is a modern CHIP-8 development environment created by [John Earnest]. It runs in a web browser and includes an assembler, an emulator, a debugger, and tools for working with CHIP-8 programs. You can write code, assemble it, and run it without installing anything. Octo also supports extensions to the original instruction set, although we&amp;#8217;ll stick with ordinary CHIP-8 for this project. Using a higher-level assembly syntax than the hexadecimal opcodes used by early CHIP-8 programmers is handy enough.&lt;/p&gt;
-&lt;p&gt;You still have to think like an assembly language programmer. There are registers, jumps, subroutines, and a very small instruction set. However, you don&amp;#8217;t have to remember that &lt;code&gt;6A05&lt;/code&gt; means load register VA with the value 5. Instead, you can write &lt;code&gt;va := 5&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;That&amp;#8217;s much easier to read. Octo also provides labels, constants, expressions, and other conveniences that make it practical to write programs of reasonable complexity.&lt;/p&gt;
-&lt;h2&gt;A Little CHIP-8 Assembly&lt;/h2&gt;
-&lt;p&gt;CHIP-8 has sixteen general-purpose registers, V0 through VF. Most instructions operate on these registers.&lt;/p&gt;
-&lt;p&gt;For example:&lt;/p&gt;
-&lt;pre&gt;
-v0 := 10
-v1 := 20
-v0 += v1
-&lt;/pre&gt;
-&lt;p&gt;This loads 10 into V0, 20 into V1, and adds V1 to V0. Afterward, V0 contains 30. However, Octo also allows :alias and :const keywords to make things easier:&lt;/p&gt;
-&lt;pre&gt;
-:const RETRY 10
-:alias trycount v0
-trycount := RETRY
-&lt;/pre&gt;
-&lt;p&gt;There are also bitwise operations:&lt;/p&gt;
-&lt;pre&gt;
-v0 &amp;= v1
-v0 |= v1
-v0 ^= v1
-&lt;/pre&gt;
-&lt;p&gt;You can compare registers and values using conditional instructions. One thing that takes some getting used to is that CHIP-8 doesn&amp;#8217;t really have conventional conditional branches. Instead, conditional instructions skip the following instruction when the condition is satisfied. Luckily, Octo hides some of that awkwardness with syntax such as:&lt;/p&gt;
-&lt;pre&gt;
-if v0 == 10 then jump somewhere
-&lt;/pre&gt;
-&lt;p&gt;Underneath, this is still a conditional skip followed by a jump.&lt;/p&gt;
-&lt;p&gt;Subroutines are straightforward:&lt;/p&gt;
-&lt;pre&gt;: main
-v0 := 10
-do_something
-jump main
-: do_something
-v0 += 1
-return
-&lt;/pre&gt;
-&lt;p&gt;Drawing is particularly interesting. To draw a sprite, you first load the index register, &lt;code&gt;i&lt;/code&gt;, with the address of the sprite data. Then you use the &lt;code&gt;sprite&lt;/code&gt; instruction.&lt;/p&gt;
-&lt;p&gt;For example:&lt;/p&gt;
-&lt;pre&gt;
-i := ball_sprite ; load address
-sprite v0 v1 1
-; address of sprint for ball
-: ball_sprite 
-0x80
-&lt;/pre&gt;
-&lt;p&gt;Each sprite is one byte high and eight bits wide. Since only the most significant bit is set, it draws a single pixel. The V0 and V1 registers specify the X and Y coordinates.&lt;/p&gt;
-&lt;h2&gt;Let&amp;#8217;s Play Pong&lt;/h2&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1397236" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/10/ponglg.gif"&gt;&lt;img alt="" class="size-medium wp-image-1397236" height="200" src="https://hackaday.com/wp-content/uploads/2026/10/ponglg.gif?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1397236"&gt;Pong in action!&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;A simple Pong game is a good demonstration of CHIP-8 programming because it requires very little graphics capability but exercises most of the interesting parts of the virtual machine. This version has two paddles, one on each side of the screen, and a single-pixel ball. The left paddle uses keys 1 and 4 to move up and down. The right paddle uses C and D. If you use Octo, this maps to the 1 and Q keys along with the 4 and R keys.&lt;/p&gt;
-&lt;p&gt;The ball moves across the screen, bouncing off the top and bottom walls. When it strikes a paddle, it reverses direction. If a player misses, the ball returns to the center. The ball doesn&amp;#8217;t always bounce straight back. Its vertical direction depends on where it strikes the paddle. A hit in the center produces a horizontal trajectory. Hits above or below the center produce progressively steeper angles.&lt;/p&gt;
-&lt;p&gt;Since CHIP-8 doesn&amp;#8217;t have floating-point arithmetic, we approximate the angles using integer counters. For example, a five-degree trajectory moves vertically approximately one pixel for every eleven pixels of horizontal movement. For a ten-degree trajectory, we move vertically about once every six horizontal pixels. This isn&amp;#8217;t a sophisticated physics simulation, but it works well enough for Pong. You can play it directly &lt;a href="https://johnearnest.github.io/Octo/index.html?key=Z_owXYVc" target="_blank"&gt;using Octo in your browser&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The game loop is conceptually simple:&lt;/p&gt;
-&lt;pre&gt;
-: main
-erase_objects
-move_paddles
-move_ball
-draw_objects
-wait_for_frame
-jump main
-&lt;/pre&gt;
-&lt;p&gt;The actual program is a little more complicated because we have to handle input, collisions, and boundary conditions. Still, the basic structure is familiar to anyone who has written a simple video game.&lt;/p&gt;
-&lt;p&gt;You can find the complete Octo source on &lt;a href="https://github.com/wd5gnr/chip8pong" target="_blank"&gt;GitHub&lt;/a&gt;. The program uses ordinary CHIP-8 instructions and should run in Octo or another compatible interpreter.&lt;/p&gt;
-&lt;h2&gt;Detecting Collisions&lt;/h2&gt;
-&lt;p&gt;CHIP-8 has a clever feature that makes sprite collisions particularly easy to detect. Whenever you execute a sprite instruction, the interpreter sets register VF to indicate whether any pixels were erased by the XOR drawing operation. If no pixels were erased, VF is zero. If one or more pixels were erased, VF is one. Suppose the display contains a pixel that is already on. If you draw another sprite over that pixel, the pixel turns off. If you draw over it again, it turns back on. This makes it possible to erase sprites simply by drawing them again.&lt;/p&gt;
-&lt;p&gt;It also provides a simple collision detection mechanism. If you draw a ball over a paddle, some of the ball&amp;#8217;s pixels will overlap the paddle&amp;#8217;s pixels. The XOR operation erases those pixels, and VF becomes one. In our Pong game, we can use this to determine whether the ball has struck a paddle.&lt;/p&gt;
-&lt;p&gt;Conceptually, the code looks like this:&lt;/p&gt;
-&lt;pre&gt;
-i := ball_sprite
-sprite v0 v1 1
-if vf == 1 then jump collision
-&lt;/pre&gt;
-&lt;p&gt;There&amp;#8217;s a subtlety here. VF doesn&amp;#8217;t tell us what the ball collided with, only that the drawing operation erased at least one pixel. For Pong, we can use the ball&amp;#8217;s position and direction to determine which paddle is involved. We can then calculate the ball&amp;#8217;s position relative to the paddle to determine its new trajectory.&lt;/p&gt;
-&lt;p&gt;For example, suppose the paddle occupies five vertical pixels. If the ball strikes the middle pixel, it travels horizontally. If it strikes one pixel above the middle, it moves upward at approximately five degrees. Two pixels above produces ten degrees. The same idea applies below the center, except the ball moves downward. This is a simple way to add a little variety to the game without requiring complicated mathematics.&lt;/p&gt;
-&lt;p&gt;XOR drawing also gives us a way to avoid flicker when drawing. Instead of clearing the entire screen, we can erase the old objects by drawing them again. Then we update their coordinates and draw them at their new positions. This approach avoids repeatedly blanking the entire display and generally produces smoother animation.&lt;/p&gt;
-&lt;p&gt;However, there is a catch. Remember that drawing a sprite sets VF when pixels are erased? When we intentionally erase the old sprites, VF may also become one. That won&amp;#8217;t indicate a collision. It simply means the XOR operation did exactly what we wanted. Consequently, we ignore VF during the erase pass. We only examine it when performing the drawing operation intended to detect a collision. Another important detail is that VF is updated by each sprite instruction. If you draw the ball and then draw a paddle, the second drawing operation overwrites VF. Therefore, you need to test or save VF immediately after the relevant instruction.&lt;/p&gt;
-&lt;h2&gt;How Fast Is CHIP-8?&lt;/h2&gt;
-&lt;p&gt;The original CHIP-8 interpreter ran on a 1970s microprocessor, so nobody was expecting spectacular performance. Modern computers can execute CHIP-8 instructions almost instantaneously. However, running the interpreter as fast as possible would make many old games unplayable.&lt;/p&gt;
-&lt;p&gt;CHIP-8 has two timers, a delay timer and a sound timer, that decrement at 60 Hz when they are nonzero. Programs can use the delay timer to control animation independently of the interpreter&amp;#8217;s instruction execution rate. For example:&lt;/p&gt;
-&lt;pre&gt;
-v0 := 2
-delay := v0
-: wait
-v0 := delay
-if v0 != 0 then jump wait
-&lt;/pre&gt;
-&lt;p&gt;This waits until the delay timer reaches zero. With a 60 Hz timer, two ticks correspond to approximately 33 milliseconds, or 30 frames per second.&lt;/p&gt;
-&lt;p&gt;Octo also lets you adjust the interpreter&amp;#8217;s execution speed. This is important because CHIP-8 never had a single universally standardized instruction execution rate. Different historical implementations ran at different speeds, and programs sometimes depended on those differences. If you run the interpreter too slowly, the game may become sluggish. If you run it too quickly, the game may run much faster than intended.&lt;/p&gt;
-&lt;p&gt;For our Pong game, the delay timer provides the primary frame pacing, so the exact instruction execution rate is less critical. However, the interpreter still needs to execute enough instructions between timer ticks to complete each frame. There is also an interesting interaction between interpreter speed and display behavior. Some CHIP-8 implementations synchronize drawing operations with the display refresh, while others don&amp;#8217;t. These differences can affect animation smoothness and the apparent speed of a program.&lt;/p&gt;
-&lt;p&gt;If you&amp;#8217;re experimenting with Octo, it&amp;#8217;s worth adjusting the speed settings to see how they affect the game.&lt;/p&gt;
-&lt;h2&gt;Everything Old&amp;#8230;&lt;/h2&gt;
-&lt;p&gt;CHIP-8 is almost fifty years old, but the underlying idea remains familiar. Consider the Java Virtual Machine. Java source code is compiled into bytecode, which executes on a virtual machine rather than directly on the host processor. CHIP-8 does essentially the same thing at a much smaller scale. Of course, the JVM is vastly more sophisticated. It supports a large instruction set, complex data types, object-oriented programming, garbage collection, security mechanisms, and often just-in-time compilation. Before that, the &lt;a href="https://hackaday.com/2025/04/21/remembering-ucsd-p-system-the-pascal-virtual-machine/"&gt;UCSD P-code system&lt;/a&gt; offered a bigger abstraction for early computers.&lt;/p&gt;
-&lt;p&gt;CHIP-8 has only sixteen 8-bit registers, a few dozen instructions, and a 64-by-32 monochrome display. But all of these systems attempt to separate the programmer&amp;#8217;s view of the machine from the actual hardware. CHIP-8 also demonstrates how much can be accomplished with very little. Its instruction set is small enough to learn in an afternoon, and writing an interpreter for it is a reasonable weekend project.&lt;/p&gt;
-&lt;p&gt;If you want to understand virtual machines, emulators, or even the design of instruction sets, CHIP-8 is a particularly approachable place to start. And if nothing else, it&amp;#8217;s a reminder that you don&amp;#8217;t need millions of lines of code, gigabytes of memory, or a graphics processor to write a video game. It has even inspired some &lt;a href="https://hackaday.com/2022/02/27/esp32-virtual-machine-lets-you-change-programs-on-the-fly/"&gt;newer systems&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Featured image: &amp;#8220;&lt;a href="https://commons.wikimedia.org/wiki/File:Iconic_COSMAC_Elf_spaceship_scene.png" target="_blank"&gt;Iconic COSMAC Elf spaceship scene&lt;/a&gt;&amp;#8221; by [William Donnelly]&lt;/p&gt;</description>
-      <guid isPermaLink="false">3741998dc0023f2dc46deb4e544c4f95a62894e37e9d8ec7521f6202a5f555da</guid>
-      <pubDate>Wed, 11 Nov 2026 18:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Engineers are Forced to Create Junk Designs - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/11/why-engineers-are-forced-to-create-junk-designs/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="480" src="https://hackaday.com/wp-content/uploads/2026/11/junk_engineering_the_meandrous_engineer_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;It&amp;#8217;s become a bit of a platitude to state that products were manufactured better in &amp;#8216;the olden days&amp;#8217;, but as [The Meandrous Engineer] covers in &lt;a href="https://www.youtube.com/watch?v=ZbRKz0KU6sY" target="_blank"&gt;a recent video essay&lt;/a&gt;, the truth is a lot more greyscale and nuanced than something so trite.&lt;/p&gt;
-&lt;p&gt;The very short version is that it is the dominant culture of a nation in which products are manufactured that determines how many shortcuts and potential product life-shortening decisions are made. This same culture works its way down into company culture, including the engagement of the so-called C-suite with the engineers and folk who keep the now mostly automated manufacturing lines running, as well as vice-versa.&lt;/p&gt;
-&lt;p&gt;Old-school die-cast models and incandescent light bulbs saw their own series of manufacturing shortcuts, including a pre-World War 2 scandal about the artificial limiting of the lifespan of lightbulbs so that customers would buy more of them. This foreshadows what happened as soon as plastics and computer-aided design and manufacturing came on the scene.&lt;/p&gt;
-&lt;p&gt;Post-WW2, people like &lt;a href="https://en.wikipedia.org/wiki/W._Edwards_Deming" target="_blank"&gt;W. Edwards Deming&lt;/a&gt; were welcome guests in Japan and other rebuilding nations, introducing the &lt;a href="https://en.wikipedia.org/wiki/Lean_manufacturing" target="_blank"&gt;Lean method&lt;/a&gt; of manufacturing which was at the time not deemed desirable in a post-war USA. For Japan, South Korea and other nations in the region this meant a boom in manufacturing, with a quality level that would ultimately trounce that of their Western equivalents.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424742"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;The argument here is that Japan&amp;#8217;s culture of efficiency, of respect for materials and loyalty both to one&amp;#8217;s company and its workers is why this method produces much better results, with better working conditions than in nations with a different culture. This is exemplified by e.g. former Nintendo president [Satoru Iwata] taking a &lt;a href="https://www.eurogamer.net/nintendo-boss-iwata-halves-pay-miyamotos-wage-cut-too" target="_blank"&gt;50% pay cut in 2014&lt;/a&gt; rather than lay off any people.&lt;/p&gt;
-&lt;p&gt;Although plastics and automated manufacturing with CAD/CAM catch a lot of flak, ultimately it&amp;#8217;s about how these tools are used. Cheaper manufacturing and more versatile materials have made life much cheaper and more convenient for many of us, while also allowing for us hobbyists to make projects that would otherwise be impossible, including sending off a KiCad project plus BOM and 3D model for an enclosure to print, extrude or mill to have it produced for effectively peanuts.&lt;/p&gt;
-&lt;p&gt;If we do want to counteract this penny pinching by certain companies, we need to do more than just voting with our wallets. We also need to understand how these products are made, whether a certain choice like plating a car&amp;#8217;s lug nut to make it seem better than it is good or bad. Here the right to repair movement has a lot in common, as it pushes a modicum of responsibility on to the customer to understanding fairly low-level details about a product, rather than to be just a consumer who is happy to e-waste when it breaks and buy a new gadget or appliance.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">d27f30e0f9f90db3cc43e9bca4d0334eb068bdf6d93a082318d077481f9591f4</guid>
-      <pubDate>Wed, 11 Nov 2026 12:00:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>This Coffee Machine is DOOMed - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/10/this-coffee-machine-is-doomed/</link>
-      <description>&lt;div&gt;&lt;img alt="The Coffee Machine Mainboard, with the all-important debug port being probed" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/DOOMed-coffee-machine.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Somehow, seeing &lt;em&gt;DOOM&lt;/em&gt; on things that were never meant to run &lt;em&gt;DOOM&lt;/em&gt; never gets old. It&amp;#8217;s probably hard to get further into the &amp;#8220;never meant to run &lt;em&gt;DOOM&lt;/em&gt;&amp;#8221; weeds than a coffee maker, but [Robin M.] has done it, and tells you exactly how &lt;a href="https://hackaday.io/project/207327-but-can-it-run-doom/" target="_blank"&gt;in his excellent write-up&lt;/a&gt;. It adds a new dimension to hard mode &amp;#8212; try and play while you&amp;#8217;re waiting for your morning coffee.&lt;/p&gt;
-&lt;p&gt;Of course [Robin] doesn&amp;#8217;t start with just any coffee machine; most sensible percolators won&amp;#8217;t have any silicon capable of executing code, much less gaming on. The Spengler PSL50 machine [Robin] is hacking is a smart device with a Linux computer inside, although in this case there&amp;#8217;s a point to having the smarts, as it&amp;#8217;s meant to be a self-serve, pay-to-drink coffee kiosk. Handling payments and the touchscreen menus seems like justification enough for a microprocessor.&lt;/p&gt;
-&lt;p&gt;As you might expect, all the &amp;#8216;smarts&amp;#8217; of this coffee maker are on the touchscreen module which aside from the brains of the operation &amp;#8212; i.MX 6 ARM Cortex A9 processor &amp;#8212; happens to have a handy a debug port. With just a little probing to find the right pins, he gets a console connection via that debug port to the 2013-era Linux build that runs the device, and then it&amp;#8217;s off to the races. To make life even easier for [Robin], there was no uboot password set, nor any protections. So a simple setnv gets him into an &lt;code&gt;sh&lt;/code&gt; prompt, and then he&amp;#8217;s set. As for &lt;em&gt;DOOM&lt;/em&gt;, he&amp;#8217;s &lt;a href="https://hackaday.com/tag/fbdoom/"&gt;using fbDOOM&lt;/a&gt;, a version that renders directly to the framebuffer, and compiles it as a self-contained binary so he doesn&amp;#8217;t have to care that everything on the Linux system is 13 years out of date.&lt;/p&gt;
-&lt;p&gt;Spengler made hacking this device relatively easy with their almost complete lack of security, and the resulting project is well documented, well executed, and tickles our funny bones the same way seeing &lt;a href="https://hackaday.com/2026/04/15/doom-on-a-fancy-smart-toaster/"&gt;&lt;em&gt;DOOM&lt;/em&gt; on a toaster&lt;/a&gt; did. We haven&amp;#8217;t covered &lt;em&gt;DOOM&lt;/em&gt; on a refrigerator but it&amp;#8217;s only a matter of time before the whole kitchen is killing demons, including &lt;a href="https://hackaday.com/2017/05/22/doomed-thermostat/"&gt;the thermostat in the hall.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424452"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;Thanks to [robidev] for the tip!&lt;/p&gt;</description>
-      <guid isPermaLink="false">a00d173fb6f4beb1104dda9ba3d5a2215b719cdae17919c5f92d3f12eb3cca73</guid>
-      <pubDate>Wed, 11 Nov 2026 06:00:18 +0000</pubDate>
     </item>
   </channel>
 </rss>
