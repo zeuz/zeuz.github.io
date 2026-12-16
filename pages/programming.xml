@@ -5,7 +5,27 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 14:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Parsing date strings in Python: strptime vs. dateparser - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/</link>
+      <description>&lt;img alt="Parsing date strings in Python: strptime vs. dateparser" class="wp-image-19674" height="343" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-15.png" width="1000" /&gt;
+&lt;p class="wp-block-paragraph"&gt;You can get a Python datetime from a string with &amp;#8220;strptime&amp;#8221;, specifying the format. Or use &amp;#8220;dateparser&amp;#8221; from PyPI. Its &amp;#8220;parse&amp;#8221; function returns a datetime from many different formats:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;from dateparser import parse
+parse('Dec 15, 2026')
+parse('15 Dec 2026')
+parse('15-12-2026')&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/"&gt;Parsing date strings in Python: strptime vs. dateparser&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">68c90db8a01bdd3dd79213a055a9064de3bdd8ae2f8a367ca90546682afeda60</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python Insider: Python 3.16.0 alpha 3 is now available - Planet Python</title>
+      <link>https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/</link>
+      <description>Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.</description>
+      <guid isPermaLink="false">e4e8f40a4ad3d26d550c21df4856217474bc6f0479fd876f62f7b150246b9dbe</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Giampaolo Rodola: Playing movies from my laptop on the TV - Planet Python</title>
       <link>https://gmpy.dev/blog/2026/play-movies-from-laptop-on-tv</link>
@@ -17613,219 +17633,6 @@ and the code itself is &lt;a href="https://github.com/mitsuhiko/deser"&gt;on Git
 &lt;a href="https://github.com/mitsuhiko/deser/tree/main/examples"&gt;many examples&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">5b622b92adbebd73b684813cfc37335424f08549e20a3c4b75c1f8d9482c50a1</guid>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Pandas dropna with thresh: Drop only rows with too many NaN values - Planet Python</title>
-      <link>https://lernerpython.com/2026/09/27/pandas-dropna-with-thresh-drop-only-rows-with-too-many-nan-values/</link>
-      <description>&lt;img alt="Pandas dropna with thresh: Drop only rows with too many NaN values" class="wp-image-17827" height="1377" src="https://lernerpython.com/wp-content/uploads/2026/09/2026-09-27.png" width="1593" /&gt;
-&lt;p class="wp-block-paragraph"&gt;You can remove NaN from a Python Pandas data frame with dropna, but be careful: It removes rows with even one NaN, which can be overkill.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Pass &amp;#8220;thresh&amp;#8221; to allow some rows to remain, even if they contain NaN:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;df.dropna(thresh=2)  # keeps rows with 2 or more non-NaN values&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/09/27/pandas-dropna-with-thresh-drop-only-rows-with-too-many-nan-values/"&gt;Pandas dropna with thresh: Drop only rows with too many NaN values&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">75a2a68b5ad5dbae51997c10134bed46db0690311b0917de41b37bcc567b9cfe</guid>
-      <pubDate>Sun, 27 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Speed Matters: fastlogging-rs - Planet Python</title>
-      <link>https://brmmm3.github.io/posts/2026/09/16/fastlogging-rs/</link>
-      <description>&lt;h1 id="fastlogging-rs-high-performance-logging-for-many-different-programming-languages"&gt;fastlogging-rs: High-Performance Logging for many different Programming Languages&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;Logging is often the hidden bottleneck in your application.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Every &lt;code class="language-plaintext highlighter-rouge"&gt;log.info(...)&lt;/code&gt; call can block your hot path, serialize your threads, and slow down your I/O-bound workloads.
-That’s why I created &lt;strong&gt;fastlogging-rs&lt;/strong&gt;: a Rust-powered logging framework that is extremely fast, thread-safe,
-and available with a similar API in &lt;strong&gt;8 different programming languages&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;My first release, 0.8.1, is available with the following features:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Initial release of the Rust core (&lt;code class="language-plaintext highlighter-rouge"&gt;fastlogging&lt;/code&gt; crate) with bindings for Python, C, C++, Go, Java (FFM and JNI) and C#&lt;/li&gt;
-  &lt;li&gt;Non-blocking, asynchronous logging — writers run in background threads&lt;/li&gt;
-  &lt;li&gt;Optional file rotation and compression&lt;/li&gt;
-  &lt;li&gt;Optional AES encryption for network logging&lt;/li&gt;
-  &lt;li&gt;Configuration via API or configuration file (JSON, XML, YAML)&lt;/li&gt;
-  &lt;li&gt;Automatic forwarding of log messages from sub processes to the main process&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="why-fastlogging-rs"&gt;Why fastlogging-rs?&lt;/h2&gt;
-&lt;p&gt;Because speed matters…&lt;/p&gt;
-&lt;h3 id="-significant-performance-improvements"&gt;🚀 Significant Performance Improvements&lt;/h3&gt;
-&lt;p&gt;Compared to Python’s built-in &lt;code class="language-plaintext highlighter-rouge"&gt;logging&lt;/code&gt; module:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Writing to a file&lt;/strong&gt; is up to &lt;strong&gt;147× faster&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Rotating file logging&lt;/strong&gt; is up to &lt;strong&gt;207× faster&lt;/strong&gt;&lt;/li&gt;
-  &lt;li&gt;Even compared to &lt;strong&gt;Apache Log4j&lt;/strong&gt;, fastlogging-rs is up to &lt;strong&gt;9× faster&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;When your application logs millions of messages, these speedups can turn minutes into seconds.&lt;/p&gt;
-&lt;h3 id="benchmarks-results-for-writing-to-a-file"&gt;Benchmarks results for writing to a file&lt;/h3&gt;
-    &lt;img alt="fastlogging-rs file benchmark" src="https://raw.githubusercontent.com/brmmm3/fastlogging-rs/master/docs/benchmarks/short-noexc-file.svg" width="48%" /&gt;
-    fastlogging-rs file writer benchmark
-    &lt;img alt="fastlogging-rs rotating file benchmark" src="https://raw.githubusercontent.com/brmmm3/fastlogging-rs/master/docs/benchmarks/short-noexc-rotate.svg" width="48%" /&gt;
-    fastlogging-rs rotating file writer benchmark
-&lt;h3 id="-one-framework-8-languages"&gt;🌍 One Framework, 8 Languages&lt;/h3&gt;
-&lt;p&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;fastlogging-rs&lt;/code&gt; is written in Rust and comes with thin wrappers for your favorite programming language. All bindings share a similar API,
-so you can use the same logging concepts across your whole stack:&lt;/p&gt;
-&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Language&lt;/th&gt;
-      &lt;th&gt;Binding&lt;/th&gt;
-      &lt;th&gt;Layer&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Rust&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;fastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;Native core&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Python&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;pyfastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;pyo3 (&amp;gt;= 3.10)&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;C&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;cfastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;FFI (cbindgen header)&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;C++&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;cxxfastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;type-safe &lt;code class="language-plaintext highlighter-rouge"&gt;cxx&lt;/code&gt; bridge&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;C++&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;cppfastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;C++17 RAII over the C ABI&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Go&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;gofastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;cgo wrapper&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Java&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;jfastlogging-ffm&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;Foreign Function &amp;amp; Memory API&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Java&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;jfastlogging-jni&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;Java Native Interface&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;C#&lt;/td&gt;
-      &lt;td&gt;&lt;code class="language-plaintext highlighter-rouge"&gt;csharpfastlogging&lt;/code&gt;&lt;/td&gt;
-      &lt;td&gt;P/Invoke&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h3 id="-non-blocking-architecture"&gt;⚡ Non-Blocking Architecture&lt;/h3&gt;
-&lt;p&gt;Logging calls are &lt;strong&gt;non-blocking&lt;/strong&gt;: each call performs a cheap level check (a single integer comparison, no lock)
-and hands the message to a channel. A background &lt;code class="language-plaintext highlighter-rouge"&gt;LoggingThread&lt;/code&gt; drains that channel and dispatches to each
-writer’s own thread. The speed of your writers never slows down your application — as long as the queue
-doesn’t run full.&lt;/p&gt;
-&lt;h3 id="-rich-feature-set"&gt;🔧 Rich Feature Set&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;Thread-safe logging calls&lt;/li&gt;
-  &lt;li&gt;Multiple writers (sinks) per logger: console, file, network, syslog, callback&lt;/li&gt;
-  &lt;li&gt;Optional file rotation and compression&lt;/li&gt;
-  &lt;li&gt;Optional AES encryption for network logging&lt;/li&gt;
-  &lt;li&gt;Configuration via API or configuration file (JSON, XML, YAML)&lt;/li&gt;
-  &lt;li&gt;Automatic forwarding of log messages from sub processes to the main process&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="installation"&gt;Installation&lt;/h2&gt;
-&lt;h3 id="rust"&gt;Rust&lt;/h3&gt;
-&lt;div class="language-bash highlighter-rouge"&gt;&lt;div class="highlight"&gt;&lt;pre class="highlight"&gt;&lt;code&gt;cargo add fastlogging
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;h3 id="python"&gt;Python&lt;/h3&gt;
-&lt;div class="language-bash highlighter-rouge"&gt;&lt;div class="highlight"&gt;&lt;pre class="highlight"&gt;&lt;code&gt;pip &lt;span class="nb"&gt;install &lt;/span&gt;pyfastlogging
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;h2 id="usage-examples"&gt;Usage Examples&lt;/h2&gt;
-&lt;h3 id="rust-1"&gt;Rust&lt;/h3&gt;
-&lt;div class="language-rust highlighter-rouge"&gt;&lt;div class="highlight"&gt;&lt;pre class="highlight"&gt;&lt;code&gt;&lt;span class="k"&gt;use&lt;/span&gt; &lt;span class="nn"&gt;fastlogging&lt;/span&gt;&lt;span class="p"&gt;::{&lt;/span&gt;&lt;span class="n"&gt;logging_new_default&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;LoggingError&lt;/span&gt;&lt;span class="p"&gt;};&lt;/span&gt;
-&lt;span class="k"&gt;fn&lt;/span&gt; &lt;span class="nf"&gt;main&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt; &lt;span class="k"&gt;-&amp;gt;&lt;/span&gt; &lt;span class="nb"&gt;Result&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="p"&gt;(),&lt;/span&gt; &lt;span class="n"&gt;LoggingError&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt; &lt;span class="p"&gt;{&lt;/span&gt;
-    &lt;span class="k"&gt;let&lt;/span&gt; &lt;span class="k"&gt;mut&lt;/span&gt; &lt;span class="k"&gt;log&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="nf"&gt;logging_new_default&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-    &lt;span class="k"&gt;log&lt;/span&gt;&lt;span class="nf"&gt;.info&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"Hello, fastlogging!"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-    &lt;span class="k"&gt;log&lt;/span&gt;&lt;span class="nf"&gt;.shutdown&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="k"&gt;false&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-    &lt;span class="nf"&gt;Ok&lt;/span&gt;&lt;span class="p"&gt;(())&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;h3 id="python-1"&gt;Python&lt;/h3&gt;
-&lt;div class="language-python highlighter-rouge"&gt;&lt;div class="highlight"&gt;&lt;pre class="highlight"&gt;&lt;code&gt;&lt;span class="kn"&gt;from&lt;/span&gt; &lt;span class="nn"&gt;fastlogging&lt;/span&gt; &lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;Logging&lt;/span&gt;
-&lt;span class="n"&gt;log&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;Logging&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="n"&gt;log&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;info&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"Hello, fastlogging!"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="n"&gt;log&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;shutdown&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="bp"&gt;False&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;h3 id="python-with-a-colored-console-writer"&gt;Python with a colored console writer&lt;/h3&gt;
-&lt;div class="language-python highlighter-rouge"&gt;&lt;div class="highlight"&gt;&lt;pre class="highlight"&gt;&lt;code&gt;&lt;span class="kn"&gt;from&lt;/span&gt; &lt;span class="nn"&gt;pyfastlogging&lt;/span&gt; &lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;TRACE&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;Logging&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="n"&gt;ConsoleWriterConfig&lt;/span&gt;
-&lt;span class="n"&gt;logger&lt;/span&gt; &lt;span class="o"&gt;=&lt;/span&gt; &lt;span class="n"&gt;Logging&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;
-    &lt;span class="n"&gt;TRACE&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-    &lt;span class="s"&gt;"main"&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-    &lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;ConsoleWriterConfig&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;TRACE&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt; &lt;span class="bp"&gt;True&lt;/span&gt;&lt;span class="p"&gt;)],&lt;/span&gt;
-&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="n"&gt;logger&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;trace&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"Trace Message"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="n"&gt;logger&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;debug&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"Debug Message"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="n"&gt;logger&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;info&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;"Info Message"&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="n"&gt;logger&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;shutdown&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;h2 id="benchmark-results"&gt;Benchmark Results&lt;/h2&gt;
-&lt;h3 id="writing-to-a-file"&gt;Writing to a file&lt;/h3&gt;
-&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Framework&lt;/th&gt;
-      &lt;th&gt;Time&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Python logging&lt;/td&gt;
-      &lt;td&gt;29.37s&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;log4j&lt;/td&gt;
-      &lt;td&gt;1.48s&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;fastlogging-rs&lt;/td&gt;
-      &lt;td&gt;0.2s&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;h3 id="rotating-file-logging"&gt;Rotating file logging&lt;/h3&gt;
-&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Framework&lt;/th&gt;
-      &lt;th&gt;Time&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Python logging&lt;/td&gt;
-      &lt;td&gt;35.24s&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;log4j&lt;/td&gt;
-      &lt;td&gt;1.56s&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;fastlogging-rs&lt;/td&gt;
-      &lt;td&gt;0.17s&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;For detailed benchmark data and methodology, see the benchmark documentation:&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/brmmm3/fastlogging-rs/blob/master/docs/benchmarks/index.html"&gt;https://github.com/brmmm3/fastlogging-rs/blob/master/docs/benchmarks/index.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;You can also explore the full benchmark results with interactive charts and tables:&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://brmmm3.github.io/fastlogging-rs/"&gt;https://brmmm3.github.io/fastlogging-rs/&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id="get-started"&gt;Get Started&lt;/h2&gt;
-&lt;p&gt;If your application spends time logging, fastlogging-rs can provide substantial performance improvements
-with minimal code changes — in whichever language you happen to be writing.&lt;/p&gt;
-&lt;p&gt;The API is intentionally familiar, making migration from &lt;code class="language-plaintext highlighter-rouge"&gt;logging&lt;/code&gt;, &lt;code class="language-plaintext highlighter-rouge"&gt;log4j&lt;/code&gt;, or your current framework
-straightforward while unlocking significantly faster execution.&lt;/p&gt;
-&lt;p&gt;Source code, documentation, and issue tracker:&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/brmmm3/fastlogging-rs"&gt;https://github.com/brmmm3/fastlogging-rs&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Licensed under the MIT or Apache-2.0 License.&lt;/p&gt;</description>
-      <guid isPermaLink="false">b9a3feffe4a07b7b58bf1cc45d9bf73b0e8a50b3a758090912efe933d56429c0</guid>
-      <pubDate>Wed, 16 Sep 2026 07:40:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,75 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 14:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <item>
+      <title>GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html</link>
+      <description>GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
+The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.
+"This release addresses the security issue CVE-2026-151084, a vulnerability</description>
+      <guid isPermaLink="false">05f1471e5a1c7c9198ec15193bd30c99ec3398a57640d2bb16b4f4c75c6d4fb7</guid>
+      <pubDate>Wed, 16 Dec 2026 11:24:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
+      <description>Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.
+The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.
+"SAP NetWeaver AS ABAP and ABAP</description>
+      <guid isPermaLink="false">55a1d9ee71164632ceeb2d107ed895681c157c7f6e02128f9f646e2a1afc8617</guid>
+      <pubDate>Wed, 16 Dec 2026 10:24:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html</link>
+      <description>A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.
+According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The</description>
+      <guid isPermaLink="false">d505a95889c63da54e0c68da980b8a88df27ea0bad4003bc94352f5742d1550d</guid>
+      <pubDate>Wed, 16 Dec 2026 07:14:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link>
+      <description>A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.
+Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell".
+It lives in XML DB, a built-in part of the database that handles web requests and</description>
+      <guid isPermaLink="false">6c9073eeba993c9a3c59c17b671c886d490227ac4a6c39eddd4103cc3f4b2df0</guid>
+      <pubDate>Wed, 16 Dec 2026 06:26:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The vulnerabilities are listed below -
+  CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's</description>
+      <guid isPermaLink="false">68eed28809ce68c24d9bc5bb19988e2a08d39a14d0936f2ca05c25ecb452b3e0</guid>
+      <pubDate>Wed, 16 Dec 2026 05:46:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html</link>
+      <description>Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs.
+The malicious commits made to the repository "plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub</description>
+      <guid isPermaLink="false">79944103a3f3642806837b12aaa5dae9a1375ecf10821a1f809b6a91629b4bd8</guid>
+      <pubDate>Tue, 15 Dec 2026 16:22:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html</link>
+      <description>Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
+Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they</description>
+      <guid isPermaLink="false">d3ef866ccfe6a5045b62d0937544c456b70c0226479c8755a8534b376f7b9b6c</guid>
+      <pubDate>Tue, 15 Dec 2026 16:10:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</link>
+      <description>Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
+The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or</description>
+      <guid isPermaLink="false">65591352e7aa8de8ed38e971c1538baff8ae52fc629529eedeb596dce817886a</guid>
+      <pubDate>Tue, 15 Dec 2026 14:27:17 +0000</pubDate>
+    </item>
     <item>
       <title>2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027 - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html</link>
@@ -132,6 +200,20 @@ The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a cr
       <link>http://www.vuxml.org/freebsd/06be5345-f7a8-11f1-9cbe-3c7c3fba4204.html</link>
       <description/>
       <guid isPermaLink="false">10fb813b0e84661a77f14905cc2209a451b27949ee0b64de15ed0e9c31f0b6a7</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>miniupnpd -- Divide by zero in SSDP M-SEARCH handling - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/2cfef148-f7fa-11f1-9dbd-771f9ab30480.html</link>
+      <description/>
+      <guid isPermaLink="false">d36ffb6079eb1a680dd2f157141dc0a5a70d9e68a7bebb7bd033cf0eb55cbd58</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stalwart -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/a03ff7a2-f7e4-11f1-9f41-4528bf872a3a.html</link>
+      <description/>
+      <guid isPermaLink="false">2e22333d67985a762f5a0af224137fa18f726ca2253a2fb5d33a592905a344c5</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1487,86 +1569,6 @@ The vulnerabilities are listed below -
       <description/>
       <guid isPermaLink="false">cbcc779e3d145dd09dab3493286c6b46f2d5371f5db121d30eafd40609244f1e</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>angie-module-cache-purge -- symlink traversal when walking cache trees - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/a8f3c2d5-e5a1-11f1-bae2-3497f65b111b.html</link>
-      <description/>
-      <guid isPermaLink="false">1d74c34244a587de2798b4f0bdc9387e971631be4bc0aae9e60838b1e63242d3</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html</link>
-      <description>Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages.
-The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4.</description>
-      <guid isPermaLink="false">8c7bacb2af6fa4cf388cc6292dc8eebf28239102b402df1fbd9ecd1a86cc2805</guid>
-      <pubDate>Fri, 20 Nov 2026 17:57:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html</link>
-      <description>Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale.
-Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan.
-"Bazuka is a full malware framework,</description>
-      <guid isPermaLink="false">8c3ec7f5814c1cfb01b137f282fbe4c72438464faa9d949827ec2f80c53b9dcf</guid>
-      <pubDate>Fri, 20 Nov 2026 16:58:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html</link>
-      <description>A flaw in KVM, the hypervisor built into the Linux kernel, let researchers read about 127 GB of a cloud server's memory from inside a virtual machine of their own on DigitalOcean.
-On a shared server, that memory can include other customers' virtual machines. The flaw, tracked as CVE-2026-99312, affects only hosts with AMD processors and nested virtualization enabled.
-Fixed kernels shipped</description>
-      <guid isPermaLink="false">c2d50e7c513e367c26cc5302adf41e66c17909c901d6f528388f129fae10f8aa</guid>
-      <pubDate>Fri, 20 Nov 2026 12:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html</link>
-      <description>SonicWall has urged all customers still running Generation 6 firewalls to retire and replace them immediately and stop exposing the devices on the internet edge, citing security risks fueled by AI-assisted attacks.
-"Attackers now use automation and AI to find and exploit unsupported edge devices faster than ever," SonicWall said. "We expect internet-facing Gen 6 firewalls to be actively</description>
-      <guid isPermaLink="false">8ffdba7090facea75d5fc89ab1d6f45deca7be37e5de80b59d63ebe46e72c06c</guid>
-      <pubDate>Fri, 20 Nov 2026 10:38:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html</link>
-      <description>Threat actors have been observed exploiting a recently disclosed critical security flaw in Cisco Expressway to breach a Russian organization shortly after the public release of a proof-of-concept (PoC) exploit.
-The activity involves the exploitation of CVE-2026-76466 (CVSS score: 9.8), a vulnerability that could allow an unauthenticated, remote attacker with network access to a Cisco Expressway</description>
-      <guid isPermaLink="false">8d80c5b9391215d93a2dd6c82c0a31dd9e702776e1a81e5b179d14ff25e4ea20</guid>
-      <pubDate>Fri, 20 Nov 2026 10:32:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html</link>
-      <description>The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026.
-The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized</description>
-      <guid isPermaLink="false">f264f94ffb64d5ac5d8887dcf651e4de1ae8d61d8570d95fca1fd3ae30474143</guid>
-      <pubDate>Fri, 20 Nov 2026 09:38:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>ANOM – The FBI’s Secret Encrypted Phone Firm for Criminals - Darknet - The Darkside</title>
-      <link>https://www.darknet.org.uk/2026/11/anom-fbi-encrypted-phone-trojan-shield/</link>
-      <description>ANOM was the encrypted phone company the FBI secretly ran for criminal groups, copying every message. How it worked, and what courts ruled on the evidence.</description>
-      <guid isPermaLink="false">be4cb305df7c4bada250e3e63d2c1108b344bb76cc59d13b388f46ec106eb507</guid>
-      <pubDate>Fri, 20 Nov 2026 09:28:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html</link>
-      <description>Threat actors have been observed using the ROMULUS ClickFix malware delivery platform to deliver a previously undocumented remote access trojan (RAT) that shares similarities with CNCMachineRMS.
-"ROMULUS likely operates as a delivery service, distributing CNCMachineRMS and Legion Loader through separate chains while retaining ClickFix and signed binary sideloading techniques," Blackpoint</description>
-      <guid isPermaLink="false">f9c9999faae1d43c5ac6af5f2251342b6edf75f0e62a2673c17e9709b4ae8702</guid>
-      <pubDate>Fri, 20 Nov 2026 07:11:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html</link>
-      <description>A newly disclosed unpatched zero-day technique called FastUnlock lets someone with physical access to a locked Windows computer start programs without signing in. Whoever uses it gets only a limited account, not administrator control of the machine.
-The method was posted yesterday by a researcher who uses the handles MSNightmare and Nightmare Eclipse, and the endpoint-security firm ThreatLocker</description>
-      <guid isPermaLink="false">6b0088c3d979c33e01f0b7e95da9ec7eb66af856ea6e1866adce9f1fb207a1d5</guid>
-      <pubDate>Fri, 20 Nov 2026 05:30:01 +0000</pubDate>
     </item>
   </channel>
 </rss>

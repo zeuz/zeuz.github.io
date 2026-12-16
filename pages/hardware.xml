@@ -5,7 +5,73 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 14:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <item>
+      <title>A Modern Alternative to RTL-SDR - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) receiver. The result was an immediate explosion of experimentation, as a ten dollar USB stick was now able to tune into all sorts of transmissions. But a limited frequency range and an 8-bit ADC mean that there&amp;#8217;s plenty of scope for something better. Here&amp;#8217;s [Synapse] &lt;a href="https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative" target="_blank"&gt;with the SDR32, billed as a modern-day replacement for the RTL-SDR&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The front end of this SDR is as you might expect, an I/Q TV tuner feeding a 10-bit ADC, but it&amp;#8217;s in the demodulation that it differs from the norm. The CH32V407 is a fast dual-core RISC-V microcontroller with an interesting peripheral in this context, a digital video input. In the best tradition of misusing microcontroller peripherals, this project uses that input as a very fast parallel input. In this way the project avoids the FPGA that many other projects resort to. This combination is enough to give the radio a 20 MHz bandwidth, an improvement over the meager allowance of the RTL.&lt;/p&gt;
+&lt;p&gt;With &lt;a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/"&gt;SDR capability unlocked in a series of radio-enabled chips&lt;/a&gt; over recent months, it&amp;#8217;s an exciting time in that field. We&amp;#8217;ll watch this project, it could provide another avenue for experimentation.&lt;/p&gt;</description>
+      <guid isPermaLink="false">cedba06033ec6a7e0e42d6ee97fcef0b7b768f8142ad455731b21e2bbeffe6da</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pull The Chain, Stop the Train? Not So Fast - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If you were on British Rail during the right era, you may remember the slogan &amp;#8220;Pull the Chain, Stop the Train&amp;#8221; as it pertained to the passenger alarm system. The phrase remains popular in India, but it turns out that, it&amp;#8217;s not so simple as just handing control over to random passengers, as [Marc Flint] takes care &lt;a href="https://www.youtube.com/watch?v=HIOjPyhw-cQ" target="_blank"&gt;to explain in a recent video.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The first iteration of the system, inspired by a grisly Victorian murder, was a simple cord running along the outside of the carriages to a bell at the rear of the train. There the brakeman would, in theory, hear it in time to interrupt any copycat killings. As you might imagine, this rather expedient hack wasn&amp;#8217;t very reliable and was phased out in short order in favor of the now-traditional, brake-actuating system.&lt;/p&gt;
+&lt;p&gt;Note that this did not mean that pulling the chain would stop the train immediately: a tug did actuate the vacuum brakes, but only slowly. Both the engine and the brakeman would know something was afoot, but they could override and continue on if  they deemed it necessary. This system also raised a disk on the outside of the carriage to identify where on the train the issue was. This system was not without its faults, and [Marc] describes a few accidents caused when trains were stopped by this system.&lt;/p&gt;
+&lt;p&gt;Of course he also gets into how it works nowadays &amp;#8212; all electronic, with the train operator given 10 seconds to react to an alarm before the train stops automatically. So while &amp;#8220;pull the chain, stop the train&amp;#8221; is more-or-less true, it might not be so fast: if you&amp;#8217;re on a bridge or in a tunnel, expect the driver to get you somewhere safe, first. If there&amp;#8217;s no actual emergency you can expect a hefty fine, too.&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;re as train crazy as we are, you can check out when [Marc] &lt;a href="https://hackaday.com/2026/08/19/historical-hack-henri-griffards-steam-injectors/"&gt;educated us about steam injectors&lt;/a&gt;, or for the truly dedicated this&lt;a href="https://hackaday.com/2026/08/05/train-simulator-controller-july-2026-progress-roundup/"&gt; replica control cab&lt;/a&gt; for a train simulator.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1435127"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">cca2f0c79ae92ff2eefe46a109218cc0994a8df38f47d9851ebbcefe149386e7</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>RNGesus Takes The Wheel In A Surprising Number of Papers - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="324" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-17-19-37-Hundreds-of-papers-report-randomly-generated-numbers-as-data-·-Blacklight.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The vast majority of random number generators, or RNGs, are not truly random&amp;#8211; whatever version of rand() you&amp;#8217;re calling, it&amp;#8217;s guaranteed you&amp;#8217;re going to get a pseudorandom output with a fingerprint specific to the algorithms in that RNG. Researchers at Blacklight.Science went &lt;a href="https://blacklight.science/posts/papers-report-rng-data/" target="_blank"&gt;searching the literature for those fingerprints&lt;/a&gt;, and found them way more often than anyone wants to see.&lt;/p&gt;
+&lt;p&gt;Their AI-assisted analysis can only evaluate papers where the investigators make their data available, which is perhaps the reason most of the papers found to be using RNGs to generate data&amp;#8211; 176 of them, to be precise&amp;#8211;were in&lt;em&gt; Nature Communications,&lt;/em&gt; a journal that requires open publication of supporting data. Even more surprising was that 20 of the papers found to contain an RNG fingerprint were from &lt;em&gt;Nature&lt;/em&gt; itself, one of the premiere publications in the world of science. The post from Blacklight.Science names and shames all the papers involved, letting you know exactly where they found the fingerprints and what RNG was used.&lt;/p&gt;
+&lt;p&gt;They don&amp;#8217;t jump to any accusations, of course, as there&amp;#8217;s no evidence of intent and nobody wants to be sued for libel. Whatever the reason the RNG fingerprints are in the data, it is vanishingly unlikely for even one of these papers to have data that looks so perfectly like the product of NumPy or MatLAB&amp;#8217;s RNG&amp;#8211; and when there are hundreds, it&amp;#8217;s pretty obvious something hanky-panky is going on, even if it&amp;#8217;s just sleep-deprived grad students including the wrong data sets in the rush to publish. Since most scientific papers don&amp;#8217;t come with the raw data attached, the few hundred detected may be the tip of a very large iceberg&amp;#8211; something like 1% of papers published last year, when you consider their tests won&amp;#8217;t catch more sophisticated uses of random numbers, including physical sources of randomness like &lt;a href="https://hackaday.com/2026/02/25/random-number-generator-uses-camera-noise/"&gt;thermal noise in camera&lt;/a&gt;s, or &lt;a href="https://hackaday.com/2022/06/12/yes-we-have-random-bananas/"&gt;radioactive bananas&lt;/a&gt;. This isn&amp;#8217;t enough to explain the whole replication crisis, but it is something to keep in mind.&lt;/p&gt;
+&lt;p&gt;Thanks to [cliff claven] for the somewhat-disturbing tip.&lt;/p&gt;</description>
+      <guid isPermaLink="false">2fca3c6e2e29b4c815dd075fb0b8a5b8e2449773fbf9f5ee072170efe2fc9306</guid>
+      <pubDate>Wed, 16 Dec 2026 03:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="360" src="https://hackaday.com/wp-content/uploads/2026/12/tiny-basic-sample-code-banner.png?w=640" style="margin: 0 auto; margin-bottom: 15px;" width="640" /&gt;&lt;/div&gt;&lt;p&gt;[Dilshan] had a vision of letting students and hobbyists have a taste of what it felt like to sit at a vintage personal computer by making it as simple as possible to &lt;a href="https://github.com/dilshan/tiny-basic" target="_blank"&gt;hook up an Arduino and immediately start coding in BASIC&lt;/a&gt;. All one needs to get started is plug it into a desktop machine, and fire up a serial terminal.&lt;/p&gt;
+&lt;p&gt;Created in the 1970s, Tiny BASIC was a specification for a completely free interpreter that fit in 4 kB of memory or less, encouraging people to implement it on as many platforms as possible. That continues today, with folks still implementing Tiny BASIC on a variety of hardware; usually microcontrollers that easily outperform the home machines of yesteryear.&lt;/p&gt;
+&lt;p&gt;[Dilshan]&amp;#8217;s Tiny BASIC for Arduino also has a few helper functions specifically for working with the Arduino&amp;#8217;s GPIO and including wrappers for I2C and more, which means tinkerers can actually experiment with hardware connections and functionality. &lt;a href="https://dilshan.github.io/tiny-basic/manual/" target="_blank"&gt;Check out the documentation&lt;/a&gt; on the main website for a reference list.&lt;/p&gt;
+&lt;p&gt;Being able to get up and running quickly while showing immediate results has value, and BASIC is also chock-full of vintage charm. That probably explains why it&amp;#8217;s still a popular project type, seen in everything from &lt;a href="https://hackaday.com/2025/08/01/a-proper-computer-for-a-dollar/"&gt;a super-cheap Tiny BASIC single-board computer&lt;/a&gt;, to a &lt;a href="https://hackaday.com/2021/06/29/smart-response-xe-turned-pocket-basic-playground/"&gt;handheld device reminiscent of vintage digital PDAs&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">c7164b567a33d8fa14e6121353e7d62c35103b2f93a3ba67fa5e0a6670df9c94</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Better Firmware For Your Chinese Scopemeter - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/zoyi-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The appeal of Chinese instruments generally lies in their price, but it&amp;#8217;s fair to say that sometimes the experience can be a little compromised by a lack of refinement. The Zoyi digital multimeter oscilloscopes are a good example. While they are solid enough instruments, their interface is on the clunky side. Happily thanks to [bve] and a host of collaborators there&amp;#8217;s &lt;a href="https://github.com/bve/OpenOSC" target="_blank"&gt;OpenOSC&lt;/a&gt; &amp;#8212; an open firmware for the Zoyi ZT703S and ZT706S, as well as, we&amp;#8217;re told, some clones.&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;d like a look but don&amp;#8217;t have one of these units, [Adrian&amp;#8217;s Digital Basement] has taken the time to do &lt;a href="https://www.youtube.com/watch?v=gU0FGii4Mjo" target="_blank"&gt;a review&lt;/a&gt; which we&amp;#8217;ve placed below. The ease of navigation is perhaps the most obvious among the enhancements, but it also enables a few hidden hardware features such as a built-in frequency counter. There might once have been a time when a scope meter was either a gimmick or a poor relation, but it seems especially with enhancements like this one, it can become a serious instrument.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434859"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Thanks [Dr. Q] for the tip.&lt;/p&gt;</description>
+      <guid isPermaLink="false">1c033b9d35a4205ee9d7bfab8f9aac3d6281b61dd493ffe342125565a7c249aa</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>How TV Manufacturers are Detecting TV Reviewers - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="445" src="https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;It&amp;#8217;s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called &amp;#8216;golden samples&amp;#8217; and actively cheating on the tests is a whole other kettle of fish. This is however what an investigation &lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank"&gt;by Canadian review site RTINGS found&lt;/a&gt;, which led them to reach out to manufacturers and develop a workaround.&lt;/p&gt;
+&lt;p&gt;RTINGS&amp;#8217;s first clue that cheating might be going on came in the form of the TV firmware mentioning RTINGS by name, which is somewhat suspicious already. Ultimately they found that multiple manufacturers &amp;#8211; including LG, Hisense and TCL &amp;#8211; explicitly referenced them and their tests in reverse-engineered firmware code.&lt;/p&gt;
+&lt;p&gt;A summary of these cheats is found in the &lt;a href="https://videocardz.com/newz/rtings-discovers-tv-firmware-designed-to-recognize-its-review-test-patterns" target="_blank"&gt;Videocardz summary&lt;/a&gt; of the video. One rather blatant example involves LG TVs detecting the moving white square in one test which results in the TV adjusting its display cadence to reduce judder. This also seemed to be the case for Samsung TV, but here it turned out that their reference to RTINGS was actually for a genuine judder fix for 25 Hz content, making that a false alarm.&lt;/p&gt;
+&lt;p&gt;This also affects upscaling of low-resolution content, along with HDR and white balance tests on LG TVs as in the above screenshot. While manufacturers were evasive on answering questions, RTINGS have since adjusted their test methods to make such test detections much harder and have adjusted affected TV reviews with the real data.&lt;/p&gt;
+&lt;p&gt;We can point to many instances of manufacturers trying to cheat on tests, from Volkswagen&amp;#8217;s diesel emission scandal to suspicious drops in benchmark scores after renaming the executable. Ultimately the big loser here is the consumer, who relies on such tests to make a decision on which TV, car or GPU to buy, so we applaud RTINGS for chasing this one down.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434827"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">94f7bc9d07a2f63726fe9a33148da192ced5f0d96d550f6d0ea791b872219c99</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Skip Waiting for Toasted Bread with a 12 kW Toaster - Hack a Day</title>
       <link>https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/</link>
@@ -55,6 +121,129 @@
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">02683e1bcfe48173e3f1dcbf5533562ac5c05346d52fd1279b3c6d18bee58bcc</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - the glass beach - computers are bad</title>
+      <link>https://computer.rip/2026-12-15-advent-15.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;You can tell a lot about a city by where it keeps its garbage. At least, that's
+what I tell people before a half hour ramble about historic dumps. Here in
+Albuquerque, for example, the first place we put our garbage was just anywhere
+it fit outside. This created a big enough problem that the city asked residents
+to dump their trash &lt;em&gt;outside&lt;/em&gt; of city limits instead. That held for a decade or
+so before the creation of a city office to collect and dispose of garbage.&lt;/p&gt;
+&lt;p&gt;The early history of Albuquerque's waste management is obscure. There seems to
+have been some corruption or at least incompetence going on, and the first "city
+scavenger" may not have done much. The second was a pig farmer, and mostly
+collected things that pigs would eat. A plan to build some kind of incinerator
+didn't work out, and the trash piled up. It's a bit hard to parse where exactly
+the pig farm slash waste disposal facility was located (a newspaper said "past
+the south end of Second street" which just creates a whole new question about
+the extents of Second street in 1917), but I think it was pretty close to the
+site that would become the "old river landfill," close enough that they may have
+been one and the same &lt;sup class="footnote-ref" id="fnref-1"&gt;&lt;a href="#fn-1"&gt;1&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;In any case, by the 1920s the city had developed something pretty close to a
+modern garbage collection department. It had a landfill to suit, located in the
+Bosque on the east bank of the Rio Grande. The Bosque is forested, thus the
+name, but one part of it near Barelas Railroad Park is mostly clear. Low hills
+and ridges break up a clearing of maybe a couple acres. Everywhere you look
+around, there is broken glass.&lt;/p&gt;
+&lt;p&gt;Burqueños call this the "glass beach," and in times past a determined person
+could go mining for collectible vintage coke bottles. It's a unique spot, no
+longer clearly differentiated from the rest of the bosque except for the
+rounded-off shards of glass that cover the ground like gravel. What I find most
+interesting about it, though, is how opaque the history has become. A lot of
+locals will tell you that it was a storage site for glass specifically, but
+that never seems to have been true. It was a general landfill, the glass is
+just what's left.&lt;/p&gt;
+&lt;p&gt;In the 1920s, 21st-century ideas about safe containment of landfill waste hadn't
+yet set in. To the extent that trash was buried, the expectation was that it
+would all rot away. If some natural process were to remove the trash from the
+landfill, well, that was all the better. Periodic flooding of the Rio Grande
+impacted the old river landfill significantly; large parts of the operation
+would wash away every few years. That seems to be one of the reasons for the
+concentration of glass: its density meant that it was just about the last thing
+to go when the river washed through the piles.&lt;/p&gt;
+&lt;p&gt;Another factor in the concentration of the glass was fire. Besides the tenuous
+relation to a pig farm and location adjacent to and sometimes in a river, the
+fire is another reason that I'm not sure the Old River Landfill was a landfill,
+exactly. Piles of trash were reportedly burned in the open, a method of "volume
+reduction" that, to be fair, was considerably less problematic in the
+pre-plastic era. Add another reason for glass accumulation: it survived the
+burning. If you look around long enough, you can find evidence of the fires,
+including bits of melted metal.&lt;/p&gt;
+&lt;p&gt;The Old River Landfill shut down in 1948, when it was replaced by a considerably
+more modern landfill just a short distance east called the Yale landfill. You
+might be thinking that east of the Glass Beach at Yale would put that landfill
+under the airport, and yes, that's pretty much where it is. The Sheraton
+Albuquerque Airport is built on top of it, although most of the landfill area is
+still undeveloped land north and south of Sunport Boulevard.&lt;/p&gt;
+&lt;p&gt;As for the Glass Beach, its roughly 1920-1950 operating period put it before
+most landfill management practices, but on the other hand means that it
+contained mostly organic waste which has now decayed. The landfill has never
+been well-studied, so the extent of the landfill area and what remains buried
+there are both poorly understood. Five groundwater monitoring wells around the
+old landfill are occasionally sampled for contaminants, but nothing has been
+found. There is no landfill gas mitigation in place, and it does not seem like
+the gas issue has even been studied, but the age of the trash makes it unlikely
+that there is a problem.&lt;/p&gt;
+&lt;p&gt;There are something like sixteen landfills in the City of Albuquerque, plus or
+minus a few depending on definitions. Two are still in use, but the rest are
+either abandoned or closed, a distinction that can lead to some difficult
+questions. Former landfills are not usually the most pleasant destinations.
+The San Antonio Landfill, a set of borrow pits and an old arroyo that the city
+filled with trash in the late 1960s, has since been partially redeveloped with
+hotels, an office building, and a Cracker Barrel. To the experienced eye, it's
+obviously an old landfill. Everywhere you look there are pipes sticking out of
+the ground, with those wind-driven spinning vent caps you usually see on roofs.
+That's a vent system that allows landfill gas to escape into the atmosphere,
+rather than accumulating in buildings like radon. The vents are the tip of the
+iceberg; most of the engineering controls are integrated into the building
+foundations and parking lots.&lt;/p&gt;
+&lt;p&gt;Most disused landfills are just disused landfills, to this day. Some flat land,
+a bit of vegetation planted for erosion control, and fences to keep visitors
+out. What a contrast the Glass Beach is—an old landfill that makes a list of
+"Free things to do in Albuquerque." It sure is free!&lt;/p&gt;
+&lt;p&gt;One of the appeals is the glass itself. People call it the glass beach or the
+glass garden, and besides treasure hunters hoping for an intact Coca-Cola bottle
+there are often glass artists that range, in degree of seriousness, from those
+collecting interesting shards for their studio work to those arranging them into
+lewd shapes on the ground. Both are an important contribution to our culture and
+urban landscape. Some websites admonish people to leave what they find, and
+sure, if you take all the good glass there won't be any left for anyone else.
+On the other hand, it's all garbage. It's supposed to go away.&lt;/p&gt;
+&lt;p&gt;The best part of the glass beach, though, is the way that it sneaks up on you. I
+run through that part of the bosque almost weekly, and yet I forget about it
+sometimes. You follow trails, make some turns, get a little lost in the woods,
+and before you know it, you are surrounded by glass. The ground glitters: what
+was once a mountain of trash is now a shimmering mirage, remnants of 1920s
+Albuquerque that neither pigs, nor fires, nor floods could take away.&lt;/p&gt;
+&lt;p&gt;Today, the city accepts glass for recycling, although it doesn't pick it up
+curbside. You have to take it to a collection point. The glass the city collects
+is taken to the landfill for temporary storage, and then run through a crusher.
+They used to sell the crushed glass, but from what I have heard, buyers have
+been scarce for years now. It's used for city projects instead, as a slightly
+decorative alternative to gravel for medians, for example. Most of it is used at
+the landfill, spread over the rest of the trash as a daily cover that prevents
+the lighter refuse blowing away.&lt;/p&gt;
+&lt;p&gt;Ironically, then, we are recycling our glass into the landfill, where it forms a
+new sparkling expanse. In one hundred years, will our descendants include it in
+tourist guides?&lt;/p&gt;
+&lt;div class="footnotes"&gt;
+&lt;ol&gt;
+&lt;li id="fn-1"&gt;
+&lt;p&gt;Similar confusion reigns when it comes to Tingley Beach, which a lot of
+locals think is a former landfill, perhaps one that was relocated to the Glass
+Beach site. Tingley Beach was never a landfill, but I think the ill defined
+location of the original city scavenger pig farm helped build this urban legend.
+There also definitely &lt;em&gt;was&lt;/em&gt; trash dumped there, a nuisance that encouraged the
+creation of the park, but this was what you might call an informal practice.&lt;a class="footnote" href="#fnref-1"&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">0fb2f2d3dd3af8d4e605f650f7ad21678e6bf8fb2ac1f941da3013afcfdc875f</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Your Atari ST Can Now Speak MeshCore - Hack a Day</title>
@@ -4273,79 +4462,6 @@ You might assume the arrival of the Web and inexpensive search engines killed DI
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">433d7f3a7d5f3e6ed500f6e09cbce6c232c9a8a5570d1e0e74e6018a535b4c79</guid>
       <pubDate>Fri, 13 Nov 2026 12:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacked Nixie Clock Waits for the Bus - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/hacked-nixie-clock-waits-for-the-bus/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/nixiebus_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Nixie clocks have become popular enough that these days there&amp;#8217;s no shortage of turn-key options that let you experience that warm glow with a minimum of fuss. Many still come as little more than a bare PCB, giving the purchaser some freedom to come up with their own enclosure, but at least the electronics are handled.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/11/nixiebus_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1425216" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/nixiebus_detail.jpg?w=298" width="298" /&gt;&lt;/a&gt;But for [Justin Scott], putting his new two-digit Nixie clock board into a handsome box &lt;a href="https://hackaday.io/project/207344-nixie-tube-next-bus-display" target="_blank"&gt;was only half the battle&lt;/a&gt;. He also wanted to do something a bit more interesting than just tell the time. To convert the board from a simple clock to a device that could show how many minutes until the next bus showed up at his local stop, he had to hack the firmware and establish a communication link to a Raspberry Pi to do the heavy lifting.&lt;/p&gt;
-&lt;p&gt;The first step was to get a modified firmware on the clock PCB, and that required a ST-LINK V2 programmer and some time tracing out the pins on the STM8 microcontroller to determine how they controlled the various elements of the Nixie tubes. Fortunately, there were just I/O pins left over to stand up a serial link to a Raspberry Pi Zero through a level converter.&lt;/p&gt;
-&lt;p&gt;On the Pi side, a Python script hits the bus API to figure out what&amp;#8217;s coming and when. There&amp;#8217;s some creative blinking of the decimal points to indicate what&amp;#8217;s happening behind the scenes, but primarily the display simply shows how many minutes are left before [Justin] should be out waiting for his ride.&lt;/p&gt;
-&lt;p&gt;It would be nice if all those commercial &lt;a href="https://hackaday.com/2020/03/28/bcd-to-i2c-turning-a-counter-into-whatever-you-want-it-to-be/"&gt;Nixie boards would talk I2C&lt;/a&gt;, but at least projects like this show it&amp;#8217;s possible to get more out of them than just the time.&lt;/p&gt;</description>
-      <guid isPermaLink="false">ffbfbc94d337b4a58c9f6345e1129cef7ebfe47f55bc0395cb6f43d41546b5e7</guid>
-      <pubDate>Fri, 13 Nov 2026 09:00:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Desktop OS for the ESP32-P4 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/a-desktop-os-for-the-esp32-p4/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/bmds-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The ESP32-P4 is Espressif&amp;#8217;s high-end application processor, with two blistering fast RISC-V cores for a surprisingly reasonable price. As it&amp;#8217;s a very capable computer in its own right, there have been a range of operating systems made for it. Latest among them is [Jthwho]&amp;#8217;s &lt;a href="https://github.com/jthwho/bmds" target="_blank"&gt;BMDS, for Bare Metal Do Stuff&lt;/a&gt;, which targets an Olimex board.&lt;/p&gt;
-&lt;p&gt;At its heart is the FreeRTOS kernel we&amp;#8217;ve seen in so many other similar projects, but on top is an OS which is described as being like DOS in its one-user minimally intrusive operation. It runs ELF binaries, and has some POSIX compliance, with BusyBox being a port. Perhaps most noticeable is its GUI, which provides a very slick desktop straight out of the late 1990s.&lt;/p&gt;
-&lt;p&gt;We can see that had this appeared as a contemporary of Amigas, 68k Macs, and Windows 3.x, it would have immediately been a real contender. But the question is, does such an OS have a niche here in 2026? We think it might, as this processor is slowly establishing itself in a new genre of powerful machines aimed at hackers and tinkerers. Either way it&amp;#8217;s an impressive achievement, and we look forward to seeing it develop over time.&lt;/p&gt;</description>
-      <guid isPermaLink="false">18245642f88305af2fc86b87baa0ecfa36414e62e7c8c978c079a1d0ac2e314e</guid>
-      <pubDate>Fri, 13 Nov 2026 06:00:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacking Meta’s Smart Glasses - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/hacking-metas-smart-glasses/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/meta-glases-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Meta&amp;#8217;s Ray-Ban smart glasses have attracted plenty of controversy in the relatively short time they have been available, given their potential for covert and unvanted surveillance. But given the chance to examine one it would be churlish to pass up on the opportunity to test its defences. &lt;a href="https://p0pcycle.com/2026/11/06/hacking-the-meta-ray-ban-smartglasses/" target="_blank"&gt;Which is what [p0pcycle] did when the opportunity came her way&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Given that hardware-probing was not an option, she followed the course of intercepting a software update. A little app decompilation led her to the full firmware, and she was able to probe its secrets. There&amp;#8217;s a developer mode allowing applications to be written for the glasses, and it takes the form of an APK that loads the application code. An early firmware version would trust self-signed apps, so she could get arbitrary code on the device. From there after some trial and error she was able to expose a network listener, and there she had it.&lt;/p&gt;
-&lt;p&gt;The write-up is an interesting walkthrough of the process, and ends with her reporting it through their bug bounty program. So sadly the steps outlined above won&amp;#8217;t work on newer firmwares, but we&amp;#8217;re guessing that won&amp;#8217;t stop others probing this device further.&lt;/p&gt;</description>
-      <guid isPermaLink="false">635ce2bc7d744a3a117abf8f63de65b9538435638f5f274a7b3bb7708b436a8e</guid>
-      <pubDate>Fri, 13 Nov 2026 03:00:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Watch That Sound: Your Own Chladni Plate - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/watch-that-sound-your-own-chladni-plate/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/sound.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;What if you could see sound? A &lt;a href="https://www.instructables.com/Make-Sound-Visible-DIY-Chladni-Plate-With-Tunable-" target="_blank"&gt;Chladni plate&lt;/a&gt; uses a speaker and small particles, like sand, to give you a visual representation of sound, and [CrazyScience] shows you how to make one. The plate dates back to 1787, created by the eponymous physicist. Of course, back then, there were no speakers, so the original plate was metal with a violin bow raked across the edges.&lt;/p&gt;
-&lt;p&gt;The modern version uses an ESP32, a speaker, and salt. The patterns depend on the resonance points of the plate. The device has a rotary encoder to tune different frequencies. Check it out in the video below.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1425113"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;There&amp;#8217;s also an OLED display to show the frequency and patterns. There is also a 3D-printed enclosure. The patterns, of course, depend on standing waves. We aren&amp;#8217;t sure that there&amp;#8217;s any practical value for it, but we like the way it looks.&lt;/p&gt;
-&lt;p&gt;This isn&amp;#8217;t the first time we&amp;#8217;ve &lt;a href="https://hackaday.com/2026/01/05/popular-science-experiments-in-sound-during-the-19th-century/"&gt;talked about Chladni&lt;/a&gt;. Visualizing things &lt;a href="https://hackaday.com/2018/09/11/the-pre-crt-oscilloscope/"&gt;before the CRT&lt;/a&gt; was interesting, to say the least.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">a89b61ccf1f30a4cb736c5314d0f7109e57e5c8485a2e5a5348b41e228fce3c8</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Upgrade Your CoCo The Modern Way - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/upgrade-your-coco-the-modern-way/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/coco-tang-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Radio Shack TRS-80 Colour Computer may never have achieved the sales volume of its competitors from Commodore or Apple, but it offered a surprisingly capable set of hardware. There were three versions, with the final one being a significant upgrade in many ways. There was no upgrade path for owners of version 1 and 2 machines to have a version 3 back in the day, but now thanks to [Felipe Antoniosi] such an upgrade is possible. How? &lt;a href="https://github.com/lfantoniosi/CoCoTANG" target="_blank"&gt;With a Tang Nano 20K FPGA board&lt;/a&gt;, of course!&lt;/p&gt;
-&lt;p&gt;The CoCo 3 had a paged memory system for expansion up to 512k, as well as a significantly more capable graphics chip which while compatible with the original Motorola part offered enhanced graphics. The upgrade emulates these, and connects to the CoCo via a set of daughter boards that connect to where the various motherboard chips sat. it offers an HDMI output as well as analog video and enhanced sound capability, bringing the machine firmly into the 21st century.&lt;/p&gt;
-&lt;p&gt;As mods go to classic hardware, this is quite an invasive one. Whether or not you&amp;#8217;d prefer to do this to your CoCo is up to you, but ask yourself this, would you have done this had this board been available in the 1980s? Of course you would.&lt;/p&gt;
-&lt;p&gt;Meanwhile should you become bored with the CoCo, &lt;a href="https://hackaday.com/2024/03/02/its-a-coco-no-its-an-apple-ii/"&gt;it can also be persuaded to emulate an Apple ][&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">df4adf70aea37579bf2f3d870e229e29219304afd6d895bbcc7e797ee9809a13</guid>
-      <pubDate>Thu, 12 Nov 2026 21:00:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Baochip-1x: A Mostly-Open, 22nm SoC for High Assurance Applications - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/baochip-1x-a-mostly-open-22nm-soc-for-high-assurance-applications/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="280" src="https://hackaday.com/wp-content/uploads/2026/11/dabao-thechip-narrow.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;For most people, just getting any old microcontroller or system on chip (SoC) from our favorite &amp;#8211; or cheapest &amp;#8211; vendor is more than good enough. But if you&amp;#8217;re really into high assurance computing where every transistor has to be accounted for, you got a bit of a problem. This is basically why [Andrew &amp;#8220;Bunnie&amp;#8221; Huang] &lt;a href="https://www.bunniestudios.com/blog/2026/baochip-1x-a-mostly-open-22nm-soc-for-high-assurance-applications/" target="_blank"&gt;pitched in and had the Baochip-1x produced&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1425025 alignright" height="213" src="https://hackaday.com/wp-content/uploads/2026/11/baochip-logo.png?w=213" width="213" /&gt;&lt;/p&gt;
-&lt;p&gt;This SoC&amp;#8217;s design is based heavily on the FPGA-based CPU in the &lt;a href="https://hackaday.com/2022/08/06/heres-how-the-precursor-protects-your-privacy/"&gt;Precursor device&lt;/a&gt;, which itself is claimed to be a fully verifiable communicator design. Since it does have an MMU, you can run any software on it that supports the RV32IMAC RISC-V instruction set, with a &lt;a href="https://baochip.github.io/baochip-1x/" target="_blank"&gt;Coder&amp;#8217;s Guide&lt;/a&gt; available for those who might feel interested in this SoC, along with the SystemVerilog and Verilog-based &lt;a href="https://github.com/baochip/baochip-1x" target="_blank"&gt;sources&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In addition to the DIY assembly process, you can even get a physical hardware version, including the &amp;#8216;Dabao&amp;#8217; evaluation board with a very Raspberry Pi Pico-shaped form factor. Inside this SoC is a single-core, 350 MHz VexRISC-V core, 4 MB resistive RAM (RRAM) and 2 MB of SRAM, along with a whole heap of security-related features.&lt;/p&gt;</description>
-      <guid isPermaLink="false">83035239b8bab2e58227911d28dcd137bd88a9f3c3ce9d658f71dac6166e28af</guid>
-      <pubDate>Thu, 12 Nov 2026 19:30:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tiny Transmitters Track Monarch Butterflies - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/12/tiny-transmitters-track-monarch-butterflies/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/butterfly.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Miniaturization is one thing, but how would you like to design a transmitter that attaches to a butterfly? That&amp;#8217;s what the &lt;a href="https://www.begiant.ca/stories/places/monarch-butterflies-tracking-conservation" target="_blank"&gt;BlūMorpho&lt;/a&gt; transmitter is made to do, according to [Tom Jokinen] writing for &lt;em&gt;Be Giant&lt;/em&gt;. Apparently, most of these butterflies have a two- to six-week life, but periodically a &amp;#8220;super generation&amp;#8221; spawns and lives up to nine months. This is enough time to migrate from Canada and the United States to Mexico. In Mexico, they spend the winter, and then return when the weather is more hospitable. Scientists wanted to study this migration pattern, and the tiny transmitter is exactly what they needed.&lt;/p&gt;
-&lt;p&gt;You can even &lt;a href="https://projectmonarch.org/#app" target="_blank"&gt;download an app&lt;/a&gt; to track the butterflies yourself. The transmitter looks like a tadpole and weighs 60 milligrams. There&amp;#8217;s no battery, but there is a tiny solar cell. The transmitter emits a Bluetooth signal that your phone&amp;#8217;s location services can relay.&lt;/p&gt;
-&lt;p&gt;To affix the transmitter, researchers put a glassine envelope over the butterfly, weigh its wings down with something slightly heavy, and then apply eyelash glue to the transmitter. You can see the process in the video below.&lt;/p&gt;
-&lt;p&gt;What else could you do with a virtually weightless Bluetooth tracker? It is possible that dedicated tracking stations could &lt;a href="https://hackaday.com/2026/10/24/pushing-bluetooth-out-to-12-kilometers/"&gt;have a longer range&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1424900"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">ec634c5f81974cfae24366e72a9bbdbb2a7956a14f8b71866de811a537292d14</guid>
-      <pubDate>Thu, 12 Nov 2026 12:00:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
