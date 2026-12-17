@@ -5,7 +5,68 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:01:05 +0000</lastBuildDate>
+    <item>
+      <title>Random Bits From Nuclear Decay Made Publicly Available - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are plenty of ways to get &lt;em&gt;pseudo-&lt;/em&gt;random numbers out of your computer. If you want something &lt;em&gt;truly&lt;/em&gt; random, though, you probably want to go ahead and rely on some sort of nuclear decay process. [Julien Bayle] has built a website serving up just that sort of randomness &lt;a href="https://random.julienbayle.net/" target="_blank"&gt;which you can access at your pleasure.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The setup is simple enough. [Julien] hooked up a DFRobot Gravity Geiger-Müller counter in his studio in France, where it ticks over around 25 times a minute picking up normal radioactive decays from things like X-rays, cosmic rays, and other sources of background radiation. The counter is hooked up to an Arduino Uno R4 WiFi, which timestamps every time the tube picks up a decay. The timestamps are corrected for oscillator drift and network losses to keep everything accurate. [Julien]&amp;#8217;s site then visualizes this output in a variety of ways, which makes rather an attractive screensaver at the very least. You can also get live stream access to the raw data, &lt;a href="https://random.julienbayle.net/api/bits?n=256&amp;amp;detail=1" target="_blank"&gt;here&lt;/a&gt;, if you need it.&lt;/p&gt;
+&lt;p&gt;Just note that while the random data feed &lt;em&gt;is &lt;/em&gt;publicly available, which means it&amp;#8217;s not really suitable for cryptographic use. If that&amp;#8217;s your desire, you might need to roll your own solution instead. Have you tried lava lamps? &lt;a href="https://hackaday.com/2018/01/04/the-grooviest-random-number-generator-ever/"&gt;Some of the professionals apparently swear by them, as it turns out.&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">aa93f4743a01c9abaaa0c1cbca93c4c1c55a098b776b3e33f83410333ff0acba</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Bluetooth Bridge For Google Stadia Controllers - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Google is notorious for bailing on products which aren&amp;#8217;t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 was hardly a surprise. But it did leave users wondering what they would do with the Internet-connected game controllers that the service used. At first it seemed like they would become e-waste, but to their credit, Google did release a firmware update for the Stadia controller that let it function as a standard Bluetooth input device.&lt;/p&gt;
+&lt;p&gt;The controller&amp;#8217;s Bluetooth mode does have a few technical issues however, and they bothered [Lars Englund] enough that &lt;a href="https://github.com/larsenglund/stadia-s3-bridge" target="_blank"&gt;he decided to do something about it&lt;/a&gt;. Modifying the controller itself would have been tricky &amp;#8212; &lt;a href="https://hackaday.com/2021/01/10/careful-drilling-keeps-stadia-from-listening-in/"&gt;in part because of how ridiculously difficult it is to even open the thing&lt;/a&gt; &amp;#8212; so he approached the problem from the opposite direction by creating a dedicated receiver for the controller that&amp;#8217;s able to smooth out some of the rough spots.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1435524" height="368" src="https://hackaday.com/wp-content/uploads/2026/12/stadiabridge_detail.png?w=400" width="400" /&gt;&lt;/a&gt;So what exactly are the issues that need to be addressed? According to [Lars], the root of the problem seems to be that the computer (in his case, running Windows) sees it as a generic Bluetooth controller. That doesn&amp;#8217;t seem like it would be an issue, but he points out that there are games that won&amp;#8217;t acknowledge it because they&amp;#8217;ve been programmed to look for something more specific such as an Xbox controller. Similarly, while the Bluetooth driver for the Xbox controller supports advanced functions such as rumble, the generic driver doesn&amp;#8217;t.&lt;/p&gt;
+&lt;p&gt;The solution to the problem seemed easy enough &amp;#8212; make it so the operating system sees the Stadia hardware as an Xbox controller. So that&amp;#8217;s precisely what the bridge does. Instead of connecting directly to the computer, the Stadia controller links up to the ESP32 over Bluetooth, which in turn interprets its output and conveys it to the host OS as if it was coming from an Xbox pad. A web dashboard lets you pair up to four Stadia controllers to the bridge at one time, and there&amp;#8217;s even support for some quality of life features like being able to see the battery level for each of them.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/2023/01/15/stadia-says-goodbye-with-bluetooth-and-crap-game/"&gt;Stadia went out like it lived,&lt;/a&gt; with a whimper. We&amp;#8217;re glad to see people &lt;a href="https://hackaday.com/2023/02/13/stadia-controllers-two-extra-buttons-get-seen-with-webhid/"&gt;still hacking around with the hardware though&lt;/a&gt;, and it&amp;#8217;s interesting to think &lt;a href="https://hackaday.com/2026/03/25/stadia-controller-reborn-as-bluetooth-gamepad-adapter/"&gt;the controllers may be getting more use now&lt;/a&gt; than they did back when the service was still live.&lt;/p&gt;</description>
+      <guid isPermaLink="false">1da05ffdedd1d149dbc1c8818c46d048322857c83546abe4c75f5e135980d0ed</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>WiFi Detector Uses Vintage Analog Dial - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="451" src="https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Have you ever wanted to detect the presence of WiFi networks in the area in an old-school, anachronistic way? &lt;a href="https://github.com/OSHE-Github/Radar-Detector" target="_blank"&gt;Then you might like this project from [Evan Howard], [Jordan Chopski], and [Hank Van Ast].&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The goal of the project was to develop an open-source radar detector, capable of picking up Ka, K, and X-band signals and inform the user. Initial development took the project down a road that was a little too expensive, so the project was redefined to be a simpler WiFi detector. It works by capturing signals via a 2.4 GHz antenna feeding into an AD8317 demodulating logarithmic amplifier, which returns an 0.4 V to 1.6 V signal depending on the strength of signal found in the selected frequency. That voltage is fed into an Arduino Nano, which then drives an old DC volt-ammeter from the Central Scientific Company that was made some time before World War II. The needle moves depending on the detected level of signal in the chosen frequency band.&lt;/p&gt;
+&lt;p&gt;The size and heft of the classic meter means this isn&amp;#8217;t a particularly portable device, but it&amp;#8217;s a fun conversation piece and one that taught the team some useful embedded development skills. If you want to get serious about detecting local WiFi signals, consider building yourself &lt;a href="https://hackaday.com/2025/12/04/build-a-pocket-sized-wi-fi-analyzer/"&gt;a more capable pocket-sized analyzer&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">236ac8abe968c5bcbf63eefd39bb399d36a5fb3637822c11a6357626d64c148c</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Best Paper For Toner Transfer - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We&amp;#8217;ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the excess toner to melt onto the copper and form etch resist. But behind that simple description lie a wealth of tips and tricks, and &lt;a href="https://www.youtube.com/watch?v=WacKevbCovQ" target="_blank"&gt;[Bettina Neumryr] is here with hers&lt;/a&gt;. What paper is the best, how should you prepare the image, and what&amp;#8217;s the best transfer technique?&lt;/p&gt;
+&lt;p&gt;Starting with a magazine PCB scan that&amp;#8217;s her trademark in building old published projects, we see her GIMP technique for cleaning up the scan. After experimenting with many different she uses an expensive high quality laser printer paper intended for colour prints, and sets her printer for the highest possible resolution. Instead of the expected iron, she uses a laminator, passing the board through the machine several times. Removing the paper with warm water, there&amp;#8217;s a PCB ready to etch. The results are, we have to say, beautiful.&lt;/p&gt;
+&lt;p&gt;The video is below the break, and is stuffed with tips from someone who evidently puts a lot of care and attention into their work. If you&amp;#8217;re looking at toner transfer, you should watch it.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1435434"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">163467dd889b10705492dbd689fae5e485d45f76a60e5f554fa1efd079d1b3a2</guid>
+      <pubDate>Thu, 17 Dec 2026 03:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="441" src="https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe &lt;a href="https://ieeexplore.ieee.org/document/11050898" target="_blank"&gt;using ultrasound for this purpose instead&lt;/a&gt;. This was part of [Marco]&amp;#8217;s PhD at ETH Zurich, who also &lt;a href="https://github.com/mgiordy/Ultrasound-Heart-Rate" target="_blank"&gt;linked&lt;/a&gt; to a GitHub repository that links to the &lt;a href="https://github.com/mgiordy/Ultrasound-Heart-Rate-MCU" target="_blank"&gt;MCU and DSP code&lt;/a&gt; among other assets just in case you should want to give it a shake yourself.&lt;/p&gt;
+&lt;p&gt;Whereas the optical sensors use photoplethysmography (PPG) involving reflected light, the ultrasound method penetrates some level into the tissues and can thus monitor heart rate even where blood vessels aren&amp;#8217;t near the surface as is the case with e.g. our wrists.&lt;/p&gt;
+&lt;p&gt;Processing after capture by the ADC is done fully on the Cortex M4-class MCU, with the code in the repository targeting the STM32L496 MCU. For the ultrasound generating the &lt;a href="https://www.st.com/en/switches-and-multiplexers/sthvup32.html" target="_blank"&gt;STHVUP32&lt;/a&gt; is used during the experimental phase of the paper, which is a chip designed for pulse generating in ultra-portable medical applications.&lt;/p&gt;
+&lt;p&gt;Although the final system wasn&amp;#8217;t made to be quite as portable yet as in the above schematic overview, it might make for an interesting alternative to PPG sensors, especially since ultrasound doesn&amp;#8217;t care about skin color, just skin contact.&lt;/p&gt;</description>
+      <guid isPermaLink="false">cc88a6bfcb7887cb5faebc3db1cfd65af425afcfafdd4d27fc8f9ad3d5d7c478</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cyberdeck Hides Inside Polly Pocket - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many ways, it&amp;#8217;s the perfect platform for a stealth cyberdeck, a style of computer that is also focused on size and portability. That&amp;#8217;s just the connection that [Chaos Theory] made &lt;a href="https://hackaday.io/project/207760-cyberdeck-in-a-polly-pocket-shell" target="_blank"&gt;when she created this custom computing platform&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Like many cyberdecks this one is based on the still-somewhat-affordable &lt;span class="component-content"&gt;Raspberry Pi 4B with a 5-inch IPS touchscreen in the clamshell. That&amp;#8217;s about where the similarities end, though. To fit the heart shape of the case [Chaos Theory] has created a custom PCB which hosts the keyboard and its unique layout, complete with Kailh Choc mechanical switches. There&amp;#8217;s also a trackball built in to solve the mouse issue, and a number of painted, 3D printed miniatures that replicate the scene and layout of her workspaces in the style of the original toy.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;With the clamshell closed there&amp;#8217;s little to indicate that this is anything other than the unmodified Polly Pocket case of the original, but after unfolding it turns into a fully functional cyberdeck with all the custom, personal touches that make these types of computers popular builds. Unfortunately it&amp;#8217;s a little bit late for entry into our CyberDeck Contest but &lt;a href="https://hackaday.com/2022/10/13/2022-cyberdeck-contest-picking-the-best-of-the-best/"&gt;check out some of the winners for even more inspiration on other future builds&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1434854"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">d891caec174ab5601ac4110aa75202732f8589e669d881f45771c631c83ee5a6</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A Modern Alternative to RTL-SDR - Hack a Day</title>
       <link>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/</link>
@@ -47,6 +108,129 @@
 &lt;p&gt;Being able to get up and running quickly while showing immediate results has value, and BASIC is also chock-full of vintage charm. That probably explains why it&amp;#8217;s still a popular project type, seen in everything from &lt;a href="https://hackaday.com/2025/08/01/a-proper-computer-for-a-dollar/"&gt;a super-cheap Tiny BASIC single-board computer&lt;/a&gt;, to a &lt;a href="https://hackaday.com/2021/06/29/smart-response-xe-turned-pocket-basic-playground/"&gt;handheld device reminiscent of vintage digital PDAs&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">c7164b567a33d8fa14e6121353e7d62c35103b2f93a3ba67fa5e0a6670df9c94</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - the gila catwalk - computers are bad</title>
+      <link>https://computer.rip/2026-12-16-advent-16.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The Gila National Forest makes up a major part of Southwestern New Mexico, a
+vast expense of mountainous wilderness that creates an isolated, unpopulated
+area between the US-60 corridor of Datil and Pie Town (on the north) and Silver
+City (on the south). US-180 cuts through the western edge, following the
+foothills below the Mogollon&lt;sup class="footnote-ref" id="fnref-1"&gt;&lt;a href="#fn-1"&gt;1&lt;/a&gt;&lt;/sup&gt; Mountains. These mountains are named after Juan
+Ignacio Flores Mogollón, an 18th-century Spanish governor whose name now
+decorates several prominent geographic features and the tourist town of
+Mogollon, New Mexico. Parts of Mogollon are spectacularly historic, showcasing
+the ingenuity of its intrepid residents. Parts were built as a set for a
+Spaghetti Western (inspired by the great Sergio Leone but directed by his
+understudy Tonino Valerii, whose films I also love). Part of the fun of the town
+is wondering at which are which.&lt;/p&gt;
+&lt;p&gt;The mountains here are beautiful, but they are also rugged. Navigating the Gila
+National Forest is still a challenge today, one of the few places where my old
+Japanese truck requires jerry can supplementation for a &amp;quot;proper&amp;quot; through
+journey. The effort is rewarded by some of the most scenic and remote parts of
+the country, at least in the &amp;quot;lower 48.&amp;quot; Popular familiarity with the Gila is
+probably limited to the Gila Cliff Dwellings, a national monument that preserves
+the impressive 13th-century construction work of the Mogollon Culture. Faced
+with the need to support a small town in the difficult country, they looked up,
+and built their homes high on the canyon walls.&lt;/p&gt;
+&lt;p&gt;Later, in the 19th century, prospectors found gold.&lt;/p&gt;
+&lt;p&gt;Gold has a way of cropping up in difficult places, and the Gila is one of them.
+Most of the modern development of the area, to the extent it exists, is the work
+of gold mining operations from around 1890 to 1930. One such operation was up on
+Whitewater Mesa, an appealingly flat shelf off the side of the mountains that is
+now home to a set of stone labyrinths set by a Manhattanite who moved to the
+mesa, laid out a labyrinth or two, and &amp;quot;realized their power.&amp;quot; I am prone to
+complain about New Yorkers and their Southwestern land art, but in this case she
+actually lives here, so I will extend some grace. I'm actually rather fond of
+labyrinths and I should pay a visit. &amp;quot;She rides her horses and leads her donkey
+in her labyrinths&amp;quot; is the kind of phrase that could easily describe me in my
+eccentric retirement, had I more patience for horses.&lt;/p&gt;
+&lt;p&gt;But we aren't talking about labyrinths, we're talking about &lt;em&gt;gold.&lt;/em&gt; Mining on
+the mesa produced ore that needed processing, to be reduced to a more
+concentrated (and valuable!) form before shipping out. In 1893, John Graham saw
+this as a business opportunity and founded just such a mill, around which grew a
+small town that took his name. The mill, and the town, were up in a canyon, but
+the location was conveniently down a cliff from the mesa. Gold miners could pull
+wagons of ore to the top of a chute that led right down to the mill stockpiles,
+which must have been quite a modern convenience at the time.&lt;/p&gt;
+&lt;p&gt;For Graham, there was a problem: mills require water, and so do towns. In
+particular, Graham planned to power the mill machinery with water-driven
+electrical generators, the state of the art at the time. That would require not
+only a steady flow of water, but one with a good amount of &amp;quot;hydraulic head.&amp;quot;&lt;/p&gt;
+&lt;p&gt;As in most of New Mexico, water is not easy to come by in the foothills, but the
+Mogollon Mountains kept enough snowpack to support reliable springs—one of which
+was located at the very top of the Whitewater Creek Canyon, the same canyon that
+led down to the mill. The spring was elevated above the town, perfect for power
+generation, but the water ran lazily down the long canyon, nowhere near the
+rushing flow that the mill needed. Graham's laborers did something quite
+remarkable: with drills, timber, and ingenuity, they routed a 4&amp;quot; pipe, a
+penstock really, from the spring down the canyon to the mill. Just a few years
+later, the mill expanded, and with it the need for power. A new 18&amp;quot; pipeline was
+run along the same route, clinging precipitously to the canyon walls by wood
+beams and iron cables.&lt;/p&gt;
+&lt;p&gt;Between winter freezing and the canyon's occasional flooding, the pipeline was
+not trouble-free. Workers regularly patrolled the route, fixing leaks and shoring
+up the supports. To avoid the rocky and often wet canyon floor, and reach their
+work, they walked a pathway of wooden planks that had been installed alongside
+the pipeline. They called it the catwalk.&lt;/p&gt;
+&lt;p&gt;Gold mining never lasts forever, and Graham's days were particularly numbered.
+The mesa gold was pretty much gone by 1908, the mill closed, and most of the
+pipeline was dismantled and sold for scrap value. Legends of the Gila Catwalk
+lived on, though, as did its remnants: iron eye bolts in the cliff walls,
+rectangular holes in the stone where wooden beams had sat, and a tangle of
+lumber and iron at the canyon bottom. It was one of the great engineering
+achievements of the Mogollon mining district, if not the soon-to-be state.&lt;/p&gt;
+&lt;p&gt;In the 1930s, a Civilian Conservation Corps crew working in the Gila National
+Forest cast about for projects. Working from several camps, which you can still
+find out there today, they blazed trails, improved roads, and built fire
+lookouts. Somewhere along the way¸ they heard stories of the catwalk. For some
+of the nation's most industrious builders, I think it may have come across as a
+challenge. From 1935-1936, the CCC rebuilt the catwalk, for no particular reason
+other than that greatest reason of all: because they could.&lt;/p&gt;
+&lt;p&gt;From then on, the Gila Catwalk has served as an unusual kind of hiking trail.
+A 1978 designation as a National Recreational Trail recognized the catwalk's
+unique appeal. Of course, the struggles faced by 1890's miners haven't gone
+away. The entire catwalk washed away in a 1961 flood, and was rebuilt over the
+following several years by the Forest Service. That one washed away in 2013,
+and the Forest Service rebuilt it again, this time to last.&lt;/p&gt;
+&lt;p&gt;Far from the narrow, rickety wooden planks that once made up the catwalk, the
+modern Gila Catwalk is an engineered steel structure built on beams anchored
+into the cliff walls. It's a remarkable contrast: the canyon itself is far from
+an easy journey, full of tumble-down rock and gravel banks that move around with
+each storm. Above that, though, is one of the most accessible &amp;quot;trails&amp;quot; you will
+ever see. You hike on perforated steel decking, and lean out over the guardrails
+to see the canyon floor below. Formally called the Catwalk Recreation Area, it
+is one of the most popular attractions in the Gila and attracts a remarkable
+crowd considering that it is about four hours from an airport.&lt;/p&gt;
+&lt;p&gt;If you look at the canyon walls, you can still see the anchors and sockets left
+by three previous generations of catwalks. The modern catwalk feels more like a
+bridge, or sometimes like a mall, especially where it makes a ring around a sort
+of atrium on the creek below. The catwalk runs just over a mile, ending at a
+bridge from which you can continue on foot. Historically, you could continue all
+the way across the national forest, but repeated flooding has made the upper
+reaches of the Whitewater Creek trail difficult to keep up. Just how far you
+can get will depend on the day, and right now you can't get very far at all:
+the road to the catwalk fords lower Whitewater Creek several times, and with our
+recent flood rains the Forest Service has closed the site until the waters
+recede.&lt;/p&gt;
+&lt;p&gt;The Gila Catwalk is unique, it is beautiful, but moreover, it is an achievement.
+Originally, it was a practical project, for an industrial purpose. That purpose
+is long gone, but the ambition isn't. Once you have built a catwalk up a canyon,
+it's hard to give up.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="The Gila Catwalk" src="https://computer.rip/static/img/advent/16.jpg" /&gt;&lt;/p&gt;
+&lt;div class="footnotes"&gt;
+&lt;ol&gt;
+&lt;li id="fn-1"&gt;
+&lt;p&gt;Recall here the Spanish rules of pronunciation, but Mogollon is kind of a
+tricky one anyway and local pronunciation varies. Just don't treat the double-L
+as a single L and you'll be okay.&lt;a class="footnote" href="#fnref-1"&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">280d6831ef4e877eda1cffda8c2d9b20c188192b71c9378c7e61452188542487</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Better Firmware For Your Chinese Scopemeter - Hack a Day</title>
@@ -4380,88 +4564,6 @@ You might assume the arrival of the Web and inexpensive search engines killed DI
 &lt;p&gt;We’ve previously seen a similar effort to reverse-engineer the &lt;a href="https://hackaday.com/2014/10/15/reverse-engineering-altium-files/"&gt;Altium file format&lt;/a&gt;. At least in these cases, though, all the necessary information is contained in the files, unlike the reverse-engineering &lt;a href="https://hackaday.com/2025/10/21/reverse-engineering-stl-files-with-freecad/"&gt;often necessitated&lt;/a&gt; by STL files.&lt;/p&gt;</description>
       <guid isPermaLink="false">a0171c2cbf619acdad07f7b6867840de0dc202f18f216103daa738e793b26f10</guid>
       <pubDate>Sat, 14 Nov 2026 12:00:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making CO₂ Sensors Fail Visibly, Not Silently - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/14/making-co%e2%82%82-sensors-fail-visibly-not-silently/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/CO2-sensors.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;CO₂ buildup in a living area can be a serious problem, and a sensor that fails quietly cannot be relied upon. [William Collis] addressed this important issue by creating &lt;a href="https://github.com/wkcollis1-eng/CO2-Monitor" target="_blank"&gt;CO₂ monitors built to fail visibly&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;[William] has a nice home setup that can monitor CO₂ levels in two places, but noticed an important issue: the system always displayed the last known-good sensor reading. An unchanging, healthy-looking number is good! Unless it isn&amp;#8217;t, because a flat unchanging number is &lt;em&gt;also&lt;/em&gt; exactly what a dead sensor looks like.&lt;/p&gt;
-&lt;p&gt;The solution was for [William] to change how the sensors are treated so a faulty sensor isn&amp;#8217;t hidden behind apparently-good values, and the sensor itself flashes a visible fault LED in the case of a problem.&lt;/p&gt;
-&lt;p&gt;Each monitor is a Sensirion SCD30 CO₂ sensor, paired with a Seeed XIAO ESP32-C3 running &lt;a href="https://hackaday.com/2020/04/20/roll-your-own-automation-with-esphome/"&gt;ESPHome&lt;/a&gt; to communicate with &lt;a href="https://www.home-assistant.io/" target="_blank"&gt;Home Assistant&lt;/a&gt;, an open-source home automation framework. There was no need to rewrite the ESPHome firmware; all his modifications fit within the context of a configuration file and certainly seem to be improvements over the original.&lt;/p&gt;
-&lt;p&gt;Sensors that can be relied on are important, but if the system itself needs some ruggedizing maybe consider a &lt;a href="https://hackaday.com/2026/04/19/diy-ups-keeps-home-assistant-running/"&gt;homebrewed UPS for Home Assistant&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">cb614b6c8fdec1f6366b7155e521ae9c3a2fc40cdbd7e68ac903d0b276d00f7b</guid>
-      <pubDate>Sat, 14 Nov 2026 09:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32 Flight Tracker on Apple CRT - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/esp32-flight-tracker-on-apple-crt/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="600" src="https://hackaday.com/wp-content/uploads/2026/11/ESP32-CRT-flightracker1.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Sometimes we&amp;#8217;re most taken by what&amp;#8217;s on the screen; sometimes the screen itself is the most interesting part of the project. In this case, it&amp;#8217;s the latter. That&amp;#8217;s no slight against [Virtual-Bet-4566], whose &lt;a href="https://circuitdigest.com/news/this-1986-apple-ii-monitor-is-now-a-live-flight-tracker-driven-by-an-esp32-and-two-wires" target="_blank"&gt;ESP32-based flight tracker&lt;/a&gt; looks very nice&amp;#8211; but a big part of what it makes it so nice is that it&amp;#8217;s displaying the ADS-B flight data on an old green-phosphor monitor from the Apple II days.&lt;/p&gt;
-&lt;p&gt;He&amp;#8217;s using an ESP32-WROOM-32, which gives him both the wifi connection needed to grab aircraft locations and flight details&amp;#8211; including photos of individual aircraft, when available from Planespotters.net&amp;#8211; but crucially has an 8-bit digital-analong-converter that he&amp;#8217;s using to drive the composite input on the old Apple monitor. Not all of the expansive ESP32 family have that feature, but at this point you might as well call ESP32 a brand of MCU than a family given the vast differences between them. Since composite video doesn&amp;#8217;t need much power, he&amp;#8217;s connected the dev board directly to the monitor. It&amp;#8217;s that delicious combination of the old and new that really gets us vibing.&lt;/p&gt;
-&lt;p&gt;&lt;figure class="wp-caption alignright" id="attachment_1425306" style="width: 250px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/11/ESP32-CRT-flightracker1.jpeg"&gt;&lt;img alt="" class="size-thumbnail wp-image-1425306" height="188" src="https://hackaday.com/wp-content/uploads/2026/11/ESP32-CRT-flightracker1.jpeg?w=250" width="250" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1425306"&gt;It can show you an image of the plane, but it&amp;#8217;s not exactly high-def.&lt;/figcaption&gt;&lt;/figure&gt;&lt;/p&gt;
-&lt;p&gt;Speaking of vibing, yes, this whole thing was vibe-coded, as [Virtual-Bet] freely admits in the Reddit thread. LLMs seem to be really good at making these flight tracking apps, to judge from other posts on that site, but this one stands out for its display method. He&amp;#8217;s also apparently got weather and his own local sensor data incorporated in the wifi-controlled display application, and isn&amp;#8217;t interested in sharing the code since you could prompt it yourself. Fair enough.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve seen&lt;a href="https://hackaday.com/2022/03/27/generating-composite-video-on-esp32-with-lvgl-gui/"&gt; composite-out from the ESP32 family&lt;/a&gt; before, more &lt;a href="https://hackaday.com/2018/02/22/software-defined-television-on-an-esp32/"&gt;than once&lt;/a&gt;&amp;#8212; which is probably how the LLM knew to pull it off&amp;#8211;but there&amp;#8217;s just &lt;a href="https://hackaday.com/2016/10/31/by-the-glow-of-the-crt/"&gt;something about that green glow&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Story via &lt;a href="https://circuitdigest.com/news/this-1986-apple-ii-monitor-is-now-a-live-flight-tracker-driven-by-an-esp32-and-two-wires" target="_blank"&gt;CircuitDigest&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">d304d1c574ad7b1b8eae41d43c13ef5bcf00737d84200acbc97d11bfb3d63892</guid>
-      <pubDate>Sat, 14 Nov 2026 06:00:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Borland C++ 2.0 Compiler Source Reconstructed - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/borland-c-2-0-compiler-source-reconstructed/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2017/05/c.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;As the successor to Turbo C++, Borland C++ was a staple of professional IDEs for C and C++ development, starting with the initial 2.0 release in 1991. Being a commercial project the original source code for the toolchains were naturally not made available by Borland, but thanks to the efforts of [Abedegno] we have now got what &lt;a href="https://github.com/abedegno/borland-reborn" target="_blank"&gt;is claimed to be a byte-perfect recreation&lt;/a&gt;, in the sense that the binaries compiled using the toolchain are identical to the original toolchain.&lt;/p&gt;
-&lt;p&gt;The process of creating the source from the original toolchain binaries is detailed in a &lt;a href="https://github.com/abedegno/borland-reborn/blob/main/docs/HOW-IT-WORKS.md" target="_blank"&gt;separate document&lt;/a&gt;, including the use of [Abedgno]&amp;#8217;s Claude Code-based &lt;a href="https://github.com/abedegno/Exhume" target="_blank"&gt;Exhume&lt;/a&gt; tool to assist in the effort.&lt;/p&gt;
-&lt;p&gt;Having the source code for BC++ 2.0 available is probably most useful for projects that deal with DOS-based software from the same era, as well as for purely historic interest reason. When BC++ 2.0 was released, the C programming language had only just seen itself standardized in the form of C89, and C++&amp;#8217;s initial standard in 1998 was still years away.&lt;/p&gt;
-&lt;p&gt;Thanks to [Stephen Walters] for the tip.&lt;/p&gt;</description>
-      <guid isPermaLink="false">fb91bdb5e69be5cb19ff9d9252b749f2c809c7010191777f9c58006deb241bca</guid>
-      <pubDate>Sat, 14 Nov 2026 03:00:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>X Window System on the ESP32 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/x-window-system-on-the-esp32/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="444" src="https://hackaday.com/wp-content/uploads/2026/11/WoodlandX11_d196a1.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are a lot of things you can do with an Xserver, but run it on a microcontroller? Well, if that microcontroller is an ESP32-S3, [Sergey Zorin]&amp;#8211; and Claude&amp;#8211; have got you covered with &lt;a href="https://github.com/serg5z/woodland-x11" target="_blank"&gt;Woodland X11&lt;/a&gt;, a full-featured port of everyone&amp;#8217;s favourite XServer.&lt;/p&gt;
-&lt;p&gt;Now, it is just the core Xserver with no extensions, and currently targeted specifically at the Elecrow CrowPanel Advance 4.3&amp;#8243;, a device that packages an ESP32-S3-N16R8 with an 800×480 RGB565 IPS panel and GT911 touch. In this implementation, your finger is the Xcursor. There&amp;#8217;s even two-finger scroll implemented, though no keyboard. As you can see in the demo video embedded below, it works well enough for those oldschool X applications like xclock, xcalc and&amp;#8211; crucially!&amp;#8211; xeyes. What&amp;#8217;s the point of an Xserver without googly eyes, anyway?&lt;/p&gt;
-&lt;p&gt;In reality, you&amp;#8217;re not likely to set this up just for Xeyes, but the idea of having bringing Linux applications to a little display via WiFi or &amp;#8212; as in the video&amp;#8211; wired connection has no limit of use cases. &lt;a href="https://hackaday.com/2025/07/28/wayland-will-never-be-ready-for-every-x11-user/"&gt;Try that with Wayland&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;Considering X11&amp;#8217;s vintage, it is perhaps not surprising that it fits on the ESP32-S3, a chip we&amp;#8217;ve seen emulate &lt;a href="https://hackaday.com/2025/11/13/tiny386-on-an-espressif-esp32-s3/"&gt;an entire 386 PC &lt;/a&gt;before&amp;#8211; a PC that could run an Xserver, for you youngun&amp;#8217;s.&lt;/p&gt;
-&lt;p&gt;Thanks to [Sergey] for the tip!&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1425345"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">3a13ef51bdb426663fa689e9d68647b3b8a82929a634b75aed957695e4e77a72</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Using a Toothbrush’s NFC chip to Unlock a Computer - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/using-a-toothbrushs-nfc-chip-to-unlock-a-computer/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/toothbrush-snf-featured_d95783.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1425282 alignright" height="394" src="https://hackaday.com/wp-content/uploads/2026/11/toothbrush_nfc_circuit_helper_youtube.jpg?w=394" width="394" /&gt;Depending on which type of electric toothbrush you are using, the replaceable brushes may contain an NFC chip that the handle and possibly base station uses to track various details, such as time spent brushing and when to replace the brush. The Philips Sonicare of [Circuit Helper] is one such unit, with its NFC chip &lt;a href="https://www.youtube.com/watch?v=aq0aTRG8YTE" target="_blank"&gt;tracking aspects like runtime and pressure&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Unsurprisingly it&amp;#8217;s easy enough to read and write this same NFC chip with a PN532 NFC reader and ESP32-S3 MCU. This reveals data fields for everything from brush type, to total runtime and expected lifetime, inviting a bit of experimentation on how certain usage patterns affects these data fields.&lt;/p&gt;
-&lt;p&gt;This much is perhaps not too shocking, but the fun part is what you can do with the chip after you have figured out how to write to its memory. How to unlock these units and their NXP NTAG213 IC &lt;a href="https://hackaday.com/2023/05/27/hacking-a-smart-electric-toothbrush-to-reset-its-usage-counter/"&gt;has been figured out&lt;/a&gt; a few years ago already, so the hardest part was to figure out what to do with this information.&lt;/p&gt;
-&lt;p&gt;The demonstrated use case in the video is to unlock an Apple Macbook, which is maybe a bit too niche. Also demonstrated is taking the chip and its antenna out of the brush, which turns out to be quite easy. Perhaps salvaging just this one part of the brush is the more practical and hygienic option, as who doesn&amp;#8217;t like building up a strategic supply of &amp;#8216;free&amp;#8217; NFC chips?&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1425268"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">2adb0662a33618a82559813967229a25953e1a34ea24cc3cc05e166d2b83c7b2</guid>
-      <pubDate>Fri, 13 Nov 2026 21:00:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drop-in Vintage CPU Replacements with the tranZPUter Project - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/drop-in-vintage-cpu-replacements-with-the-tranzputer-project/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="314" src="https://hackaday.com/wp-content/uploads/2026/11/pico6809_pcb_top_horiz.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;One of the struggles with vintage computer systems is that many of the ICs in them have no modern-day version that you can just purchase and drop-in. Creating replacements that use modern-day ICs inside has consequently become a popular direction, with [Philip Smart]&amp;#8217;s &lt;a href="https://eaw.app/tranzputer/" target="_blank"&gt;TranZPUter being one such example&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Standing for &amp;#8216;transformable ZPU Computer&amp;#8217;, the tranZPUter is transformable in the sense that it features an FPGA or MCU and the initial iteration targeting the ZPU Evo CPU design. This has led to a number of variants of this concept, including a version targeting the &lt;a href="https://eaw.app/picoz80/" target="_blank"&gt;Z80&lt;/a&gt;, the &lt;a href="https://eaw.app/pico6502/" target="_blank"&gt;6502&lt;/a&gt; and 6809. These are based around the RP2350B MCU, using its PIO peripheral to great effect.&lt;/p&gt;
-&lt;p&gt;Of these the &lt;a href="https://en.wikipedia.org/wiki/Motorola_6809" target="_blank"&gt;Motorola 6809&lt;/a&gt; is probably the lesser known MPU, having been launched in 1978 as an 8-bit MPU with some 16-bit features that could beat the 6502 in many metrics courtesy of its more advanced hardware. It being more expensive led to it only being used in systems like the TRS-80 Color, Dragon 32/64, SuperPET and a whole range of arcade systems.&lt;/p&gt;
-&lt;p&gt;If you have any of those 6809-based systems and the MPU gave up the ghost, you can drop in the Pico6809 board featuring said RP2350B MCU as well as an ESP32 co-processor. Currently it targets the Dragon 32/64 systems, adding not just a fresh MPU, but also adds virtual floppy and cassette devices as well as network support as options.&lt;/p&gt;
-&lt;p&gt;Overall it seems like a pretty extensive project that might already have found purchase within the retrocomputing community.&lt;/p&gt;</description>
-      <guid isPermaLink="false">b7316a1a2f94fe49b7e2068f5ae5331242b5e636b38c5e8364d23fd2b6288e90</guid>
-      <pubDate>Fri, 13 Nov 2026 19:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fixing a Dead Socket LGA 1851 Mainboard with a Resistor - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/13/fixing-a-dead-socket-lga-1851-mainboard-with-a-resistor/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="465" src="https://hackaday.com/wp-content/uploads/2026/11/missing_resistor_mainboard_fix_the_pixel_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Doing board level diagnosis on a PCB is hardly black magic, but some PCBs are definitely more daunting than others. The Socket LGA 1851 mainboard that [Fix the Pixel] &lt;a href="https://www.youtube.com/watch?v=4oC6knxCYXE" target="_blank"&gt;got in for repair&lt;/a&gt; being one of the harder cases due to the sheer size and complexity. Adding to the excitement was having to purchase a used CPU for it off eBay to even test the board and work through the boot-up sequence to find the culprit.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1425245 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/broken_mainboard_fix_the_pixel_youtube.jpg?w=400" width="400" /&gt;&lt;/p&gt;
-&lt;p&gt;A basic understanding of how these mainboards power up and verify that they can move on to the next phase is essential here, starting with the power rails. Although the culprit turned out to be a single missing 5.1 Ohm resistor on an SPI clock line, you still have to reason your way through the diagnosis. For this mainboard the boardview was fortunately available, but that still doesn&amp;#8217;t make it easy to spot components that have quietly left the chat.&lt;/p&gt;
-&lt;p&gt;With the CPU and RAM installed the board doesn&amp;#8217;t bother to boot up, with the VRM controller for the CPU&amp;#8217;s power phases showing its enable pin to stay low. Going down the list of conditions for this pin to be pulled high the culprit was eventually found, when the PCH &amp;#8211; the board&amp;#8217;s chipset &amp;#8211; never reading the BIOS chip.&lt;/p&gt;
-&lt;p&gt;Checking the SPI lines on the mainboard near the BIOS chip quickly showed the knocked-off resistor on the SPI clock line. Soldering a fresh resistor in place resulted in the board happily booting up once more. Although having a boardview here available helps a lot, checking such basics like the SPI line resistors around the BIOS can be a quick checklist item before dragging out the big diagnostics guns or shelling out money for a boardview file.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1425240"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">433d7f3a7d5f3e6ed500f6e09cbce6c232c9a8a5570d1e0e74e6018a535b4c79</guid>
-      <pubDate>Fri, 13 Nov 2026 12:00:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

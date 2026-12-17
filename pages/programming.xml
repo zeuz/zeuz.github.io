@@ -5,7 +5,40 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:01:04 +0000</lastBuildDate>
+    <item>
+      <title>PyCharm: The State of Python 2026: Key Takeaways and Ecosystem Trends - Planet Python</title>
+      <link>https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/</link>
+      <description>&lt;img alt="The State of Python 2026 banner" class="wp-image-768455" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/Blog-Featured-1280x720-1-3.png" /&gt;
+&lt;p&gt;The results of the Python Developers Survey 2026 are now available!&lt;/p&gt;
+&lt;p&gt;Conducted annually by the &lt;a href="https://www.python.org/psf-landing/" rel="noopener" target="_blank"&gt;Python Software Foundation&lt;/a&gt; in collaboration with the JetBrains PyCharm team, this year’s survey draws on responses collected between January and April 2026 from over 15,000 developers in more than 180 countries.&amp;nbsp;&lt;/p&gt;
+&lt;p&gt;Whether you’re building web APIs, training machine learning models, or managing local environments, the findings highlight major shifts in how Pythonistas are writing, testing, and deploying code today. Use them as practical benchmarks to evaluate your workflows and get fresh ideas for updating your stack.&lt;/p&gt;
+    &lt;div class="buttons"&gt;
+        &lt;div class="buttons__row"&gt;
+                                                &lt;a class="btn" href="https://www.jetbrains.com/lp/python-developers-survey-2026/" rel="noopener" target=""&gt;Explore the full report&lt;/a&gt;
+                                                    &lt;/div&gt;
+    &lt;/div&gt;
+&lt;p&gt;Here are some of the key trends shaping the ecosystem:&lt;/p&gt;
+&lt;img alt="" class="wp-image-768422" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/Blog-infograph-v2-3.png" /&gt;
+&lt;h3 class="wp-block-heading"&gt;AI moves into standard workflows&lt;/h3&gt;
+&lt;p&gt;80% of respondents who use Python as their main language regularly use AI tools for Python development, with 40% building applications directly with LLMs and 33% experimenting with AI agents.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;Tooling consolidates around speed&lt;/h3&gt;
+&lt;p&gt;Python project setups are modernizing rapidly. 39% use &lt;code&gt;uv&lt;/code&gt; for dependency management, and 39% use it for environment management, while 51% store dependency information in &lt;code&gt;pyproject.toml&lt;/code&gt;, ahead of &lt;code&gt;requirements.txt&lt;/code&gt; (46%).&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;The community spans a growing age range&lt;/h3&gt;
+&lt;p&gt;The share of respondents aged 30 and over is up since 2024. At the same time, student learners have surged to 32% of respondents, with 28% of students using Python as their only programming language.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;Many Python web apps are hosted outside the big cloud providers&lt;/h3&gt;
+&lt;p&gt;43% of Python-first developers host web apps without a cloud platform; AWS leads among cloud platforms at 26%. One possible explanation is a shift toward local-first setups, managed platforms, and private infrastructure.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;Explore the full report&lt;/h3&gt;
+&lt;p&gt;This is only a fraction of the full picture. Dive into the interactive report to see detailed breakdowns across web development, data science, DevOps, and education – and see how your workflow compares with the rest of the community.&lt;/p&gt;
+&lt;p&gt;See the methodology on the survey responses page to learn how responses were collected and filtered.&lt;/p&gt;
+    &lt;div class="buttons"&gt;
+        &lt;div class="buttons__row"&gt;
+                                                &lt;a class="btn" href="https://www.jetbrains.com/lp/python-developers-survey-2026/" rel="noopener" target=""&gt;Discover more insights&lt;/a&gt;
+                                                    &lt;/div&gt;
+    &lt;/div&gt;</description>
+      <guid isPermaLink="false">b9f54a7c105de0c8aa615194f851660f1d84de753a085f83148dab60970df89a</guid>
+      <pubDate>Wed, 16 Dec 2026 16:19:40 +0000</pubDate>
+    </item>
     <item>
       <title>LernerPython blog, from Reuven Lerner: Parsing date strings in Python: strptime vs. dateparser - Planet Python</title>
       <link>https://lernerpython.com/2026/12/15/parsing-date-strings-in-python-strptime-vs-dateparser/</link>
@@ -17228,411 +17261,6 @@ ax.setTicks([labels])
             &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt6 see my book, &lt;a href="https://www.pythonguis.com/pyqt6-book/"&gt;Create GUI Applications with Python &amp;amp; Qt6.&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">dbcbba6bf5de16d7d304f0e07a21a7c7abeec82f555b0e3d280497d52d996f08</guid>
       <pubDate>Wed, 30 Sep 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Armin Ronacher: Deser: Rethinking Rust Serialization - Planet Python</title>
-      <link>https://lucumr.pocoo.org/2026/9/29/deser/</link>
-      <description>&lt;p&gt;&lt;a href="https://serde.rs/"&gt;Serde&lt;/a&gt; is an amazing serialization library for Rust and it
-has been a huge reason why I felt productive with it for years.  However already
-while at Sentry I got quite frustrated with some of the limitations with it but
-actually replacing Serde is tricky because of the might that it has in the
-ecosystem.  Also because it&amp;#8217;s quite hard to actually do better without also
-making some potentially painful compromises.&lt;/p&gt;
-&lt;p&gt;Here are three examples of Serde corner cases that show poor interactions of
-Serde features or unexpected limitations:&lt;/p&gt;
-A number that is a map
-&lt;p&gt;An internally tagged enum, with &lt;code&gt;serde_json&lt;/code&gt;&amp;#8216;s &lt;code&gt;arbitrary_precision&lt;/code&gt; feature
-turned on:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;#[derive(Deserialize)]&lt;/span&gt;
-&lt;span class="cp"&gt;#[serde(tag = &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;type&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;)]&lt;/span&gt;
-&lt;span class="k"&gt;enum&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Shape&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;Circle&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;radius&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;f64&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="n"&gt;serde_json&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;from_str&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="n"&gt;Shape&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;r#&amp;quot;{&amp;quot;type&amp;quot;: &amp;quot;Circle&amp;quot;, &amp;quot;radius&amp;quot;: 1.5}&amp;quot;#&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="c1"&gt;// error: invalid type: map, expected f64&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;Serde&amp;#8217;s data model has no place for arbitrary precision numbers, so &lt;code&gt;serde_json&lt;/code&gt;
-uses in-band signalling with a map with a magic key.  The enum has to buffer the
-fields until it has seen the tag, and the buffer does not know about the magic
-key.  Because Cargo features are unified, it&amp;#8217;s enough for any crate in your
-dependency graph to turn the feature on.&lt;/p&gt;
-Flattening breaks integer keys
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="cp"&gt;#[derive(Deserialize)]&lt;/span&gt;
-&lt;span class="k"&gt;struct&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Stats&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;scores&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;HashMap&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="kt"&gt;u32&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;u32&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Deserialize)]&lt;/span&gt;
-&lt;span class="k"&gt;struct&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Report&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;String&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[serde(flatten)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;stats&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Stats&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="n"&gt;serde_json&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;from_str&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="n"&gt;Report&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;r#&amp;quot;{&amp;quot;name&amp;quot;: &amp;quot;x&amp;quot;, &amp;quot;scores&amp;quot;: {&amp;quot;42&amp;quot;: 23}}&amp;quot;#&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="c1"&gt;// error: invalid type: string &amp;quot;42&amp;quot;, expected u32 at line 1 column 35&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;&lt;code&gt;Stats&lt;/code&gt; on its own parses &lt;code&gt;{&amp;quot;scores&amp;quot;: {&amp;quot;42&amp;quot;: 23}}&lt;/code&gt; just fine.  JSON keys are
-always strings, and &lt;code&gt;serde_json&lt;/code&gt; only turns them into integers if the type asks
-for one.  However once &lt;code&gt;flatten&lt;/code&gt; buffers the value, &lt;code&gt;&amp;quot;42&amp;quot;&lt;/code&gt; is just a string.
-The error also points at the end of the document rather than at the key.&lt;/p&gt;
-Adapters do not compose
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;from_hex&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;'&lt;/span&gt;&lt;span class="na"&gt;de&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;D&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Deserializer&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;'&lt;/span&gt;&lt;span class="na"&gt;de&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;d&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;D&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Result&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="kt"&gt;u32&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;D&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;Error&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;..&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Deserialize)]&lt;/span&gt;
-&lt;span class="k"&gt;struct&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Theme&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[serde(deserialize_with = &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;from_hex&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;primary&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;u32&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[serde(deserialize_with = &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;from_hex&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;accent&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Option&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="kt"&gt;u32&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="c1"&gt;//error[E0308]: `?` operator has incompatible types&lt;/span&gt;
-&lt;span class="c1"&gt;//  |&lt;/span&gt;
-&lt;span class="c1"&gt;//  |     #[serde(deserialize_with = &amp;quot;from_hex&amp;quot;)]&lt;/span&gt;
-&lt;span class="c1"&gt;//  |                                ^^^^^^^^^^ expected `Option&amp;lt;u32&amp;gt;`, found `u32`&lt;/span&gt;
-&lt;span class="c1"&gt;//  |&lt;/span&gt;
-&lt;span class="c1"&gt;//help: try wrapping the expression in `Some`&lt;/span&gt;
-&lt;span class="c1"&gt;//  |&lt;/span&gt;
-&lt;span class="c1"&gt;//  |     #[serde(deserialize_with = Some(&amp;quot;from_hex&amp;quot;))]&lt;/span&gt;
-&lt;span class="c1"&gt;//  |                                +++++          +&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;A function cannot be passed as a type parameter, so there is no way to apply
-&lt;code&gt;from_hex&lt;/code&gt; to the inside of an &lt;code&gt;Option&lt;/code&gt;, a &lt;code&gt;Vec&lt;/code&gt; or a map.  You write another
-function for every wrapper, and once you have &lt;code&gt;from_opt_hex&lt;/code&gt; the field is no
-longer optional unless you also remember to add &lt;code&gt;#[serde(default)]&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;None of these are bugs that are easy to fix in Serde.  They fall out of its
-design, and that design is protected by Serde&amp;#8217;s stability guarantees.&lt;/p&gt;
-&lt;p&gt;Back in 2022 I started an experiment called
-&lt;a href="https://github.com/mitsuhiko/deser"&gt;Deser&lt;/a&gt;.  It&amp;#8217;s a serialization library for
-Rust that takes the user experience of &lt;a href="https://serde.rs/"&gt;Serde&lt;/a&gt; and puts it on
-top of a completely different architecture inspired by
-&lt;a href="https://github.com/dtolnay/miniserde"&gt;miniserde&lt;/a&gt;.  I never really finished it
-and it sat around for a few years.  I picked it back up, and it has now reached
-a point where I think it&amp;#8217;s worth looking at.  Even just to inspire others to
-see if they want to explore the space.&lt;/p&gt;
-&lt;h2&gt;The Name And Idea&lt;/h2&gt;
-&lt;p&gt;The name is Serde with its two halves swapped.  Deser is Serde but the other way
-around.  In Serde, a type drives the deserialization process: a &lt;code&gt;Deserialize&lt;/code&gt;
-impl asks the deserializer for the kind of value it expects, the format calls
-back into a visitor.  Every nested value is handled by recursion which makes
-Serde deserialization inherently grow the stack with each level of nesting.&lt;/p&gt;
-&lt;p&gt;Deser on the other hand turns this around and the format tells the type of the
-next value and pushes events into a sink.  When a sink hits the start of a
-nested value, it doesn&amp;#8217;t call into it but hands back a new sink to a driver,
-which keeps all state on the heap (in fact, in an arena).  On the way out,
-emitters return their nested values instead of recursing into them.&lt;/p&gt;
-&lt;p&gt;That also means that Deser cannot support formats like protobuf that are not
-self describing.  They are in fact quite intentionally left out of the design
-entirely.  Which is one way to say: if you want to &amp;#8220;fix&amp;#8221; Serde, you need to
-make some other compromises.&lt;/p&gt;
-&lt;p&gt;Most of the reasons for Deser&amp;#8217;s ideas go back to &lt;a href="https://github.com/getsentry/relay"&gt;Sentry
-Relay&lt;/a&gt;, which processes enormous amounts of
-untrusted JSON.  Over the years when I was at Sentry we ran into the same set of
-problems again and again, and many of them are not really bugs in Serde but
-consequences of its design.  Serde&amp;#8217;s stability guarantees mean that a lot of
-them cannot be fixed without breaking every format and every hand written
-implementation.  Most of these problems come from three decisions:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;One set of traits for all formats.&lt;/strong&gt;  Serde serves both self describing
-formats (JSON, YAML, TOML, …) and formats where the reader has to know the
-type upfront (postcard, bincode, protobuf, …).  That is incredibly useful,
-but it means that some features only work with some formats, and you find out
-at runtime.  In case of Serde it also has some odd wrinkles where a derived
-struct quietly accepts an array in place of an object in JSON for instance.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;A fixed data model that loses information when buffering.&lt;/strong&gt;  Internally
-tagged enums, untagged enums and &lt;code&gt;flatten&lt;/code&gt; need to buffer values before
-they know what to do with them.  The buffer can&amp;#8217;t hold everything the format
-knew, errors lose their location and extensions to the ecosystem rely on
-in-band signalling to express things such as arbitrary precision numbers.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Recursion on the call stack.&lt;/strong&gt;  Every level of nesting uses stack space.
-Formats protect against this with a recursion limit, but the moment you go
-through a code path that doesn&amp;#8217;t have one (writing, dynamic values), deeply
-nested data can take down your process.  It also means that a
-deserialization cannot be paused while you wait for more input.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Many of the corresponding Serde issues have been open for years, and I wrote
-about &lt;a href="https://lucumr.pocoo.org/2021/11/14/abusing-serde/"&gt;abusing Serde&lt;/a&gt; before.  People have tried
-different angles on this over the years.  Some went minimal and dropped most
-features to get fast compiles and no recursion.  dtolnay&amp;#8217;s own
-&lt;a href="https://github.com/dtolnay/miniserde"&gt;miniserde&lt;/a&gt; is the best example of that,
-and deser&amp;#8217;s trait design was originally modelled after it.  Other recent
-attempts went for runtime reflection, or for a new data model with a focus on
-binary formats.&lt;/p&gt;
-&lt;p&gt;If you want to read up on all of the collected challenges with Serde&amp;#8217;s design,
-I maintain &lt;a href="https://github.com/mitsuhiko/deser/blob/main/SERDE.md"&gt;a lengthy list here&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Dethroning Serde&lt;/h2&gt;
-&lt;p&gt;First of all I don&amp;#8217;t think it&amp;#8217;s likely that one can replace Serde.  &lt;a href="https://smallcultfollowing.com/babysteps/blog/2022/04/17/coherence-and-crate-level-where-clauses/"&gt;The orphan
-rule&lt;/a&gt;
-entrenches Serde incredibly well in the ecosystem.  But some things are within
-the reach of a crate author&amp;#8217;s control.  In case of Deser it&amp;#8217;s completeness.&lt;/p&gt;
-&lt;p&gt;Deser today implements all important self describing formats from YAML, JSON,
-TOML, CBOR, JSON5 and the likes, but also XML and plist to really close the gap.
-XML in particular is something Serde has declined to support, and it shows
-(more on that below).  At the very least format support should not be the
-reason not to use Deser.&lt;/p&gt;
-&lt;p&gt;The second problem usually is that actually solving Serde&amp;#8217;s issues comes at a
-significant cost in compile time and/or runtime performance.  Deser is no
-different.  While Deser&amp;#8217;s compile times are a bit better than Serde&amp;#8217;s, the
-binary bloat is quite a bit worse and the runtime performance is mixed.  It&amp;#8217;s
-roughly comparable if you look at the numbers but depending on the format
-structure you are losing significantly from some of the tradeoffs.&lt;/p&gt;
-&lt;p&gt;That said, it&amp;#8217;s now in a state where it&amp;#8217;s at least in principle a drop-in
-replacement where the tradeoffs might work well for users.&lt;/p&gt;
-&lt;h2&gt;Deser&amp;#8217;s Design&lt;/h2&gt;
-&lt;p&gt;Deser does not try to be significantly different than Serde on the surface
-level.  For most uses you derive &lt;code&gt;Serialize&lt;/code&gt; and &lt;code&gt;Deserialize&lt;/code&gt; and then start
-using it with your format implementing crate of choice.  Most attributes are
-very similar, though they are taking Rust expressions instead of strings.&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser&lt;/span&gt;&lt;span class="p"&gt;::{&lt;/span&gt;&lt;span class="n"&gt;Serialize&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Deserialize&lt;/span&gt;&lt;span class="p"&gt;};&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Debug, Serialize, Deserialize)]&lt;/span&gt;
-&lt;span class="cp"&gt;#[deser(rename_all = &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;camelCase&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;)]&lt;/span&gt;
-&lt;span class="k"&gt;pub&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;struct&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Account&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;id&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;u64&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;account_holder&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;String&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(default)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;is_deactivated&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;bool&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="kd"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;account&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Account&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_json&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;from_str&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;json&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;The difference in the design would become more apparent if you implement a
-serializer or deserializer yourself.  Instead of visitors that call into each
-other recursively, deserializing a type creates a
-&lt;em&gt;sink&lt;/em&gt; which receives events that are directly emitted by the parser, and
-&lt;em&gt;serializing produces emitters&lt;/em&gt; that hand out values.  Nested sinks and emitters
-are handed back to a driver, which keeps them on the heap.  This design, which is
-entirely stolen from miniserde, gives some interesting consequences:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;No stack overflows.&lt;/strong&gt;  You can arbitrarily nest structures without issues.
-For untrusted input you set limits with a layer, and you pick the number
-that you are comfortable with, which is independent of your stack space.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Suspendable.&lt;/strong&gt;  Because the state lives in the driver, a deserialization
-can be fed input as it arrives.  It&amp;#8217;s also &lt;code&gt;Send&lt;/code&gt;, so it can move between
-threads while you wait on IO which makes it much nicer to use with tokio.
-Formats like JSON, CBOR and MessagePack can be parsed as a stream if you
-so desire.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;An extensible data model.&lt;/strong&gt;  The core data model is small and made of atoms,
-maps and sequences.  For all else, there are extension values (&lt;code&gt;DateTime&lt;/code&gt;,
-&lt;code&gt;Uuid&lt;/code&gt;, etc.) that also all carry a fallback for formats that don&amp;#8217;t understand
-them.  Unlike Serde this means it does not rely on in-band signalling of
-objects with magic keys to smuggle values through.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Lossless buffering.&lt;/strong&gt;  When a value has to be buffered (for instance because
-the tag of an internally tagged enum comes last), Deser records the events
-together with everything the format knew about them.  Protocol specific
-extension types or error locations all survive.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Layers&lt;/strong&gt; are a middleware system that sit between the format and your types
-and can track things like paths, enforce safety limits, rename keys or redact
-values without having to touch specific code paths.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Native flattening&lt;/strong&gt; that doesn&amp;#8217;t buffer at all.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;On top of that are a lot of things that I just wanted to have:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Allow enum tags to be of any type, not just strings&lt;/li&gt;
-&lt;li&gt;Adapters that compose (&lt;code&gt;as = Option&amp;lt;Vec&amp;lt;DisplayFromStr&amp;gt;&amp;gt;&lt;/code&gt;)&lt;/li&gt;
-&lt;li&gt;Enabling validation as an adapter&lt;/li&gt;
-&lt;li&gt;derive attributes that are real Rust expressions instead of strings&lt;/li&gt;
-&lt;li&gt;bytes as a core functionality in the data model&lt;/li&gt;
-&lt;li&gt;duplicate keys rejected by default and errors that point at the problem&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Here is a small configuration type that shows a few of these together:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;adapters&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;DisplayFromStr&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;de&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;Recording&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser&lt;/span&gt;&lt;span class="p"&gt;::{&lt;/span&gt;&lt;span class="n"&gt;Deserialize&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Serialize&lt;/span&gt;&lt;span class="p"&gt;};&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_encoding&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;Hex&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_validate&lt;/span&gt;&lt;span class="p"&gt;::{&lt;/span&gt;&lt;span class="n"&gt;Check&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;NonEmpty&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Range&lt;/span&gt;&lt;span class="p"&gt;};&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;ipnet&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;IpNet&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Debug, Serialize, Deserialize)]&lt;/span&gt;
-&lt;span class="k"&gt;pub&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;struct&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Config&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="c1"&gt;// at least one 256-bit key, each written as hex&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(as = Check&amp;lt;NonEmpty, Vec&amp;lt;Hex&amp;gt;&amp;gt;)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;secret_keys&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Vec&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="kt"&gt;u8&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;32&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="c1"&gt;// `IpNet` knows nothing about deser, but has `FromStr` and `Display`&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(as = Option&amp;lt;Vec&amp;lt;DisplayFromStr&amp;gt;&amp;gt;)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;allowed_networks&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Option&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="nb"&gt;Vec&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="n"&gt;IpNet&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;listeners&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Vec&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="n"&gt;Listener&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Debug, Serialize, Deserialize)]&lt;/span&gt;
-&lt;span class="cp"&gt;#[deser(tag = &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;type&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;, rename_all = &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;snake_case&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;)]&lt;/span&gt;
-&lt;span class="k"&gt;pub&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;enum&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Listener&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;Unix&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;PathBuf&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;Tcp&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="n"&gt;host&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;IpAddr&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="cp"&gt;#[deser(as = Check&amp;lt;Range&amp;lt;1, 65535&amp;gt;&amp;gt;)]&lt;/span&gt;
-&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="n"&gt;port&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;u16&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="c1"&gt;// types this version does not know are kept and written back&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(other)]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;Other&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="cp"&gt;#[deser(tag)]&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;String&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Recording&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;Adapters are types, so &lt;code&gt;Hex&lt;/code&gt; can go inside a &lt;code&gt;Vec&lt;/code&gt;, and &lt;code&gt;DisplayFromStr&lt;/code&gt; inside
-a &lt;code&gt;Vec&lt;/code&gt; inside an &lt;code&gt;Option&lt;/code&gt;.  Validators are adapters too, so
-&lt;code&gt;Check&amp;lt;NonEmpty, Vec&amp;lt;Hex&amp;gt;&amp;gt;&lt;/code&gt; decodes the keys and then checks that there is at
-least one.  The catch-all variant keeps the tag and a recording of everything
-else in case someone wants to process it later.&lt;/p&gt;
-&lt;p&gt;Errors are something I care a lot about, so here is what happens when a value
-is wrong:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;secret_keys&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
-&lt;span class="n"&gt;allowed_networks&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;10.0.0.0/8&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;fd00::/8&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
-&lt;span class="k"&gt;[[listeners]]&lt;/span&gt;
-&lt;span class="n"&gt;type&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;unix&amp;quot;&lt;/span&gt;
-&lt;span class="n"&gt;path&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;/run/app.sock&amp;quot;&lt;/span&gt;
-&lt;span class="k"&gt;[[listeners]]&lt;/span&gt;
-&lt;span class="n"&gt;host&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;127.0.0.1&amp;quot;&lt;/span&gt;
-&lt;span class="n"&gt;port&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;
-&lt;span class="n"&gt;type&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;tcp&amp;quot;&lt;/span&gt;
-&lt;span class="k"&gt;[[listeners]]&lt;/span&gt;
-&lt;span class="n"&gt;type&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;quic&amp;quot;&lt;/span&gt;
-&lt;span class="n"&gt;host&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;::1&amp;quot;&lt;/span&gt;
-&lt;span class="n"&gt;alpn&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;h3&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="kd"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;config&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Config&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_toml&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;Deserializer&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;from_str&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;input&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;deserialize_with&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="o"&gt;|&lt;/span&gt;&lt;span class="n"&gt;driver&lt;/span&gt;&lt;span class="o"&gt;|&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;driver&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;push_layer&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;PathLayer&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;new&lt;/span&gt;&lt;span class="p"&gt;()))&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;Note that here the tag of the internally tagged enum comes last which means that
-the values have to be buffered until the tag is known.  In Serde this is tricky
-and we would lose the location if we used some tricks to add it.  With Deser
-however, with the path layer enabled Deser you where in the structure the
-problem is:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;Unexpected: invalid value: must be between 1 and 65535 at line 10 column 8 (path: listeners[1].port)
-&lt;/pre&gt;&lt;/div&gt;
-&lt;h2&gt;Deser Meta Data&lt;/h2&gt;
-&lt;p&gt;Deser really wants to be extensible, and XML is a more extreme example of the
-differences between Deser and Serde.  Here is an Atom entry that mixes in Dublin
-Core for the authors:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;chrono&lt;/span&gt;&lt;span class="p"&gt;::{&lt;/span&gt;&lt;span class="n"&gt;DateTime&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Utc&lt;/span&gt;&lt;span class="p"&gt;};&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;Deserialize&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_value&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;Value&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="k"&gt;use&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_xml&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;DeserializerConfig&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="n"&gt;deser_xml&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;namespace&lt;/span&gt;&lt;span class="o"&gt;!&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;atom&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;http://www.w3.org/2005/Atom&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;dc&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;http://purl.org/dc/elements/1.1/&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;);&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Debug, Deserialize)]&lt;/span&gt;
-&lt;span class="k"&gt;struct&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Entry&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(rename = atom!(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;title&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;))]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;title&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;String&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(rename = dc!(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;creator&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;))]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;creators&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Vec&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="nb"&gt;String&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="cp"&gt;#[deser(rename = atom!(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;updated&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;))]&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;updated&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;DateTime&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="n"&gt;Utc&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="c1"&gt;// entries we understand, and everything else is kept as it is&lt;/span&gt;
-&lt;span class="cp"&gt;#[derive(Debug, Deserialize)]&lt;/span&gt;
-&lt;span class="cp"&gt;#[deser(untagged)]&lt;/span&gt;
-&lt;span class="k"&gt;enum&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Item&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;Entry&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;Entry&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;Other&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;Value&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;
-&lt;span class="kd"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;item&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Item&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;DeserializerConfig&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;new&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;resolve_namespaces&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="kc"&gt;true&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
-&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="n"&gt;from_str&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;r#&amp;quot;&lt;/span&gt;
-&lt;span class="s"&gt;        &amp;lt;entry xmlns=&amp;quot;http://www.w3.org/2005/Atom&amp;quot;&lt;/span&gt;
-&lt;span class="s"&gt;               xmlns:d=&amp;quot;http://purl.org/dc/elements/1.1/&amp;quot;&amp;gt;&lt;/span&gt;
-&lt;span class="s"&gt;          &amp;lt;title&amp;gt;Deser&amp;lt;/title&amp;gt;&lt;/span&gt;
-&lt;span class="s"&gt;          &amp;lt;d:creator&amp;gt;John&amp;lt;/d:creator&amp;gt;&lt;/span&gt;
-&lt;span class="s"&gt;          &amp;lt;updated&amp;gt;2026-09-29T21:00:00Z&amp;lt;/updated&amp;gt;&lt;/span&gt;
-&lt;span class="s"&gt;          &amp;lt;d:creator&amp;gt;Jane&amp;lt;/d:creator&amp;gt;&lt;/span&gt;
-&lt;span class="s"&gt;        &amp;lt;/entry&amp;gt;&lt;/span&gt;
-&lt;span class="s"&gt;    &amp;quot;#&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;XML uses namespaces which means that names need to be matched by their namespace,
-not by the prefix the document happens to use.  Here the document says &lt;code&gt;d:&lt;/code&gt; and
-the type says &lt;code&gt;dc!&lt;/code&gt;.  &lt;code&gt;atom!(&amp;quot;title&amp;quot;)&lt;/code&gt; is just the string
-&lt;code&gt;{http://www.w3.org/2005/Atom}title&lt;/code&gt;, which works because attributes are
-expressions.  The two creators are collected into one &lt;code&gt;Vec&lt;/code&gt; even though there is
-another element between them, and the text of &lt;code&gt;updated&lt;/code&gt; goes straight into a
-&lt;code&gt;chrono&lt;/code&gt; datetime.  Because the enum is untagged, the entry has to be buffered
-before a variant is picked, and deser&amp;#8217;s buffer keeps both creators.  So the
-result is an &lt;code&gt;Entry&lt;/code&gt; with John and Jane.&lt;/p&gt;
-&lt;p&gt;quick-xml, the most popular XML crate for Serde, drops the prefixes and ignores
-namespaces entirely, so a &lt;code&gt;&amp;lt;x:title&amp;gt;&lt;/code&gt; from some other namespace is happily
-accepted as the title of the entry.  The split list part though is considerably
-worse.  A plain &lt;code&gt;Entry&lt;/code&gt; fails with a duplicate field error for &lt;code&gt;creator&lt;/code&gt;, unless
-you turn on the &lt;code&gt;overlapped-lists&lt;/code&gt; feature (which, remember, is a global
-additive flag that any crate could set).  That feature makes quick-xml read
-ahead to the end of the element and buffer everything in between, without a
-limit unless you set one.&lt;/p&gt;
-&lt;p&gt;But the feature only helps when quick-xml is hooked up to the struct directly
-and no buffering is taking place.  Wrap the struct in the untagged enum and
-Serde buffers the entry itself.  Read from that buffer, &lt;code&gt;Entry&lt;/code&gt; sees &lt;code&gt;creator&lt;/code&gt;
-twice and fails again.  The fallback is a map, which keeps only the last
-&lt;code&gt;creator&lt;/code&gt;, and there is no error.  With or without the feature you get this:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="n"&gt;Other&lt;/span&gt;&lt;span class="p"&gt;({&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;creator&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;$text&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Jane&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;title&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;$text&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Deser&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;..&lt;/span&gt;&lt;span class="p"&gt;.})&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;Notice how John is gone.&lt;/p&gt;
-&lt;p&gt;Format specific extension types such as TOML datetimes are another case.  TOML
-has them natively, Serde&amp;#8217;s data model does not, so the &lt;code&gt;toml&lt;/code&gt; crate passes them
-on as a map with a magic key.  In Deser a datetime is an extension value, which
-formats that know it keep and all others write as a string:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="kd"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;value&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Value&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;deser_toml&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;from_str&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;released = 2026-09-29T21:00:00+02:00&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="n"&gt;deser_json&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;to_string&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="o"&gt;&amp;amp;&lt;/span&gt;&lt;span class="n"&gt;value&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="c1"&gt;// {&amp;quot;released&amp;quot;:&amp;quot;2026-09-29T21:00:00+02:00&amp;quot;}&lt;/span&gt;
-&lt;span class="n"&gt;deser_toml&lt;/span&gt;&lt;span class="p"&gt;::&lt;/span&gt;&lt;span class="n"&gt;to_string&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="o"&gt;&amp;amp;&lt;/span&gt;&lt;span class="n"&gt;value&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
-&lt;span class="c1"&gt;// released = 2026-09-29T21:00:00+02:00&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;The same with &lt;code&gt;serde_json::Value&lt;/code&gt; gives you
-&lt;code&gt;{&amp;quot;released&amp;quot;:{&amp;quot;$__toml_private_datetime&amp;quot;:&amp;quot;2026-09-29T21:00:00+02:00&amp;quot;}}&lt;/code&gt;, and
-reading the value into a &lt;code&gt;chrono::DateTime&lt;/code&gt; fails outright with &lt;code&gt;invalid type: map, expected an RFC 3339 formatted date and time string&lt;/code&gt;.&lt;/p&gt;
-&lt;h2&gt;The Cost&lt;/h2&gt;
-&lt;p&gt;So now that you know Deser is at least in theory cool, at what cost?&lt;/p&gt;
-&lt;p&gt;It is not free.  The design relies on dynamic dispatch and on sinks and emitters
-that live on the heap, and that has considerable runtime overhead.  In my own
-measurements for JSON, Deser reads somewhere between 33% faster and 60% slower
-than &lt;code&gt;serde_json depending&lt;/code&gt; on the data.  On average it&amp;#8217;s about 10% slower for
-reading.  Writes are between three times as fast and 70% slower and a wash on
-average.  For YAML and TOML it&amp;#8217;s noticeably faster than the Serde based crates,
-but that is more about the format implementations than the architecture.&lt;/p&gt;
-&lt;p&gt;Compile times slightly are better, but not dramatically so.  Because it doesn&amp;#8217;t
-monomorphize everything, release builds of derived code are about 2.3 times as
-fast as with Serde and that get a tiny bit better in practice for your own code
-as less recompilation is necessary.&lt;/p&gt;
-&lt;p&gt;To make Deser&amp;#8217;s design work at all, it also uses &lt;code&gt;unsafe&lt;/code&gt; internally.  Most of
-this is to keep the chain of borrowed sinks on the heap.  I feel like this is
-fine in the days of Miri and agents, but I know it makes some folks uneasy.&lt;/p&gt;
-&lt;p&gt;And well, the biggest cost is that it&amp;#8217;s just not Serde.&lt;/p&gt;
-&lt;h2&gt;How Much Is There?&lt;/h2&gt;
-&lt;p&gt;Quite a lot actually which might be surprising.  In addition to the core
-there is support for &lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-derive"&gt;derive&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;It supports all flavorts of JSON you can think of:
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-json"&gt;JSON&lt;/a&gt;,
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-jsonc"&gt;JSONC&lt;/a&gt;,
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-json5"&gt;JSON5&lt;/a&gt; and
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-hj"&gt;HJSON&lt;/a&gt;.  (Fun fact here:
-they are all generated out of &lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-template-json"&gt;one shared parser template&lt;/a&gt;)
-For binary handling it supports
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-cbor"&gt;CBOR&lt;/a&gt; and
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-msgpack"&gt;MessagePack&lt;/a&gt;.
-Additionally it does
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-yaml"&gt;YAML&lt;/a&gt; 1.1 and 1.2,
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-toml"&gt;TOML&lt;/a&gt;,
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-xml"&gt;XML&lt;/a&gt; and all three
-flavors of Apple&amp;#8217;s &lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-plist"&gt;plist&lt;/a&gt;
-as well as &lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-csv"&gt;CSV/TSV&lt;/a&gt;,
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-urlencoded"&gt;urlencoded data&lt;/a&gt; and
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-env"&gt;environment variables&lt;/a&gt;.
-For more crazy contraptions you can
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-path"&gt;attach path info&lt;/a&gt; or
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-location"&gt;capture location data&lt;/a&gt;
-as well as support for
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-debug"&gt;debug printing&lt;/a&gt;.
-You can perform &lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-validate"&gt;validation&lt;/a&gt;
-as you parse, opt into different
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-encoding"&gt;binary encodings&lt;/a&gt;
-in addition to base64, you can
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-serde"&gt;bridge to serde&lt;/a&gt; or
-capture
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-value"&gt;dynamic values&lt;/a&gt;,
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-transcode"&gt;transcode&lt;/a&gt;
-between formats or hook it up with
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/deser-tokio"&gt;tokio&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;For documentation see &lt;a href="https://docs.rs/deser/latest/deser/"&gt;docs.rs/deser&lt;/a&gt;
-and the code itself is &lt;a href="https://github.com/mitsuhiko/deser"&gt;on GitHub&lt;/a&gt; alongside
-&lt;a href="https://github.com/mitsuhiko/deser/tree/main/examples"&gt;many examples&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">5b622b92adbebd73b684813cfc37335424f08549e20a3c4b75c1f8d9482c50a1</guid>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
