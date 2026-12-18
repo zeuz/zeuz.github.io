@@ -5,7 +5,135 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 14:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <item>
+      <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</link>
+      <description>Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
+LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those</description>
+      <guid isPermaLink="false">ee46342385013a44396b9675d1e60df39864f2188622a1a53c9a55e384ef8b21</guid>
+      <pubDate>Fri, 18 Dec 2026 12:02:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html</link>
+      <description>A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.
+It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.
+"The July and December infrastructure point to the</description>
+      <guid isPermaLink="false">c435e638e427f2912f403cbe5a6ad364267c2bfe021ee67110c45972e3029c19</guid>
+      <pubDate>Fri, 18 Dec 2026 11:37:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
+      <description>The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.
+Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.
+The fixes are in versions 9.2.17 and 10.2.2, released on</description>
+      <guid isPermaLink="false">5578ae0dde7c3592c20e6becf6b6bbcbd15d06f9160cc3e035a21900a9365aae</guid>
+      <pubDate>Fri, 18 Dec 2026 11:13:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in</description>
+      <guid isPermaLink="false">385e308a5227ed010e8df6685406b80f7c4b0d162803976983f1cebdafd88b92</guid>
+      <pubDate>Fri, 18 Dec 2026 08:56:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
+      <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
+The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
+The company disclosed the theft on</description>
+      <guid isPermaLink="false">d188f9b960d48347d76c77d3f6733515c153be0c923a8a3e3b0695e5bda93130</guid>
+      <pubDate>Fri, 18 Dec 2026 06:04:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
+      <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp;amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
+Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is</description>
+      <guid isPermaLink="false">d8ee77bfbca5bf420bdbd90b88d129191f7db6c8f71afbf6b3a9cb419469eda7</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+      <description>ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
+Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
+"</description>
+      <guid isPermaLink="false">04ebd02436dfc9444881950dc2fe497769300af4fd8e81c140ebedf0bd6b73d2</guid>
+      <pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
+      <description>SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+"The management console REST API of SonicWall SMA 1000 Series appliances</description>
+      <guid isPermaLink="false">e1cc87957ef0f9158ede00843833c06615f0d43c31cb195f2d3497a837b6afd8</guid>
+      <pubDate>Fri, 18 Dec 2026 05:21:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
+      <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.
+The vulnerabilities are listed below -
+  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA</description>
+      <guid isPermaLink="false">937ce35f7567799785ed7e7254e59bd5aaafcb2dc985079cd279a77e6c873859</guid>
+      <pubDate>Fri, 18 Dec 2026 05:18:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
+      <description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
+One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.
+The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart</description>
+      <guid isPermaLink="false">70c34f9169ceb149dfba28198cbbe3f10242b86f6af5eebfcd83996e7b3ad2d7</guid>
+      <pubDate>Thu, 17 Dec 2026 19:48:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link>
+      <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.
+Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been</description>
+      <guid isPermaLink="false">46f348284eddc27e43557e2f3c4881130de2db7aeb2e5f1e4bad4bd6a9dda7c9</guid>
+      <pubDate>Thu, 17 Dec 2026 14:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
+      <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
+At the heart of the attack lie AI agent skills,</description>
+      <guid isPermaLink="false">912be6d88c4e4faf25b326391a6843bfdadc801c5929aa20b541a1eb7ef99828</guid>
+      <pubDate>Thu, 17 Dec 2026 14:49:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
+      <description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
+Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.
+Ethereum's developers are</description>
+      <guid isPermaLink="false">c5e8ea41e95fce35dd5db8b45c9c2ed5029cd4ccb3db43c04de55408231b4fe3</guid>
+      <pubDate>Thu, 17 Dec 2026 14:24:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gary McKinnon – The Plea Deal the UFO Hacker Refused - Darknet - The Darkside</title>
+      <link>https://www.darknet.org.uk/2026/12/gary-mckinnon-plea-deal-ufo-stickler/</link>
+      <description>Gary McKinnon was offered a predicted 37 to 46 months on a plea, refused it, and fought extradition through the British courts. A summary of the Stickler Files episode on the plea deal, the rulings, and why by the end of 2012 there had been no trial in either country.</description>
+      <guid isPermaLink="false">153eba7e7c87eba6e879359e80309bfa45686c0163c1346e5d37798c86e25329</guid>
+      <pubDate>Thu, 17 Dec 2026 14:22:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
+      <description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
+Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.
+Candiru is an Israeli company that sells</description>
+      <guid isPermaLink="false">909f63c23acf1d7a9bf1ebb0587b9f86ecac012ff8392329725c531f1a6bcd8a</guid>
+      <pubDate>Thu, 17 Dec 2026 13:51:19 +0000</pubDate>
+    </item>
     <item>
       <title>Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link>
@@ -1466,112 +1594,6 @@ The WordPress plugins team has proactively detected and blocked the threat befor
       <description/>
       <guid isPermaLink="false">7064371d4bae7c667d5aa52cc11a731ffaaa2d51a880bbfd1d3f26668df320e5</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PyMySQL -- SQL injection via sequence parameters with NO_BACKSLASH_ESCAPES - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/aa7e7798-a716-4e2f-807d-019f9c61af91.html</link>
-      <description/>
-      <guid isPermaLink="false">c4d56ebf2663284203f27f547cfcd38b0eb25ecdb0406744635584112c5f3ad3</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html</link>
-      <description>A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus.
-Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for command-and-control (C2) and deploys Homa, a post-compromise framework that's a reimplementation of</description>
-      <guid isPermaLink="false">6e74a91841420eacbb29b094be678c0787a48892f6802c63f12081ceaa780920</guid>
-      <pubDate>Tue, 24 Nov 2026 16:54:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html</link>
-      <description>Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to…</description>
-      <guid isPermaLink="false">5e9c2e9d100ddfd0c747a2d1bcba989b9a3e5333d317cffc5099fed19dcfc0e9</guid>
-      <pubDate>Tue, 24 Nov 2026 13:28:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html</link>
-      <description>A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat…</description>
-      <guid isPermaLink="false">cfc7e09acdbdb1a92d9b719a173efbf1ef26f6b35392acfce2b4b821b9435863</guid>
-      <pubDate>Tue, 24 Nov 2026 13:28:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html</link>
-      <description>A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero researcher James Forshaw…</description>
-      <guid isPermaLink="false">df55a215ac462405875b876caf3609371b54f6b58992287787e6b6891cef8d05</guid>
-      <pubDate>Tue, 24 Nov 2026 12:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html</link>
-      <description>Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in…</description>
-      <guid isPermaLink="false">e3dde09d5c0c1381313e1e34bfa9aa7a1bd08c7cf03b7d495630cc924e2e640d</guid>
-      <pubDate>Tue, 24 Nov 2026 10:44:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html</link>
-      <description>A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and…</description>
-      <guid isPermaLink="false">d89d263eca9f1675f94c98cb27a1df420df1479f7f906a23d0ae4e5d0ac64443</guid>
-      <pubDate>Tue, 24 Nov 2026 08:34:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html</link>
-      <description>OpenAI and Cisco have teamed up to launch Shirudo (meaning "shield" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime.…</description>
-      <guid isPermaLink="false">35f90bea27463c9ba81d99b5b768c12db95c47c467e518a924f6f7e22b305ab3</guid>
-      <pubDate>Tue, 24 Nov 2026 06:02:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing…</description>
-      <guid isPermaLink="false">85f8854d6e3802a1dca6b99f47e2d7390dcbd8dc0dbdc54e9f606ec00bf20433</guid>
-      <pubDate>Tue, 24 Nov 2026 06:02:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenSSL -- Multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/8ece53f2-e818-11f1-b58b-8447094a420f.html</link>
-      <description/>
-      <guid isPermaLink="false">ed12b0c7646f238553daa87c6f887fb4e9c6783e877a2db3b92b8675a16a0940</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>zstd -- Information disclosure vulnerability - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/99846c9e-e81a-11f1-b58b-8447094a420f.html</link>
-      <description/>
-      <guid isPermaLink="false">083dfe3d74f1175b6e49c422139ca31cc1a3658653caaef7215002eb4edc1b00</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Erlang/OTP -- TLS 1.2 client completes handshake without a server certificate - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/2014dc89-e818-11f1-ae3c-4c526214c986.html</link>
-      <description/>
-      <guid isPermaLink="false">4ab700536ac5a55682d516623f084e32b8ac49929907eb33fd1381041b2d2703</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Erlang/OTP -- multiple vulnerabilities in erts, inets, snmp and xmerl - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/2014ba8f-e818-11f1-ae3c-4c526214c986.html</link>
-      <description/>
-      <guid isPermaLink="false">3432be7c4ba9281a185e5d1e1ae75eb4ef61b57c5e7d96119e499580f9651acd</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ghidra – Install, Analyse and Decompile with NSA’s Reverse Engineering Suite - Darknet - The Darkside</title>
-      <link>https://www.darknet.org.uk/2026/11/ghidra-nsa-reverse-engineering-decompiler/</link>
-      <description>Install Ghidra 12.2 with JDK 25, fix "java command could not be found", decompile a binary headless, find WinMain, and what 12.2 changes for servers.</description>
-      <guid isPermaLink="false">a42e43239c4d47a5fce21387e15478e47a0ea9387f577f7793e7c6e2655b23b5</guid>
-      <pubDate>Mon, 23 Nov 2026 23:20:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html</link>
-      <description>The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints,…</description>
-      <guid isPermaLink="false">b81cb9e571058aa646e928aba4f29e0e8f7de49f11539646ddbfdd7398874bb6</guid>
-      <pubDate>Mon, 23 Nov 2026 17:45:15 +0000</pubDate>
     </item>
   </channel>
 </rss>

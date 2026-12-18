@@ -5,7 +5,96 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 14:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <item>
+      <title>Talk Python to Me: #573: Polars 2.0 and the Nanook Release - Planet Python</title>
+      <link>https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release</link>
+      <description>What happens when your data is bigger than your RAM? With pandas, you crash. Or you rewrite everything for a different framework. Ritchie Vink is back on the show. He created Polars, and Polars 2.0 just flipped a big default. Every lazy query now runs on the streaming engine. It processes data in small batches that fit in the CPU cache. When memory runs low, it spills to disk and keeps going. You don’t change your code at all. Ritchie says casual users will see about 5x. On larger data, it is 10 to 25 times faster than the old in-memory engine.&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode sponsors&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;a href='https://talkpython.fm/surfshark'&amp;gt;Surfshark VPN&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;a href='https://talkpython.fm/encore'&amp;gt;Encore&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;a href='https://talkpython.fm/training'&amp;gt;Talk Python Courses&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;h2 class="links-heading mb-4"&amp;gt;Links from the show&amp;lt;/h2&amp;gt;
+&amp;lt;div&amp;gt;&amp;lt;strong&amp;gt;Guest&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Ritchie Vink&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/ritchie46?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;episode 402&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/402/polars-a-lightning-fast-dataframe-for-python-updated-audio" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Polars&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/pola-rs/polars?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Polars Cloud&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://cloud.pola.rs/?featured_on=talkpython" target="_blank" &amp;gt;cloud.pola.rs&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Parquet&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://parquet.apache.org/?featured_on=talkpython" target="_blank" &amp;gt;parquet.apache.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Arrow&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://arrow.apache.org/?featured_on=talkpython" target="_blank" &amp;gt;arrow.apache.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;2.0 would be boring&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://pola.rs/posts/announcing-polars-2/?featured_on=talkpython" target="_blank" &amp;gt;pola.rs&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;What happened with publishing wheels&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/pola-rs/polars/issues/27955#issuecomment-6551692746" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;streaming engine&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://docs.pola.rs/user-guide/concepts/streaming/?featured_on=talkpython" target="_blank" &amp;gt;docs.pola.rs&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Bernd Fischer threw 100M rows at it&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://python.plainenglish.io/polars-2-0-just-dropped-i-threw-100-million-rows-at-it-70e1f05e5608?featured_on=talkpython" target="_blank" &amp;gt;python.plainenglish.io&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Andy.G counted 12&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://medium.com/@andy.a.g/polars-2-0-is-out-37bded27a7b2?featured_on=talkpython" target="_blank" &amp;gt;medium.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;upgrade guide&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://docs.pola.rs/releases/upgrade/2/?featured_on=talkpython" target="_blank" &amp;gt;docs.pola.rs&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;`is_in` with a user ID above 2^53&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://pola.rs/posts/announcing-polars-2/#is_in-lossless-type-coercion" target="_blank" &amp;gt;pola.rs&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;TPC-H and TPC-DS derived results&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://pola.rs/posts/release-polars-2/?featured_on=talkpython" target="_blank" &amp;gt;pola.rs&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;DuckDB&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://duckdb.org/?featured_on=talkpython" target="_blank" &amp;gt;duckdb.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;DataFusion&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://datafusion.apache.org/?featured_on=talkpython" target="_blank" &amp;gt;datafusion.apache.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Replicate it yourself&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/pola-rs/polars-2.0-benchmark?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;SQLite&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://sqlite.org/?featured_on=talkpython" target="_blank" &amp;gt;sqlite.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;DuckLake&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/562/ducklake-the-lakehouse-thats-just-sql-and-parquet" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;orlp on HN&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://news.ycombinator.com/item?id=49979697&amp;amp;amp;featured_on=talkpython" target="_blank" &amp;gt;news.ycombinator.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Polars for Power Users&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://training.talkpython.fm/courses/polars-for-power-users" target="_blank" &amp;gt;training.talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Watch this episode on YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.youtube.com/watch?v=-uSCv3V8AP4" target="_blank" &amp;gt;youtube.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode #573 deep-dive&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release#takeaways-anchor" target="_blank" &amp;gt;talkpython.fm/573&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode transcripts&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release#transcript-section" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Theme Song: Developer Rap&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;🥁 Served in a Flask 🎸&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/flasksong" target="_blank" &amp;gt;talkpython.fm/flasksong&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;---==  Don't be a stranger  ==---&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/youtube" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-youtube"&amp;gt;&amp;lt;/i&amp;gt; youtube.com/@talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/talkpython.fm" target="_blank" &amp;gt;@talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @talkpython@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/mkennedy.codes?featured_on=talkpython" target="_blank" &amp;gt;@mkennedy.codes&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@mkennedy" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/mkennedy?featured_on=talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;/div&amp;gt;</description>
+      <guid isPermaLink="false">04a9dd54a02836b9c891dcc5a82c856402ac699b46794f57cea57e19f2722d67</guid>
+      <pubDate>Thu, 17 Dec 2026 21:15:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hugo van Kemenade: Steering Council results - Planet Python</title>
+      <link>https://hugovk.dev/blog/2026/steering-council-results/</link>
+      <description>&lt;p&gt;The &lt;a href="https://peps.python.org/pep-8108/"&gt;Python Steering Council 2027&lt;/a&gt; election
+&lt;a href="https://discuss.python.org/t/voting-for-steering-council-election-2027-term-will-open-december-2-2026-aoe/110407/10/?u=hugovk"&gt;results are in&lt;/a&gt;
+and congratulations to the new Python Steering Council!&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.linkedin.com/in/dinoviehland/"&gt;Dino Viehland&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://hachyderm.io/@emmatyping"&gt;Emma Smith&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://fosstodon.org/@savannah/115712735914446109"&gt;Savannah Ostrowski&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://social.coop/@Yhg1s"&gt;Thomas Wouters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.linkedin.com/in/yselivanov/"&gt;Yury Selivanov&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Welcome to Dino, Emma and Yury for the first time. Thomas is starting his seventh term,
+and Savannah her second.&lt;/p&gt;
+&lt;p&gt;We use the &lt;a href="https://www.starvoting.org/multi_winner"&gt;&amp;ldquo;Multi-winner Bloc STAR&amp;rdquo;&lt;/a&gt; voting
+system where you give between 0-5 stars per candidate. You can se the
+&lt;a href="https://bettervoting.com/bmfh8k/results"&gt;results&lt;/a&gt; and how the system dealt with a tie
+for fifth place.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://bsky.app/profile/pumpichank.bsky.social/post/3m7vgyr7q5s23"&gt;Barry Warsaw&lt;/a&gt;,
+&lt;a href="https://bsky.app/profile/pablogsal.com/post/3m7uyldewf22p"&gt;Pablo Galindo Salgado&lt;/a&gt; and
+&lt;a href="https://bsky.app/profile/corona10.bsky.social/post/3m7uuvphz3c2j"&gt;Donghee Na&lt;/a&gt; didn&amp;rsquo;t
+stand for re-election; thanks to them for six years, six years, and two years of service
+each.&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://hugovk.dev/python-steering-council/"&gt;chart above&lt;/a&gt; only covers the Steering
+Council years. Let&amp;rsquo;s also not forget Guido van Rossum&amp;rsquo;s
+&lt;a href="https://hugovk.dev/python-steering-council/bdfl.html"&gt;BDFL years&lt;/a&gt;:&lt;/p&gt;
+&lt;p&gt;
+ &lt;img alt="The same chart but including Guido&amp;rsquo;s 28 year stint as BDFL." class="mx-auto my-0 rounded-md" height="716" src="https://hugovk.dev/blog/2026/steering-council-results/bdfl_hu_4ff2c336314bc33f.png" width="1336" /&gt;
+&lt;/p&gt;</description>
+      <guid isPermaLink="false">6393ac2b7df661d2df990d24f0e3f5cc995442e8dfee4c91c400e842acf123f4</guid>
+      <pubDate>Thu, 17 Dec 2026 15:40:00 +0000</pubDate>
+    </item>
     <item>
       <title>PyCharm: The State of Python 2026: Key Takeaways and Ecosystem Trends - Planet Python</title>
       <link>https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/</link>
@@ -38,6 +127,85 @@
     &lt;/div&gt;</description>
       <guid isPermaLink="false">b9f54a7c105de0c8aa615194f851660f1d84de753a085f83148dab60970df89a</guid>
       <pubDate>Wed, 16 Dec 2026 16:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>scikit-learn: Community Voices: Interview with Dea María Léon, scikit-learn core contributor - Planet Python</title>
+      <link>https://blog.scikit-learn.org/team/community-voices-deamarialeon/</link>
+      <description>&lt;div&gt;
+  &lt;img alt="" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/community-voices-deamarialeon.png" /&gt;
+Author:  
+      &lt;a href="https://github.com/ccosborne" rel="me noopener noreferrer"&gt;&lt;img alt="Author Icon" class="orcid-icon" src="https://blog.scikit-learn.org/assets/images/author_images/cailean-osborne.png" /&gt;Cailean Osborne&lt;/a&gt;
+        &lt;a href="mailto:cailean@probabl.ai" title="cailean@probabl.ai"&gt;&lt;span&gt;&lt;i class="elastic-fai fas fa-envelope"&gt;&lt;/i&gt;&lt;/span&gt;&lt;/a&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;em&gt;This post was originally published on the &lt;a href="https://www.probabl.ai/blog/community-voices-dea-maria-leon/"&gt;Probabl blog&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;scikit-learn is one of the most widely used tools in data science, counting over 200 million downloads every month. It is often referred to as the Swiss Army knife of machine learning thanks to the versatility of its toolbox, including over 200 estimators and essential workflow tools like train_test_split and StandardScaler.&lt;/p&gt;
+&lt;p&gt;You may know scikit-learn as the Python library, but behind the code there is a global community that develops, maintains, and sustains it for the benefit of all data scientists all over the world.&lt;/p&gt;
+&lt;p&gt;Community Voices is our interview series where we introduce you to members of this community: the core maintainers, contributors, educators, community-builders, and many others. Each month, I sit down with a different person to hear how they got involved in scikit-learn, what they’re working on, what they’re excited about, and how newcomers can get involved.&lt;/p&gt;
+&lt;h2 id="interview-with-dea-maría-léon"&gt;Interview with Dea María Léon&lt;/h2&gt;
+&lt;p&gt;This month, I’m delighted to speak with Dea María Léon (&lt;a href="https://github.com/DeaMariaLeon"&gt;@DeaMariaLeon&lt;/a&gt;), a scikit-learn core contributor who has been contributing to the scientific Python ecosystem since 2022. It’s lovely to catch up with Dea and learn more about what she’s been working on.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; Hi Dea! Tell us a bit about yourself and how you first got involved in scikit-learn.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; I’m a professional open source developer, currently contracted by NumFOCUS to contribute to scikit-learn. I have been contributing to the scientific Python ecosystem since 2022. I got involved with scikit-learn by joining its sprints.&lt;/p&gt;
+&lt;p&gt;I first discovered scikit-learn while taking a Data Science specialisation from the University of Michigan on Coursera. Later, I was lucky enough to receive an “Impact Scholarship”, sponsored by NumFOCUS, which let me attend a global online PyData conference for free. I learned about the scholarship through the PyData Paris meetups I was attending.&lt;/p&gt;
+&lt;p&gt;I took part in that global online conference as a moderator, and the following year I helped select the talks. It was also at that conference that I first heard that contributing to open source was an excellent way to learn. None of the online certifications I had taken had ever mentioned open source. Since I came from unrelated industries, I had never heard of it.&lt;/p&gt;
+&lt;p&gt;GitHub: &lt;a href="https://github.com/DeaMariaLeon"&gt;@DeaMariaLeon&lt;/a&gt;
+Website: &lt;a href="https://deamarialeon.com"&gt;deamarialeon.com&lt;/a&gt;
+LinkedIn: &lt;a href="https://www.linkedin.com/in/dea-mar%C3%ADa-l%C3%A9on-11a792/"&gt;Dea María Léon&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; You’ve made significant contributions to scikit-learn’s HTML displays of estimators. What do they do, and why do they matter for users?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; The HTML estimator displays in scikit-learn show an estimator or pipeline as an interactive diagram in Jupyter, with its parameters and documentation available through tooltips and links. This makes scikit-learn easier for practitioners to use and can speed up their workflow. Instead of printing parameter settings and other model details, they can see them at a glance.&lt;/p&gt;
+&lt;p&gt;The rich HTML display existed before I started working on it. Before scikit-learn version 1.6, it used to display basic information of the pipeline. An example below shows a ColumnTransformer with that version.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="HTML display of a ColumnTransformer before scikit-learn 1.6" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/CommunityVoices-Dea-1.png" /&gt;&lt;/p&gt;
+&lt;p&gt;If someone needed to see the parameters, they could use &lt;code class="language-plaintext highlighter-rouge"&gt;ct.get_params()&lt;/code&gt; to get the following information:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Output of ct.get_params()" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/CommunityVoices-Dea-2.png" /&gt;&lt;/p&gt;
+&lt;p&gt;This is the same example but using the latest scikit-learn version (1.10 at the time of writing) with some of the disclosure widgets activated. Note that every block shows its parameter or fitted attribute values. It’s also possible to copy them to the clipboard:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="HTML display of the same ColumnTransformer in scikit-learn 1.10" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/CommunityVoices-Dea-3.png" /&gt;&lt;/p&gt;
+&lt;p&gt;The bonus is that many libraries build on scikit-learn’s base classes, so they inherit these displays. This means the improvement reaches a very large number of users. The following example is from the documentation of TabICL, the fully open tabular foundation model, that shows how its users can use the HTML displays, too:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="HTML display of a TabICL estimator, inherited from scikit-learn" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/CommunityVoices-Dea-4.png" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; Was there a particular challenge in building the HTML displays that taught you something about how scikit-learn is designed or maintained?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; The biggest challenge in scikit-learn is the core developers’ workload: their attention has to be split among many topics and contributors. This is because there are many competing priorities in the scikit-learn roadmap. In addition, the repository gets far more issues and pull requests than the few maintainers can handle. With the rise of AI tools in particular, the number of PRs has increased dramatically.&lt;/p&gt;
+&lt;p&gt;One way to learn what the project’s most important topics are is to attend the team’s video calls. There is a public online meeting every two weeks, mainly for people who contribute daily, and another at the end of each month that all contributors are welcome to join. In addition, if you attend in-person sprints, you can meet some of the maintainers there. There is also a Discord server that is open to the public. Again, maintainers’ time is scarce, so newcomers should be mindful of it and read the contribution guidelines carefully.&lt;/p&gt;
+&lt;p&gt;The other challenge is that front-end work can be subjective, and there is often more than one solution to a problem, so it takes time to get everybody on board. When I started working on the HTML displays, I thought that the first step was to agree on the design with a drawing. But later I was asked to actually implement the idea, and modify it later. This took a considerable amount of time. For example, after the very first meeting where we discussed this topic, I came up with the following drawing (done with PowerPoint!).&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Dea's first design sketch for the HTML display, made in PowerPoint" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/CommunityVoices-Dea-5.png" /&gt;&lt;/p&gt;
+&lt;p&gt;This is how it actually ended up (with some disclosure widgets activated):&lt;/p&gt;
+&lt;p&gt;&lt;img alt="The final HTML display with disclosure widgets activated" src="https://blog.scikit-learn.org/assets/images/posts_images/community-voices/community-voices-deamarialeon/CommunityVoices-Dea-6.png" /&gt;&lt;/p&gt;
+&lt;p&gt;I learnt that sharing drawings was very limited. Maintainers need to see the full proof of concept working to be able to interact with the display and see it working in real life.&lt;/p&gt;
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;em&gt;All in all, I’m really happy with the resulting diagrams. They can always improve, but I think they are very useful.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; If I remember correctly, you changed careers thanks to open source sprints with scikit-learn and pandas. What was your background before, and what was that first sprint like?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; I have had two previous careers and have worked in a wide range of industries. I first earned a BSEE (Bachelor of Science in Electrical Engineering) and held several engineering positions. I used to design, install, repair and program assembly lines and electronic test equipment for factories in Mexico and the US. I’m from a US-Mexico border town, but I worked in the US because I was offered a job there while I was still living in Mexico.&lt;/p&gt;
+&lt;p&gt;Coding was already part of my engineering job. It was a different kind of coding, because the code ran on machines. As long as the machine ran and did what I wanted, that was proof that my code was correct. In that environment, the ultimate tests are performed on the products being manufactured. Working on a factory floor is a particular experience. Production lines are tough: they are noisy, hectic and sometimes dangerous. Moreover, every single minute that a machine is down or idle means money being burned. Then managers pressure you for a very fast recovery or short delivery times. To this day, I believe that “time is money”. Literally.&lt;/p&gt;
+&lt;p&gt;I have always liked coding. I just thought it would be easier to find a job in the electrical and electronics field in the industrial area where I grew up. As it turned out, factories didn’t usually hire women for that: the job ads required applicants to be men. Unfortunately, it still happens. I had to break into the field by working as a technician, repairing machines in harsh factory conditions. Thanks to those jobs, I was able to pay for my English lessons. I used to work long hours as a technician, and then I would cross the border to take the classes at night. I had to learn English to find a good job in my own country. Much later, I learned French to find a job in France.&lt;/p&gt;
+&lt;p&gt;After completing an MBA, I worked successively as a business, marketing and financial analyst, and also as a freelance consultant. I studied an MBA because I wanted to understand the language of upper management, the language of finance. Besides automation and automotive, I have worked in aeronautics, telecoms and risk management. In business, I liked seeing a project as a whole, finances included. My favourite job was at a helicopter assembly facility, where I helped price, build (worked out their bills of materials) and deliver helicopters. The challenges were both technical and financial: a single pricing mistake would have meant selling a helicopter at a loss.&lt;/p&gt;
+&lt;p&gt;After my analyst jobs, I taught myself software development through numerous online courses, including the data science specialisation on Coursera where, as I mentioned earlier, I discovered scikit-learn. The reason I started taking online courses was that I love learning and understanding how things work. I come from a very humble background where, unfortunately, ignorance was the norm. That’s why I deeply appreciate people who share their knowledge. “Education for all” means the world to me.&lt;/p&gt;
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;em&gt;Fast forward to my coding career: my first scikit-learn sprint was challenging, but having direct access to some of the core maintainers was an incredible help.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The part of the code I was trying to fix at that first sprint was very simple. The hard part was setting up my development environment, and I didn’t know Git or how to use GitHub. I remember being lost on GitHub, and the most useful advice came from Olivier Grisel. He told me in French, “Il faut lire” (“One must read”). I find that so amusing and obvious now.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; In your opinion, what makes sprints such an effective entry point for newcomers? Is there anything you wish you’d known before attending your first one?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; Sprints give you access to maintainers, so questions can be answered very quickly. Maintainers also usually prepare a list of beginner-friendly issues to work on during the sprint.&lt;/p&gt;
+&lt;p&gt;My first sprint was organised by PyLadies and aimed at underrepresented groups, which made the environment friendlier. Guillaume Lemaître was the first person I had contact with at scikit-learn. He helped me through Discord before the sprint to set up my system. That first contact calmed my doubts, and made me feel that people were welcoming.&lt;/p&gt;
+&lt;p&gt;Right after the scikit-learn in-person sprint, I attended an online pandas sprint where Marco Gorelli helped and replied to newcomers like me. He is another person I’m very grateful to, besides Guillaume. I wish I had practised Git more before attending. I had to tackle many new subjects at once.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; You’ve since contributed to several libraries in the PyData ecosystem. How do these projects connect, and how has working in them shaped you as a developer?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; Contributing to different libraries is valuable because each one is different and you learn a lot. You can then bring ideas from one project to another, and you become aware of the tools that are available.&lt;/p&gt;
+&lt;p&gt;When I worked on pydata/sparse, I already knew how to add some CI tools (like contribution templates) and had practised writing tests. I had learned those skills while contributing to Narwhals as a volunteer. I had also learned Sphinx, the documentation tool, while working on pandas. I was then already familiar with it when I overhauled the sparse documentation. That work was funded by Quansight. All these experiences later helped me in my work on scikit-learn.&lt;/p&gt;
+&lt;blockquote&gt;
+  &lt;p&gt;&lt;em&gt;Meeting the community is very helpful, too. The human side of this work matters, even though for me it has happened mostly online. I strongly encourage anyone who wants to break into this field to attend meetups, sprints and video calls. Volunteering is another great way to get yourself known.&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Once I heard on a podcast “being unknown is your worst enemy.” Walking into a meetup or a room full of strangers is challenging. But with time it gets easier, and those strangers may even become your friends.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; Many people see open source as unpaid work done in their spare time. But that’s not always true. For example, you’ve been paid for open source work, including through grants managed by NumFOCUS. What advice would you give to someone hoping to turn open source into paid work or a career change?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; There are a few ways to get paid for working on open source. Well-known libraries receive grants for specific improvements, and some companies hire maintainers. If you’re starting out, it’s worth looking into programs like Google Summer of Code. Some other programs are unpaid, like Djangonaut Space, but I’ve heard it is very good.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; Looking ahead, what are you most excited about in scikit-learn or the wider PyData ecosystem in the next year, especially as more and more data scientists start to use copilots and coding agents in their workflows?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; It is wonderful that scikit-learn will become increasingly accessible thanks to LLMs that help propose and evaluate data science pipelines. This will allow people who are not expert statisticians to build and understand models for their data. Moreover, next year and beyond, more and more users will be working with the newer releases of scikit-learn. It is deeply satisfying for me that they will be able to interact graphically with the visualisations I worked on and enjoy an improved user experience.&lt;/p&gt;
+&lt;p&gt;I see a lot of synergy between agents that can quickly propose a model and users who can efficiently review the agent’s work through the pipeline display.&lt;/p&gt;
+&lt;p&gt;I am also very confident that newer tools in the ecosystem, like skrub, skore and TabICL, will see rapid adoption and help users take their data science models to the next level.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cailean:&lt;/strong&gt; To close, if you could make one recommendation to a new contributor seeking to get involved in the scikit-learn community today, what would it be?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dea:&lt;/strong&gt; Find the areas that need the most help, so your contribution is more valuable. As I mentioned earlier, I think the best way to do that is to join the video calls or sprints. That’s how you meet the maintainers and how they can put a face to your name.&lt;/p&gt;
+&lt;p&gt;Also, AI has made it harder for contributors to get noticed because so much automatically generated code is being submitted. Still, I would say the first thing is to be consistent in your contributions. And always do the best work you can, even when you are volunteering.&lt;/p&gt;
+&lt;h2 id="contribute-to-community-voices"&gt;Contribute to Community Voices!&lt;/h2&gt;
+&lt;p&gt;Community Voices celebrates all contributors to scikit-learn – present and past, technical and non-technical. If you’d like to contribute, please go ahead and get in touch by creating an issue in https://github.com/scikit-learn/blog/issues&lt;/p&gt;</description>
+      <guid isPermaLink="false">2c58f7367ed65dd590b7cb32700822028fb5620961a60ea13b996f439aea873a</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>LernerPython blog, from Reuven Lerner: Parsing date strings in Python: strptime vs. dateparser - Planet Python</title>
@@ -17146,121 +17314,6 @@ library that I could use for this.&lt;/p&gt;
       <description>Nathan Goldbaum proposes safe concurrent access through buffer leases and custom data types for the Python Buffer Protocol.</description>
       <guid isPermaLink="false">e54df4801bcee5297fd68e0a04f37b601cf6c97b8da39faac2b39b69a885dc56</guid>
       <pubDate>Wed, 30 Sep 2026 12:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python Insider: Garbage Collection: Generational? Incremental? Both! (Python Language Summit 2026) - Planet Python</title>
-      <link>https://blog.python.org/2026/09/language-summit-2026-garbage-collection-generational-incremental-both/</link>
-      <description>Mark Shannon proposes a future garbage collection strategy for Python following the revert of the incremental garbage collector in Python 3.14</description>
-      <guid isPermaLink="false">5ff5d727ed4a60b5e29e117304a4c7254e721b8a05e96a95c57a1d6e2d44ba85</guid>
-      <pubDate>Wed, 30 Sep 2026 12:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python Insider: One namespace to namespace them all (Python Language Summit 2026) - Planet Python</title>
-      <link>https://blog.python.org/2026/09/language-summit-2026-namespaces/</link>
-      <description>Pablo Galindo Salgado proposes a top-level `std` namespace for the Python standard library to prevent module shadowing and free up module names.</description>
-      <guid isPermaLink="false">6ca35c0d79d694cdc0657ed46302fcf7a7d849636d4ca845879256edd23dac4b</guid>
-      <pubDate>Wed, 30 Sep 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python GUIs: Changing Ticks in PyQtGraph Objects to Strings — How to replace numeric axis ticks with custom labels like month names or dates in PyQtGraph - Planet Python</title>
-      <link>https://www.pythonguis.com/faq/changing-ticks-in-pyqtgraph-objects-to-strings/</link>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;How do I replace the numeric tick labels on a PyQtGraph axis with custom strings, like month names or category labels?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;When you're plotting data in PyQtGraph, the axes default to showing numeric tick values. That's fine for a lot of use cases, but sometimes your x-axis represents something more meaningful &amp;mdash; like months of the year, days of the week, or category names. In those situations, you want to replace those numbers with readable string labels.&lt;/p&gt;
-&lt;p&gt;In this tutorial, you'll learn how to customize the tick labels on a PyQtGraph axis so they display strings instead of numbers.&lt;/p&gt;
-&lt;h2 id="how-axis-ticks-work-in-pyqtgraph"&gt;How axis ticks work in PyQtGraph&lt;/h2&gt;
-&lt;p&gt;PyQtGraph plots data using numeric values on both axes. When your x-axis data represents categories &amp;mdash; like months &amp;mdash; you typically use integers (1, 2, 3, ...) as placeholders and then map those integers to human-readable labels.&lt;/p&gt;
-&lt;p&gt;To do this, you need to:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Create a list of &lt;strong&gt;2-tuples&lt;/strong&gt;, where each tuple pairs a numeric tick position with a string label.&lt;/li&gt;
-&lt;li&gt;Get the axis object from the plot widget.&lt;/li&gt;
-&lt;li&gt;Call &lt;code&gt;.setTicks()&lt;/code&gt; on that axis, passing your labels wrapped in a list.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Let's walk through a complete example.&lt;/p&gt;
-&lt;h2 id="setting-up-the-plot"&gt;Setting up the plot&lt;/h2&gt;
-&lt;p&gt;We'll create a simple line plot showing temperature values across 10 months. The x-axis will use integers from 1 to 10 to represent months, and we'll replace those numbers with actual month names.&lt;/p&gt;
-&lt;p&gt;First, we generate the tick labels using Python's &lt;code&gt;datetime&lt;/code&gt; module:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import datetime
-months = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-month_labels = [
-    (m, datetime.date(2020, m, 1).strftime("%B"))
-    for m in months
-]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;This gives us a list like:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;[(1, "January"), (2, "February"), (3, "March"), ...]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Each tuple maps a position on the x-axis (the integer) to a label (the month name). The &lt;code&gt;strftime("%B")&lt;/code&gt; call converts a date into its full month name.&lt;/p&gt;
-&lt;h2 id="applying-the-tick-labels-to-the-axis"&gt;Applying the tick labels to the axis&lt;/h2&gt;
-&lt;p&gt;Once you have your list of label tuples, you apply them to the bottom axis of the plot widget:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;ax = self.graphWidget.getAxis("bottom")
-ax.setTicks([month_labels])
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Notice that &lt;code&gt;month_labels&lt;/code&gt; is passed &lt;strong&gt;inside another list&lt;/strong&gt; &amp;mdash; so you're calling &lt;code&gt;ax.setTicks([month_labels])&lt;/code&gt;, not &lt;code&gt;ax.setTicks(month_labels)&lt;/code&gt;. This is because &lt;code&gt;setTicks()&lt;/code&gt; accepts a list of tick levels (for major ticks, minor ticks, etc.). By passing a single list inside the outer list, you're setting the major tick labels.&lt;/p&gt;
-&lt;h2 id="complete-working-example"&gt;Complete working example&lt;/h2&gt;
-&lt;p&gt;Here's the full application. You can copy and run this directly. If you're new to PyQtGraph, you may want to first read our &lt;a href="https://www.pythonguis.com/tutorials/plotting-pyqtgraph/"&gt;introduction to plotting with PyQtGraph&lt;/a&gt; to understand the basics.&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;from PyQt6 import QtWidgets
-from pyqtgraph import PlotWidget
-import pyqtgraph as pg
-import sys
-import datetime
-class MainWindow(QtWidgets.QMainWindow):
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-        self.graphWidget = pg.PlotWidget()
-        self.setCentralWidget(self.graphWidget)
-        months = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-        temperature = [30, 32, 34, 32, 33, 31, 29, 32, 35, 45]
-        self.graphWidget.setBackground("w")
-        pen = pg.mkPen(color=(255, 0, 0))
-        # Create a list of (tick_value, tick_label) tuples.
-        month_labels = [
-            (m, datetime.date(2020, m, 1).strftime("%B"))
-            for m in months
-        ]
-        self.graphWidget.plot(months, temperature, pen=pen)
-        # Get the bottom axis and apply our custom tick labels.
-        ax = self.graphWidget.getAxis("bottom")
-        ax.setTicks([month_labels])
-app = QtWidgets.QApplication(sys.argv)
-main_window = MainWindow()
-main_window.show()
-sys.exit(app.exec())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Running this produces a plot where the x-axis displays month names instead of numbers:&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Plot with month name tick labels on the x-axis" height="518" src="https://www.pythonguis.com/static/faq/changing-ticks-in-pyqtgraph-objects-to-strings/mbF7d6Ak4pVGmD44h9ycqPmDiV5.png" width="641" /&gt;&lt;/p&gt;
-&lt;h2 id="using-any-string-labels"&gt;Using any string labels&lt;/h2&gt;
-&lt;p&gt;This approach works with any strings, not just month names. If you wanted to label the x-axis with arbitrary category names, you'd follow the same pattern:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;labels = [
-    (0, "Apples"),
-    (1, "Oranges"),
-    (2, "Bananas"),
-    (3, "Grapes"),
-]
-ax = self.graphWidget.getAxis("bottom")
-ax.setTicks([labels])
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;As long as you match each label string to the correct numeric position used in your data, the ticks will line up with your plot points.&lt;/p&gt;
-&lt;p&gt;If you want to plot time series data specifically, take a look at &lt;a href="https://www.pythonguis.com/faq/plotting-time-series-data-with-pyqtgraph/"&gt;plotting time series data with PyQtGraph&lt;/a&gt; for a more detailed approach. You can also &lt;a href="https://www.pythonguis.com/tutorials/embed-pyqtgraph-custom-widgets-qt-app/"&gt;embed PyQtGraph into a larger custom widget&lt;/a&gt; for more complex applications, or combine it with &lt;a href="https://www.pythonguis.com/tutorials/plotting-matplotlib/"&gt;Matplotlib plotting&lt;/a&gt; if you need additional chart types.&lt;/p&gt;
-            &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt6 see my book, &lt;a href="https://www.pythonguis.com/pyqt6-book/"&gt;Create GUI Applications with Python &amp;amp; Qt6.&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">dbcbba6bf5de16d7d304f0e07a21a7c7abeec82f555b0e3d280497d52d996f08</guid>
-      <pubDate>Wed, 30 Sep 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

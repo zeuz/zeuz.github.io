@@ -5,7 +5,70 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 14:01:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <item>
+      <title>Line Follower Uses Reinforcement Learning - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, &lt;a href="https://github.com/PeithonKing/Learning_Reinforcement_Learning/tree/main/line_follower_v2" target="_blank"&gt;[PeithonKing] set about building one using reinforcement learning techniques&lt;/a&gt;, with some interesting results.&lt;/p&gt;
+&lt;p&gt;[PeithonKing] didn&amp;#8217;t build a physical line following robot; instead, he worked on an algorithm for a line-following &amp;#8216;bot existing in a simulated environment. It was created with a Soft-Actor Critic (SAC) reinforcement learning algorithm, where the algorithm was given sensor data on the environment around it, and rewards for exhibiting the correct behavior.&lt;/p&gt;
+&lt;p&gt;After some work and training, [PeithonKing] saw a viable line following algorithm develop for the simulated &amp;#8216;bot, though it had trouble on square tracks with 90-degree corners. However, he soon found that adding some memory helped. By giving the algorithm access to both past states and current sensor states, it was better able to track the line in these difficult conditions.&lt;/p&gt;
+&lt;p&gt;We&amp;#8217;ve featured similar projects before, &lt;a href="https://hackaday.com/2021/01/17/ai-learns-to-drive-trackmania/"&gt;like this effort to teach an AI to play &lt;/a&gt;&lt;em&gt;&lt;a href="https://hackaday.com/2021/01/17/ai-learns-to-drive-trackmania/"&gt;Trackmania&lt;/a&gt;. &lt;/em&gt;Reinforcement can be a very powerful way to teach a robot or AI &lt;a href="https://hackaday.com/2024/09/03/supercon-2023-teaching-robots-how-to-learn/"&gt;if you set up the parameters and environment just right&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1435486"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">0eeafa9593aa025646818fb173ea62946a450e1fd2c7700ff22930a470f6d596</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fresh Baked Apple Pi Brings Back Hackintosh - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/HackintoshPi.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of &amp;#8220;Hackintosh&amp;#8221; enthusiasts trying to run Curputino&amp;#8217;s operating system on PC hardware. That&amp;#8217;s all been fading out since Apple Silicon took over, but perhaps not forever: Apple Silicon is ARM based, and so is the Raspberry Pis. Could you run macOS on a powerful enough Pi? As [Jeff Geerling] shows in a recent video, technically, yes. What he&amp;#8217;s playing with is [Cam396]&amp;#8217;s &lt;a href="https://github.com/Cam396/ProjectMalum" target="_blank"&gt;ProjectMalum, which is an open-source project&lt;/a&gt; to run Stock macOS 27.2.1 on a Raspberry Pi 5 with 8 GB of RAM.&lt;/p&gt;
+&lt;p&gt;It is early days yet for the project, so it might be more accurate to say macOS walks, or perhaps limps, on the Pi. But it &lt;em&gt;does&lt;/em&gt; boot to desktop, and it can run some applications&amp;#8230;slowly. [Jeff] starts the video with the calculator app, and is able to slide it around the screen at a blistering 2 FPS. The old dancing bear comparison is apt here: it&amp;#8217;s not how well it dances, but that it dances at all that is impressive. That bear is dancing on the bare metal of the Raspberry Pi&amp;#8217;s VideoCore 7 GPU, after booting from an NVMe drive. WiFi Works, as does USB, but, as [Cam396] tells you on ProjectMalum&amp;#8217;s GitHub readme, it&amp;#8217;s certainly not a daily driver. Still, if you&amp;#8217;d asked us last week if you could load OSX on a Pi just because it&amp;#8217;s ARM architecture, we&amp;#8217;d have said &amp;#8220;Only with a virtual machine.&amp;#8221; Yet here we are, looking at a binary translation layer and a set of drivers.&lt;/p&gt;
+&lt;p&gt;Perhaps we were too pessimistic in 2025 when we pronounced the &lt;a href="https://hackaday.com/2025/07/08/the-end-of-the-hackintosh-is-upon-us/"&gt;end of the Hackintosh&lt;/a&gt;. Of course this past year we did see something &lt;a href="https://hackaday.com/2026/09/12/this-mac-is-open-source-hardware/"&gt;you might call a 68k Hackintosh&lt;/a&gt;, but given you can emulate the &lt;a href="https://hackaday.com/2024/06/20/probably-the-cheapest-mac-emulation-hardware/"&gt;68k on an RP2040&lt;/a&gt;, that&amp;#8217;s perhaps not as dramatic as modern macOS on a much more powerful Raspberry Pi. &lt;span id="more-1435668"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">d9b17dcf82053ccee0cca43d0d55871abf646bf5d3b6ad52b250c2a2a9aa3fe6</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tearing Down Defunct Mining Hardware - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, which has led [celloza] to work on tearing down &lt;a href="https://github.com/celloza/RowanBerry/blob/main/README.md" target="_blank"&gt;the hardware left behind&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The item in question is the Rowan Energy SmartMiner—a DIN-rail mounted appliance that packed a Raspberry Pi 4 to run the show and a Waveshare LCD1602 screen. It was designed to measure solar power output and mint &amp;#8220;RWN&amp;#8221; tokens in turn when installed alongside home photovoltaic systems. However, the company collapsed sometime after a backdoor was found in the system and the tokens were retired.&lt;/p&gt;
+&lt;p&gt;[celloza] has been figuring out how to repurpose these units so they don&amp;#8217;t just become e-waste. After all, a Raspberry Pi 4 alone is a great bit of kit to have. Work thus far has focused on how to put the units to work as a general energy monitor, a Modbus RTU bridge, or as a companion node for Home Assistant—all quite useful roles.&lt;/p&gt;
+&lt;p&gt;It&amp;#8217;s probably not worth hunting down one of these devices if you don&amp;#8217;t already have one; it&amp;#8217;s usually just easier to buy a Raspberry Pi 4 off the shelf. However, if you &lt;em&gt;do&lt;/em&gt; have one, you might as well put it to good use rather than leaving it sitting around gathering dust. If you find anything else fun to do with your power meter &lt;a href="https://hackaday.com/2024/12/02/esp32-powers-diy-smart-energy-meter/"&gt;that isn&amp;#8217;t illegal or unduly weird&lt;/a&gt;, consider telling us &lt;a href="http://hackaday.com/submit-a-tip"&gt;on the tipsline.&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">b3e7c63fac4dafa446cb651bd302c56d989c6c7b60af19ddb969ef012c564e16</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>An Automated Wildfire Defense System - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it&amp;#8217;s desirable to try and defend a home to some degree, but it&amp;#8217;s a risk and requires plenty of equipment and forward planning. [Jim Falk] has been working on a somewhat automated system &lt;a href="https://wiki.firedefencehub.org/index.php?n=Main.ARMAC" target="_blank"&gt;for defending his own home against fire in rural Victoria.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;The system is called ARMAC—the Adjustable, Remotely Monitored and Controlled fire defense system. It&amp;#8217;s intended for use in a case where the property owners have left the site early to avoid risk to life and limb. The system is designed around a pessimistic threat model—wherein mains water, mains power, and communications are all assumed to fail in the event of a severe bushfire.&lt;/p&gt;
+&lt;p&gt;The system relies on a 30,300 L corrugated steel water tank, of which 27,500 L is usable. Its paired with a diesel fire pump with a 17-hour fuel supply, which is set up to send water to sprinklers around the property. These are all run off a buried ring of polypipe which, ideally, withstands the advancing fire front. An Arduino lives in the pump shed, while another Arduino and Raspberry Pi in the house run sensors and communicate over a buried RS-485 link with a backup.&lt;/p&gt;
+&lt;p&gt;Sensors allow the monitoring of everything from tank water level and pump fuel level to temperatures at various points around the property, as well as voltage for the backup battery powering the system. There&amp;#8217;s also an ember detector, too, since defending against embers is a key goal of the system. The whole setup even hooks up to Home Assistant.&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;re interested in defending your own property with a level of automation rather than risking your own skin, you might find [Jim&amp;#8217;s] project enlightening. More details are available &lt;a href="https://armac.au/" target="_blank"&gt;on the dedicated ARMAC site&lt;/a&gt;, and code for the system is available &lt;a href="https://github.com/Jozwolf/ARMAC-fire-defence" target="_blank"&gt;on Github, too.&lt;/a&gt; We&amp;#8217;ve also looked previously at &lt;a href="https://hackaday.com/2025/02/11/the-science-behind-making-buildings-comfortably-non-combustible/"&gt;how to make buildings less combustible&lt;/a&gt;, which might further aid your efforts. Good luck out there as we head into the Southern hemisphere&amp;#8217;s fire season.&lt;/p&gt;</description>
+      <guid isPermaLink="false">a5f03654baded7ff4f670416169e3ea69ef0ad17191ad4455d3313804ea165c5</guid>
+      <pubDate>Fri, 18 Dec 2026 03:00:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Versatile Keyboard Firmware Written In Rust - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;A keyboard isn&amp;#8217;t &lt;em&gt;too&lt;/em&gt; hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. It can be a bit of a grind to reimplement stuff that has already been figured out by others. If you want a firmware that&amp;#8217;s simply ready to go, &lt;a href="https://github.com/rmk-rs/rmk" target="_blank"&gt;you might like to check out RMK.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;RMK is written in Rust. If you&amp;#8217;re one of the &lt;em&gt;cool kids&lt;/em&gt;, you&amp;#8217;ll dig that, and if you&amp;#8217;re not, you&amp;#8217;ll probably resign yourself to just burning it to a chip and not tinkering with it because you don&amp;#8217;t like the syntax. Either way, you&amp;#8217;ll find it useful because it runs on a wide variety of microcontrollers, including the ESP32, STM32, and RP2040.&lt;/p&gt;
+&lt;p&gt;It offers neat features like dynamic customization of the keymap, split keyboard functionality, layer switching, media controls, and even mouse controls. It can also be used to build a Bluetooth wireless keyboard if that&amp;#8217;s your desire. It&amp;#8217;s also just generally optimized to be a &lt;em&gt;good&lt;/em&gt; keyboard firmware with low latency—2 ms wired, 10 ms wireless—and with low power draw. The project page notes that a 2000 mAh battery should allow your wireless build to run for months.&lt;/p&gt;
+&lt;p&gt;There are lots of cool keyboards out there &lt;a href="https://github.com/jyap808/pando-rmk" target="_blank"&gt;already built with RMK&lt;/a&gt;. Yours could be the next! Or, you could check out some other fun keyboards &lt;a href="https://hackaday.com/2024/07/18/mechanical-keyboard-laptop-clacktop/"&gt;we&amp;#8217;ve featured over the years&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">3ce4875b6e5cc8f609f2893610bd7632016289f5cb341a5fdec28b14754e3e7c</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP32 SDR Breaks Into LTE — Just Beware the FCC - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="415" src="https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we&amp;#8217;ve been watching with great interest the projects it enables. This next one is as impressive as it is likely to get you in to trouble:&lt;a href="https://github.com/jonathanmuller/NoModem" target="_blank"&gt; a functional LTE cellular modem &lt;/a&gt;based on the ESP32-S3 which creator [jonathan muller] is careful to only test in a shielded lab to avoid regulatory hurdles.&lt;/p&gt;
+&lt;p&gt;In principle, it makes perfect sense; LTE is just another radio mode, and many of its bands are within the frequencies the ESP32&amp;#8217;s radio is capable of modulating. In the&lt;a href="https://www.reddit.com/r/esp32/comments/1yn1op0/next_episode_of_the_esp32_as_an_sdr_its_an_lte/" target="_blank"&gt; accompanying reddit post&lt;/a&gt;, [jonathan]&amp;#8217;s tests, he claims the biggest pain is the precise millisecond timing required: when the standard says you need to reply in 4 ms, that means 4 ms, not 3.9 ms or 4.1 ms. Between the timing and the frequency lock, the onboard crystal isn&amp;#8217;t steady enough so [jonathan] is syncing with the cell signal itself. Again, that signal is from test equipment, not a public cell tower, as the LTE bands are very carefully regulated. You might get away with &lt;a href="https://hackaday.com/2018/04/03/filter-your-pi-and-be-a-responsible-pirate/"&gt;pirate radio&lt;/a&gt; on some bands, but this one is surely not one.&lt;/p&gt;
+&lt;p&gt;He&amp;#8217;s also got a SoftSIM that does enable networking, via &lt;a href="https://github.com/onomondo/onomondo-uicc" target="_blank"&gt;onomondo-uicc, &lt;/a&gt;with DNS, UDP and TCP working in the lab&amp;#8211; though not perfectly, as the uplink takes around two seconds per packet. If you want that LTE networking goodness without angering regulatory agencies, &lt;a href="https://hackaday.com/2024/08/19/portable-router-build-finding-an-lte-modem/"&gt;there are options&lt;/a&gt;. If you&amp;#8217;re specifically interested in pairing a cellular modem with an ESP32, you might &lt;a href="https://hackaday.com/2025/08/16/walter-is-a-tiny-cellular-modem-for-your-projects/"&gt;take a look at walter&lt;/a&gt;. In case you missed it, yeah, &lt;a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/"&gt;the ESP32 is an SDR now.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;While this project is of only academic interest to the law-abiding, it &lt;em&gt;is&lt;/em&gt; very interesting&amp;#8211; we got tips from [Oliver], [scott], [Solar Enthusiast] and [jonathan] and possibly more before this publishes. Thanks to all of you who wrote in!&lt;/p&gt;</description>
+      <guid isPermaLink="false">11201001eb156965503c76f00613e229f20a12d8b4e544f14b2e08eb14590103</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:32 +0000</pubDate>
+    </item>
     <item>
       <title>Random Bits From Nuclear Decay Made Publicly Available - Hack a Day</title>
       <link>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/</link>
@@ -54,6 +117,123 @@
 &lt;p&gt;Processing after capture by the ADC is done fully on the Cortex M4-class MCU, with the code in the repository targeting the STM32L496 MCU. For the ultrasound generating the &lt;a href="https://www.st.com/en/switches-and-multiplexers/sthvup32.html" target="_blank"&gt;STHVUP32&lt;/a&gt; is used during the experimental phase of the paper, which is a chip designed for pulse generating in ultra-portable medical applications.&lt;/p&gt;
 &lt;p&gt;Although the final system wasn&amp;#8217;t made to be quite as portable yet as in the above schematic overview, it might make for an interesting alternative to PPG sensors, especially since ultrasound doesn&amp;#8217;t care about skin color, just skin contact.&lt;/p&gt;</description>
       <guid isPermaLink="false">cc88a6bfcb7887cb5faebc3db1cfd65af425afcfafdd4d27fc8f9ad3d5d7c478</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - clines corners - computers are bad</title>
+      <link>https://computer.rip/2026-12-17-advent-17.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Route 66 forever changed New Mexico. Besides bringing scores of Eastern
+tourists out into the desert, the road itself was a monumental infrastructure
+project that did the most to open the Southwest to development since the Santa
+Fe Railroad. That wasn't just the pavement; automobile travelers required quite
+a bit of support, especially in 1930s automobiles. The highway was just a road,
+service stations and roadside stops made it a road trip.&lt;/p&gt;
+&lt;p&gt;Of course, it wasn't just the mother road that needed infrastructure. As Route
+66 became famous, the broader road network of the Southwest was taking shape.
+By the 1920s, New Mexico had several US highways and a strong network of state
+routes. Of course, these were sometimes paper designations. Even today, not all
+New Mexico highways are paved, and in the 1920s the ones that were formed the
+exceptions. Such were the early days of road travel when Roy &amp;quot;Pops&amp;quot; Cline came
+to New Mexico with a plan to go into the roadside business.&lt;/p&gt;
+&lt;p&gt;Cline's early ventures are now rather foggy, but he is said to have put up his
+first service station in Lucy, New Mexico. Lucy isn't much of a place any more,
+it's one of those &amp;quot;towns&amp;quot; that only really exists as the name of a railroad
+signal hut. Back in the early '30s, it was a small town on the brand-new US 70
+(that section of which is now actually US 60, due to various realignments). I
+don't think that Lucy did very well for Cline, because there is almost no record
+of his time there. Reading between the lines a bit, I infer that he may have
+given up on Lucy in less than a year.&lt;/p&gt;
+&lt;p&gt;His next venture took him further north, to a place where there was absolutely
+nothing but an intersection—specifically the intersection of NM 6 and NM 2, two
+dirt roads through the desert. It doesn't seem like a great choice, but Cline
+had figured something out about making money off of roads: it could be better to
+be between several places than in one of them. NM 6 was the most direct way
+from Santa Rosa (then a relatively important town, and on the way from Texas)
+to Albuquerque, and NM 2 was a popular route into Santa Fe from anywhere in the
+southeast part of the state.&lt;/p&gt;
+&lt;p&gt;This spot didn't last either. When Cline set up his operation, the famous Route
+66 wasn't yet so famous, and it didn't pass through the area. The original route
+in New Mexico went north, to Santa Fe, generally along what is now US 84, before
+turning south to Albuquerque. That bypassed everything from Santa Rosa through
+Tijeras—basically the route of NM 6. That route changed in 1937, to the
+alignment that Interstate 40 follows today. Amusingly for Cline, this was both a
+turn of fortune and misfortune. US 66 was a bigger highway with more traffic,
+but the new 66 didn't follow the same alignment as NM 6. It was a newly surveyed
+route, with better terrain, but it was about two miles north. For the second
+time in just a few years, Cline moved.&lt;/p&gt;
+&lt;p&gt;Cline was a savvy businessman in the Route 66 fashion, and a combination of good
+service and a whole lot of signage brought people in. He pulled a few tricks,
+too. One of the conspicuous things about Clines Corners is that it's not just a
+roadside stop, it's a &lt;em&gt;town.&lt;/em&gt; It's not clear why, there's nothing there besides
+his business ventures. It's not like you stop at the Loves and call it Loves,
+New Mexico, but Clines Corners isn't just a gas station. It's a &lt;em&gt;place,&lt;/em&gt; a
+geographical designation. Some sources say it's a CDP, but I'm actually
+skeptical on that front: it's not in the current version of the TIGER database
+that the Census publishes. Sure, there was a trailer park for employees, but
+a lot of the old Route 66 stops had their staff living on site. It didn't
+qualify them as towns. Legend has it that Clines gladhanded the Rand McNally
+Company to make sure it was included in their road maps, and that just stuck.
+Most maps treat it as a town to this day, often as a conspicuous one, since it's
+the only such place name for quite a ways around.&lt;/p&gt;
+&lt;p&gt;With the growing popularity of US 66, Cline could have put down roots, but he
+didn't. His reasons seem lost to time, besides perhaps a sense of general
+restlessness, but in 1945 he sold Clines Corners and moved to a new operation,
+called Flying C Ranch, 16 miles further east. Maybe he was on to something,
+because these days I find myself stopping at Flying C more than Clines Corners.
+I couldn't say why exactly, it's like the location just fits my driving
+schedule better.&lt;/p&gt;
+&lt;p&gt;Clines Corners is definitely the bigger of the two, bigger even than the best of
+the Bowlins (operator of, for example, of Bowlin's The Thing). The building
+there today is a modern one, which lacks the style of the original Art Deco
+structure but more than compensates with one of the finest of the Route 66
+signs. Their modern digital sign, set closer to the freeway, even makes a
+respectable effort to mimic the vintage sign's style. There's a gas station, a
+Subway, and a huge gift shop at which Mexican blankets are sold almost by
+weight. I always have some in the car, they're good blankets and it is customary
+for our local travel stops to sell them, for the same reason that they sell
+moccasins and fireworks. It is Tradition.&lt;/p&gt;
+&lt;p&gt;But Clines Corners is also evolving, in ways that I do not see at other similar
+stops: they have a generously sized RV park, now, and they were one of the
+earlier stops to offer a DC fast charger. In general, times seem to be good at
+Clines Corners, the building in good maintenance and the shop well-stocked.&lt;/p&gt;
+&lt;p&gt;It also continues to be a &lt;em&gt;place,&lt;/em&gt; in a way that others are not. Maybe part of
+the mystery is that Clines Corners had an airport, although even the exhaustive
+&lt;a href="https://www.airfieldsfreeman.com/NM/Airfields_NM_C.htm#clines"&gt;airfieldsfreeman.com&lt;/a&gt;
+knows little of when or why. The hangar is still there, it's one of the only
+things around besides Clines Corners proper. Maybe part of it is that Clines
+Corners really is the most &amp;quot;place&amp;quot; place there is for quite a long distance.
+There's nothing but wind turbines for neighbors for ten miles, and that's just
+Wagon Wheel. Besides some tangential connection to the airport, that's probably
+why there's an FAA remote radio site and an NMDOT pile of gravel there. I joke,
+it's a whole patrol yard, maybe the only place that could claim to incidentally
+have an address in Clines Corners. And I actually see its address listed as
+Stanley, which seems like some coincidence of rule-based street addressing.&lt;/p&gt;
+&lt;p&gt;About those wind turbine neighbors: if you're counting them, it's practically
+suburban. Clines Corners is on the north edge of SunZia Wind, &amp;quot;the largest wind
+project in the western hemisphere&amp;quot; with a 3.5 GW nameplate capacity. Marketing
+SunZia Power required the installation of a new transmission line, one of the
+nation's select few to use high voltage direct current. The various transmission
+lines connected to the SunZia project now loom over the landscape through in
+many of the transportation corridors of Central New Mexico. They're perhaps a
+symbol of incredible progress in the development of renewable energy, but
+they're also the scar of a long controversy. Lawsuits, political battles, and
+public demonstrations have indelibly marred the project's progressive
+reputation. When you live in a place so rich in wind and sun, the land-use
+impacts of renewable energy are very material. Like the railroads, and then the
+highways, wind and solar energy have forever changed New Mexico.&lt;/p&gt;
+&lt;p&gt;There's a little thing about Clines Corners: it was literally created buy a guy
+named Cline, it's His Corners. Why Corners, plural? I'm not sure, but it's still
+at a prominent intersection: the NM 6 alignment was abandoned not long after US
+66 replaced it, but NM 2 is still more or less the same today as US 285. It's
+still a convenient route to Santa Fe. There are four corners, and if the airport
+was related to the service station Clines Corners occupied two of them. As for
+&amp;quot;Clines&amp;quot; plural, rather than possessive, it was often written as &amp;quot;Cline's&amp;quot; in
+its early years. It seems to have lost its apostrophe somewhere along the way,
+kind of like how Alburquerque lost its &amp;quot;r&amp;quot;. These things happen sometimes.&lt;/p&gt;</description>
+      <guid isPermaLink="false">b18441dc063c296e99443157dbcf2b50d8eb755cd58ef193d5e55cc9cca9cc31</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -4485,85 +4665,6 @@ You might assume the arrival of the Web and inexpensive search engines killed DI
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">5c8514aa84193a93422a2bed8d59db31c6352b6fb8d51083d18a776a3e9ecd6a</guid>
       <pubDate>Mon, 16 Nov 2026 19:00:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32 WIFI Jam Detector Finds the Raspberry - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/esp32-wifi-jam-detector-finds-the-raspberry/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="452" src="https://hackaday.com/wp-content/uploads/2026/11/wifi-jam.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We&amp;#8217;ve seen plenty of ESP32 WiFi projects that test wifi systems with attacks such as Deauth, and even jamming. Today&amp;#8217;s project is a bit different. [TheDigital1] created an ESP32 project that uses&lt;a href="https://github.com/TheDigital1/ESP-WiFi-Jam-Detector" target="_blank"&gt; SDR to detect interference in the WiFi bands&lt;/a&gt;.  The detector builds on the popular &lt;a href="https://github.com/ESPARGOS/esp-sdr" rel="noopener" target="_blank"&gt;ESPARGOS ESP-SDR&lt;/a&gt; project that we &lt;a href="https://hackaday.com/2026/10/03/the-esp32-an-sdr-in-itself/"&gt;have previously featured&lt;/a&gt;, to scan for any interference. The hardware is based on an ESP32-C5, so it covers both the 2.4GHz and 5GHz bands. [TheDigital1] used a Waveshare ESP32-C5-Touch-LCD-3.5, but since the project is open source, you should be able to port it to other devices.&lt;/p&gt;
-&lt;p&gt;The system doesn&amp;#8217;t just detect noise. It can categorize the interference into four types: wideband, narrowband, pulsed wideband, and frequency-swept. [TheDigital1] notes that while the system can detect interference, it can&amp;#8217;t detect intent, so it&amp;#8217;s up to the user to determine if they have a leaky microwave or hackers trying to shut down their WiFi.&lt;/p&gt;
-&lt;p&gt;The system works great as a portable standalone device. In fact, the interface is pretty slick. Connecting it to a PC via USB opens up even more features. It can be used with Home Assistant as a WiFi Jammer detector. It can even detect if a room is occupied by sensing the noise floor increase from humans moving around.&lt;/p&gt;
-&lt;p&gt;With all these new ESP32 SDR projects coming up, we can&amp;#8217;t wait to see what&amp;#8217;s next!&lt;/p&gt;</description>
-      <guid isPermaLink="false">d43f4c173ecb1de8a2a789ee1d096f6e03f8c0f3ab510b7165c36b0d8e806b75</guid>
-      <pubDate>Mon, 16 Nov 2026 12:00:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Follow The Grid With An Arduino Uno - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/follow-the-grid-with-an-arduino-uno/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/grid-monitor-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We all know the frequency of our AC grid. 60Hz for Americans, or 50Hz for Europeans, for example.  But the real story has some complexity. In a plural but interconnected grid such as Europe&amp;#8217;s, that frequency can drift around a nominal center value. To keep track of this, [Jeroen Brinkman] &lt;a href="https://hackaday.io/project/207352-grid-stability-monitor" target="_blank"&gt;has created a grid monitor&lt;/a&gt; that can show long-term trends as well as instantaneous frequencies.&lt;/p&gt;
-&lt;p&gt;Hardware-wise, it&amp;#8217;s somewhat old-school, with an Arduino Uno and a ubiquitous 2&amp;#215;16 character LCD, but the interest here lies not in the microcontroller. Sensing mains frequency is fraught with spicy high-voltage danger if done directly, so [Jeroen] is performing the task using an optocoupler that toggles an interrupt pin on the Arduino. The monitor stores long-term data by the week, using only four bytes per week. That means the monitor can hold up to 240 weeks, or about 4.6 years, on a Nano R3 and over 2,000 weeks, or around 39 years on a Nano R4. The data can be retrieved via serial transfer over the Arduino&amp;#8217;s USB port.&lt;/p&gt;
-&lt;p&gt;The subject of grid monitoring is a fascinating one, as geopolitical events can show up in it. &lt;a href="https://hackaday.com/2018/03/09/europe-loses-six-minutes-due-to-sagging-frequency-and-international-politics/"&gt;Back in 2018, we covered the moment when Europe lost six seconds as a result&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">181108a91236271cacbe90b14cf0d7fd7448c9e0df3a58e210c6d0f3770e221c</guid>
-      <pubDate>Mon, 16 Nov 2026 09:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>It’s A NAS, For Sony Mavica Disks - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/15/its-a-nas-for-sony-mavica-disks/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/mavica-nas-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;At the dawn of the consumer digital camera age, manufacturers tested this new market with a wide array of interesting and unorthodox designs. This era only lasted a few years before they moved toward making models that resembled the 35mm cameras the consumers were used to. Sony&amp;#8217;s Mavica offerings were particularly unusual, because they eschewed Flash storage for the then-ubiquitous 3.5&amp;#8243; floppy disk. Where there are files, there might be a need to share them, so [Bigcrimping] has created floppy3.5. &lt;a href="https://github.com/bigcrimping/floppy3.5" target="_blank"&gt;It&amp;#8217;s a NAS for digital Mavica disks&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428113"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;Inside, along with the floppy drive, is an interesting dual-processor architecture. An RP2354 runs a Greaseweazle port and reads the floppy drive, to the extent that it can operate as a standalone Greaseweazle device through its USB port. An ESP32-S3 is hooked into the RP2354 via SPI and performs the tasks of decoding the raw floppy data, copying the resulting files to an SD card, and sharing the images over a web interface. There&amp;#8217;s also a pleasingly retro display intended to look like a Walkman display of the same era.&lt;/p&gt;
-&lt;p&gt;This is an interesting project, both for Mavica owners for whom it&amp;#8217;s very cool indeed, and as a portable Greaseweazle peripheral in its own right. More than once, we&amp;#8217;ve had a random old floppy for which this appliance would have been a huge time saver. As we said earlier this year, &lt;a href="https://hackaday.com/2026/07/07/its-now-imperative-that-you-copy-that-floppy/"&gt;it&amp;#8217;s now imperative that you copy that floppy!&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">61cbb170ed7dc731775f49cd27daba15aea8eb2336673024b27c853b72c19dc6</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>VapourDeck is the 486 Handheld You Didn’t Know You Needed - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/15/vapourdeck-is-the-486-handheld-you-didnt-know-you-needed/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="600" src="https://hackaday.com/wp-content/uploads/2026/11/vapourdeck1.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Do you need a 486-based handheld computer for DOS games? Well, we didn&amp;#8217;t think so either &amp;#8212; until we saw [Sprite_tm]&amp;#8217;s impressive and excellently documented &lt;a href="https://spritesmods.com/?art=vapourdeck" target="_blank"&gt;VapourDeck homebrew handheld PC.&lt;/a&gt; Now we want one for Christmas and to be [Sprite_tm] when we grow up.&lt;/p&gt;
-&lt;p&gt;There exist industrial single-board computers designed around the Intel 486, and you&amp;#8217;d be forgiven for thinking that&amp;#8217;s what lives inside this build&amp;#8211; but no. [Sprite_tm] was tired of thinking of a motherboard as &amp;#8220;deep magic&amp;#8221; and decided it was high time he designed his own. He chose the 486 because Intel actually let mere mortals at the documentation in those days, and it would let him play all his favourite DOS games on the fly. The board contains a period-appropriate VGA chip &amp;#8212; complete with whopping 1MB of VRAM!&amp;#8211; though most of the glue logic, I/Om and sound are on a modern FPGA and ESP32-S3, respectively. &lt;a href="https://hackaday.com/wp-content/uploads/2026/11/VapourDeckSBClabels.jpeg"&gt;&lt;img alt="An image of the custom 486 SBC with the main components labelled" class="alignright size-thumbnail wp-image-1428141" height="188" src="https://hackaday.com/wp-content/uploads/2026/11/VapourDeckSBClabels.jpeg?w=250" width="250" /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The writeup gives a good idea of the thinking behind this machine, but if you want to build one yourself, you can get all the &lt;a href="https://codeberg.org/Sprite_tm/vapourdeck" target="_blank"&gt;files on Codeburg&lt;/a&gt;, because [Sprite_tm] was kind enough to open-source his work even if he&amp;#8217;s not sure anyone else would want to replicate it.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve seen a lot of [Sprite_tm]&amp;#8217;s work on Hackaday over the years, including a portable Vectrex &lt;a href="https://hackaday.com/2024/10/24/supercon-2023-building-a-portable-vectrex-the-right-way/"&gt;he walked us through at Supercon one year.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thanks to [Vital] for the tip!&lt;/p&gt;</description>
-      <guid isPermaLink="false">e791c858dd592a37c0072d6b3f4394b7c338ebfc40fd64eeded4b3b205db3759</guid>
-      <pubDate>Mon, 16 Nov 2026 03:00:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Loop Antennas for Transmitting - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/15/loop-antennas-for-transmitting/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/loop.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Loop antennas are becoming increasingly popular as more radio fans find they can&amp;#8217;t erect elaborate outdoor antennas. Like most things, of course, there are trade-offs. But, most often, loop antennas are for receiving. Only a few can handle transmitting, and [FesZ] wanted to &lt;a href="https://www.youtube.com/watch?v=SeXX_XPLjAk" target="_blank"&gt;build some that could handle transmit power&lt;/a&gt;. You can find out what he discovered in the video below.&lt;/p&gt;
-&lt;p&gt;Loop antennas are very sensitive, and a standard variable capacitor just rotates less than a single rotation. High-precision devices would often have gear reductions, but those are hard to find today. But with a 3D printer, it is reasonably easy to make gear reductions for a variable capacitor, and that&amp;#8217;s what [FesZ] did.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428093"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;In addition, [FesZ] replaced one non-critical capacitor with a bank of fixed capacitors and switches. This isn&amp;#8217;t just a build video. There are Spice simulations and even a thermal camera deployed. A lot to learn.&lt;/p&gt;
-&lt;p&gt;If you build some cool loop antennas, &lt;a href="https://hackaday.com/submit-a-tip/"&gt;let us know.&lt;/a&gt; If you want to look at some commercial receive antennas &amp;#8212; including one that is &amp;#8212; sort of &amp;#8212; infinitely long, we&amp;#8217;ve &lt;a href="https://hackaday.com/2024/07/29/an-antenna-to-throw-you-for-a-loop/"&gt;tried a few&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">d0da28a8a44fc769b29522056f1e2a1f83d16a8437643942340d267210da3074</guid>
-      <pubDate>Sun, 15 Nov 2026 21:00:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>An Orbital Sanders Crash Course and the Threat of HAVS - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/15/an-orbital-sanders-crash-course-and-the-threat-of-havs/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="427" src="https://hackaday.com/wp-content/uploads/2026/11/orbital_sander_brake_and_damper_ring_five_duck_studio_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;figure class="wp-caption alignright" id="attachment_1428064" style="width: 400px;"&gt;&lt;img alt="This is your hand on bad vibrations. (Credit: Five Duck Studio, YouTube)" class="size-medium wp-image-1428064" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/orbital_sander_numb_hand_five_duck_studio_youtube.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1428064"&gt;This is your hand on bad vibrations. (Credit: Five Duck Studio, YouTube)&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;Most people know about orbital sanders, as the cousin of sheet sanders, with many people using them every day to make wood and other surfaces smooth. Yet if you have ever wondered at the slightly numb and tingling feeling in your hands after using them for a while, you &lt;a href="https://www.youtube.com/watch?v=PtJfn6uyw6k" target="_blank"&gt;really want to watch this deep dive&lt;/a&gt; by [Five Duck Studio] on how orbital sanders work and why not all vibrations are good vibrations.&lt;/p&gt;
-&lt;p&gt;First, the basic workings of an orbital sander are explained in the video, including the way that the orbital sanding pattern is created by the spinning disc. These patterns aren&amp;#8217;t the same size for each sander, with the &amp;#8216;finisher&amp;#8217; ~2.5 mm pattern being decidedly more suitable for fine work, while the roughly 5 mm pattern is better for coarser work.&lt;/p&gt;
-&lt;p&gt;From here, the details spiral into the various brake mechanisms, which prevent the disc from spinning wildly when not on a surface. This can be as simple as an O-ring providing some friction.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428059"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;Also covered are dust filtration, sanding speed, when to touch that speed dial, the different types of pads and sandpaper, and maybe most important of all, the vibrations. These are what numb your hand while you are using the sander, and although this may seem like something you can just &amp;#8216;shake off&amp;#8217;, it&amp;#8217;s actually your body warning you that you&amp;#8217;re at risk of vascular and nerve damage. This is called Hand-Arm Vibration Syndrome (&lt;a href="https://en.wikipedia.org/wiki/Hand_arm_vibrations" target="_blank"&gt;HAVS&lt;/a&gt;), and can lead to permanent damage, including the loss of fingers.&lt;/p&gt;
-&lt;p&gt;Fortunately, the EU has some regulations on occupational hazards, with sander manufacturers required to test and report the vibrations from their tools. As demonstrated in the video, manufacturers are of course more than happy to use loopholes in said regulations to skirt by with much more vibration than reported.&lt;/p&gt;
-&lt;p&gt;Using the EU&amp;#8217;s point-based system, you can easily see how many damage points you rack up from a sanding session, though of course the type of wood you&amp;#8217;re sanding will play a role too. Either way, this video should hopefully give some good information on how to pick a good orbital sander and how to use it safely, without one becoming a case study for HAVS or COPD from dust inhalation.&lt;/p&gt;
-&lt;p&gt;&lt;!--more--&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">3caf5037e8a1d8f4b13eee15302ee040feda5e26d8cb27bfdd9af69fb26e54ef</guid>
-      <pubDate>Sun, 15 Nov 2026 18:00:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reverse Engineering Score Perfect to Rescue its Files - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/14/reverse-engineering-score-perfect-to-rescue-its-files/</link>
-      <description>&lt;div&gt;&lt;img alt="Sheet music is displayed on a screen, with the label &amp;quot;AIR&amp;quot; in the center top, and &amp;quot;Bach&amp;quot; to the right." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/score_perfect.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
-&lt;p class="wp-block-paragraph"&gt;There are myriad challenges associated with data preservation – bit rot, loss of metadata, and hardware failures, among others – but one of the hardest is making sure that the data remains usable as software goes out of date. [Maarten Tromp]’s father, for instance, had been using the Score Perfect music notation program for years, but since development ceased in 2012, the files would eventually need to be transferred to more modern software. To do this, [Maarten] undertook a four-year project to &lt;a href="https://www.geekabit.nl/projects/score-perfect-to-musicxml-converter/" target="_blank"&gt;reverse-engineer the structure&lt;/a&gt; of Score Perfect’s files.&lt;/p&gt;
-&lt;p&gt;Score Perfect was first released in 1990 for Atari and later ported to Windows, and after version four, it switched to a different file format. It had the option to export to MusicXML, but it only exported notes, not chords, lyrics, or other important details. [Maarten] first tried disassembling the program itself to find the file structure; he had hoped that the Visual Basic code might have been compiled to P-code, which is relatively easy to disassemble, but it had been compiled to native code. Interestingly, through version four, the program had been written for Atari and ran in Windows through a simple emulator. It wasn&amp;#8217;t fully rewritten for Windows until later. After some investigation into the file-export function with Ghidra, he moved on to reverse-engineering the file format itself.&lt;/p&gt;
-&lt;p&gt;This consumed the majority of the project’s time. To investigate the file’s structure, [Maarten] would start by creating an empty file in the program, make one change, and compare the difference in the file written. This gradually revealed the organization of information &amp;#8212; the file was arranged into blocks containing different kinds of information, such as measures and notes, and tags, which provided supplemental information. Once again, incremental changes revealed the function of most of these, and [Maarten] was eventually able to write a translation program to export Score Perfect files to MusicXML.&lt;/p&gt;
-&lt;p&gt;We’ve previously seen a similar effort to reverse-engineer the &lt;a href="https://hackaday.com/2014/10/15/reverse-engineering-altium-files/"&gt;Altium file format&lt;/a&gt;. At least in these cases, though, all the necessary information is contained in the files, unlike the reverse-engineering &lt;a href="https://hackaday.com/2025/10/21/reverse-engineering-stl-files-with-freecad/"&gt;often necessitated&lt;/a&gt; by STL files.&lt;/p&gt;</description>
-      <guid isPermaLink="false">a0171c2cbf619acdad07f7b6867840de0dc202f18f216103daa738e793b26f10</guid>
-      <pubDate>Sat, 14 Nov 2026 12:00:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
