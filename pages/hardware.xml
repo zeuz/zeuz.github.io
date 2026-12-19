@@ -5,7 +5,69 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:00:55 +0000</lastBuildDate>
+    <item>
+      <title>WiiDot: Porting the Godot Engine to the Nintendo Wii - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link>
+      <description>&lt;div&gt;&lt;img alt="Nintendo Wii Remote 2006" class="attachment-large size-large wp-post-image" height="375" src="https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500" style="margin: 0 auto; margin-bottom: 15px;" width="500" /&gt;&lt;/div&gt;&lt;p&gt;The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87] saw fit to correct this egregious omission by creating &lt;a href="https://github.com/esfsdgdsg/WiiDot" target="_blank"&gt;the WiiDot project&lt;/a&gt;, which ports Godot to the PowerPC 750-based Wii.&lt;/p&gt;
+&lt;p&gt;With the most recent 0.4.1 release it&amp;#8217;s still considered to be in Alpha release, meaning a few restrictions on advanced Godot features, including custom PC GLSL screen graphics and complex audio functionality. It also remains to be tested how well things work once one starts really pushing 3D graphics this way, but testing so far shows that they can hit up to 100,000 triangles at around 18 FPS.&lt;/p&gt;
+&lt;p&gt;A port to the Wii U is also planned, as the 2012 system is noticeably more powerful. WiiDot supports Godot&amp;#8217;s GDScript system, so many existing Godot projects should compile as-is, and may even run acceptably well within the confines of the Wii&amp;#8217;s 2006-era hardware.&lt;/p&gt;</description>
+      <guid isPermaLink="false">582a1611870ec5379a6bd0ea62d54007ab949db5287d8e3e3a4406854b6f9e9e</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Using Crystallography to See How Light-Sensitive Proteins Work - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="511" src="https://hackaday.com/wp-content/uploads/2026/12/ja6c20043_0001.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Light-sensitive proteins like cryptochromes are found throughout plants and animals where they play a role in such fundamental functions like determining when to start flowering and the circadian rhythm. When these cryptochromes are exposed to blue light they switch between an ordered-disordered state, each of which selects between different biochemical paths. Exactly how such light exposure achieves this drastic yet reversible change to the structure of a protein was investigated by [Nicolas Caramello] et al. &lt;a href="https://pubs.acs.org/jacsat/article/148/48/52902/5469760/Mapping-the-Slow-Propagation-of-Disorder-across-a" target="_blank"&gt;as published&lt;/a&gt; in the &lt;em&gt;Journal of the American Chemical Society&lt;/em&gt;.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1435832" style="width: 400px;"&gt;&lt;img alt="Difference between traditional crystallography and TR-SOX (Caramello et al., JACS, 2026)" class="size-medium wp-image-1435832" height="350" src="https://hackaday.com/wp-content/uploads/2026/12/tr-sox_vs_trad_crystallography_caramello_et_al_jacs_2026.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1435832"&gt;Difference between traditional crystallography and TR-SOX (Caramello et al., JACS, 2026)&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;In order to sample the changes between these states in a cryptochrome the researchers used the newly developed time-resolved serial oscillation crystallography (TR-SOX) method, which allows for the time domain sampling resolution needed to resolve all features of interest.&lt;/p&gt;
+&lt;p&gt;The target cryptochrome (CraCRY) was sourced from a common green alga (&lt;a href="https://en.wikipedia.org/wiki/Chlamydomonas_reinhardtii" target="_blank"&gt;&lt;em&gt;C. reinhardtii&lt;/em&gt;&lt;/a&gt;), being a well-studied biological model organism. Once triggered, this protein unfolds over the course of a few seconds. The researchers found that within the first 50 µs it is the breaking of a single salt bridge that starts the sequence, with 98% of the protein&amp;#8217;s molecules having reached the state where they&amp;#8217;re primed within 100 ms, making the remaining seconds of unfolding the result of this.&lt;/p&gt;
+&lt;p&gt;With TR-SOX it was possible to quasi-continuously probe the protein during this process with a time-resolution of 0.2 seconds, creating a five-second long movie of this order-disorder transition. Here the main value lies in providing a detailed experimental model to be used with detailed theoretical models, allowing us to validate these theoretical models.&lt;/p&gt;</description>
+      <guid isPermaLink="false">3e99d0d849136986b06d598e65a13209178853e21addfd1912166c5246a97fe2</guid>
+      <pubDate>Sat, 19 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2018/03/selfdriving.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[RickOOOOOO] dropped us a tip about a fantastic project that ended up being a &lt;em&gt;huge&lt;/em&gt; learning experience: &lt;a href="https://www.richardosgood.com/posts/defcon-and-the-canbus-project/" target="_blank"&gt;remote controlling a PowerWheels Jeep by using his Honda CRV as the controller&lt;/a&gt;. A lighthearted concept that, like most silly projects, was a great excuse to buy a new tool and learn something new. But what started out as a fun project about tapping into his vehicle&amp;#8217;s steering wheel and pedals turned out to be much more. [RickOOOOOO] did it all starting pretty much from scratch, so his writeup is chock full of detail that&amp;#8217;s easy to follow.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1439354" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/logic-analyzer-on-remote.png" target="_blank"&gt;&lt;img alt="" class="wp-image-1439354 size-medium" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/logic-analyzer-on-remote.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1439354"&gt;Reverse engineering the Jeep remote ended up being the lion&amp;#8217;s share of the work, but also an opportunity to finally invest in a logic analyzer.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;On one end, his project reads the state of the steering wheel and pedals of his Honda CRV by tapping into the vehicle&amp;#8217;s CAN Bus (Controller Area Network bus). On the other end, it sends wireless messages to the PowerWheels Jeep with a software defined radio (SDR).&lt;/p&gt;
+&lt;p&gt;While it sounds simple, the project ended up being a deeply educational, months-long reverse-engineering journey in which reading the vehicle&amp;#8217;s CAN Bus was actually the simplest and most straightforward part by far.&lt;/p&gt;
+&lt;p&gt;To control the Jeep, [RickOOOOOO] doesn&amp;#8217;t just tap into the Jeep&amp;#8217;s remote control to simulate button pushes; that would be easy but not very educational. Instead, he committed to reverse-engineering the remote entirely which ended up being a remarkably complex process.&lt;/p&gt;
+&lt;p&gt;After a considerable amount of effort &amp;#8212; which he documents in fantastic detail &amp;#8212; he was able to send the speed and turn signals the Jeep expects to see with a HackRF SDR. The final hurdle was to deal with limited range. Most SDRs don&amp;#8217;t transmit at all, or transmit at very low power. Adding an amplifier and a whip antenna did the trick, a direction suggested by &lt;a href="https://hackaday.com/2020/08/29/sdr-transmitting-gets-the-power/"&gt;a past post of ours&lt;/a&gt; about exactly this sort of issue.&lt;/p&gt;
+&lt;p&gt;Watch the final result in the videos, embedded below. It&amp;#8217;s the perfect example of a project whose value is primarily in the educational journey involved; something every hacker can relate to.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1439327"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">5c637aad362d5daf758be24e70a551601df9a995beb40f5c0ba3da17f8f8d2d4</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In the height of the 1980s home computer revolution, probably 95% or so of schoolkids would spend their time playing &lt;em&gt;Elite&lt;/em&gt;, or &lt;em&gt;Jet Set Willy&lt;/em&gt;. The other 5% would take their computers and run with them, becoming the programmers and engineers of the following decades. But different kids had different machines, and kids are competitive. So the playground argument of the day among them was one of processor architecture, a bitterly fought battle between Z80 and 6502. Which was faster? Decades later, &lt;a href="https://www.youtube.com/watch?v=iKKbcJwrTD4" target="_blank"&gt;[Retro Computer TV] is wading in with an answer&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;On the face of it those kids had an easy metric; the Z80 in your Spectrum had a faster clock speed so of course it ran faster than the 6502 (or 6510) in your BBC Micro or Commodore 64! But of course it&amp;#8217;s never that simple, and that&amp;#8217;s the meat of the video below the break. It starts with the efficiency of the instruction set and the Z80&amp;#8217;s need to stop and refresh its DRAM, but continues on to special Z80 instructions such as LDIR, which shifts a block of memory all in one go. The two architectures aren&amp;#8217;t to far apart in speed as you&amp;#8217;d think.&lt;/p&gt;
+&lt;p&gt;Perhaps the most interesting part of the video comes in the optimisations used by programmers of the day to equalise the speed. The effect of drawing the TV picture such as the 6502&amp;#8217;s ability to read memory on alternate clock cycles, and clever use of the stack on the Z80. We learn about sprite handling, and are reminded of the Commodore 64&amp;#8217;s trump card, the VIC II&amp;#8217;s sprite handling hardware. Even looking at the different BASIC versions enters the picture, at which the BBC Micro is far and away the quickest.&lt;/p&gt;
+&lt;p&gt;The video is a fascinating examination of the subject, and doesn&amp;#8217;t give definitive answer that would delight a kid in 1983. In short, it depends on what you are doing with the thing. They leave the question as to whether anyone back in the day ever won the argument, which where we were at the time never convincingly happened on either side. We&amp;#8217;ll leave it at that.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1439302"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Thanks [Stephen Walters] for the tip.&lt;/p&gt;</description>
+      <guid isPermaLink="false">a2270357642cbf8495395056eec432fc08c10c29d7be6764651fcb942ace00c9</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn&amp;#8217;t have to? [griffotron] flips the whole idea of the electromechanical display on its head by introducing a brilliant scanning mechanism that lets his &lt;a href="https://github.com/griffotron/FlipTrack" target="_blank"&gt;open source FlipTrack project&lt;/a&gt; get by with just nine solenoids and one motor. Even better, it should scale very easily upwards from the 50 x 9 pixel implementation you can see &lt;a href="https://www.youtube.com/watch?v=t78lDbjub_c" target="_blank"&gt;in the video&lt;/a&gt; embedded below.&lt;/p&gt;
+&lt;p&gt;The basic idea is very simple: a NEMA 17 stepper motor drags a sled along the back of the display that holds one column worth of solenoids. In this case, that is nine of them, but there&amp;#8217;s no reason you couldn&amp;#8217;t build it taller. As the sled chugs along, the solenoids flip the printed plastic pixels as required thanks to the special cam shape [griffotron] designed and low-friction piano wire axles. This all requires careful timing, but the ESP32 driving the project runs more than fast enough to do it.&lt;/p&gt;
+&lt;p&gt;It is much slower to update than a flip-dot display, and will get slower the longer the display is built, since it actuates one column at a time. But it makes for a wonderfully clacky marquee that [griffotron]&amp;#8217;s wife thinks sounds like an active war zone. Tastes differ, but we like it.&lt;/p&gt;
+&lt;p&gt;The idea isn&amp;#8217;t totally new: [griffotron] admits to taking inspiration from a defunct startup called BERG which had the same basic mechanism of operation. True &lt;a href="https://hackaday.com/2023/03/03/a-close-look-at-how-flip-dot-displays-really-work/"&gt;flip-dot displays work differently&lt;/a&gt;, and allow full refresh for things like &lt;a href="https://hackaday.com/2026/09/27/enormous-fluid-simulation-on-flip-dots-is-also-enormous-amount-of-work/"&gt;displaying fluid simulations&lt;/a&gt;, but for a clock or a marquee, this looks flippin&amp;#8217; awesome.&lt;/p&gt;
+&lt;p&gt;Thanks to [Christian] and [DavidO] and [Hari Wiguna] for the nearly simultaneous tip!&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1439295"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">557ae523c8c7468db857cf07a153331e6dbf1b90d1eb765cf15270f478d9a12d</guid>
+      <pubDate>Fri, 18 Dec 2026 19:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>Line Follower Uses Reinforcement Learning - Hack a Day</title>
       <link>https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/</link>
@@ -58,6 +120,133 @@
 &lt;p&gt;There are lots of cool keyboards out there &lt;a href="https://github.com/jyap808/pando-rmk" target="_blank"&gt;already built with RMK&lt;/a&gt;. Yours could be the next! Or, you could check out some other fun keyboards &lt;a href="https://hackaday.com/2024/07/18/mechanical-keyboard-laptop-clacktop/"&gt;we&amp;#8217;ve featured over the years&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">3ce4875b6e5cc8f609f2893610bd7632016289f5cb341a5fdec28b14754e3e7c</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - radar station B-71 - computers are bad</title>
+      <link>https://computer.rip/2026-12-18-advent-18.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I have opined before, as have many others, that radar is perhaps the most
+important technical development of the Second World War. The history of radar
+isn't straightforward: the concept was independently developed in the UK and the
+US, and research continued separately but in parallel for several years before
+the Tizzard mission invited the US to participate in British radar efforts.
+After that, the two countries continued to operate parallel radar programs, but
+the best ideas from each were adopted by the other. Especially in the early
+part of the war, that interchange went more one way than the other. British
+radar technology and operating practice were generally superior to the US, and
+besides the magnetron (critical to construction of accurate air defense radar
+sets) the plan position indicator or PPI was a British invention. A PPI is what
+you picture when someone says &amp;quot;radar,&amp;quot; a round CRT with a green line that sweeps
+in a circle. The operator interface for US radar systems prior to the
+introduction of the PPI was decidedly less than ergonomic, which contributed to
+the problems with operationalizing American radar.&lt;/p&gt;
+&lt;p&gt;Another problem the US faced was the lack of early applications. Britain was
+both an island, small compared to the US, and actively under air attack. The
+British started work on a ring of coastal radar stations to detect inbound
+aircraft in 1937. The US didn't have a sincere coastal radar effort until 1940,
+and I think it's fair to say that we didn't reach the operational capability
+that the UK had in 1940 until more like 1950. That mostly wasn't a technical
+problem, since we had access to the British technology and in some cases
+directly copied British designs. It was more of a political problem: the
+expansive coasts of the US (to say nothing of Canada!) made such a radar system
+much more expensive, and the conspicuous lack of actual inbound enemy aircraft
+meant that motivation was low. Repeated attempts at coastal radar networks
+faltered for lack of congressional funding.&lt;/p&gt;
+&lt;p&gt;Still, we tried, with varying levels of sophistication and dedication. The first
+large-scale coastal radar defense system in the US was part of the Aircraft
+Warning Service, operated by the Army Signal Corps. This operation was a bit
+ramshackle: there were around a dozen radar stations on each coast, using a mix
+of US SCR-270 (portable) and SCR-271 (fixed) systems with some British CGI sets
+for good measure. A long-term plan called for 72 stations on the West Coast,
+most of which would never be built. The few that were proved short-lived, as
+advancing technology and lack of commitment to a full system conspired to make
+them obsolete.&lt;/p&gt;
+&lt;p&gt;One such station was designated B-71, and variously named Trinidad, Eureka, or
+Klamath. B-71 sits on a bench partway up a hill from the beach, just south of
+the mouth of the Klamath in northern California. Today, the site is part of
+Redwood National Park, but when it was built in 1942, the land was leased from
+the Chapman Ranch. This perhaps provided the inspiration for its interesting
+cover.&lt;/p&gt;
+&lt;p&gt;1940s air defense radar was subject to a difficult contradiction: the technology
+required big, conspicuous, delicately built antennas that were, ironically,
+very vulnerable to attack by aircraft. If some Japanese bombing raid did come up
+over the West Coast, presumably radar sites would be among their first targets,
+eliminating the advantage of radar for the then-emerging technique of
+ground-controlled interception. That meant that radar was most valuable for
+early warning, and given the slapdash coverage of the coast, an enemy that could
+locate the radar stations could probably choose routes that would evade
+detection. There was great concern that the Japanese would perform discrete
+reconnaissance, either by sea or by air, and figure out exactly where there was
+radar coverage. Despite the 55 foot tall antenna on a stoutly built 50 foot
+tower, these radar sites needed to be camouflaged.&lt;/p&gt;
+&lt;p&gt;Army manuals provided practical guidance on the siting of radar stations.
+Putting them partway up a hill had the convenient property of reflecting the
+antenna's undesirable rear radiation lobe upwards, a first point for the B-71
+site. The antennas weren't that eye-catching themselves, especially as painted,
+but the shadows could be very obvious. The Army recommended siting the antenna
+so that its shadow would fall on trees or undergrowth, breaking up the shape,
+another criteria by which B-71 was perfect. The main problem with the B-71 site
+is that the terrain meant that the whole thing, including support buildings,
+would be directly visible from the sea. This was a serious problem, given the
+known Japanese practice of collecting intelligence from fishing ships off the
+coast.&lt;/p&gt;
+&lt;p&gt;The Army's fix was to lean in to the ranch. B-71s two buildings, a generator
+building and an equipment/control building, were sturdily built of cinderblock.
+But on the sides facing the sea, they were clad in wooden siding and shingled
+roofs, mimicking the style of the actual Chapman ranch house. The Chapman sheep
+were fond of the hill, and their grazing around the radar station did a lot to
+add to the effect. The main building even had a &amp;quot;hayloft&amp;quot; and winch at one end,
+to create the appearance of a barn. To fisherman, Japanese spies or not, it
+looked just like any other seaside homestead.&lt;/p&gt;
+&lt;p&gt;B-71 was assigned to 653rd Signal Aircraft Warning, and later to 411th AAF Base
+Unit, both of the 4th Air Force. It first opened with a portable SCR-270 system,
+a temporary measure until an SCR-271 fixed air defense radar was installed
+around the start of 1944. The &amp;quot;blips&amp;quot; detected by the radar were reported to a
+filter center at Berkeley, California, where observations radar sites, ground
+observers, and other sources were combined to provide early warning and produce
+situation maps.&lt;/p&gt;
+&lt;p&gt;These radar sets were not simple to operate. The station had a crew of 41
+enlisted, 2 officers, and &amp;quot;eight to twenty&amp;quot; National Guard troops that were
+responsible for site security. The radar station itself was kept minimal; the
+crew lived in barracks by the town of Klamath. A shift on the coast required, at
+minimum, a crew chief, two operators, a technician, and a &amp;quot;relief man&amp;quot; or
+roamer.&lt;/p&gt;
+&lt;p&gt;Besides the two main buildings, there was an outhouse (two-hole) and probably
+three 50 caliber machine gun emplacements. These are lost time. The station went
+through several different antennas during its short life, all just west of the
+buildings and all long gone as well. A guard shack used to stand where the
+driveway left Coastal Drive; the driveway is now closed to traffic but the site
+invites visitors on foot.&lt;/p&gt;
+&lt;p&gt;On July 1st, 1944, not more than seven or eight months after the installation of
+the permanent radar, B-71 was decommissioned as a radar site. The reasons for
+the short life of these radar stations are a bit hard to sort out today, but
+seem to have emerged from a few factors: the SCR-271 radars were not very good,
+creating a desire to replace them, and retiring the SCR-271s seemed like
+progress even if no replacement was actually forthcoming. The performance of the
+radar sites had been poor, also, due to a chronic lack of trained radar
+operators that made them difficult to staff. The changing tide of the war, and
+naval success on the Pacific front, seemed to make an aerial attack on the coast
+less likely. Perhaps most of all, there were plans that seemed like they would
+lead to a new system in the short term, even if those plans repeatedly fell
+through.&lt;/p&gt;
+&lt;p&gt;Not long after 1944, the B-71 site was returned to the Chapman ranch. When
+Redwood National Park was established in 1968, it was basically a coincidence
+that B-71 landed inside of the park boundaries. The Park Service dutifully
+documented the site and prepared a Historical Register nomination and Historic
+American Engineering Record, which most of this information is drawn from. Now
+you can go see it, just a short hike from the beautiful Coastal Drive. This is
+actually quite remarkable: the early WW2 air defense radar program was so
+limited in scope, and so much of it was temporary or improvised, that the
+historical record is very poor. A number of West Coast sites remain, but to my
+recollection and on brief research, B-71 is the only one in such a state of
+preservation that it is really worth visiting.&lt;/p&gt;
+&lt;p&gt;Besides, it's just one of many reasons to visit this part of California. In
+Klamath, there's a tree you can drive through. A tree! That you can drive
+through! Whatever will they think of next?&lt;/p&gt;</description>
+      <guid isPermaLink="false">ef77a7e9ad27205d5b4578f17b0e1316278a270818fd5119a0db6d2f1a22a30e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ESP32 SDR Breaks Into LTE — Just Beware the FCC - Hack a Day</title>
@@ -4593,78 +4782,6 @@ You might assume the arrival of the Web and inexpensive search engines killed DI
 &lt;p dir="auto"&gt;This project is still relatively new and as such it’s only been tested on a couple of models, but if the community support for the 1000Z series scopes is any indication, there are likely no shortage of users who would be interested in getting a little more out of their scope. For those on the fence, check out the &lt;a href="https://github.com/dekajoule/oos#features" target="_blank"&gt;long list of features&lt;/a&gt; that OOS brings to the table that aren’t part of the stock OS.&lt;/p&gt;</description>
       <guid isPermaLink="false">c60baa7ae2c9f171491aa5c3710d2bfd5e7cfd11422cfc5e7e895053e8feb61f</guid>
       <pubDate>Tue, 17 Nov 2026 12:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>A 3D Printed Pixel Clock, with a Twist - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/17/a-3d-printed-pixel-clock-with-a-twist/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/pixelclock_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The availability of cheap addressable RGB LED strips has been a huge boon for hardware hackers, as it makes many projects far more accessible. This usually requires a lot of snipping, followed by the monotony of connecting up a bunch of fiddly jumper wires, but that&amp;#8217;s still generally preferable to having to solder all of the LEDs individually.&lt;/p&gt;
-&lt;p&gt;But what if you didn&amp;#8217;t even have to do that? That was the goal of the brilliantly designed &lt;a href="https://www.printables.com/model/1703397-pixelclock" target="_blank"&gt;PixelClock by [Dom Dominici]&lt;/a&gt; &amp;#8212; by carefully weaving a continuous 2.5 meter strip of WS2812B LEDs through its 3D printed structure, you can create a 7&amp;#215;19 display without any tedious manual work. Technically you do &amp;#8220;waste&amp;#8221; a few LEDs in the process since they&amp;#8217;ll be on the inside of the folded strip, but that&amp;#8217;s literally and figuratively a small price to pay for the added convenience offered by this approach.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/11/pixelclock_detail.jpg" target="_blank"&gt;&lt;img alt="" class="alignright size-medium wp-image-1428360" height="352" src="https://hackaday.com/wp-content/uploads/2026/11/pixelclock_detail.jpg?w=400" width="400" /&gt;&lt;/a&gt;We saw this one in person during Hackaday Supercon, and [Dom] tells us the whole idea was to make it as accessible as possible for new players. While we know there&amp;#8217;s plenty of readers who actually &lt;em&gt;enjoy&lt;/em&gt; the process of stripping and soldering wires, that&amp;#8217;s not necessarily true for the average person. Of course the builder still needs to connect the end of the LED strip to the ESP32 WROOM development board that controls it, but that&amp;#8217;s still a lot less intimating of a prospect for somebody that doesn&amp;#8217;t breathe solder smoke on the regular.&lt;/p&gt;
-&lt;p&gt;The PixelClock is configured via a web interface running on the ESP32, so there&amp;#8217;s nothing you need to install on your phone or computer to get it working. You can even install the firmware via WebSerial, making the build process that much friendlier.&lt;/p&gt;
-&lt;p&gt;One of the things we liked the most about the design is the printed diffuser &amp;#8212; it might look like paper or some kind of opaque acrylic, but in actuality it&amp;#8217;s just a couple layers of plastic. You can easily swap filament during the print to come up with different color variations, and for those that are comfortable in CAD, creating custom &amp;#8220;pixels&amp;#8221; is as easy as changing the shape of the individual LED compartments. Even in the bright Pasadena sunlight, the effect was impressive.&lt;/p&gt;
-&lt;p&gt;If you don&amp;#8217;t mind cobbling together LED strips, &lt;a href="https://hackaday.com/2026/02/28/this-led-strip-clock-aims-to-make-your-next-one-easier-too/"&gt;this concept can be applied at a much larger scale&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">cb6625a52fb410b1e85f81e7b90a4edd181efa9bcd5ce9a1792d880fcecd3629</guid>
-      <pubDate>Tue, 17 Nov 2026 09:00:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Fastest Paddleboard in the World - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/the-fastest-paddleboard-in-the-world/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/fast-paddleboard-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The world is full of linguistic boundaries that seem obvious during regular communication but can break down upon closer inspection. Is a pizza an open-faced sandwich? Is an ebike a motor vehicle? Are palms actually trees? Is a certain number of grains of sand a heap? Without diving too much into the world of philosophy, we might all at least agree that strapping 12 kW of motors to a paddleboard might turn it into another type of vehicle entirely, likely without the word &amp;#8220;paddle&amp;#8221; in its name. &lt;a href="https://www.youtube.com/watch?v=SrcK8Urw7FE" target="_blank"&gt;But either way, this is likely the fastest craft of its kind in the world&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Many other types of vessel of this type use off-the-shelf motor kits with shrouds, exposed bolts, and other drag-maximizing features. [rctestflight] has a lot of experience building custom watercraft without these downsides and figured he could put together something a little more hydrodynamic. His paddleboard incorporates two masts from &lt;a href="https://hackaday.com/2024/10/06/3d-printed-hydrofoil-goes-from-model-scale-to-human-scale-with-flight-controller/"&gt;a previous hydrofoil build&lt;/a&gt;, as well as two six kilowatt electric motors positioned at the end of each one. With some batteries in a waterproof case and a remote control to command them, the paddleboard quickly gets up on plane provided the rider is in the appropriate forward position.&lt;/p&gt;
-&lt;p&gt;For anyone familiar with [rctestflight]&amp;#8217;s builds, you&amp;#8217;ll know this isn&amp;#8217;t just someone who slaps a motor onto a piece of fiberglass and tosses it into a lake. A lot of work went into this build, including some &lt;a href="https://hackaday.com/2023/07/02/testing-futuristic-propeller-designs-with-a-3d-printer-and-a-solar-powered-boat/"&gt;propellers that were developed during a long series of tests&lt;/a&gt; to find ideal propeller shapes for various applications. With all of the tuning done it travels across the surface of the water in excess of 40 kph, much faster than any other &amp;#8220;paddle&amp;#8221; board we&amp;#8217;ve seen before.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428349"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">8c38c1d9f74af4953b5270bc979a6e4efbdcf7f8aaa5c0a1a0038b33522820e4</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Water in the Ancient Desert - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/water-in-the-ancient-desert/</link>
-      <description>&lt;div&gt;&lt;img alt="A 3D rendering of an underground digging operation. There is a man on the surface operating a windlass to pull up buckets of soil through a hole and the men below dig into the soil on the left as what they&amp;#039;ve dug so far extends to the left. There are circular, clay supports at a periodic interval to help support the tunnel. Water runs along the bottom as a shallow stream." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/The-Greatest-Empire-was-built-on-This-Secret.-0-5-20.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The desert of the Iranian Plateau receives very little rainfall, and most of it falls in the mountains before flowing underneath the porous ground of the region. The ancient Persians figured out a way to access the water and build &lt;a href="https://www.youtube.com/watch?v=fyYo1jxj5Io" target="_blank"&gt;a flourishing civilization in the desert&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Half a million vertical shafts cover the Iranian Plateau and are evidence of the massive hydraulic engineering project that allowed cities to thrive in this hostile climate. Persian mathematician Al-Karaji helpfully wrote the book on the method, called &lt;em&gt;The Extraction of Hidden Waters.&lt;/em&gt; After examining the land for clues, a piece of wool on a string was lowered in hole, and if it came back wet, a series of test wells were drilled until you found water.&lt;/p&gt;
-&lt;p&gt;Dropping approximately 1 m for every 1 km, the tunnel, or qanat, would then be dug from the outlet where the water level is even with the surface back to the mother well where the water was discovered. A crew of four muqanni worked digging the tunnel between vertical shafts spaced about 30 m apart and kept an eye on oil lamps that could warn them of oxygen-deprived air much like coal miner lamps in more recent times.&lt;/p&gt;
-&lt;p&gt;Once the water was at the surface, a complex series of channels and administration made sure crops were irrigated, public baths were supplied, and drinking water was secured for everyone. There was also water storage for dryer seasons and even the ability to make and store ice despite the lack of electricity.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve covered the &lt;a href="https://hackaday.com/2026/02/18/ancient-ice-production/"&gt;ice storage in yakhchāls&lt;/a&gt; and &lt;a href="https://hackaday.com/2024/11/07/help-wanted-keep-the-worlds-oldest-windmills-turning/"&gt;ancient windmills that are still operating&lt;/a&gt; in Persia before on these digital pages.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428298"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">345c41ef5a98b1986b3a72d18f1a0fe3658316e831fc90c04767b9308ab688a6</guid>
-      <pubDate>Tue, 17 Nov 2026 03:00:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can’t Get the Right Cassette Mechanism? Have a Go at Making Your Own! - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/cant-get-the-right-cassette-mechanism-have-a-go-at-making-your-own/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/cassette-deck-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In the world of cassette tape enthusiasts, it&amp;#8217;s an oft-repeated factoid that there is only one tape deck mechanism still being manufactured. The truth may be a tiny bit murky on that front, but it&amp;#8217;s certain that cassettes are no longer a mainstream medium. So we&amp;#8217;re bowled over by [Svofski], &lt;a href="https://hackaday.io/project/207367-tapeshnik" target="_blank"&gt;who&amp;#8217;s creating his own cassette mechanism from scratch&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The mechanism takes the form of a chassis made from PCBs, and with each spindle powered by a separate brushless motor. There doesn&amp;#8217;t appear to be a capstan &amp;#8212; instead it uses an optical mouse sensor to sense tape speed and thus provide input for motor control. As we understand it, this thing is designed to have more in common with a data backup tape drive than an audio player.&lt;/p&gt;
-&lt;p&gt;Thus before any cassette fans become too excited it&amp;#8217;s worth tempering that enthusiasm. The project in hand is to make a data tape drive rather than a linear cassette player, so while it is a cassette mechanism, it isn&amp;#8217;t as it stands one you&amp;#8217;d use for audio. And as he explains at length in his &lt;a href="https://github.com/svofski/tapeshnik" target="_blank"&gt;GitHub repository&lt;/a&gt; and &lt;a href="https://www.youtube.com/playlist?list=PLuOXWyWDhULNxkAvCRtwkEgnuxFfULnF9" target="_blank"&gt;a set of videos&lt;/a&gt;, it&amp;#8217;s not there yet. But the mere fact of its existence is deeply impressive, and we think you&amp;#8217;ll agree. The most recent video of the series is below.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428327"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">bf698a989b022105fd7598b7f61aabd3441bbe82b553bb83e9f3e479051d1eb7</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Binocular Chair Lets You Stargaze in Comfort - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/binocular-chair-lets-you-stargaze-in-comfort/</link>
-      <description>&lt;div&gt;&lt;img alt="A person in a purple shirt and jeans sits in a reclined chair with wooden wheels and an apparatus holding a pair of binoculars in front of their face. A bunch of people are milling about behind them in the grassy field." class="attachment-large size-large wp-post-image" height="500" src="https://hackaday.com/wp-content/uploads/2026/11/Binocular-Chair-Milky-Way-Lounge-thumb-wide.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Telescopes are great, but sometimes binoculars are the right tool for stargazing. Holding them in front of your face for a long night of observation can get onerous though, so [Dave Selinger] designed the &lt;a href="https://milkywaylounge.com/" target="_blank"&gt;Milky Way Lounge Chair&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The chair allows for viewing at a variety of angles, including the zenith, and can hold its azimuth and altitude once the binoculars are released to give your arms a break. There&amp;#8217;s no tracking capability yet, but there&amp;#8217;s something to be said for something simple and relatively portable.&lt;/p&gt;
-&lt;p&gt;Starting with a suitable zero gravity chair, [Selinger] mounted it to a rectangular chair board with a bearing that can rotate around an octagonal ground board. The ground board is equipped with leveling screws to stabilize it for uneven surfaces, although he suggests a folded up tarp or rubber mat to place between the base and ground as well. Plans for the &lt;a href="https://docs.google.com/presentation/d/1bkZtz5A6V7jXKJ_byvWwh0_oV0CaZG8nhtszQstjWyk/edit?slide=id.g2e3c67d1a50_6_45#slide=id.g2e3c67d1a50_6_45" target="_blank"&gt;base are available for free&lt;/a&gt;, but the binocular holding apparatus and other functions are for sale if you don&amp;#8217;t want to figure them out on your own.&lt;/p&gt;
-&lt;p&gt;This actually isn&amp;#8217;t the &lt;a href="https://hackaday.com/2013/01/10/motorized-binocular-chair-has-you-stargazing-in-comfort/"&gt;first binocular chair&lt;/a&gt; we&amp;#8217;ve seen.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1164016"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;div class="wp-video" style="width: 640px;"&gt;&lt;video class="wp-video-shortcode" controls="controls" height="360" id="video-1164016-2" preload="metadata" width="640"&gt;&lt;source src="https://milkywaylounge.com/wp-content/uploads/2024/12/rotating_base_crop_convert_vmemo_kap.mp4?_=2" type="video/mp4" /&gt;&lt;a href="https://milkywaylounge.com/wp-content/uploads/2024/12/rotating_base_crop_convert_vmemo_kap.mp4" target="_blank"&gt;https://milkywaylounge.com/wp-content/uploads/2024/12/rotating_base_crop_convert_vmemo_kap.mp4&lt;/a&gt;&lt;/video&gt;&lt;/div&gt;</description>
-      <guid isPermaLink="false">040a80dc92be00b9d5c258513bbeab8a05dcee00f2b9b0436b21f2d218313610</guid>
-      <pubDate>Mon, 16 Nov 2026 21:00:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Making a Universal, Self-Centering Tap Wrench - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/16/making-a-universal-self-centering-tap-wrench/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="490" src="https://hackaday.com/wp-content/uploads/2026/11/universal_tap_handle_inheritance_machining_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1428249 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/universal_tap_handle_internals_inheritance_machining_youtube.jpg?w=321" width="321" /&gt;Although many people will just use the tap wrench that came with the tap and die set, once you get a larger shop it can be nice to not have to allocate a drawer or two just to keep track of the different tap wrenches you&amp;#8217;ll inevitably end up collecting.&lt;/p&gt;
-&lt;p&gt;Thus, if you&amp;#8217;re like [Inheritance Machining] you may find yourself yearning for a tap wrench that&amp;#8217;s universal and also self-centering for that truly no fuss tapping experience. Cue the prism-based, &lt;a href="https://www.youtube.com/watch?v=DJCN-tjBceA" target="_blank"&gt;self-adjusting tap wrench project&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;After spotting a design with most of the features he was looking for by [Pferderik] &lt;a href="https://www.reddit.com/r/Machinists/comments/1j8vk3b/tapwrench_i_designed_and_made_in_my_apprenticeship/" target="_blank"&gt;on Reddit&lt;/a&gt;, he decided that with a few tweaks it would be perfect, though as said in the video it was already 99% of what he had in mind.&lt;/p&gt;
-&lt;p&gt;The video covers the machining of the tool from stock, including the four inserts that make up the core of the mechanism. With the single screw through one of the inserts, a user can easily adjust the size of the hole that the tap fits into.&lt;/p&gt;
-&lt;p&gt;As shown in the video, this makes for a rather smooth adjustment experience, though as [Adam Earl] in the comment section notes, it might be an idea to add a support for the adjustment screw on the other side for even more accuracy. Overall it seems like a pretty useful tool, although you may have similar concerns as with e.g. crescent wrenches &amp;#8211; infamously known as nut rounders &amp;#8211; if you get too much slop in the mechanism.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428241"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">5c8514aa84193a93422a2bed8d59db31c6352b6fb8d51083d18a776a3e9ecd6a</guid>
-      <pubDate>Mon, 16 Nov 2026 19:00:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,50 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 14:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:00:55 +0000</lastBuildDate>
+    <item>
+      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
+      <description>A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
+The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
+A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the</description>
+      <guid isPermaLink="false">77392c28e37a324c9765ee73dd2113e6e19351e04b50bead846c5d260b2a36ed</guid>
+      <pubDate>Sat, 19 Dec 2026 07:23:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+      <description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
+"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.
+The company has described Interests as</description>
+      <guid isPermaLink="false">5f4fc4ebd6037b2c0d0baba09e507a99180c3d5ca0fa063d8dfa7b33e4c71337</guid>
+      <pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
+The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
+      <guid isPermaLink="false">ccdb50cc19f8649aef8d72a07e5efb9a4d2110555a5dd731cd95bf653f23fc34</guid>
+      <pubDate>Sat, 19 Dec 2026 06:49:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
+      <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
+"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia</description>
+      <guid isPermaLink="false">d842ab6227053f86bfffff31b32b260141bb7ec83d9bb14dc8deb1ac97a9df2d</guid>
+      <pubDate>Fri, 18 Dec 2026 17:45:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
+      <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
+The list of exploited vulnerabilities is below -
+  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and</description>
+      <guid isPermaLink="false">b30ea1af58c7a4f12cef821b79c3de3b2f4d82bca0133da4f1bd0875353cec40</guid>
+      <pubDate>Fri, 18 Dec 2026 17:44:35 +0000</pubDate>
+    </item>
     <item>
       <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</link>
@@ -83,6 +126,13 @@ The vulnerabilities are listed below -
   CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA</description>
       <guid isPermaLink="false">937ce35f7567799785ed7e7254e59bd5aaafcb2dc985079cd279a77e6c873859</guid>
       <pubDate>Fri, 18 Dec 2026 05:18:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>mod_php82 -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/94a94cc4-fad1-11f1-abde-8447094a420f.html</link>
+      <description/>
+      <guid isPermaLink="false">01201bd9097f53b0c2079f2f74ac15cfaed992fd4439b06c49fe217e68660b4e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution - The Hacker News</title>
@@ -209,6 +259,13 @@ The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a pat
 Patches for the vulnerability</description>
       <guid isPermaLink="false">c8329c7a4672e689f087e382ba29dc61981e8f68e9f88c95518c0ca72b883aba</guid>
       <pubDate>Thu, 17 Dec 2026 05:16:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Racktables -- RCE via init_config() - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/2791a54c-fa5a-11f1-98a1-6c3c8c48b2d0.html</link>
+      <description/>
+      <guid isPermaLink="false">28050ceebe332a49db8945038a91720c799fcc6f814dc50fb8f24483ba31ba9c</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions - The Hacker News</title>
@@ -1542,58 +1599,6 @@ The flaw used in the attack had been in the registry's code since February 2016,
 Checks</description>
       <guid isPermaLink="false">54322fc6198f19af88fa88bbb1eb053c16b5d6b0e2d925a3976bac89494152df</guid>
       <pubDate>Wed, 25 Nov 2026 09:06:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html</link>
-      <description>An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world.
-The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,</description>
-      <guid isPermaLink="false">ee31a6dda0c9adc1825c6ff84f2eeab64e2ebcb4a7df5c48bc4bf8057529b9d8</guid>
-      <pubDate>Wed, 25 Nov 2026 06:50:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html</link>
-      <description>Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to "numerous waves of vishing attacks" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts.
-The attacks have targeted financial services, healthcare, and legal services located in the U.S., the U.K., and Australia. Other targets include construction,</description>
-      <guid isPermaLink="false">bd48c46a79f43b0ee063b047f819d228dc6544abfed1a0236bf950de23aa7c0e</guid>
-      <pubDate>Wed, 25 Nov 2026 06:37:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html</link>
-      <description>WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account.
-The WordPress plugins team has proactively detected and blocked the threat before it could be officially released. Visiting each plugin listing now</description>
-      <guid isPermaLink="false">6618daa9bb88524a7ad302f585a8811cd4eb3a4df3964826a46c5cd30f67d7ed</guid>
-      <pubDate>Wed, 25 Nov 2026 06:21:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>freenginx -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/5734413b-e8a5-11f1-9b74-3497f65b111b.html</link>
-      <description/>
-      <guid isPermaLink="false">45ca3d4e9057c4b8f5afc2f60165e7d9792b87a6171196deb92d5662141577ab</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MySQL -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/a454f42d-e904-11f1-9b74-3497f65b111b.html</link>
-      <description/>
-      <guid isPermaLink="false">002a9a4a08bd17ff83f174cae8e5249121150c3ff0fae025e440278c2c7c660d</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenResty -- multiple vulnerabilities in the bundled nginx core - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/573460ab-e8a5-11f1-9b74-3497f65b111b.html</link>
-      <description/>
-      <guid isPermaLink="false">2320447eca12e5f1e8325617a772d0603aeba64aef949085e7f7297e56ab48f2</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Prosody XMPP server advisory 2026-11-25 - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/d6298f47-e90c-11f1-90f4-589cfc0dc9a2.html</link>
-      <description/>
-      <guid isPermaLink="false">7064371d4bae7c667d5aa52cc11a731ffaaa2d51a880bbfd1d3f26668df320e5</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
