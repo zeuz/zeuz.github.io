@@ -5,7 +5,7 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 14:00:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:00:42 +0000</lastBuildDate>
     <item>
       <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
@@ -31,6 +31,27 @@ The company has described Interests as</description>
 The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
       <guid isPermaLink="false">ccdb50cc19f8649aef8d72a07e5efb9a4d2110555a5dd731cd95bf653f23fc34</guid>
       <pubDate>Sat, 19 Dec 2026 06:49:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>py-mkdocs-material -- Two security issues - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/b1cbcbdd-fbb8-11f1-aff8-901b0edee044.html</link>
+      <description/>
+      <guid isPermaLink="false">5b61f1486148422243c39c3dcff89bfc81734039191c7193dbd1f0550a47d3f1</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>py-svglib -- Multiple security issues - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/afb2b866-fbaa-11f1-aff8-901b0edee044.html</link>
+      <description/>
+      <guid isPermaLink="false">e36b17e720d476adc42e831798b39a359085cc2f0df7cb8be5f7cfe87a938a4b</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>qt6-webengine -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/ad23deb9-fbae-11f1-b7f3-6717106fa562.html</link>
+      <description/>
+      <guid isPermaLink="false">d83148afb9cf2259afb5e2c3f7d65a5a24092c0a397b2095e93cde7e9d2510a7</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks - The Hacker News</title>
@@ -1573,32 +1594,6 @@ The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details
 The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial</description>
       <guid isPermaLink="false">75a340965831dc8921b3a04e9a41e77ba373dde9dd7920a3de164d6d68e1d4e2</guid>
       <pubDate>Wed, 25 Nov 2026 12:30:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026.
-The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core.
-"Drupal Core</description>
-      <guid isPermaLink="false">2009c6b34041b3bc42e0eb989b37fc428589973f263eca40ba74281586b3dd25</guid>
-      <pubDate>Wed, 25 Nov 2026 11:23:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html</link>
-      <description>A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday.
-Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim</description>
-      <guid isPermaLink="false">b90f2d56489c3049a7bcde79c748fcea4537f4b22a2694acbdee6f4eb90e6b1d</guid>
-      <pubDate>Wed, 25 Nov 2026 10:43:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html</link>
-      <description>An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from.
-The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request.
-Checks</description>
-      <guid isPermaLink="false">54322fc6198f19af88fa88bbb1eb053c16b5d6b0e2d925a3976bac89494152df</guid>
-      <pubDate>Wed, 25 Nov 2026 09:06:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
