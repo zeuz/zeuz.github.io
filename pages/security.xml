@@ -5,7 +5,55 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 14:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:00:43 +0000</lastBuildDate>
+    <item>
+      <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
+      <description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.
+The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.
+A coding agent that installs one of the skills is</description>
+      <guid isPermaLink="false">2af8114dde2177e9dcd1e4ea2b9d40c180040877b669192c8953216a07687b71</guid>
+      <pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
+      <description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.
+The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from</description>
+      <guid isPermaLink="false">33536de9574ede8b10c999214c250052c1b6f330322203dfadd722e268b70b46</guid>
+      <pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
+      <description>Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.
+The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating</description>
+      <guid isPermaLink="false">c2b1391154bb19cde40236fd4d6ebe44c19a1fad57df26c81e15b03edb0c74b6</guid>
+      <pubDate>Mon, 21 Dec 2026 11:30:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Your Post-Quantum Migration Needs Five Deadlines - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
+      <description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.
+Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and</description>
+      <guid isPermaLink="false">cb249ddbab057a88684776e72f9c689969d1cd3598aabb8d1d08b537f739f557</guid>
+      <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html</link>
+      <description>The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.
+"TraderTraitor actors operated a fictitious company, 'CITA</description>
+      <guid isPermaLink="false">10ea58b93da4817ea6240724ae9274e1a2884a3ac2047a3039f146ec7caedefc</guid>
+      <pubDate>Mon, 21 Dec 2026 07:27:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nuclei – Template-Based Vulnerability Scanner from ProjectDiscovery - Darknet - The Darkside</title>
+      <link>https://www.darknet.org.uk/2026/12/nuclei-template-vulnerability-scanner-projectdiscovery/</link>
+      <description>Install Nuclei 3.11.1, write a template, run a first scan and read the output, and see why your own code templates are skipped until signed and -code is on.</description>
+      <guid isPermaLink="false">22c917bce987bc6b6fa60150d7278ba493358ea2211a59cac00704dfed057e2d</guid>
+      <pubDate>Mon, 21 Dec 2026 04:20:25 +0000</pubDate>
+    </item>
     <item>
       <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
@@ -51,6 +99,13 @@ The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM
       <link>http://www.vuxml.org/freebsd/ad23deb9-fbae-11f1-b7f3-6717106fa562.html</link>
       <description/>
       <guid isPermaLink="false">d83148afb9cf2259afb5e2c3f7d65a5a24092c0a397b2095e93cde7e9d2510a7</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Node.js -- memory corruption in JSON.parse() - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/a47f27a8-ee0c-45bb-84d1-b152c3ff061c.html</link>
+      <description/>
+      <guid isPermaLink="false">5051cbf57b9a38f7a0771e180b0dee50a333ba4117e5aaf128b3237422cba118</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1541,59 +1596,6 @@ The Mitel MiCollab vulnerabilities are listed below -
   CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and</description>
       <guid isPermaLink="false">5d5d0a545b7887d9a04d0f1c30abb08b575c6dd47df76833dcc13a5864811b48</guid>
       <pubDate>Thu, 26 Nov 2026 06:44:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html</link>
-      <description>Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment.
-"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls," Socket security researcher Kush Pandya said in a technical write-up. "In the versions we analyzed, building or running a</description>
-      <guid isPermaLink="false">acbf5cdbd72c910ae35ed6945aa4f6ea4d162a9a04e2bb55d3e29294aa51f5fe</guid>
-      <pubDate>Thu, 26 Nov 2026 03:48:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gitlab -- Vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/aec2b759-e98b-11f1-b3a2-2cf05da270f3.html</link>
-      <description/>
-      <guid isPermaLink="false">948858598165238ea8d3320beeb3147ada584a98a50a28ca9190baaca305d78b</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>p5-CGI-PSGI -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/a22c60b3-e987-11f1-97dc-40b034429ecf.html</link>
-      <description/>
-      <guid isPermaLink="false">8554dc0255d9ce252fc56a18819b5bb4f97744ed0352f33334c8e23e36b3e6a3</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stalwart -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/495b04ca-e96e-11f1-9ff2-6ab7a97fec4b.html</link>
-      <description/>
-      <guid isPermaLink="false">e5134e2edfe93766654858d0182139230af01533c44ad6f63e963d833a8b2ad6</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>freeswitch -- API command execution through SIP MESSAGE - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/8d3ccabf-5b87-4672-921e-567152186708.html</link>
-      <description/>
-      <guid isPermaLink="false">13397804bfd8caf6cadc5cca772b8229b1aaea6404cca85f8e86472ba9cd4921</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html</link>
-      <description>Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr.
-The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below -
-  CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch</description>
-      <guid isPermaLink="false">6fb27916ed7aa0d8dde9b8267f317f7de44664ab18f81adc4f2f6a93b2654071</guid>
-      <pubDate>Wed, 25 Nov 2026 12:48:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html</link>
-      <description>The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in "unauthorized access to a limited subset of its systems," the bureau said on Tuesday. As a precaution, it has taken some systems offline.
-The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial</description>
-      <guid isPermaLink="false">75a340965831dc8921b3a04e9a41e77ba373dde9dd7920a3de164d6d68e1d4e2</guid>
-      <pubDate>Wed, 25 Nov 2026 12:30:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
