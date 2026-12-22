@@ -5,7 +5,39 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security triggers category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 21:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:00:28 +0000</lastBuildDate>
+    <item>
+      <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+      <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&amp;nbsp;
+According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.
+The</description>
+      <guid isPermaLink="false">4fce30fb1b635cfb7666ab000996091772491450b96485c006e472e087a5ee54</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>CISA Adds Two Known Exploited Vulnerabilities to Catalog - CISA Cybersecurity Advisories</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+      <description>&lt;div class="OutlineElement Ltr SCXW1462417 BCX8"&gt;
+&lt;p&gt;CISA has added two new vulnerabilities to its &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"&gt;&lt;u&gt;Known Exploited Vulnerabilities (KEV) Catalog&lt;/u&gt;&lt;/a&gt;, based on evidence of active exploitation.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-138442" target="_blank"&gt;CVE-2026-138442&lt;/a&gt; ServiceNow AI Platform Unsafe Reflection Vulnerability&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-145459" target="_blank"&gt;CVE-2026-145459&lt;/a&gt; Apple iOS and iPadOS SQL Injection Vulnerability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="OutlineElement Ltr SCXW1462417 BCX8"&gt;
+&lt;p&gt;&lt;a href="https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk"&gt;&lt;u&gt;Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk&lt;/u&gt;&lt;/a&gt; establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="OutlineElement Ltr SCXW1462417 BCX8"&gt;
+&lt;p&gt;While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"&gt;&lt;u&gt;KEV Catalog vulnerabilities&lt;/u&gt;&lt;/a&gt;. CISA will continue to add vulnerabilities to the catalog that meet the &lt;a href="https://www.cisa.gov/known-exploited-vulnerabilities"&gt;&lt;u&gt;specified criteria&lt;/u&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="OutlineElement Ltr SCXW1462417 BCX8"&gt;
+&lt;p&gt;Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s &lt;a href="https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w" target="_blank"&gt;&lt;u&gt;KEV Nomination Form&lt;/u&gt;&lt;/a&gt;. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&lt;/p&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">7c3d21941a53c63058b14cf812fa7383ba7465ed611db119eab1983993273993</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>CISA Adds 10 Known Exploited Vulnerabilities to Catalog - CISA Cybersecurity Advisories</title>
       <link>https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog</link>
