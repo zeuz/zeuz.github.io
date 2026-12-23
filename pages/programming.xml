@@ -5,7 +5,219 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 14:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:01:05 +0000</lastBuildDate>
+    <item>
+      <title>Talk Python to Me: #574: AI Agents + Python vs. Black Hole Jets - Planet Python</title>
+      <link>https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets</link>
+      <description>How long does it take to fit a physics model to a black hole jet? An hour, overnight? One run of the simulation takes about a second. But a proper Bayesian fit needs 100,000 of them. Narek Sahakyan is an astrophysicist and the director of ICRANet-Armenia. His team ran the heavy simulations just once. Then they trained neural networks on the results. Those networks now sit behind AstroGenesis, a Python multi-agent system for astrophysics research. You ask in plain English. It retrieves the data and runs the fit. The whole analysis finishes in under a minute.&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode sponsors&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;a href='https://talkpython.fm/surfshark'&amp;gt;Surfshark VPN&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;a href='https://talkpython.fm/pyrefly'&amp;gt;Pyrefly Type Checker&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;a href='https://talkpython.fm/training'&amp;gt;Talk Python Courses&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;h2 class="links-heading mb-4"&amp;gt;Links from the show&amp;lt;/h2&amp;gt;
+&amp;lt;div&amp;gt;&amp;lt;strong&amp;gt;Guest&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Narek Sahakyan&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.sahakyannarek.com?featured_on=talkpython" target="_blank" &amp;gt;sahakyannarek.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;IceCube-170922A and TXS 0506+056&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://ui.adsabs.harvard.edu/abs/2018Sci...361..147I/abstract?featured_on=talkpython" target="_blank" &amp;gt;ui.adsabs.harvard.edu&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Imaging Black Holes with Python&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/398/imaging-black-holes-with-python" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;AstroGenesis&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://astrogenai.com/?featured_on=talkpython" target="_blank" &amp;gt;astrogenai.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;your September preprint&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://arxiv.org/abs/2609.28579?featured_on=talkpython" target="_blank" &amp;gt;arxiv.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;the Claude Sonnet comparison&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://astrogenai.com/comparison/replay/index.html?featured_on=talkpython" target="_blank" &amp;gt;astrogenai.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;MultiNest&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/farhanferoz/MultiNest?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;ADS API&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://ui.adsabs.harvard.edu/help/api/?featured_on=talkpython" target="_blank" &amp;gt;ui.adsabs.harvard.edu&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;DeepSeek OCR&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.deepseek-ocr.ai?featured_on=talkpython" target="_blank" &amp;gt;www.deepseek-ocr.ai&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Weaviate&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/weaviate/weaviate?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;HyDE&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://arxiv.org/abs/2212.10496?featured_on=talkpython" target="_blank" &amp;gt;arxiv.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;FastAPI&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fastapi.tiangolo.com?featured_on=talkpython" target="_blank" &amp;gt;fastapi.tiangolo.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;LangGraph&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/langchain-ai/langgraph?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Pydantic&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://docs.pydantic.dev?featured_on=talkpython" target="_blank" &amp;gt;docs.pydantic.dev&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;astroquery&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://astroquery.readthedocs.io?featured_on=talkpython" target="_blank" &amp;gt;astroquery.readthedocs.io&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Astropy&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.astropy.org?featured_on=talkpython" target="_blank" &amp;gt;www.astropy.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Streamlit&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://streamlit.io?featured_on=talkpython" target="_blank" &amp;gt;streamlit.io&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Watch this episode on YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.youtube.com/watch?v=Te_E7rLYTTg" target="_blank" &amp;gt;youtube.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode #574 deep-dive&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets#takeaways-anchor" target="_blank" &amp;gt;talkpython.fm/574&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Episode transcripts&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets#transcript-section" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Theme Song: Developer Rap&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;🥁 Served in a Flask 🎸&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/flasksong" target="_blank" &amp;gt;talkpython.fm/flasksong&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;---==  Don't be a stranger  ==---&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/youtube" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-youtube"&amp;gt;&amp;lt;/i&amp;gt; youtube.com/@talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/talkpython.fm" target="_blank" &amp;gt;@talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @talkpython@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/mkennedy.codes?featured_on=talkpython" target="_blank" &amp;gt;@mkennedy.codes&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@mkennedy" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
+&amp;lt;strong&amp;gt;Michael on X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/mkennedy?featured_on=talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;/div&amp;gt;</description>
+      <guid isPermaLink="false">b877e4868e93015434bcc1916be00b888b3777f5468faeb0c54fc85f10b1e65f</guid>
+      <pubDate>Tue, 22 Dec 2026 22:15:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python Bytes: #510 Glazing dux - Planet Python</title>
+      <link>https://pythonbytes.fm/episodes/show/510/glazing-dux</link>
+      <description>&amp;lt;strong&amp;gt;Topics covered in this episode:&amp;lt;/strong&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;ul&amp;gt;
+	&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://duckdb.org/2026/12/16/dux-preview?featured_on=pythonbytes"&amp;gt;DuckDB previews dux&amp;lt;/a&amp;gt;, a desktop app for exploring local data&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Extra, extra, extra, hear all about it&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;&amp;lt;a href="https://pyfound.blogspot.com/2026/12/the-2026-python-developer-survey.html?featured_on=pythonbytes"&amp;gt;The 2026 Python Developers Survey is out&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Extras&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;Joke&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;&amp;lt;a href='https://www.youtube.com/watch?v=mNZ7EUiUxCk' style='font-weight: bold;' data-umami-event="Livestream-Past" data-umami-event-episode="510"&amp;gt;Watch on YouTube&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
+&amp;lt;p&amp;gt;Sponsored by us! Support our work through:&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Our &amp;lt;a href="https://training.talkpython.fm/?featured_on=pythonbytes"&amp;gt;&amp;lt;strong&amp;gt;courses at Talk Python&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Consulting from &amp;lt;a href="https://sixfeetup.com/?featured_on=pythonbytes"&amp;gt;&amp;lt;strong&amp;gt;Six Feet Up&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Connect with the hosts&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Michael: &amp;lt;a href="https://fosstodon.org/@mkennedy"&amp;gt;Mastodon&amp;lt;/a&amp;gt; / &amp;lt;a href="https://bsky.app/profile/mkennedy.codes?featured_on=pythonbytes"&amp;gt;BlueSky&amp;lt;/a&amp;gt; / &amp;lt;a href="https://x.com/mkennedy?featured_on=pythonbytes"&amp;gt;X&amp;lt;/a&amp;gt; / &amp;lt;a href="https://www.linkedin.com/in/mkennedy/?featured_on=pythonbytes"&amp;gt;LinkedIn&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Calvin: &amp;lt;a href="https://sixfeetup.social/@calvin?featured_on=pythonbytes"&amp;gt;Mastodon&amp;lt;/a&amp;gt; / &amp;lt;a href="https://bsky.app/profile/calvinhp.com?featured_on=pythonbytes"&amp;gt;BlueSky&amp;lt;/a&amp;gt; / &amp;lt;a href="https://x.com/calvinhp?featured_on=pythonbytes"&amp;gt;X&amp;lt;/a&amp;gt; / &amp;lt;a href="https://www.linkedin.com/in/calvinhp/?featured_on=pythonbytes"&amp;gt;LinkedIn&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Show: &amp;lt;a href="https://fosstodon.org/@pythonbytes"&amp;gt;Mastodon&amp;lt;/a&amp;gt; / &amp;lt;a href="https://bsky.app/profile/pythonbytes.fm"&amp;gt;BlueSky&amp;lt;/a&amp;gt; / &amp;lt;a href="https://x.com/PythonBytes?featured_on=pythonbytes"&amp;gt;X&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;Join us on YouTube at &amp;lt;a href="https://pythonbytes.fm/stream/live"&amp;gt;&amp;lt;strong&amp;gt;pythonbytes.fm/live&amp;lt;/strong&amp;gt;&amp;lt;/a&amp;gt; to be part of the audience. Usually &amp;lt;strong&amp;gt;Tuesday at 7am PT&amp;lt;/strong&amp;gt;. Older video versions available there too.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Finally, if you want an artisanal, hand-crafted digest of every week of the show notes in email form? Add your name and email to &amp;lt;a href="https://pythonbytes.fm/friends-of-the-show"&amp;gt;our friends of the show list&amp;lt;/a&amp;gt;, we'll never share it.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Announcement&amp;lt;/strong&amp;gt;: We are taking the next week off. :)&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Calvin #1: &amp;lt;a href="https://duckdb.org/2026/12/16/dux-preview?featured_on=pythonbytes"&amp;gt;DuckDB previews dux&amp;lt;/a&amp;gt;, a desktop app for exploring local data&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;dux (pronounced “ducks”) is an open-source DuckDB desktop preview for macOS and Windows 11, written mostly in Swift.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Drop in a data file and ask questions in plain English. The on-device model writes SQL, summarizes results, and can make plots.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;The model interacts only with DuckDB, and the analysis runs locally without uploading your data to a hosted model.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Prefer writing SQL? The editor runs queries as you type and offers autocomplete, visual column stats, and a query profiler.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;There’s a plain DuckDB terminal, too. You can add the bundled CLI to your PATH.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Local AI benefits from Metal on macOS or Vulkan on Windows. The smallest model is a 2.7 GB download and runs on 8 GB of RAM; DuckDB recommends 24 GB or more for the largest.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;On macOS, Finder shows a Parquet file’s row count, column names, and types. Hit Space for QuickLook to preview the first 1,000 rows.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;For a DuckDB database, Finder lists tables and row counts; Quick Look shows a selected table’s columns and first 100 rows.&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Michael #2: Extra, extra, extra, hear all about it&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Post: &amp;lt;a href="https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/?featured_on=pythonbytes"&amp;gt;Programming languages, visualized through General Relativity&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;a href="https://mkennedy.codes/docs/diskcache-oxide/?featured_on=pythonbytes"&amp;gt;diskcache-oxide reaches 1.0&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Please don’t send us &amp;lt;a href="https://mkennedy.codes/posts/ai-features-a-waste-of-time/?featured_on=pythonbytes"&amp;gt;AI junk emails&amp;lt;/a&amp;gt; if you actually want us to pay attention. :)&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;a href="https://us.pycon.org/2027/attend/information/?featured_on=pythonbytes"&amp;gt;Registration for PyCon US 2027&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;a href="https://us.pycon.org/2027/attend/startup-row/?featured_on=pythonbytes"&amp;gt;PyCon US 2027 Startup Row&amp;lt;/a&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Apply by January 19, 2027: early-stage startups using Python can get free exhibit space, two conference passes, and optional Job Fair participation.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Travel/lodging not covered; $400 refundable deposit required if selected.&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;a href="https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election/?featured_on=pythonbytes"&amp;gt;Voting is open in the 2027 DSF Board election&amp;lt;/a&amp;gt; (closes December 20 AoE)&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;a href="https://blobs.pythonbytes.fm/pypi-donation-anti-ai.jpg?cache_id=8bfa6c"&amp;gt;PSF Takes an Anti AI Stance for Fund Raising?&amp;lt;/a&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Calvin #3: &amp;lt;a href="https://pyfound.blogspot.com/2026/12/the-2026-python-developer-survey.html?featured_on=pythonbytes"&amp;gt;The 2026 Python Developers Survey is out&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;The PSF and JetBrains published their ninth Python Developers Survey on Dec. 16: more than 15,000 responses from 180+ countries, collected January–April 2026.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;There’s no 2025 dataset. The organizers moved collection earlier so they could publish results in the same calendar year. The previous edition was 2024.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;This was an opt-in survey promoted through PSF channels. Most headline figures describe respondents who use Python as their main language, not all Python developers.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Among Python-first respondents, 23% used Python as their only language, versus 15% in the 2024 sample.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Of Python-first respondents who answered the AI question, 20% said they didn’t regularly use AI tools for Python development. ChatGPT, GitHub Copilot, and Claude Code were the top picks.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Among package publishers who answered the tooling question, 41% used uv to publish, ahead of Twine (35%) and the PyPI Publish GitHub Action (31%). Respondents could pick more than one.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Among Python-first respondents who answered the type-checking question, Mypy led dedicated checkers at 22%, followed by Pyright (13%) and ty (11%). Built-in IDE checking was at 19%.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;The full results and methodology link to anonymized responses and the questionnaire, so you can run your own breakdowns.&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Extras&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Calvin:&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Flashed my old Echo Dot Gen 2 and as a bonus also flashed a &amp;lt;strong&amp;gt;Show 5 (2nd gen) to lineageOS and installed Kiosk Satellite&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;&amp;lt;strong&amp;gt;uv 0.14.0 deduplicates its wheel cache and changes TLS defaults (the enterprise can rejoice)&amp;lt;/strong&amp;gt;&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;
+&amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;Joke: &amp;lt;a href="https://x.com/PR0GRAMMERHUM0R/status/2132868388150030516?featured_on=pythonbytes"&amp;gt;Thank you, no thank you!&amp;lt;/a&amp;gt;&amp;lt;/strong&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Bonus joke: From Claude on Friday.&amp;lt;/p&amp;gt;
+&amp;lt;ul&amp;gt;
+&amp;lt;li&amp;gt;Me: Complaining to Claude that I lost a long run of stress tests on Windows for &amp;lt;a href="https://mkennedy.codes/docs/diskcache-oxide/?featured_on=pythonbytes"&amp;gt;diskcache-oxide&amp;lt;/a&amp;gt; because it autorebooted.&amp;lt;/li&amp;gt;
+&amp;lt;li&amp;gt;Claude: Windows Update: the one villain that always completes its mission.&amp;lt;/li&amp;gt;
+&amp;lt;/ul&amp;gt;</description>
+      <guid isPermaLink="false">b58b352dfb56600a2a89a59afbbd6408ad81810f29011e91eed0933393064514</guid>
+      <pubDate>Tue, 22 Dec 2026 22:10:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Django Weblog: 2027 DSF Board Election Results - Planet Python</title>
+      <link>https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/</link>
+      <description>&lt;p&gt;We are pleased to share the results of the 2027 DSF Board election. Congratulations to the five candidates elected to the Board:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Jeff Triplett&lt;/li&gt;
+&lt;li&gt;Daniele Procida&lt;/li&gt;
+&lt;li&gt;Abigail Afi Gbadago&lt;/li&gt;
+&lt;li&gt;Will Vincent&lt;/li&gt;
+&lt;li&gt;Paolo Melchiorre&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Tom Carrick and Jacob Kaplan-Moss are stepping down as their terms come to an end. We thank them for their service to the DSF Board.&lt;/p&gt;
+&lt;p&gt;Priya Pahwa and Ryan Cheley, elected to the &lt;a href="https://www.djangoproject.com/weblog/2025/nov/28/2026-dsf-board-election-results/"&gt;2026 DSF Board&lt;/a&gt;, continue with one year left in their terms, joining the five elected candidates on the 2027 Board.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="2027 DSF Board: Abigail Gbadago, Daniele Procida, Jeff Triplett, Paolo Melchiorre, Priya Pahwa, Ryan Cheley, Will Vincent" src="https://media.djangoproject.com/blog/images/2026/12/2027_DSF_Board_SEgvk4D.png" /&gt;&lt;/p&gt;
+&lt;p&gt;The Voting turnout initially stood at 45.1%, below quorum, so we applied the fallback described in the &lt;a href="https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election/"&gt;Voting in the 2027 DSF Board Election post&lt;/a&gt;: members who were eligible in both the 2024 and 2025 elections but voted in neither were marked inactive for this election and did not count toward quorum. With that applied, 60.6% of Voting Members voted, and quorum was met.&lt;/p&gt;
+&lt;p&gt;Thank you to all 18 candidates for standing, and to everyone who voted!&lt;/p&gt;</description>
+      <guid isPermaLink="false">8c170dc9f52b0979816ba13a6d72a1ec78fa90434b6830eb266540c59ebcf0a2</guid>
+      <pubDate>Tue, 22 Dec 2026 20:24:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Doug Hellmann: sphinxcontrib-spelling 9.1.0 - Planet Python</title>
+      <link>https://doughellmann.com/releases/sphinxcontrib-spelling-9-1-0/</link>
+      <description>&lt;h2 id="whats-new-in-910"&gt;What&amp;rsquo;s new in 9.1.0?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Prepare 9.1.0 release notes&lt;/li&gt;
+&lt;li&gt;Support multiple spelling languages&lt;/li&gt;
+&lt;li&gt;Fix spelling in identifier documentation&lt;/li&gt;
+&lt;li&gt;Add release note for identifier spelling docs&lt;/li&gt;
+&lt;li&gt;do not use pager when listing branches in history-update.sh&lt;/li&gt;
+&lt;li&gt;Document spell-check handling for identifiers&lt;/li&gt;
+&lt;li&gt;drop legacy filter using XML-RPC to talk to pypi.org&lt;/li&gt;
+&lt;li&gt;fix name of agent file and add instructions to use uv&lt;/li&gt;
+&lt;li&gt;ci: run docs spelling check in pre-commit&lt;/li&gt;
+&lt;li&gt;docs: attribute 9.0.0 release notes&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">55ac7b2abb0c86b7e55cfa91704355091bf53a40493b5025ac222cb7adc86157</guid>
+      <pubDate>Tue, 22 Dec 2026 16:48:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>PyCharm: What’s Fixed and Improved in PyCharm 2026.3.1 - Planet Python</title>
+      <link>https://blog.jetbrains.com/pycharm/2026/12/what-s-fixed-and-improved-in-pycharm-2026-3-1/</link>
+      <description>&lt;p&gt;&lt;a href="https://www.jetbrains.com/pycharm/" rel="noopener" target="_blank"&gt;PyCharm 2026.3.1&lt;/a&gt; is here! The first bug-fix release for PyCharm 2026.3 includes hundreds of fixes and improvements, with a particular focus on performance, Django support, type inference, and more reliable Python environments.&lt;/p&gt;
+&lt;p&gt;Many of these improvements started with a freeze report, an exception, or a CPU snapshot you shared with us. Here are some of the changes you’re most likely to notice in everyday Python development.&lt;/p&gt;
+&lt;h2 class="wp-block-heading"&gt;Faster code insight and fewer freezes&lt;/h2&gt;
+&lt;p&gt;Some users experienced high CPU usage after upgrading to PyCharm 2026.3. Your CPU snapshots helped us identify the cause: Python code analysis was repeating work unnecessarily for each class in a file.&lt;/p&gt;
+&lt;p&gt;We’ve fixed the regression, restoring code analysis performance to 2026.2 levels. The improvement is even greater in some large files. In one example, initial highlighting of a 1,500-line file using pandas and pandas-stubs now takes half as long as in 2026.3.&lt;/p&gt;
+&lt;img alt="" class="wp-image-769289" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/image-65.png" /&gt;&lt;em&gt;Initial code highlighting takes half as long in this pandas and pandas-stubs benchmark.&lt;/em&gt;
+&lt;p&gt;PyCharm also handles large union types and complex generic calls more efficiently, uses less CPU and memory in projects using pandas without stubs, and cancels outdated type analysis sooner as you type. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-83189" rel="noopener" target="_blank"&gt;PY-83189&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-92728" rel="noopener" target="_blank"&gt;PY-92728&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;We’ve also fixed freezes when switching editor tabs, opening the New Project wizard on Windows with a slow network drive, selecting an interpreter, and opening context menus in large projects. Editing large notebook cells and reformatting code are more responsive, too.&lt;/p&gt;
+&lt;h1 class="wp-block-heading"&gt;Better Django support&lt;/h1&gt;
+&lt;p&gt;Django received extensive attention in this release, from more accurate model types to more reliable tests and run configurations.&lt;/p&gt;
+&lt;h2 class="wp-block-heading"&gt;Smarter models and querysets&lt;/h2&gt;
+&lt;p&gt;PyCharm now recognizes nullable model fields as optional, retains model types through custom managers and querysets, and provides completion for related models accessed through a &lt;code&gt;ManyToManyField&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Field lookup completion also works in more contexts, including querysets passed as function arguments or returned by &lt;code&gt;get_queryset()&lt;/code&gt;. Values from &lt;code&gt;TextChoices&lt;/code&gt; and &lt;code&gt;IntegerChoices&lt;/code&gt; retain their literal types.&lt;/p&gt;
+&lt;img alt="" class="wp-image-769300" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/smarter_models_querysets.png" /&gt;&lt;em&gt;PyCharm now provides code completion for related Django models.&lt;/em&gt;
+&lt;h2 class="wp-block-heading"&gt;Templates and the Django admin&lt;/h2&gt;
+&lt;p&gt;There’s now support for Django 5.2’s &lt;code&gt;simple_block_tag&lt;/code&gt;, improved handling of &lt;code&gt;blocktranslate&lt;/code&gt; and named &lt;code&gt;verbatim&lt;/code&gt; blocks, and navigation from template attributes in &lt;code&gt;ModelAdmin&lt;/code&gt; and &lt;code&gt;AdminSite&lt;/code&gt; directly to the corresponding templates.&lt;/p&gt;
+&lt;p&gt;Django REST framework settings that reference functions no longer trigger false warnings, and endpoints from Django Ninja sub-routers appear in PyCharm. Renaming a model field no longer affects unrelated forms with fields of the same name.&lt;/p&gt;
+&lt;h2 class="wp-block-heading"&gt;More reliable testing and debugging&lt;/h2&gt;
+&lt;p&gt;PyCharm now provides navigation, type information, and completion for common pytest-django fixtures such as &lt;code&gt;client&lt;/code&gt;, &lt;code&gt;db&lt;/code&gt;, and &lt;code&gt;rf&lt;/code&gt;. Django’s built-in test runner also reports subtest failures and setup errors more accurately.&lt;/p&gt;
+&lt;img alt="" class="wp-image-769311" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/testing_debugging.png" /&gt;&lt;em&gt;PyCharm correctly infers the Django Client type from a pytest-django fixture.&lt;/em&gt;
+&lt;p&gt;Run configurations work more reliably when &lt;code&gt;manage.py&lt;/code&gt; is in a subdirectory or settings are supplied through an environment file. Django’s development server also reloads correctly after code changes when debugging with debugpy. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-87643" rel="noopener" target="_blank"&gt;PY-87643&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-93161" rel="noopener" target="_blank"&gt;PY-93161&lt;/a&gt;)&lt;/p&gt;
+&lt;h1 class="wp-block-heading"&gt;Smarter type inference and checking&lt;/h1&gt;
+&lt;p&gt;PyCharm now produces fewer false warnings involving TypedDict, overloaded methods, mocks, and comparisons, while preserving more precise types during collection unpacking and operator inference. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-89543" rel="noopener" target="_blank"&gt;PY-89543&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-88976" rel="noopener" target="_blank"&gt;PY-88976&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-58549" rel="noopener" target="_blank"&gt;PY-58549&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;New inspections also catch incompatible subclass attributes, mismatched synchronous and asynchronous method overrides, and comparisons between types that can’t overlap. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-89201" rel="noopener" target="_blank"&gt;PY-89201&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-57603" rel="noopener" target="_blank"&gt;PY-57603&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Type information is easier to read, too. Long types are displayed across multiple indented lines, and type mismatch tooltips collapse matching portions so you can focus on the differences. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-93419" rel="noopener" target="_blank"&gt;PY-93419&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-90882" rel="noopener" target="_blank"&gt;PY-90882&lt;/a&gt;)&lt;/p&gt;
+&lt;img alt="" class="wp-image-769322" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/image-66.png" /&gt;
+&lt;img alt="" class="wp-image-769333" src="https://blog.jetbrains.com/wp-content/uploads/2026/12/long_types.png" /&gt;&lt;em&gt;PyCharm 2026.3.1 pinpoints type mismatches in nested data structures, making errors easier to identify.&lt;/em&gt;&lt;br /&gt;
+&lt;p&gt;We’ve also improved package suggestions in the &lt;em&gt;Install package&lt;/em&gt; quick-fix and introduced an &lt;em&gt;Add import alias&lt;/em&gt; refactoring. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-55983" rel="noopener" target="_blank"&gt;PY-55983&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-85806" rel="noopener" target="_blank"&gt;PY-85806&lt;/a&gt;)&lt;/p&gt;
+&lt;em&gt;The Add import alias refactoring updates the import and all its usages.&lt;/em&gt;
+&lt;h1 class="wp-block-heading"&gt;More reliable Python environments and remote development&lt;/h1&gt;
+&lt;p&gt;PyCharm 2026.3 introduced support for Poetry and Pipenv interpreters on remote targets. In 2026.3.1, environment detection, dependency installation, and profiling are more reliable across remote setups, including SSH and Docker.&lt;/p&gt;
+&lt;p&gt;Poetry now respects the &lt;code&gt;in-project&lt;/code&gt; setting in &lt;code&gt;poetry.toml&lt;/code&gt;, existing uv environments are detected correctly in Jupyter notebooks after upgrading to 2026.3, and conda environments honor the Python version specified in &lt;code&gt;environment.yaml&lt;/code&gt;. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-90389" rel="noopener" target="_blank"&gt;PY-90389&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-93819" rel="noopener" target="_blank"&gt;PY-93819&lt;/a&gt;)&lt;/p&gt;
+&lt;h1 class="wp-block-heading"&gt;Running, debugging, and developer tools&lt;/h1&gt;
+&lt;p&gt;FastAPI applications launched with &lt;code&gt;--reload&lt;/code&gt; now restart correctly on Windows, and debugging editable installs over SSH opens your project files rather than cached copies. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-63296" rel="noopener" target="_blank"&gt;PY-63296&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-92609" rel="noopener" target="_blank"&gt;PY-92609&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;If you use Ruff, ty, Pyright, basedpyright, or Pyrefly, you can now open the server log directly from the corresponding status bar widget, making integration issues easier to investigate. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-90924" rel="noopener" target="_blank"&gt;PY-90924&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;The Python formatter is more reliable as well, with fixes for trailing commas in generator expressions, line wrapping, and visual guide settings. (&lt;a href="https://youtrack.jetbrains.com/issue/PY-86792" rel="noopener" target="_blank"&gt;PY-86792&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-94100" rel="noopener" target="_blank"&gt;PY-94100&lt;/a&gt;, &lt;a href="https://youtrack.jetbrains.com/issue/PY-94039" rel="noopener" target="_blank"&gt;PY-94039&lt;/a&gt;)&lt;/p&gt;
+&lt;h1 class="wp-block-heading"&gt;Thank you for your feedback&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://www.jetbrains.com/pycharm/download/" rel="noopener" target="_blank"&gt;Download PyCharm 2026.3.1&lt;/a&gt; and try these improvements in your projects. If you encounter a problem, please &lt;a href="https://youtrack.jetbrains.com/issues/PY" rel="noopener" target="_blank"&gt;report it in YouTrack&lt;/a&gt;. Your reports, votes, and CPU snapshots help us make PyCharm better for everyone.&lt;/p&gt;
+&lt;p&gt;Thanks for using PyCharm, and happy coding!&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">d6e3dd1298b811cca399bd3ec6a7afa1d97265434376c1ba6cc45ac25db484c1</guid>
+      <pubDate>Tue, 22 Dec 2026 15:30:15 +0000</pubDate>
+    </item>
     <item>
       <title>"Michael Kennedy's Thoughts on Technology": Programming Language Popularity, Visualized as Gravity - Planet Python</title>
       <link>https://mkennedy.codes/posts/language-popularity-as-seen-through-gravity/</link>
@@ -18539,136 +18751,6 @@ leverage more.&lt;/p&gt;</description>
             &lt;p&gt;&lt;a href="https://discuss.tryton.org/t/security-release-for-issue-15032/9411"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">9d036bc2b6efa81ee3cc39ea5820c3b7abacb357cc83febf19bb2975c8742736</guid>
       <pubDate>Mon, 05 Oct 2026 06:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tryton News: Security Release for issue 15035 - Planet Python</title>
-      <link>https://discuss.tryton.org/t/security-release-for-issue-15035/9412</link>
-      <description>&lt;p&gt;&lt;a href="https://foss.heptapod.net/paradox0909"&gt;lizparadox_&lt;/a&gt; has discovered that &lt;a href="https://bugs.tryton.org/15035"&gt;the report name can be used to execute commands on the server&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40520-impact-1" name="p-40520-impact-1"&gt;&lt;/a&gt;Impact&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.first.org/cvss/calculator/3-0#CVSS:3.0/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"&gt;CVSS v3.0 Base Score: 6.8&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Attack Vector: Network&lt;/li&gt;
-&lt;li&gt;Attack Complexity: Low&lt;/li&gt;
-&lt;li&gt;Privileges Required: High&lt;/li&gt;
-&lt;li&gt;User Interaction: Required&lt;/li&gt;
-&lt;li&gt;Scope: Unchanged&lt;/li&gt;
-&lt;li&gt;Confidentiality: High&lt;/li&gt;
-&lt;li&gt;Integrity: High&lt;/li&gt;
-&lt;li&gt;Availability: High&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40520-workaround-2" name="p-40520-workaround-2"&gt;&lt;/a&gt;Workaround&lt;/h2&gt;
-&lt;p&gt;There is no workaround.&lt;/p&gt;
-&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40520-resolution-3" name="p-40520-resolution-3"&gt;&lt;/a&gt;Resolution&lt;/h2&gt;
-&lt;p&gt;All affected users should upgrade &lt;code&gt;trytond&lt;/code&gt; to the latest version.&lt;/p&gt;
-&lt;p&gt;Affected versions per series:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;trytond&lt;/code&gt;:
-&lt;ul&gt;
-&lt;li&gt;8.0: &amp;lt;= 8.0.10&lt;/li&gt;
-&lt;li&gt;7.8: &amp;lt;= 7.8.16&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Not affected versions per series:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;trytond&lt;/code&gt;:
-&lt;ul&gt;
-&lt;li&gt;8.0: &amp;gt;= 8.0.11&lt;/li&gt;
-&lt;li&gt;7.8: &amp;gt;= 7.8.17&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40520-reference-4" name="p-40520-reference-4"&gt;&lt;/a&gt;Reference&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://bugs.tryton.org/15035"&gt;https://bugs.tryton.org/15035&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;&lt;a class="anchor" href="https://discuss.tryton.org#p-40520-concerns-5" name="p-40520-concerns-5"&gt;&lt;/a&gt;Concerns?&lt;/h2&gt;
-&lt;p&gt;Any security concerns should be reported on the bug-tracker at &lt;a href="https://bugs.tryton.org/"&gt;https://bugs.tryton.org/&lt;/a&gt; with the confidential checkbox checked.&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://discuss.tryton.org/t/security-release-for-issue-15035/9412"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">48ee81820b231cd98a9b1ebe176ce78a1dfd0e8957b05d1b9002def9248f8f93</guid>
-      <pubDate>Mon, 05 Oct 2026 06:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Pandas groupby basics: Aggregating a numeric column by category - Planet Python</title>
-      <link>https://lernerpython.com/2026/10/05/pandas-groupby-basics-aggregating-a-numeric-column-by-category/</link>
-      <description>&lt;img alt="Pandas groupby basics: Aggregating a numeric column by category" class="wp-image-17964" height="637" src="https://lernerpython.com/wp-content/uploads/2026/10/2026-10-05.png" width="1223" /&gt;
-&lt;p class="wp-block-paragraph"&gt;The simplest grouping in Python Pandas is groupby:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;df.groupby(CATEGORICAL)[NUMERIC].AGG_METHOD()&lt;/code&gt;&lt;/pre&gt;
-&lt;p class="wp-block-paragraph"&gt;For example:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;df.groupby('passenger_count')['trip_distance'].mean()&lt;/code&gt;&lt;/pre&gt;
-&lt;p class="wp-block-paragraph"&gt;Returns a series whose index is the unique values from passenger_count.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/10/05/pandas-groupby-basics-aggregating-a-numeric-column-by-category/"&gt;Pandas groupby basics: Aggregating a numeric column by category&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">4d34fe51b0ee456ce79630b220004bc396ee47f2839bb5c4a393dd8c0b869fda</guid>
-      <pubDate>Mon, 05 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mark Dufour: Shed Skin v0.9.14, v1.0 coming soon! - Planet Python</title>
-      <link>http://shed-skin.blogspot.com/2026/10/shed-skin-v0914-v10-coming-soon.html</link>
-      <description>&lt;p&gt;I have just released &lt;a href="https://github.com/shedskin/shedskin/releases/tag/v0.9.14-1"&gt;version 0.9.14&lt;/a&gt; of &lt;a href="https://github.com/shedskin/shedskin"&gt;Shed Skin&lt;/a&gt;, a restricted-python to C++ transpiler. Shed Skin allows one to effectively convert (or transpile) pure Python code to highly optimized machine code. This comes at the cost though of having to conform to a seriously restricted subset of Python features/libraries. Although, it is possible to generate extension modules, that can be used in larger, unrestricted, programs.
-&lt;p&gt;While the previous release was just a month ago, I felt like there were so many important improvements already that I didn't want them to wait for the 1.0 release which looks like it may finally happen within a few months! From a completely rewritten and faster, more scalable, type inference engine, to full Unicode support, to almost complete feature parity with Python 3.15 (for the support modules), to support for heteregeneous 3-len tuples - it has been a hectic month :)
-&lt;p&gt;With all this in place, I'm starting to plan the final pieces I would like to see in place for a 1.0 release. There is still quite a bit of work left, but much of it is mechanical and just working through a long list of minor decisions and details.. It should be possible to have all that done around the end of the year.
-&lt;p&gt;I'm also happy to mention a relatively new but similar project here, &lt;a href="https://tpy-lang.org/"&gt;TurboPython&lt;/a&gt;, which may be of interest to those reading this. The most interesting difference with Shed Skin is that it uses a RUST-like memory model:
-"TurboPython is a general-purpose, statically typed language that compiles Python through C++ to a native binary. It combines Python's syntax with an ownership model that gives memory safety and predictable performance—no garbage collector, no automatic reference counting, no GIL."&lt;/p&gt;&lt;/p&gt;&lt;/p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">b526f4ade55cedd1532d896ada80f6e56a0720c4ea6852c6c11e73ce66f63489</guid>
-      <pubDate>Sat, 03 Oct 2026 23:45:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Brian Okken: PyBay 2026 Talk info and slides - Planet Python</title>
-      <link>https://pythontest.com/tdd-pybay-2026/</link>
-      <description>&lt;p&gt;&lt;strong&gt;Talk Title:&lt;/strong&gt; Is TDD even relevant anymore? Yes, but don&amp;rsquo;t be dumb about it.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Event:&lt;/strong&gt; &lt;a href="https://pybay.org/"&gt;PyBay 2026&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Slides:&lt;/strong&gt; &lt;a href="https://pythontest.com/tdd-pybay-2026.pdf"&gt;tdd-pybay-2026.pdf&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">6319260016b11c573695d0ad3c31cb1d62713e000d54a2302e801b7fb7602344</guid>
-      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Talk Python to Me: #565: Tachyon, Python 3.15's Built-in Sampling Profiler - Planet Python</title>
-      <link>https://talkpython.fm/episodes/show/565/tachyon-python-3.15s-built-in-sampling-profiler</link>
-      <description>Do you know what's actually slow in your Python app? Or are you guessing? Until now, profiling Python meant a tracing profiler that made your code 2 to 3 times slower. Or a third-party tool that broke with every new release. Python 3.15 fixes that. It ships Tachyon, a sampling profiler built into the standard library. It attaches to live production apps with almost zero overhead. My guests are Pablo Galindo Salgado, CPython core developer and Steering Council member, and László Kiss Kollár from Bloomberg's Python infrastructure team. Their first prototype ran at two samples a second. Now it does over a million hz. And it lands in Python 3.15 this October.&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Episode sponsors&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;a href='https://talkpython.fm/sentry'&amp;gt;Sentry Error Monitoring, Code talkpython26&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
-&amp;lt;a href='https://talkpython.fm/devopsbook'&amp;gt;Python in Production&amp;lt;/a&amp;gt;&amp;lt;br&amp;gt;
-&amp;lt;a href='https://talkpython.fm/training'&amp;gt;Talk Python Courses&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;h2 class="links-heading mb-4"&amp;gt;Links from the show&amp;lt;/h2&amp;gt;
-&amp;lt;div&amp;gt;&amp;lt;strong&amp;gt;Guests&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;László Kiss Kollár&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.linkedin.com/in/lkollar/?featured_on=talkpython" target="_blank" &amp;gt;linkedin.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Pablo Galindo Salgado&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;3.11&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/388/python-3.11-is-here-and-its-fast" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Memray&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/425/memray-the-endgame-python-memory-profiler" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;PyStack&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/419/debugging-python-in-production-with-pystack" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;profile and cProfile&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://docs.python.org/3/library/profile.html?featured_on=talkpython" target="_blank" &amp;gt;docs.python.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;py-spy&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/benfred/py-spy?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Austin&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/P403n1x87/austin?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;PEP 799&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://peps.python.org/pep-0799/?featured_on=talkpython" target="_blank" &amp;gt;peps.python.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;PEP 768&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://peps.python.org/pep-0768/?featured_on=talkpython" target="_blank" &amp;gt;peps.python.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;PyCon US 2026 talk&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://us.pycon.org/2026/schedule/presentation/31?featured_on=talkpython" target="_blank" &amp;gt;us.pycon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;The docs&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://docs.python.org/3.15/library/profiling.sampling.html?featured_on=talkpython" target="_blank" &amp;gt;docs.python.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Backport to 3.14&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://github.com/pythonbackport/python-profiling?featured_on=talkpython" target="_blank" &amp;gt;github.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Watch this episode on YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://www.youtube.com/watch?v=yZdfOf8kQo4" target="_blank" &amp;gt;youtube.com&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Episode #565 deep-dive&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/show/565/tachyon-python-3.15s-built-in-sampling-profiler#takeaways-anchor" target="_blank" &amp;gt;talkpython.fm/565&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Episode transcripts&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/episodes/transcript/565/tachyon-python-3.15s-built-in-sampling-profiler" target="_blank" &amp;gt;talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Theme Song: Developer Rap&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;🥁 Served in a Flask 🎸&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/flasksong" target="_blank" &amp;gt;talkpython.fm/flasksong&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;---==  Don't be a stranger  ==---&amp;lt;/strong&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;YouTube&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://talkpython.fm/youtube" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-youtube"&amp;gt;&amp;lt;/i&amp;gt; youtube.com/@talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/talkpython.fm" target="_blank" &amp;gt;@talkpython.fm&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @talkpython@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @talkpython&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael on Bluesky&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://bsky.app/profile/mkennedy.codes?featured_on=talkpython" target="_blank" &amp;gt;@mkennedy.codes&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael on Mastodon&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://fosstodon.org/web/@mkennedy" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-mastodon"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy@fosstodon.org&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;
-&amp;lt;strong&amp;gt;Michael on X.com&amp;lt;/strong&amp;gt;: &amp;lt;a href="https://x.com/mkennedy?featured_on=talkpython" target="_blank" &amp;gt;&amp;lt;i class="fa-brands fa-twitter"&amp;gt;&amp;lt;/i&amp;gt; @mkennedy&amp;lt;/a&amp;gt;&amp;lt;br/&amp;gt;&amp;lt;/div&amp;gt;</description>
-      <guid isPermaLink="false">c1b4adf99500dcd80827099ea4e23529a33f769974ab5a1b97f4cd1e1a3ee1c8</guid>
-      <pubDate>Fri, 02 Oct 2026 00:09:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

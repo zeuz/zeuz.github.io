@@ -5,7 +5,83 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 14:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:01:05 +0000</lastBuildDate>
+    <item>
+      <title>A Flying Whale, Some Strings Attached - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="600" src="https://hackaday.com/wp-content/uploads/2026/12/painted-whale.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created &lt;a href="https://uzupan.com/projects/flying-whale/" target="_blank"&gt;a slick, sinuous cetacean&lt;/a&gt; 3.5 meters long. It&amp;#8217;s mostly built from hand-cut cardboard and hot glue, with the whole thing weighing in at 6.5 kilograms. Painted up, it looks truly impressive, combining the fluid motion of &lt;a href="https://hackaday.com/2022/04/19/2022-sci-fi-contest-the-animatronic-baby-yoda-youve-always-wanted/"&gt;more complex&lt;/a&gt; automata with the elegance of &lt;a href="https://hackaday.com/2026/12/19/your-first-animatronics/"&gt;simple design&lt;/a&gt;. As with most big projects, it took one or two goes to get right.&lt;/p&gt;
+&lt;p&gt;[uzupan] uses Illustrator for his design work, creating paper PDF templates for the manual cutting, and vector files for LightBurn. The whale&amp;#8217;s body was glued together from zillions of slices of cardboard, then cut freehand into three articulated sections which move on laser-cut plywood hinges. The body segments, fins, and tail attach with sliding joints, allowing the leviathan to be broken down into six convenient chunks for transport.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1459624"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;The whale hangs from a wooden frame on fishing lines, in effect a giant puppet, with the lines being hauled in and let out to get the swimming motion. The initial mechanism evolved through a series of plywood gear trains with a little help from &lt;a href="https://geargenerator.com/" target="_blank"&gt;Gear Generator&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1459719 alignright" height="300" src="https://hackaday.com/wp-content/uploads/2026/12/archive-whale-gear-full-rig.webp?w=400" width="400" /&gt;&lt;/p&gt;
+&lt;p&gt;These jammed frequently under load though, despite [uzupan] trying several variations. None had the torque to move all the articulated sections, so a last-minute desperate hack reduced the number of segments being driven, and the whale swam lazily over a party in &lt;a href="https://en.wikipedia.org/wiki/Ljubljana" target="_blank"&gt;Ljubljana&lt;/a&gt; for four hours.&lt;/p&gt;
+&lt;p&gt;Determined to get that whale right, [uzupan] bought himself a 3D printer to fabricate a multi-part worm-driven gear of impressive proportions with more than enough torque to manipulate all six lines of the upgraded pulley system.&lt;/p&gt;
+&lt;p&gt;But one final touch was needed before the fully-functional whale was ready for its debut high over the &lt;a href="https://flowsfestival.com/past-flows/2026/" target="_blank"&gt;Flows Festival&lt;/a&gt; stage: covering the underside in 4,000 one centimetre square disco mirror tiles. The weight caused the whale to dive a bit, but an extra rope adjusted the trim and the whale raved on for five days.&lt;/p&gt;
+&lt;p&gt;The whale continues to be well cared for and will be released into wild parties.&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">ffab9bcb8b577122e4f963c7c5eaebd8ddb508050409ce49270dd3f3e6b627eb</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Crashing the Bird Feeder Party - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/</link>
+      <description>&lt;div&gt;&lt;img alt="Left side: A 3D printed bird feeder with a camera. Right side: Camera view of a little bird with a box super-imposed on it, showing the computer detected it as a bird." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/birdfeeder.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the &lt;a href="https://schaltzuhause.de/vogelhaus-mit-kamera-selbst-bauen" rel="noopener" target="_blank"&gt;bird visitors to his house&lt;/a&gt; (&lt;a href="https://schaltzuhause-de.translate.goog/vogelhaus-mit-kamera-selbst-bauen?_x_tr_sl=auto&amp;amp;_x_tr_tl=en&amp;amp;_x_tr_hl=en&amp;amp;_x_tr_pto=wapp" rel="noopener" target="_blank"&gt;translated&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;He adapted a 3D printed &lt;a href="https://www.printables.com/model/519209-birdbrain-smart-bird-feeder-diy-bird-buddy" rel="noopener" target="_blank"&gt;smart bird feeder&lt;/a&gt;, and updated it with improved ergonomics for bird perching. A Raspberry Pi 4 with an IMX477 IR-cut camera is housed inside. While we’ve seen some &lt;a href="https://hackaday.com/2022/01/05/building-a-wifi-enabled-bird-box-on-the-cheap/" rel="noopener" target="_blank"&gt;clever ways to seal a camera&lt;/a&gt; before, [Georg] ran into the opportunity to have a fortuitous software improvement when the camera fell out of place, now alerting if there’s a black frame.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Camera view from a bird feeder detecting a bird" class="wp-image-1459699 alignright" height="253" src="https://hackaday.com/wp-content/uploads/2026/12/birdbrain-frigate-haussperling.jpg?w=400" width="275" /&gt;The first step is recognizing there is a bird with Frigate. The baton is then passed via MQTT to &amp;#8220;&lt;a href="https://github.com/Jellman86/YetAnother-WhosAtMyFeeder/tree/main" rel="noopener" target="_blank"&gt;Yet Another Who’s At My Feeder&lt;/a&gt;&amp;#8221; to determine what type of bird it is, using a model trained on &lt;a href="https://github.com/visipedia/inat_comp/tree/master/2021" rel="noopener" target="_blank"&gt;species from iNaturalist&lt;/a&gt;. The tricky part was the balancing act for choosing the confidence threshold: too low leads to misidentifications, and too high leads to non-identifications. Audio from a separate source is fed in to the &lt;a href="https://birdnet.cornell.edu/" rel="noopener" target="_blank"&gt;BirdNET-GO model&lt;/a&gt; to also detect birds from their calls.&lt;/p&gt;
+&lt;p&gt;The results have been impressive! Since Spring 2026 the bird feeder has identified 155 species from sound, detecting 4500 calls from a Tawny owl (which he didn’t know lived nearby), and also detecting rare visits &amp;#8211; such as an &lt;a href="https://en.wikipedia.org/wiki/Egyptian_goose" rel="noopener" target="_blank"&gt;Egyptian goose&lt;/a&gt;! At one point, a flock of sparrows descended and crashed the system as it exceeded its memory limit.&lt;/p&gt;
+&lt;p&gt;If you follow [Georg]&amp;#8217;s example and throw your own bird feeder party, you could &lt;a href="https://hackaday.com/2026/08/08/track-bird-visitors-with-a-raspberry-pi-and-a-usb-mic/" rel="noopener" target="_blank"&gt;fashion your walls with bird art&lt;/a&gt; based on the findings!&lt;/p&gt;</description>
+      <guid isPermaLink="false">57e8e669d3d756af5c7aedaddf103e78e6544eebe75904a4d12ba462b9e0bb13</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Writing to MiniDiscs From Your Browser in 2026 - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/</link>
+      <description>&lt;div&gt;&lt;img alt="MiniDisc player and random minidiscs" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn&amp;#8217;t stop producing new media until February of 2025. But the format still enjoys a sizable following, and that means there&amp;#8217;s still a need for getting music onto this rewritable magneto-optical media. This is where &lt;a href="https://www.minidisc.wiki/guides/webminidisc/start" target="_blank"&gt;WebMD Pro&lt;/a&gt; comes in.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1459639" style="width: 400px;"&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png"&gt;&lt;img alt="View of the WebMD Pro interface" class="wp-image-1459639 size-medium" height="285" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-151403.png?w=400" width="400" /&gt;&lt;/a&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1459639"&gt;WebMD Pro UI&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;As the minidisc.wiki describes, &amp;#8220;&lt;em&gt;Web MiniDisc Pro is a web app that can copy (almost) any audio file onto a Sony MiniDisc using the NetMD USB protocol.&lt;/em&gt;&amp;#8221; The assumes the device you are connecting to is NetMD compatible of course. You will also need a Mini USB cable from your drawer of tangled USB cables to connect between your computer and the MiniDisc recorder.&lt;/p&gt;
+&lt;p&gt;From there it is just some clicking and waiting while the files get converted and written to the MiniDisc. There is even an option to automatically name the files based on the ID3 tags of the source audio files.&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://www.minidisc.wiki/" target="_blank"&gt;MiniDisc Wiki&lt;/a&gt; is a great resource for troubleshooting any issues you have with WMDPro to learning about the many different MiniDisc devices that exist. We truly enjoyed the long lost experience of carefully curating a playlist due to being limited on how much music could be stored on a single disc.&lt;/p&gt;
+&lt;p&gt;Of course, writing new tracks to MiniDisc only makes sense if you&amp;#8217;ve got a way play them back. Fortunately, the community has been &lt;a href="https://hackaday.com/2023/01/29/wireless-minidisc-walkman-has-bluetooth-inside/"&gt;working on ways to keep the old players going in the modern era&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">3aae5e3fd0b07e83cb3833003c03057f629f99478e06432ba1d70fc45cf79412</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chemical Identification by ATR-FTIR - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/spec.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[The Signal Path] showcases an unassuming &lt;a href="https://www.youtube.com/watch?v=L3_jJGdtM-4" target="_blank"&gt;device&lt;/a&gt; that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn&amp;#8217;t inexpensive, but these devices may be as close to a tricorder as you&amp;#8217;ll get in the near future. You can watch the video below.&lt;/p&gt;
+&lt;p&gt;Before he gets to the main device, he shows an Agilent device that even looks through apparently opaque containers using a form of Raman spectrometry. Raman used to be a lab trick, but the advent of simple lasers and optical spectrum analyzers has made it much more accessible.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1459562"&gt;&lt;/span&gt;FTIR, though, is a bit more complex. It requires a variable infrared source and moving parts, along with complex optical components, one of which is made from diamond. The video explains how it all works.&lt;/p&gt;
+&lt;p&gt;The measurements start around 16:30. The meter runs Linux, so he could install VNC and operate the device remotely, which is better than trying to point a camera at it. Some things are more detectable by Raman, and others by ATR-FTIR. In the video, Raman easily detected some ibuprofen but failed to detect copper sulfate. The IR analysis picked that up with no trouble. On the other hand, IR failed on another sample that Raman quickly identified as sulfur.&lt;/p&gt;
+&lt;p&gt;Realistically, you&amp;#8217;re unlikely to find either of these under your tree this holiday season. They are worth a fortune, and even a used unit on eBay may go for $20,000 or so. Still, you can dream. Or build some of it &lt;a href="https://hackaday.com/2026/07/05/2026-frikkin-lasers-challenge-a-3d-printed-raman-spectrometer/"&gt;yourself&lt;/a&gt;. An ATR-FTIR might be a little out of reach, but you can &lt;a href="https://hackaday.com/2015/04/22/a-diy-fourier-transform-spectrometer/"&gt;still get close&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">7b852d78a4614c2033f66ae7677f9d59d9edd94881ee4ddc51faa21b223decde</guid>
+      <pubDate>Wed, 23 Dec 2026 03:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="602" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20261211_231017485.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Tomy Tutor was an interesting home computer from the early 1980s, being one of the few to feature a Texas Instruments MPU. Similar to the TMS9900-based TI-99/4A it features the closely related 16-bit TMS9995 and inherits the same system architecture with most system memory being accessed via the TMS9918 graphics IC. While Tomy had hoped to release many accessories for it, most of them ultimately never saw the light of day, or a release outside of Japan.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1459514 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/PXL_20260420_2108586212_thumb.jpg?w=400" width="400" /&gt;&lt;/p&gt;
+&lt;p&gt;This left the Tomy Tutor as just another disappointing home computer in the eyes of many North-American users, but [Cameron Kaiser] tries to prove in a recent blog post that it really wasn&amp;#8217;t such a bad system &lt;a href="https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html" target="_blank"&gt;by hacking in a bit-banged serial port&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Taking the cassette interface as the starting point, the Tutor Transfer system was implemented by hijacking said cassette interface, mixing in the decrementer peripheral&amp;#8217;s interrupt line with assembly code.&lt;/p&gt;
+&lt;p&gt;Add in a copious amount of reverse-engineering, Tomy Tutor archaeology using original paper schematics, an incorrect MAME implementation and the unceremonious chopping up of the case of a Tutor to fit a custom cartridge and you got all the ingredients for a classical hacking journey.&lt;/p&gt;</description>
+      <guid isPermaLink="false">cdc32a6b388784de903c389154c2473cd3054847bfab05e3bb44b2ecdeca7303</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>I Cast A Very Small Lightning Bolt - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/</link>
+      <description>&lt;div&gt;&lt;img alt="Medieval appearance control panel, 5 digital displays, 4 knobs and a button marked &amp;quot;ROLL&amp;quot;" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Receiving a zap at some point goes with the hacker territory. For most of us, this is unintentional (to each their own), but it takes the twisty mind of a Dungeon Master (DM), like [gearscodeandfire], to deliberately &lt;a href="https://gearscodeandfire.com/builds/empathy-box-2000/" target="_blank"&gt;apply shocks at random&lt;/a&gt; as dictated by virtual dice. A thrilling game for up to four people: strap these electrodes onto your arm; it&amp;#8217;ll be fun.&lt;/p&gt;
+&lt;p&gt;We usually see this done in a &lt;em&gt;relatively&lt;/em&gt; safe way using &lt;a href="https://hackaday.com/2026/08/23/bluetooth-shock-collar-keeps-wearer-on-task/"&gt;commercial shock or TENS modules&lt;/a&gt;, but [gearscodeandfire] has rolled his own, hiding a couple of 18650 cells and an XL6019 boost converter per player in The Empathy Box 2000&amp;#8217;s intimidating, medieval-themed case to provide a stimulating 50 V at 82 mA.&lt;/p&gt;
+&lt;p&gt;Made as a tasteful Secret Santa gift, the contrivance sports an array of knobs, dials, and assorted frobnications that fit right in with a Dungeons and Dragons scenario. The damage a player normally receives in a game is determined by the DM with a rulebook, accompanied by the throw of dice. The number of rolls and size of dice (D6, D10, etc.) are set on the Empathy Box. The &amp;#8220;ROLL&amp;#8221; button is pushed, and the result is sent via ESP-NOW to a bunch of custom ESP32 boards, determining how many joules are dumped into which unlucky participant.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1458989" style="width: 400px;"&gt;&lt;img alt="Rough schematic showing how to electrocute an arm" class="size-medium wp-image-1458989" height="225" src="https://hackaday.com/wp-content/uploads/2026/12/ebox-crew-circuit.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1458989"&gt;How to deliver an asymmetric biphasic zap&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;You&amp;#8217;re not getting off with anything as simple as a brief pulse, though. For reasons of fairness, a current sink measures the current going through you, ensuring that a trembling, sweaty participant gets the same energy dump as a dry, inexperienced participant. In an attempt to prevent players &lt;a href="https://hackaday.com/2021/11/26/the-unofficial-guide-to-avoiding-electrocution/"&gt;getting crisped&lt;/a&gt;, the current passes through two 4.7μF capacitors. However, the victim is still in the circuit when the capacitor relaxes for the return pulse, thus receiving a parting blow.&lt;/p&gt;
+&lt;p&gt;We note that putting yourself in a circuit is not something to be done without serious consideration of your life choices, particularly if you want more choices later. But for those brave enough to do battle with dragons, the files for the custom boards, firmware, enclosure, and so forth are &lt;a href="https://github.com/dan-gearscodeandfire/empathy-box-2000" target="_blank"&gt;up on GitHub&lt;/a&gt; under an MIT license.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1458970"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">7fbd382b2065030f28561f2e412a0bcb6c27e17009d32af5194e643d1d25c4d5</guid>
+      <pubDate>Tue, 22 Dec 2026 19:30:47 +0000</pubDate>
+    </item>
     <item>
       <title>Making a 100 year old Airplane with 21st Century Technology - Hack a Day</title>
       <link>https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/</link>
@@ -62,6 +138,193 @@
 &lt;p&gt;Thanks to [F Levi Danzer] for the tip!&lt;/p&gt;</description>
       <guid isPermaLink="false">348bacc5b35d0aa3920f3074f4a6d8209ead0db2e3a997e1644987430cb5a603</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - the albuquerque air defense sector - computers are bad</title>
+      <link>https://computer.rip/2026-12-22-advent-22.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Readers will, by this point, be well aware that I am fascinated by air defense.
+Cold War air defense programs produced a lot of the technical innovations that
+are important to modern computing, as is clearly exemplified by SAGE. It's also
+interesting, though, to consider the ways that SAGE failed. Like all Cold War
+programs, the 1960s air defense program existed in a constant tension between
+military pressure to do more (&amp;quot;we cannot allow a missile gap&amp;quot;) and political
+sensitivities around funding and the militarization of the nation. Most major
+programs were canceled before achieving full capability, even the ones that we
+consider quite successful.&lt;/p&gt;
+&lt;p&gt;My own Albuquerque provides a microcosm of the story of SAGE's late failure.&lt;/p&gt;
+&lt;p&gt;SAGE went into service in the late 1950s, an integrated network of computers
+that integrated radar data from air defense radar stations across the country,
+presented it to controllers, and calculated intercept courses for both fighter
+units and missiles. As I've &lt;a href="https://computer.rip/2026-01-17-air-traffic-control-9020.html"&gt;previously mentioned&lt;/a&gt;,
+despite a common misconception SAGE was not an air traffic control (ATC) system
+and lacked many of the capabilities that ATC required. SAGE was strictly an
+air defense system, and its main role was in accelerating the pipeline from
+aircraft detection to interception by fighters or, later, nuclear-armed BOMARC
+and NIKE missiles. SAGE came about because the United States is very large, so
+even with the relatively slow bombers of the '50s some kind of automation was
+seen as a requirement to feasibly intercept a major attack. Before SAGE,
+intercepts were planned and guided manually.&lt;/p&gt;
+&lt;p&gt;Albuquerque gained its first air defense center when the 636th Aircraft Control
+and Warning Squadron was relocated from the Half Moon Bay Air Defense Control
+Center, in California, to Albuquerque. They set up on Kirtland Air Force Base in
+the latter half of 1948—as we have discussed, air defense in this period was
+very slapdash and the story of the 636th reflects this. They initially worked
+out of a temporary facility on the base while plans were drawn up to build a
+permanent Albuquerque ADCC at &amp;quot;the northern edge of the ridge along the summit
+of Sandia Mountain.&amp;quot;&lt;/p&gt;
+&lt;p&gt;That never happened, but one can assume that if it had, the
+resulting facility would have been similar to other western ADCC radar
+facilities, including the later West Mesa Air Force Station. The Air Force would
+have built housing, recreational facilities, a mess hall, the whole nine yards
+up on the mountain. The problem was that apparently extensive aerial surveys
+couldn't find a suitable location in the Sandias, leading to consideration of
+other locations further from Albuquerque (like Truchas) that would have posed
+construction problems. Studies of the options delayed construction indefinitely.
+Instead, the 636th sort of bummed around, using a second-hand radar system that
+they operated out of various hangars and a former radio direction finding tower.&lt;/p&gt;
+&lt;p&gt;Apparently giving in to the de facto residence of the AADC on base, a permanent
+building went up for a radar scope room in 1949. Shortly after, the Albuquerque
+unit was reorganized as the more permanent 690th AC&amp;amp;WS. Two additional AC&amp;amp;WS
+units were attached, operating radar stations at various locations like Moriarty
+and Tierra Amarillo, while a permanent radar site was added at Kirtland. These
+were all built to the 1950 &amp;quot;Lashup&amp;quot; standard, a system of radar sites that was
+quickly built as a stopgap while more complete air defense plans were locked up
+in funding debates.&lt;/p&gt;
+&lt;p&gt;In 1951, the new Air Force organized the 34th Air Division under the Western Air
+Defense Force. This division was responsible for air defense operations in
+Arizona, New Mexico, Utah, Colorado, and parts of Nevada and Texas. Kirtland Air
+Force Base, in Albuquerque, was the unit's headquarters station as it was
+transferred, with SAC reorganizations, to the Central Air Defense Command.&lt;/p&gt;
+&lt;p&gt;The 34th operated Manual Air-Defense Control Center P-41, the physical building
+in which reports were received from radar stations and correlated to track
+targets. Air defense controllers then identified detected aircraft and, when in
+doubt, dispatched fighters for ground-controlled intercept. This form of ground
+control was decidedly less space-age than SAGE, but if anything more
+picturesque: the manual control center relied on wall maps and grease pens,
+plotting tables and charts, and the skill of its staff with a circular slide
+rule generally called a &amp;quot;whiz wheel&amp;quot; &lt;sup class="footnote-ref" id="fnref-1"&gt;&lt;a href="#fn-1"&gt;1&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;The Albuquerque Air-Defense Control Center was located on base almost directly
+south of Truman gate. The area bounded by Grace Ave and San Mateo Blvd W-E, and
+by Aberdeen Dr and Randolph Ave N-S, was at that time a sort of installation
+within an installation. It had its own guard gate where personnel and visitors
+checked in, and a wide driveway and parking lot lead to the ADCC building
+itself. I do not think that any photos of the original building interior
+survive (there was a great deal of security sensitivity that limited the number
+of photos that ever would have existed). It was probably set up similarly to
+other manual ADCCs of that era: a main operations room spanned the full height
+of the building, with a front wall covered in maps and charts that airmen with
+stepladders and markers kept up to date. Air defense controllers worked the
+floor of this room, at plotting tables and later radar scopes, while the brass
+worked from offices behind that had glass windows, curved to limit glare,
+overlooking the operations room.&lt;/p&gt;
+&lt;p&gt;On the first day of 1960, Albuquerque joined the new revolution in air defense,
+or at least tried: the 34th Air Division (Defense) was replaced by the 33rd Air
+Division (SAGE) as Albuquerque was scheduled for installation of a SAGE
+block house that would replace the manual ADCC with an automatic one. This was a
+delicate time for SAGE: the major wave of SAGE sites happened in the late 1950s,
+covering the Air Defense Command's top priorities. By 1960, technology had
+advanced so rapidly that the AN/FSQ-7 SAGE computer was showing its age (even if
+that age was only a few years) and the Air Force was losing appetite for
+installing more of the large, expensive, maintenance-intensive machines.&lt;/p&gt;
+&lt;p&gt;Besides, something new was on the way: the Air Force was a couple of years into
+planning &amp;quot;Improved SAGE,&amp;quot; a major improvement to SAGE that added an air traffic
+control capability for the FAA, relocated the primary Air Defense Control
+Centers to heavily fortified underground &amp;quot;Super Combat Centers,&amp;quot; and replaced
+the AN/FSQ-7 with the much more advanced AN/FSQ-32. Among other enhancements,
+the FSQ-32 was transistorized, which made the machines smaller, cheaper, and
+perhaps most importantly, radically reduced the cooling requirements.&lt;/p&gt;
+&lt;p&gt;Readers, at least those who read closely enough, might remember what came of
+Improved SAGE: just about nothing. Components of the new SAGE were being
+canceled just about as fast as they were planned, victims of a congress that
+was getting tired of the military's spectacular budget requests. Canadian Forces
+Base North Bay is the only SCC to have been built (Cheyenne Mountain, while of a
+similar plan and vintage, was already in the works prior to the Improved SAGE
+plans), and even North Bay never really operated as a SCC because key parts of
+the SCC plan—including the AN/FSQ-32 computer—were canceled before construction
+was completed in 1963. Few parts of Improved SAGE were implemented, and the
+SAGE system that remained in service until the 1980s was mostly the original
+1955 design.&lt;/p&gt;
+&lt;p&gt;But where does that leave Albuquerque? Despite the nuclear installations,
+Albuquerque was never important enough to be slated for an SCC. Those would be
+at ADC/NORAD's primary and secondary centers, Cheyenne Mountain and perhaps
+somewhere in the national capital region (this ties into the &amp;quot;Deep Underground
+Command Center&amp;quot; or DUCC, another Cold War project that was never funded).
+Albuquerque was always going to have an above-ground ADCC like other SAGE
+block houses, but given that Albuquerque was one of the very last air defense
+sectors slated for SAGE installation, it only made sense that it receive the
+newer, faster, more compact AN/FSQ-32 computer.&lt;/p&gt;
+&lt;p&gt;Yes, the one that was canceled. As it happened, Albuquerque had a SAGE division
+for not quite one year. The 33rd Air Division (SAGE) was stood up on January 1
+1960, and inactivated on November 1, 1960. By that point, budget issues and the
+cancellation of the FSQ-32 made it clear that an Albuquerque SAGE direction
+center would probably never happen.&lt;/p&gt;
+&lt;p&gt;Besides, the military context had changed: SAGE sites were much more efficient
+and air defense sectors could be larger. Besides, ADC was turning its attention
+towards ballistic missiles and missile interception plans, which would
+practically require more centralized control by larger computer systems. For all
+of these reasons, the Air Defense Command simply withdrew from Albuquerque. The
+Albuquerque Air Defense Sector was merged into Oklahoma City sector, the
+air defense controllers relocating to Oklahoma City Air Force Station, similarly
+a holdover manual center. The fighter squadron Albuquerque had directed moved to
+Walker Air Force Base, in Roswell. And that's the end of the story of air
+defense in New Mexico, minus some minor stories like the installation of a
+couple of NIKE sites around Roswell to defend both Walker AFB and the Atlas
+missile silos it supported.&lt;/p&gt;
+&lt;p&gt;Today, the old Albuquerque ADCC is still present on Kirtland Air Force Base,
+designated Building 909. Additions and annexes have changed the context quite a
+bit, but the building itself remains mostly as it was in 1959, at least on the
+exterior. The whole complex is used by the Air Force Research Laboratory, a
+descendant of the Phillips Laboratory with its nuclear weapons effects and
+directed energy missions. I don't know what they use it for, although storage is
+a compelling possibility. It's a nondescript tan building that many base workers
+drive by every day, but few would know its history—one that is interesting in no
+small part because it is so brief.&lt;/p&gt;
+&lt;p&gt;Local readers might wonder how Albuquerque has so little air defense history
+when it has such a prominent position in air traffic control today. The
+Albuquerque Air Route Traffic Control Center (ARTCC) handles en-route control
+for much the same region as the original Air Defense Sector—not coincidentally,
+as the modern ATC sectors are still loosely derived from the 1950s Air Defense
+program because of the decade-long premise that the two would be integrated.
+But the FAA went a different direction as times changed: instead of
+consolidating Albuquerque into Oklahoma City, it was kept as a separate sector,
+one that only became more important as Phoenix developed into one of the
+nation's busiest commercial airports.&lt;/p&gt;
+&lt;p&gt;The FAA initially operated the &amp;quot;ZAB&amp;quot; Albuquerque Flight Information Region from
+the old passenger terminal building at the Sunport. Of course, when the ARTCC
+first opened in 1942, it was still the &lt;em&gt;new&lt;/em&gt; passenger terminal building. The
+collapse of plans to integrate FAA and Air Force operations had similarly
+stagnated FAA planning during the late '50s and caused a scramble to catch up in
+the early '60s, so a similar timeline emerges: in 1961, shortly after the
+closure of the Albuquerque ADCC, the FAA commissioned a new ARTCC building.
+It opened in 1963, and still operates today from the same location, at the
+intersection of Paseo del Norte and Louisiana Blvd.&lt;/p&gt;
+&lt;p&gt;The ARTCC receives radar data from several sites originally built for the ADCC,
+including West Mesa, El Paso, and Humboldt Mountain. West Mesa Air Force
+Station, the only ADC Air Force Station built in the Albuquerque area, still
+includes a Joint Surveillance System radar. Most of the former Station though,
+the housing area, was sold to a private developer in 1979. It was platted and
+sold to private owners as the subdivision of &amp;quot;Lost Horizon,&amp;quot; a dramatic name
+that I think is attributable to the novel and later film, which had received a
+popular remake in 1973. Now it's just one-loop-road neighborhood, way on the
+West Mesa, next to a radar. In some fifty years it has gained few new neighbors,
+just the Facebook-2 and Facebook-3 solar facilities built to help offset power
+consumption by Meta's Los Lunas data centers.&lt;/p&gt;
+&lt;div class="footnotes"&gt;
+&lt;ol&gt;
+&lt;li id="fn-1"&gt;
+&lt;p&gt;Because of the Air Force and Army's extensive use of circular slide rules
+for field calculations, the term &amp;quot;Whiz Wheel&amp;quot; is still commonly applied to all
+kinds of circular slide rules used in both aviation and weapons. Here I am
+specifically referring to the Felsenthal-made CPU-73A/P &amp;quot;Computer, Attack&amp;quot;
+which simplified the calculation of intercept courses given air speed, wind,
+turn rates, and other factors you had to consider when vectoring an aircraft.&lt;a class="footnote" href="#fnref-1"&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">65f0559205ddbeb7781249c116cb68457f5f5ce0636c6ceeffbc03966b136d25</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>3D Printing the FDM Version of Wax Audio Cylinders - Hack a Day</title>
@@ -5017,79 +5280,6 @@ unfortunately be a mix of both conventions.&lt;a class="footnote" href="#fnref-1
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">eaa64e7e91509191aaf3649fc27cbebe764afa8da98370af43e5194c88b629ba</guid>
       <pubDate>Sat, 21 Nov 2026 12:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>HDMI to CSI For Anyone - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/21/hdmi-to-csi-for-anyone/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/hdmi-csi-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Digitizing an HDMI source should in theory be straightforward, but the interfaces on offer are often disappointing. But happily there&amp;#8217;s another way, which is to transform the HDMI into CSI as found on the camera interface for many systems-on-chip. More than one manufacturer makes silicon to do this, and the &lt;a href="https://github.com/WarpKVM/rk628-bridge-boards" target="_blank"&gt;[WarpKVM] folks have released one using a part from Rockchip&lt;/a&gt;. In fact, given that different SBCs have varying connectors, they&amp;#8217;ve released three versions of the same board, all under the CERN OHL.&lt;/p&gt;
-&lt;p&gt;The three boards are tailored for the Luckfox Aura, Raspberry Pi 4 and CM4, and Firefly ROC-RK3576-PC, with versions having 1 lane and 2 lane. It supports 4K at 30 FPS and 1080p at 120 FPS, which should satisfy most people. There are also software configurations for the boards, which instills confidence. Though they were designed for use in a KVM environment, we can see that they could find plenty of application for anyone who wants to work with digital video.&lt;/p&gt;
-&lt;p&gt;This isn&amp;#8217;t the first time we&amp;#8217;ve seen an HDMI-to-CSI setup, &lt;a href="https://hackaday.com/2026/07/03/this-kvm-runs-a-p4-instead-of-a-pi/"&gt;this one used an ESP32-P4&lt;/a&gt;. The P4&amp;#8217;s interface is intentionally electrically the same as the Raspberry Pi, so anyone wanting to run one of these boards with a P4 might find the drivers for that project to be of use.&lt;/p&gt;</description>
-      <guid isPermaLink="false">6b65e51dbc23f787cdf30d61485220191c51fd1b8f697475ba3d90a9b325d64a</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Printable Homelab Racks You Can Design In A Browser - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/20/printable-homelab-racks-you-can-design-in-a-browser/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-19-231530-e1795090603933.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;If you&amp;#8217;re whipping up a homelab, you might find that you&amp;#8217;ve got a mess of little machines and cables all over your desk or other working area. If you&amp;#8217;re wanting to get all that organized and tidied away, a rack solution might be just what you&amp;#8217;re looking for.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://printableracks.com/" target="_blank"&gt;Printable Racks&lt;/a&gt; aims to provide a simple, accessible solution for just this situation. If you want to whip up a 10-inch rack for your homelab, you start by picking a frame from a range of printable or ready-made designs. Then you can drop in a variety of gear from the catalog of 700 parts, and use the browser-based tool to check for fit issues between all your different gear. You can even import your own parts if what you&amp;#8217;re planning to use isn&amp;#8217;t already in the catalog.&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s not a do-everything tool; it only really allows you to check for basic physical fit between different components. Leaving room for cables is really up to you, as well as factors like airflow and such. But it&amp;#8217;s still plenty useful when it comes to whipping up a tidy housing solution for all your little bits of gear.&lt;/p&gt;
-&lt;p&gt;Homelabbing is a fun hobby. We particularly love to see fun examples &lt;a href="https://hackaday.com/2026/07/05/homelab-gets-linksys-themed-aesthetic/"&gt;built in weird and wonderful ways.&lt;/a&gt; Send your very best &lt;a href="http://hackaday.com/submit-a-tip"&gt;to the tipsline&lt;/a&gt;, won&amp;#8217;t you?&lt;/p&gt;</description>
-      <guid isPermaLink="false">40d3fd2fc0b4a12c3d542d107b1492f959ced4c683014aa150e9d3d1ee4cac1a</guid>
-      <pubDate>Sat, 21 Nov 2026 06:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Improving Aluminium Anodes for Lithium Batteries With Manganese - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/20/improving-aluminium-anodes-for-lithium-batteries-with-magnesium/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="550" src="https://hackaday.com/wp-content/uploads/2026/11/43246_2026_1377_Fig1_HTML.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Generally lithium-ion cells feature graphite anodes, but their chemical stability comes with the trade-off of poor capacity. Metal alloy anodes such as aluminium, silver and magnesium provide many advantages here, especially in terms of much higher capacity and higher charge/discharge rates. the formation of an Li&lt;sub&gt;n&lt;/sub&gt;M (lithium-metal) compound does however pose durability challenges due to volumetric expansion. This is a problem that [Yuki Nakata] et al. &lt;a href="https://www.nature.com/articles/s43246-026-01377-6" target="_blank"&gt;in an article&lt;/a&gt; in &lt;em&gt;Communications Materials &lt;/em&gt;claim to have addressed for aluminium anodes.&lt;/p&gt;
-&lt;p&gt;A good overview of the advantages and challenges of various anode materials can be found in &lt;a href="https://www.mdpi.com/2079-6412/16/8/912" target="_blank"&gt;this 2026 overview article&lt;/a&gt; by [Serban] et al. in &lt;em&gt;Coatings&lt;/em&gt;. In the research by [Nakata] et al. the issues with base aluminium (Al) foil anode material are further expanded upon, along with the benefits of alloying Al with manganese (Mn).&lt;/p&gt;
-&lt;p&gt;The central problem with Al anodes is the phenomenon of Li remaining trapped in the anode below a Li-depleted Al surface, forcing delithiation through crack and pore formation in the Al. By alloying the Al with Mn the formation of these Li-depleted regions, as well as mitigating other potentially destructive mechanisms.&lt;/p&gt;
-&lt;p&gt;Although not a perfect solution, with surface degradation still clear after dozens of cycles, the authors reckon that surface coatings could address the stress from volumetric changes, potentially clearing the way for Al-Mn anode-based Li-ion cells.&lt;/p&gt;</description>
-      <guid isPermaLink="false">2450becf03fbc7f475bec30d57d32f9530b52b16c75f33caf4679db9aae0ce11</guid>
-      <pubDate>Sat, 21 Nov 2026 03:00:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Old FireWire Audio Interface Gets USB C Upgrade - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/20/old-firewire-audio-interface-gets-usb-c-upgrade/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/11/fuegocable_presonus_fsp_finishing_01-d158c-3264-e1795088226682.webp?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[bonsembiante] had a PreSonus Firestudio Project on hand. It&amp;#8217;s a very capable audio interface with 8 inputs and 8 outputs, along with MIDI to boot. However, it&amp;#8217;s got one problem—it runs on FireWire. To bring it into modernity, &lt;a href="https://fuegocable.org/docs/modding-guides/presonus/firestudio-project/" target="_blank"&gt;the device would need an upgrade to USB operation&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;This would be no mean feat. [bonsembiante] decided to remove the original FireWire controller hardware entirely, replacing it with an XMOS-based USB audio setup while reusing the existing audio circuitry in the interface. The trick was figuring out where all the digital audio signals were on the original board, and wiring them into the XMOS board with an interleaved ground-signal pattern with equal length conductors to avoid issues with interference and jitter. With the modern XMOS board hacked into the older hardware, all that was then required were the right drivers to get modern machines accessing all 8 ins and outs via a USB C connection. Files are &lt;a href="https://github.com/fuegocable/xmos-firmware" target="_blank"&gt;on Github&lt;/a&gt; for the curious.&lt;/p&gt;
-&lt;p&gt;The hope is to turn this into a broader project that can be used on a range of older FireWire-based audio interfaces. To that end, [bonsembiante] has an explainer page &lt;a href="https://fuegocable.org/docs/what-is-fuegocable/" target="_blank"&gt;on the goals and purpose of the fuegocable effort.&lt;/a&gt; The next interfaces targeted by the project are the Presonus FP10 and Focusrite Saffire.&lt;/p&gt;
-&lt;p&gt;We&amp;#8217;ve featured [bonsembiante&amp;#8217;s] work before, too, &lt;a href="https://hackaday.com/2022/09/08/adsl-router-as-effects-pedal/"&gt;like this ADSL modem repurposed as a guitar effects pedal&lt;/a&gt;. Video after the break.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428940"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">228463043312f416b770a781cfde260547b1cfb7168cb7f8f4388996ef67ec3a</guid>
-      <pubDate>Fri, 20 Nov 2026 21:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Would You Break This Flexible PETG? - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/20/how-would-you-break-this-flexible-petg/</link>
-      <description>&lt;div&gt;&lt;img alt="A test print being struck with a comically large hammer. It did not break." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/G-FLEX-filament.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Polymaker has a new PETG formulation they bill as &amp;#8220;unbreakable&amp;#8221;, sold as G-Flex. Aside from the questionable choice of name, it certainly looks like good stuff in &lt;a href="https://www.youtube.com/watch?v=4k5TMPisGX4" target="_blank"&gt;a recent video review&lt;/a&gt; by [3D Printing Nerd].&lt;/p&gt;
-&lt;p&gt;A little flex can go a long way to increasing durability &amp;#8212; which PETG already has over PLA &amp;#8212; but too much flex and you get into difficulty printing, which apparently this filament doesn&amp;#8217;t have. It&amp;#8217;ll go through a multi-material system like Bambu&amp;#8217;s AMS without trouble, for instance, as [3D Printing Nerd] demonstrates with a multi-color figurine, which he also fails to break. Now, just because it didn&amp;#8217;t get destroyed in one YouTube video doesn&amp;#8217;t mean we&amp;#8217;re willing to swallow the &amp;#8220;unbreakable&amp;#8221; marketing, and to his credit, the [3D Printing Nerd] isn&amp;#8217;t either.&lt;/p&gt;
-&lt;p&gt;One big advantage of this slightly-flexible filament over a comparable TPU is its bridging ability: it bridges like PETG. It prints like PETG, it can even use the same G-code as a PETG print you already prepared. Except it&amp;#8217;s shore 95A hardness, which does put it into the flex category.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://hackaday.com/2026/09/01/petg-the-pla-filament-alternative-that-just-works/"&gt;We&amp;#8217;re big fans of PETG&lt;/a&gt;, and there&amp;#8217;s probably going to be rolls of flexy PETG in Hackaday printers at some point. But for now we leave it to you: how do you propose to break the &amp;#8220;unbreakable&amp;#8221; filament?&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429081"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">649e36777073c61cca84c51458876d006b46c17f275df10ba2fa7eb352ba2104</guid>
-      <pubDate>Fri, 20 Nov 2026 19:30:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hacking The Contra Pocket Player - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/20/hacking-the-contra-pocket-player/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/My-Arcade-Contra-Pocket-Player-Mod_-Custom-Game-Launcher-1-11-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The My Arcade Contra Pocket Player is a fun little handheld that lets you play the arcade versions of &lt;em&gt;Contra&lt;/em&gt; and &lt;em&gt;Super Contra&lt;/em&gt;&amp;#8230; and nothing else. However, &lt;a href="https://trustedsec.com/blog/hacking-the-my-arcade-contra-pocket-player-part-i" target="_blank"&gt;[Rob Simon] put in the work to get the device loading custom games as well.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The work started with the usual—identifying the system-on-chip and supporting hardware, dumping the flash, and just generally mapping out how the device was laced together. From there, &lt;a href="https://trustedsec.com/blog/hacking-the-my-arcade-contra-pocket-player-part-ii" target="_blank"&gt;[Rob] dived into firmware analysis&lt;/a&gt; to figure out how the filesystem was laid out and how it could be re-flashed. It turned out the handheld was basically just feeding ROMs into RetroArch, so it wasn&amp;#8217;t too hard to get it playing different games. Though there are certain limitations based on what support was compiled in. Basically, it can play games compatible with the FBAlpha libretro emulation core. Files are &lt;a href="https://github.com/Kc57/contra-pocket-mod" target="_blank"&gt;on GitHub&lt;/a&gt; for those eager to mod their own units.&lt;/p&gt;
-&lt;p&gt;We love seeing hardware like this hacked to play custom games. We saw similar action with the NES Classic &lt;a href="https://hackaday.com/2017/01/10/how-to-add-more-games-to-the-nes-classic/"&gt;almost a decade ago&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428937"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">f8c5033efbfa6a9494a097df7dca11a95175e62a077c3bd1cd2bcb7ae8575551</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Crashing Microcontrollers Competitively - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/19/crashing-microcontrollers-competitively/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="449" src="https://hackaday.com/wp-content/uploads/2026/11/brett-e1795068033981.webp?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Ani] has produced rather an interesting game. Kacken Open Air (KOA) is a browser-based game, wherein players compete for access to a limited resource—namely, festival toilets. So far, so amusing, but there&amp;#8217;s a neat technical twist. &lt;a href="https://microkacken.de/technik" target="_blank"&gt;You&amp;#8217;re actually competing to crash microcontrollers in the real world&lt;/a&gt; (German, &lt;a href="https://microkacken-de.translate.goog/technik?_x_tr_sl=auto&amp;amp;_x_tr_tl=en&amp;amp;_x_tr_hl=en&amp;amp;_x_tr_pto=wapp" target="_blank"&gt;Google Translate link&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;The way the game works is simple enough. There are more players than there are toilets, so players have to fight over them. This is achieved by knocking on the toilet doors in the game. However, paired to each toilet in the game is a real ESP8266 microcontroller. Each knock from a player adds computational load to the microcontroller. Knock enough, and the microcontroller will slow enough, and the player occupying the toilet will be kicked out. Keep knocking, and eventually the microcontroller will run out of memory, crash, and reboot. In game, this causes the toilet to collapse. The whole setup runs on a cluster of microcontrollers, with an ESP32-P4, a bunch of ESP8266s, a few Raspberry Pi Pico 2s, Arduino Dues, and an STM8 working as a hardware watchdog to make sure everything stays alive when it should.&lt;/p&gt;
-&lt;p&gt;If you want to sample the game, &lt;a href="https://microkacken.de/" target="_blank"&gt;try it out in your browser here.&lt;/a&gt; (German, &lt;a href="https://microkacken-de.translate.goog/?_x_tr_sl=auto&amp;amp;_x_tr_tl=en&amp;amp;_x_tr_hl=en&amp;amp;_x_tr_pto=wapp" target="_blank"&gt;Google Translate link&lt;/a&gt;). It&amp;#8217;s a really fun concept to combine hardware performance with actual gameplay outcomes. It&amp;#8217;s so totally different from other projects we&amp;#8217;ve seen that involve &lt;a href="https://hackaday.com/2019/03/11/esp8266-gets-its-game-on-with-open-source-engine/"&gt;gaming on ESP microcontrollers.&lt;/a&gt; If you&amp;#8217;ve done something similar, or something totally zany and different, bell us &lt;a href="http://hackaday.com/submit-a-tip"&gt;on the tipsline&lt;/a&gt; either way!&lt;/p&gt;</description>
-      <guid isPermaLink="false">3f13204c5ff04fa5e22c33e233bfb0b108a7cf56f800d5b8b4facfa655663413</guid>
-      <pubDate>Fri, 20 Nov 2026 06:00:17 +0000</pubDate>
     </item>
   </channel>
 </rss>

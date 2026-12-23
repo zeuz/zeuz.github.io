@@ -5,7 +5,101 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 14:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:01:05 +0000</lastBuildDate>
+    <item>
+      <title>DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
+      <description>A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.
+An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or</description>
+      <guid isPermaLink="false">9fd62acdc49c0bb12d5b649d907f7900b664680ef4e705aca272b561a10792fa</guid>
+      <pubDate>Wed, 23 Dec 2026 12:56:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
+      <description>The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.
+Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.
+The fix is already in the stable kernels released</description>
+      <guid isPermaLink="false">50893a6defab75f20108a87ba5aec0633775ba1c11c8303b95ddddceb5edc7ef</guid>
+      <pubDate>Wed, 23 Dec 2026 12:16:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
+      <description>Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.
+It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.
+Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
+      <guid isPermaLink="false">5526e511ed4c1ad95d375dfd1d13629328becba6a227b8264727be1d048e6447</guid>
+      <pubDate>Wed, 23 Dec 2026 12:09:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Helpdesk Verification Has to Work Both Ways - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</link>
+      <description>A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?
+Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful</description>
+      <guid isPermaLink="false">e4821e517dd9b0fbc2e2a64cf12670ea6e798bcea229ee889f2ebe135e707256</guid>
+      <pubDate>Wed, 23 Dec 2026 11:43:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
+      <description>A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.
+This includes the website of Khaleej Times ("khaleejtimes[.]com"), one of the Gulf's largest English-language newspapers and digital news outlets.
+"Add the ten media brands reached by November's Optimizely supply-chain attack,</description>
+      <guid isPermaLink="false">cd20589dc27b2568f5976e705e38e0978f75d8b36decd78fde6eec346e41caba</guid>
+      <pubDate>Wed, 23 Dec 2026 11:41:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</link>
+      <description>The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.
+The attacker got into the cloud database service last week through a</description>
+      <guid isPermaLink="false">926ee5034e6692ff3c88f43a769a38cd1a65475fbced46d2e085433001ca6715</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
+      <description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
+The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.
+Those chats are encrypted</description>
+      <guid isPermaLink="false">6bc6cd6672e839bf87f2773645f4ef7c7f2d05f3e0bdefd75c7f2798c13889e7</guid>
+      <pubDate>Wed, 23 Dec 2026 08:21:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+      <description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.
+That means replacing the stolen credentials alone can leave the attackers a way back in.
+The company matched key IDs recorded in later successful sign-ins to client secrets that</description>
+      <guid isPermaLink="false">c92437faf533a4b0e970caaf5e8379a0f75a35bdb80df72d0735109fdcafacb0</guid>
+      <pubDate>Wed, 23 Dec 2026 08:06:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
+      <description>The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
+The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
+The attacker also read or</description>
+      <guid isPermaLink="false">4aadb4b0cd280a76f75a68822d7c0de59f29e7a45da3e7e400c8c4f2ae4a351f</guid>
+      <pubDate>Tue, 22 Dec 2026 17:42:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
+      <description>Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
+The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure</description>
+      <guid isPermaLink="false">0565b2225f7abec70295325c4dfb7e3e4c330523ab254e9d829cad96c57d4d73</guid>
+      <pubDate>Tue, 22 Dec 2026 17:31:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+      <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&amp;nbsp;
+According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release</description>
+      <guid isPermaLink="false">4fce30fb1b635cfb7666ab000996091772491450b96485c006e472e087a5ee54</guid>
+      <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
@@ -58,6 +152,13 @@ The campaign is being tracked by the tech giant under the moniker Storm-3429.
 "We are treating this matter as a high priority and are working</description>
       <guid isPermaLink="false">5dafe0528cb6c3a4829a92eac4e2dab2503f52407866d7696fab13dfc6731e78</guid>
       <pubDate>Tue, 22 Dec 2026 02:26:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenSSL -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/1c24740b-fe16-11f1-abde-8447094a420f.html</link>
+      <description/>
+      <guid isPermaLink="false">6c2e2419357c09f9012af0c0773a12d4167687caa9b416c0fd08f9efbdc9704d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 - The Hacker News</title>
@@ -1505,100 +1606,6 @@ The Web3 security services provider</description>
 A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet</description>
       <guid isPermaLink="false">ede55787cb7ec70e6392539e8de2608d2bc4ab82d1eeca30c30937b0b22e5c58</guid>
       <pubDate>Mon, 30 Nov 2026 16:38:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
-      <description>A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.
-The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.
-Anyone who keeps an AWS key in</description>
-      <guid isPermaLink="false">bea1610d73d15af71cb5a3b42a62532594dd4d670f0ecc9fd7d6a692b8ad45d5</guid>
-      <pubDate>Mon, 30 Nov 2026 16:02:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>x64dbg – Download, Debug and Script Sessions with the Open-Source Windows Debugger - Darknet - The Darkside</title>
-      <link>https://www.darknet.org.uk/2026/11/x64dbg-open-source-windows-debugger/</link>
-      <description>Download x64dbg 2026.05.27 and check its digest, pick x32dbg or x64dbg, run a first session to WinMain, attach with -p, and script start-up with -c and -cf.</description>
-      <guid isPermaLink="false">8297844b4de772a265d39c2efd036b7c265b07098f29b2fcb62988129fb02543</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html</link>
-      <description>A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.
-The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.
-The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a</description>
-      <guid isPermaLink="false">5d1cf0eba673126e3a0c8b889facdd94838dc4ff1c8a475443403ed434adf843</guid>
-      <pubDate>Mon, 30 Nov 2026 12:23:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</link>
-      <description>China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
-"The platform and related projects have been permanently removed from open source communities such as GitHub," ThreatBook said in a</description>
-      <guid isPermaLink="false">f85ab110c148e709ba135e4fb73885f653e177ecce394aa07a7d88726a6f0e71</guid>
-      <pubDate>Mon, 30 Nov 2026 12:04:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html</link>
-      <description>RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.
-In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an</description>
-      <guid isPermaLink="false">d9c0bb2dd53c04f30ca792374ea840614c9928de77fb7dad3962af9ad3069418</guid>
-      <pubDate>Mon, 30 Nov 2026 10:43:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
-      <description>Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
-The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote</description>
-      <guid isPermaLink="false">2834f37a9166c8d5afd3286deafd15c86d34da93fccc53bf8ee0f106f073566a</guid>
-      <pubDate>Mon, 30 Nov 2026 08:51:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</link>
-      <description>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.
-The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.
-"An Erlang/OTP TLS client configured with full server authentication completes a</description>
-      <guid isPermaLink="false">47508b7e937fda7b7cc4994c46cd57e12d0204e2f5dbc8b860cbc78ab831c034</guid>
-      <pubDate>Mon, 30 Nov 2026 05:46:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shibboleth Service Provider -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/04f3741d-ecbf-11f1-9824-6cc21735f730.html</link>
-      <description/>
-      <guid isPermaLink="false">c0ba46a8396ce1c407a62a08f2b6d3e5331429ad08d960c63cb3978a6922fa1b</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zstandard -- Sensitive Information in Resource Not Removed Before Reuse (CWE-226) - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/e4b216ea-ecf4-11f1-9f1e-00a0980083d7.html</link>
-      <description/>
-      <guid isPermaLink="false">c3ea6c802bf8318e237840f87da68c4b532c1142fc79fe5083f2ba081a063955</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts - The Hacker News</title>
-      <link>https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html</link>
-      <description>Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.
-"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in response to a number of posts on Reddit. "Unfortunately, a small number of pCloud Pass user email</description>
-      <guid isPermaLink="false">aa8ae19fcdb11afcddf1b854667c4c097544d3f816ff7fb902f0b3a20a877310</guid>
-      <pubDate>Sat, 28 Nov 2026 08:08:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>DNSdist -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/dff8fa28-e9eb-11f1-a071-a0369ff35ee6.html</link>
-      <description/>
-      <guid isPermaLink="false">164a16487757e1dc9c6e6acc0d5460b42dadb148fa4bf3db09e1905d102c5031</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>librelp -- GnuTLS "certvalid" authentication mode accepts any certificate - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/2090e695-eb15-11f1-9e78-04421a04139e.html</link>
-      <description/>
-      <guid isPermaLink="false">7b90a2376583ea3ebd93e08fef6634e16dd73d199f30444fa2caed18c86acd2c</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
