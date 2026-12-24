@@ -5,7 +5,80 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 14:01:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <item>
+      <title>The Voyager 1 Spacecraft Returns Science Data Again - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;On November 14 of this year the &lt;em&gt;Voyager 1&lt;/em&gt; spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still functional. From that point the NASA JPL engineers have now carefully coaxed the 1970s-era electronics back to life to the point where they felt confident enough to have it &lt;a href="https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/" target="_blank"&gt;once again transmit science data&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The transmitting of telemetry was resumed on December 8 after engineers reset the flight data subsystem (FDS), following 45-year old documentation when a similar event occurred, which appears to be due to a clock desynchronization issue between the FDS and the computer command system. The team expects to have this issue addressed in early 2027, while also having the spacecraft send full read-outs of the memory of its three computers to verify that they&amp;#8217;re all healthy.&lt;/p&gt;
+&lt;p&gt;With &lt;em&gt;Voyager 1&lt;/em&gt; now &lt;a href="https://hackaday.com/2026/11/25/voyager-1-stops-sending-data-reaches-one-light-day-from-earth/"&gt;over one light-day removed&lt;/a&gt; from Earth it&amp;#8217;s quite the challenge to debug any issues. Especially after one previous issue turned out to be due to a defective RAM chip in the FDS it makes every command-response round trip into a nerve-wracking experience. Depending on what the full memory read-out tells us, the spacecraft may get a clean bill of health and the team will be saved more delicate surgery to keep it going for another few years.&lt;/p&gt;
+&lt;p&gt;Thanks to [Mark Stevens] for the tip.&lt;/p&gt;</description>
+      <guid isPermaLink="false">9320869b706c6702a5f2cd36a65cd112da1beb73dc65ab023ac6722c5872debe</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fixture Based 3D Printing for No Supports - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and not have any overhangs that need support. Nevertheless, designs sometimes don&amp;#8217;t allow for this luxury. [Elevator Labs] used a clever method using fixtures to &lt;a href="https://www.youtube.com/watch?v=alaFcf0aiNs" target="_blank"&gt;remove the need for certain supports&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you have shallow angles in your model that disappear when you flip your model on its head, why not print it as two? Well two parts require assembly, so why not flip the first part and have the printer finish the model? That’s exactly what [Elevator Labs] did. A reusable fixture keeps the model in the desired position to continue printing after the first half. Even better, print guides right on the print plate to make that placement perfect every time. Sounds like some complicated CAD? Use a Blender plug in to make the fixture for you!&lt;/p&gt;
+&lt;p&gt;The work here is a clever workaround to avoid one of FDM printing’s most hated flaws. However, what if you could print without dealing with the limitation in the first place? Check out the world of &lt;a href="https://hackaday.com/2026/07/07/is-now-the-time-for-volumetric-3d-printing/"&gt;volumetric 3D printing&lt;/a&gt; where you can print your entire model at once!&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1459722"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">8bd56e3c81d5e84cdef62df24825b7e2714dcedeae3b8e6f5414167058a31943</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Merry Christmascene! - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/23/merry-christmascene/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;a href="https://www.mpi-halle.mpg.de/christmascene" target="_blank"&gt;Christmascene&lt;/a&gt; is what you get when chemists from the &lt;a href="https://inl.int/" target="_blank"&gt;International Iberian Nanotechnology Laboratory&lt;/a&gt; (INL), in Portugal, &lt;a href="https://www.empa.ch/" target="_blank"&gt;Empa&lt;/a&gt; in Switzerland, &lt;a href="https://tu-dresden.de/" target="_blank"&gt;TU Dresden&lt;/a&gt;, and the &lt;a href="https://www.mpi-halle.mpg.de/2437/msp" target="_blank"&gt;Max Planck Institute of Microstructure Physics&lt;/a&gt; in Germany get together over the design for a Christmas card. It joins a long-standing line of chemists&amp;#8217; amusing molecules including &lt;a href="https://en.wikipedia.org/wiki/Chicken_wire_(chemistry)" target="_blank"&gt;dimethyl chickenwire&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Penguinone" target="_blank"&gt;penguinone&lt;/a&gt;, and &lt;a href="https://en.wikipedia.org/wiki/Arsole" target="_blank"&gt;arsole&lt;/a&gt;, but is absolutely real.&lt;/p&gt;
+&lt;p&gt;Getting the molecule&amp;#8217;s 39 carbon atoms into the right shape is serious science. We can&amp;#8217;t quite yet bash individual carbon atoms together to form bonds that precisely, though INL researcher João Henriques and colleagues have a computational tool called &lt;a href="https://carboquant.empa.ch/?afd_azwaf_tok=eyJraWQiOiI3NDBDNkY2RkQwRkExOENBMDkwQTk3Nzk0N0M2NEY3NThDQzZBM0IxNzA2RTY2RTBCMkI0QjcyMjBBODQ5RjA4IiwiYWxnIjoiUlMyNTYifQ.eyJhdWQiOiJjYXJib3F1YW50LmVtcGEuY2giLCJleHAiOjE3OTgwMjA5NTEsImlhdCI6MTc5ODAyMDk0MSwiaXNzIjoidGllcjEtNWM5ZGM4ODc5NS14cmY0biIsInN1YiI6IjE3OS42NS4xODUuMjQiLCJkYXRhIjp7InR5cGUiOiJpc3N1ZWQiLCJyZWYiOiIyMDI2MTIyM1QxMDE1NDFaLTE1YzlkYzg4Nzk1eHJmNG5oQzFMQVhta2JjMDAwMDAwMDF1ZzAwMDAwMDAwOTdyZyIsImIiOiIweEt3SEJjUk42OHN4OWQ2WWc0SDhDcDJnRk9xVWZCQkthR1VjVTBUU1hJIiwiaCI6IkJ3OGRCR29td3NOZUdJdDJxQkpoQmdmMThrLXg0WmtHWThxbDRld1IxbFEifX0.gBt_cKk64K3tE6sk36Q5qdpUQVfp-MRh4uqZfGmR8jWmPdNaDy1xUgNGBU3Y0UTezRoWQXQpMM7iCTGqkbR74xcWR1v2UsVnFWyOBlOOggSf4DnxH0bnuM9PLhQgSk2rlQEzqDYiMGHmznP3tQ9jFOHM71umLM7-QmeauVuUmVNkOg81XYurSgYLdJmjGgBECBYiXt3VSn-l0u4cRWP1Hn1YJlhzawp5T74ul3knrn50oe7gw-tFnKznk7JB1GF7v-VvIvwF8otRNziJ8vddBgGF8mAb_kUzNPrtSxQkLy48Vk-uVNjsSb1Au16NM-Bc96HCARgPrBRIFaCtDixZvw.WF3obl2IDtqgvMFRqVdYkD5s" target="_blank"&gt;CarboQuant&lt;/a&gt;. This allows researchers to design a precursor molecule, which is made using conventional organic chemistry, with the carbons in roughly the right places. From there, heating in a hard vacuum on a metal plate drives of hydrogen and reforms the carbon-carbon bonds to leave a graphene nanostructure shaped, well, like a tree.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1459794" style="width: 400px;"&gt;&lt;img alt="Rats nest of tubing and expensive shiny steel parts joined with flanges to form " class="wp-image-1459794 size-medium" height="267" src="https://hackaday.com/wp-content/uploads/2026/12/christmascene_carboquant_aparatus.jpeg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1459794"&gt;CarboQuant cyclodehydrogenation apparatus (INL)&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The slight problem with a tree 1.3 nanometres tall is proving you&amp;#8217;ve got it. Fortunately they don&amp;#8217;t have to &lt;a href="https://hackaday.com/2015/08/22/building-an-atomic-force-microscope-on-the-cheap/"&gt;build their own Atomic Force Microscope&lt;/a&gt; or put it on their Christmas list because they&amp;#8217;ve already got a very nice one.&lt;/p&gt;
+&lt;p&gt;In the video you&amp;#8217;ll see an actual AFM image resolving the shape of a christmascene molecule. But the fun part comes when you probe tortured graphene nanostructures with a Scanning Tunnelling Microscope (STM) which measures the electron states in the molecule with a fine tip. By using the STM to introduce charge at one point with that tip, you can cause a pattern of quantum state changes across the molecule, which the STM shows as colour-coded carbons in a simulation. That&amp;#8217;s a molecular circuit and a way to make nanoscale electronics in the future. For today though, it&amp;#8217;s just a holiday light display that deserves cheerful seasonal music.&lt;/p&gt;
+&lt;p&gt;So, put another log on the fire, refill your eggnog, grab a mince pie, and watch the festive video.&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;</description>
+      <guid isPermaLink="false">5a58418a5f29930261e3b2ef7b0145ef0403048787fa35410275ec4f86cf4bb4</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Animal Cells Encode Their Position in the Body - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="260" src="https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the development along strict positional lines. This is how we generally end up with just one head, two arms, and a standardized set of organs in fairly typical locations.&lt;/p&gt;
+&lt;p&gt;Knowing which part of the body a cell in is forms thus also a crucial factor when it comes to cellular regeneration, with [Conor L. McMann] et al. showing in &lt;a href="https://www.nature.com/articles/s41467-026-79708-x" target="_blank"&gt;a recent article&lt;/a&gt; in &lt;em&gt;Nature Communications&lt;/em&gt; that even us non-limb regenerating vertebrates retain such positional memory.&lt;/p&gt;
+&lt;p&gt;This is perhaps not so surprising due to us primates sharing an evolutionary origin with lizards and axolotl, but as significant regenerative capabilities &lt;a href="https://hackaday.com/2025/07/28/be-more-axolotl-how-humans-may-one-day-regrow-limbs-and-organs/"&gt;have been lost&lt;/a&gt; in our evolutionary branches beyond a few hold-outs like our liver, it was always a question in how far such positional knowledge was still retained.&lt;/p&gt;
+&lt;p&gt;What the researchers found were similar gene expressions in the adult limbs of axolotl and mice, with both featuring developmental transcription factors in connective tissue (fibroblasts). This suggests that such positional memory remains intact even in species that no longer feature limb regeneration, making it more likely that with the right genetic tweaks we could restore such functionality, even if temporarily when it&amp;#8217;s required.&lt;/p&gt;</description>
+      <guid isPermaLink="false">173c0cf266805d318efa955dcb0f6dc7e084f4881367113977a6ce78163de9ee</guid>
+      <pubDate>Thu, 24 Dec 2026 03:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Overengineering a Router to Show off to Friends - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new one. Naturally, rather than buying a router on the interpreter, &lt;a href="https://youtu.be/XJ351LOvpf0" target="_blank"&gt;the solution is to build something a little more than overkill. &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;A router has to handle quite a few jobs, plus a few extra in this case. Ethernet switching, providing DHCP, providing WiFi, traffic and NAT. In this case, the extras include managed PoE, NTP synchronization with GPS, cellular network backup, and an IEEE 802.15.4​ card. In a modern router, much of the performance dependent functionality is expedited by hardware acceleration. However, such complex chips from the likes of Qualcom are fairly unattainable for the home hacker. As such, a normal home made router uses something like a Raspberry Pi compute module, which exposes PCIe and built in WiFi, &lt;a href="https://hackaday.com/2026/09/21/diy-router-on-x86-e-waste-openwrt-and-opnsense/"&gt;or perhaps a repurposed X86 PC,&lt;/a&gt; but it&amp;#8217;s not exactly blazingly fast.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1459677"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;Instead, [Dennis] manages to track down a used NXP LX2160A COM Express card. A COM Express card is decidedly unhelpful without a properly engineered carrier board and correct firmware configuration. Fortunately, NXP is rather forthcoming about the board design and chip features. The core functionality of the router is wired networking, and the NXP chip provides 16 Ethernet MACs, plus 24 PCIE gen 3 lanes. Routing to five Ethernet ports is rather simple with a phy. However, the four SFP ports requires far tighter signal timing, which [Dennis] with two signal re-timers and manual tuning of the NXP chip in software. The WiFi is provided by a pair of 8 devices Noni industrial four channel mini PCIE cards.&lt;/p&gt;
+&lt;p&gt;The software configuration is equally over the top. While a standard Linux kernel configuration can get the job done, it can&amp;#8217;t quite beat out an off the shelf Acer router. The natural solution is writing a complete userspace networking stack from scratch, which ends up being slower. The kernel&amp;#8217;s AF_XDP library allows for the program to maintain its own networking queue and talk more directly to the driver enabling faster networking. Furthermore, multiplexing this process across multiple threads also increases the performance.&lt;/p&gt;
+&lt;p&gt;But, if you remember, there are ten Ethernet ports, plus an additional two wifi cards. While the data would never strictly enter userspace, the packet data needed to transfer said data would have to be transferred across multiple queues introducing new bottlenecks. Fortunately, the NXP chip has a 114 Gbps network switch which can be configured in software. This allows for all the Ethernet connections to appear to the program as a single device with hardware acceleration handling the device multiplexing. To get WiFi into the same switch, a small eBPF program redirects the WiFi driver&amp;#8217;s networking protocols into the chip&amp;#8217;s hardware switch.&lt;/p&gt;
+&lt;p&gt;The results are quite impressive. 50 Gbps over Ethernet and 11Gbps over WiFi with 12 us of latency. Of course, this is limited by the slow DSL internet, but in ideal conditions it makes for very impressive LAN connection speeds!&lt;/p&gt;
+&lt;p&gt;Thanks [DjBiohazard] for the tip!&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;</description>
+      <guid isPermaLink="false">dfb3d89490d6caec1c66cedea03aa5e6444e350d71f1d35ca160ea6b94d89694</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Pregnancy Test Actually IS Positive for DOOM This Time - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="372" src="https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Some time ago there was an (in)famous hack where &lt;em&gt;DOOM&lt;/em&gt; was supposedly running on a pregnancy test&amp;#8211; but relied on a bit of a brain transplant, which led to [atc1441] decide to see if he could do it stock: to &lt;a href="https://www.youtube.com/watch?v=s5oWpTba09I" target="_blank"&gt;put DOOM on a pregnancy test&lt;/a&gt; with no hardware modifications&amp;#8211; and &lt;a href="https://github.com/atc1441/Pregnancy_Test_DOOM" target="_blank"&gt;share the code on GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Now it&amp;#8217;s not quite the standalone &amp;#8220;pee and see blue lines&amp;#8221; tester you can pick up at the dollar store. This is a more complex fertility-tracking unit that consists of a base station with a STM32F103VCT6 at its heart and a 240&amp;#215;320 touch panel display. This particular STM32, for those of us who haven&amp;#8217;t memorized the catalog, has a Cortex-M3 at 64 MHz, 512 KiB of flash, and 48 KiB of RAM. A 1MB serial flash chip is present on top of that. That&amp;#8217;s pretty cramped for &lt;em&gt;DOOM&lt;/em&gt;, but [atc1441] manages to squeeze it in by forgetting about the WAD and its loader and just feeding the game textures as you go along. Some might argue it doesn&amp;#8217;t count, but we figure that since  the base station &lt;em&gt;does&lt;/em&gt; take a peed upon stick as input on its bottom for evaluation, it is in fact a pregnancy test.&lt;/p&gt;
+&lt;p&gt;What&amp;#8217;s fun is that while the movement controls are rendered as a D-pad on the touch screen, the fire button is also tied to the test strips you load into the unit: poke the strip in to fire. Even better, when you&amp;#8217;re not playing &lt;em&gt;DOOM&lt;/em&gt;, it still works as a pregnancy test unit. You can see all that in action in the video embedded below. If nothing else, we should all appreciate how helpful Clearblue engineers were at leaving test pins for [atc1441] to access behind the batteries. If only all products were so easily hackable!&lt;/p&gt;
+&lt;p&gt;If you&amp;#8217;re wondering how digital pregnancy tests actually work, we covered a teardown&lt;a href="https://hackaday.com/2020/09/09/digital-pregnancy-tests-use-leds-to-read-between-the-lines/"&gt; of a standalone unit here&lt;/a&gt;. Oddly enough, this isn&amp;#8217;t the first time we&amp;#8217;ve seen DOOM on a device that &lt;a href="https://hackaday.com/2026/10/21/clotty-the-custom-period-tracker-can-of-course-run-doom/"&gt;can track the menstrual cycle&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1459909"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">a068163160dc2dfbc392cf9c858ae48dad69c48b65ab0d0a49a6459cd5ddf431</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:20 +0000</pubDate>
+    </item>
     <item>
       <title>A Flying Whale, Some Strings Attached - Hack a Day</title>
       <link>https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/</link>
@@ -56,6 +129,152 @@
 &lt;p&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">7b852d78a4614c2033f66ae7677f9d59d9edd94881ee4ddc51faa21b223decde</guid>
       <pubDate>Wed, 23 Dec 2026 03:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - sunset springs - computers are bad</title>
+      <link>https://computer.rip/2026-12-23-advent-23.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Growing up in Oregon, US-26 felt a bit like magic. The highway provides a fairly
+direct route between Portland and the coast near Cannon Beach, a convenient trip
+that required several geographical feats. While Portland is fairly near the
+coast in air mile terms, the terrain is not easy. The Oregon Coast Range is in
+the way, but that's still after the Tualatin Mountains &lt;sup class="footnote-ref" id="fnref-1"&gt;&lt;a href="#fn-1"&gt;1&lt;/a&gt;&lt;/sup&gt;, where 26 uses the
+Vista Ridge Tunnels. The 1969 tunnels are like a magical portal: the west side
+is a narrow wooded gulch that feels like the wilderness. The tunnels are short,
+and you emerge from the east end directly into a downtown freeway interchange
+surrounded by high-rises. It seems like an impossible transition for such a
+short distance, but that's what a steep ridge gives you. Maybe I should have
+included more tunnels in this list of places, but you get to hear about a couple
+anyway.&lt;/p&gt;
+&lt;p&gt;West of Portland, US-26 is called the Sunset Highway. It travels through
+woodlands, near the aptly named town of Timber. 26 doesn't quite meet the town,
+but it crosses Timber Road that extends north from it. At that intersection you
+find the 26 Market, one of the curiously middle-of-nowhere convenience stores
+and bars that operate on the steady traffic between the City and the Coast.
+The shoulders of these highways present many small wonders. If you continue
+west, just before the Sunset Rest Area, Google Maps has the curious label
+&amp;quot;Drinking Water Fill Station.&amp;quot; What an oddity.&lt;/p&gt;
+&lt;p&gt;Living today in New Mexico, much of my transportation history focuses on the
+railroads and Route 66. That is, of course, a pretty Southwest-centric view.
+The Northwest has its own stories: In 1913, for example, highway advocate Samuel
+Hill invited the entire Oregon legislature to his ranch, where he showed off a
+short paved highway that he had built as a personal project. They were suitably
+impressed, and formed the state's Highway Department that same year. Some things
+were much the same as the Southwest: Samuel Hill had made his fortune as a
+railroad executive, and railroads and other tourist interests lobbied
+aggressively for better roads to the coast. Hill's signature project, the
+Columbia River Highway (still present in parts but now bypassed by I-84), was a
+major draw for the first generation of automotive tourists in the 1920s.&lt;/p&gt;
+&lt;p&gt;Some things were very different: water, near the Oregon Coast, is far from
+scarce. As the Highway Department and later Department of Transportation built
+the highways, it came across dozens of natural springs and streams. Travelers
+needed water, and there it was. Like the Benson Bubblers in the city, highways
+featured public water fountains. The Highway Department would box springs that
+were already close by and divert the water to a small basin or fountain, usually
+made of rough masonry with local stone.&lt;/p&gt;
+&lt;p&gt;Roadside water fountains are not unique to Oregon, but they are particularly
+associated with the &amp;quot;Pacific Wonderland.&amp;quot; Oregon leaned heavily into tourism and
+travel promotion before most states; plans to develop scenic highways with
+tourist facilities date as far back as the 1910s, the Columbia River Highway was
+the first in the nation to be officially designated as a scenic route, and it is
+probably safe to say that Oregon had the nation's first coordinated program of
+automotive tourism development. For the Highway Department, campgrounds, scenic
+view points, wooded rest stops, and fountains were all included in the
+domain of &amp;quot;highway infrastructure.&amp;quot;&lt;/p&gt;
+&lt;p&gt;By 1922, there were already a few fountains along Oregon highways, some dating
+to the pre-automobile era when wagon trains had found similar need for water.
+They proved popular, the Department set a goal to build more. There were at
+least thirty in 1930, and when the Civilian Conservation Corps arrived on the
+scene in 1933 they were directed to build more. Fountains were regularly
+included in highway projects through the mid-century, the National Park Service
+supplemented with its own wave of fountain construction in the 1950s, and
+new roadside fountains were installed into the 1980s.&lt;/p&gt;
+&lt;p&gt;Unfortunately, the Highway Department and its successor in the Department of
+Transportation never took that much interest in the fountains. They must have
+been considered minor parts of the larger road projects, and they were rarely
+documented. It was not until 2015, when an errant driver went off the road and
+took a historic stone fountain off of its foundations, that the DOT realized the
+historic value of these roadside plumbing fixtures and commissioned a historian
+to figure out the story. That 2017 survey identified 42 such fountains, although
+there may be more. Many were removed over the years, some were simply forgotten
+until they stopped functioning. And then there is Sunset Springs.&lt;/p&gt;
+&lt;p&gt;The historian noted the US-26 &amp;quot;Drinking Water Fill Station&amp;quot; like this: &amp;quot;Square
+plan fountain with basin at the top. Sitting on original stone pad.... Roughly
+hewn into square blocks with very thin recessed mortar. Now the original design
+covered in concrete patches. Highly trafficked. Really rough. Lots of water
+damage. Original design covered in concrete.&amp;quot;&lt;/p&gt;
+&lt;p&gt;The estimated date of construction for this fountain is 1925, which I believe is
+based on the assumption that it was built at the same time as the road. At the
+time, state recreational facilities, including State Parks, were all managed by
+the Highway Department. That remained the case until 1989, when the Oregon
+Parks and Recreation Department was separated from the Department of
+Transportation as an independent agency. As part of the spin-out, Highway
+Department land related to recreation was transferred to Parks and Recreation,
+presumably including the fountains and their roadside pullouts. I say
+&amp;quot;presumably&amp;quot; because the fountains don't seem to have been on anyone's mind in
+1989, and Parks and Recreation simply left them as they were. It seems that
+ownership of the fountains is not a well-settled question even today, with some
+transferred to private owners, others presumably federal property, and some
+strange cases of fountains &amp;quot;adopted&amp;quot; by organizations like the Daughters of the
+American Revolution that questionably own them based on historic agreements that
+were not carefully documented.&lt;/p&gt;
+&lt;p&gt;Roughly half of the remaining fountains still function, and Sunset Springs is
+one of them. Like many of Oregon's roadside fountains, it had two functions: a
+bubbler at the top, and a spigot on the side for filling buckets and jugs.
+Today, only the side spigot functions. Oregon's bubbler fountains, which emit a
+continuous flow of water, have mostly been removed in the interest of water
+conservation.&lt;/p&gt;
+&lt;p&gt;Historically, the spigot on the side was mostly for filling radiators or for
+campers to replenish their supply. The fountain is fed from a boxed spring
+shortly uphill, and quarterly water quality tests have continued to produce
+clean results suitable for drinking. Even in Oregon, stricter standards for
+drinking water and increasing disturbance of the natural environment by
+agriculture mean that there are not many places left where completely untreated
+surface water is presented as potable. Sunset Spring has gone from a largely
+forgotten piece of road infrastructure to a unique attraction. There are people
+who drive a considerable distance, from Portland for example, with a trunk full
+of five gallon water totes to fill at the spring. They insist that it is the
+finest water that can be found anywhere.&lt;/p&gt;
+&lt;p&gt;It's unclear how Sunset Spring came to be the most famous of these fountains,
+or really why anyone remembers this particular fountain at all. A newspaper
+article interviewed several regular visitors to the fountain, one of which dated
+their water pilgrimages back to around 2001. Most seem to have heard about the
+fountain from friends and family, but its growing popularity became its own form
+of promotion. Cars sometimes line up on the side of the highway, waiting for
+their turn to fill up, and the sudden traffic jam inspires curiosity that has
+yet more cars joining the line.&lt;/p&gt;
+&lt;p&gt;When I last visited Sunset Springs, it was a quiet day with few visitors. Well,
+perhaps not quiet, as our only companions were a group of chatty women that we
+came to refer to as the &amp;quot;Drunk Mennonites&amp;quot; due to their unusual combination of
+raucous behavior and conservative dress. Mennonites used to abstain from alcohol
+but it seems like that has loosened over time. They evidently do drink spring
+water. None of us had five-gallon jugs, just bottles. The water is indeed
+excellent, the setting beautiful, the highway paved in a fashion Samuel Hill
+would be proud of. We were tourists, just as he had intended, but we weren't in
+need of water while on our way. We had gone there for it. Between my rather
+&amp;quot;alternative&amp;quot; group of pierced and tattooed Portland's and four women in plain
+dresses, hanging veils, and a rental Camry it all felt a bit out of time.&lt;/p&gt;
+&lt;p&gt;Sunset Spring started out as a utilitarian feature, a piece of basic
+infrastructure that made it easier to get water-hungry early automobiles, and
+their thirsty occupants, through the Oregon Coast Range. Back then, simple
+spring-fed water fountains were commonplace, especially in Oregon. Today, the
+fountain is over one hundred years old, and we do not drink from streams like we
+once did. The world has moved on, but the fountain is still there, a place out
+of time, one small attraction in what was once a statewide network.&lt;/p&gt;
+&lt;p&gt;In 2017, historian Lys M. Opp-Beckman found fourteen other roadside fountains in
+functioning condition. I wonder how many are still going today?&lt;/p&gt;
+&lt;div class="footnotes"&gt;
+&lt;ol&gt;
+&lt;li id="fn-1"&gt;
+&lt;p&gt;I remember these as the &amp;quot;West Hills,&amp;quot; as in the Everclear song, and I
+think that is still the normal term in Portland. I honestly only just learned
+today that &amp;quot;Tualatin Mountains&amp;quot; is the &amp;quot;proper&amp;quot; USGS name for the feature.&lt;a class="footnote" href="#fnref-1"&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">91b3d35821c4a3561548af68c50a8a7d96c6bd6cac885ed3607ffd56e9056c9d</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly - Hack a Day</title>
@@ -4589,697 +4808,6 @@ coordinating the changeover. Classic landlord stuff, atomic twist.&lt;/p&gt;</de
 &lt;p&gt;If the slow speeds shown here aren’t quick enough for you, that doesn’t mean we can’t find something for you. How does 10 gigabit sound? If that&amp;#8217;s up your alley, be sure to check out this &lt;a href="https://hackaday.com/2026/06/20/autopsy-of-a-freshly-cooked-10gbit-sfp-network-adapter/"&gt;adaptor’s autopsy&lt;/a&gt;!&lt;/p&gt;</description>
       <guid isPermaLink="false">8a0e0b0dc7b6b16443e07018f4c617dfb824157e27d340fcd274f7acd62f6df2</guid>
       <pubDate>Sun, 22 Nov 2026 09:00:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Replacement PCB for the Echo Dot - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/22/a-replacement-pcb-for-the-echo-dot/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/dot-local-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Amazon Echo and other voice-controlled home assistants provide so much promise of a &lt;em&gt;Jetsons&lt;/em&gt; style future of machines at your service. They would be a must-have accessory, were it not that they rely on the data centres of a large corporation that does not necessarily have your best interests at heart. But what if you like the Echo, but not the cloud? If you&amp;#8217;re [ale1800], &lt;a href="https://github.com/ale1800/LocalDot" target="_blank"&gt;you take a 3rd generation Echo Dot, gut it, and put your own PCB inside to offer a local service&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The device keeps the Dot interface and microphone array, and connects to a Home Assistant server. As you&amp;#8217;d imagine it needs a more powerful computer at its heart than a run-of-the-mill microcontroller, so it  uses an ESP32-P4 application processor, with the usual ESP32-S3 companion for connectivity. We&amp;#8217;ve been following P4 projects as they gather steam, and it&amp;#8217;s interesting to see one that&amp;#8217;s not using a screen-based interface. There&amp;#8217;s a YouTube video below the break, so you can see it in action.&lt;/p&gt;
-&lt;p&gt;We like this device, on many levels. In using the P4 it&amp;#8217;s pushing forward with the next generation of microcontrollers, and in providing a local voice assistant it&amp;#8217;s freeing its users from the cloud. What&amp;#8217;s not to like!&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429399"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">7b866cf78234ef4f91eb23d8bc2e3271fb70ab5388831f0cee9d80efa73e142c</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building a Robotic Hand on a Budget - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/21/building-a-robotic-hand-on-a-budget/</link>
-      <description>&lt;div&gt;&lt;img alt="A white, 3D-printed robot hand is shown making a gesture with its index finger, pinkie finger, and thumb extended, and the others curled." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/robot_hand.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
-&lt;p class="wp-block-paragraph"&gt;For all the recent advances in robot control enabled by machine learning, there are still a few problems which remain stubbornly difficult: locomotion, for example, or whole-body balance for humanoids. Dexterity, in particular, has emerged as a particularly hard problem, requiring both software and hardware sophistication; hardware capable of useful fine motor movement is often quite expensive. [Mahdi]’s been working on that problem, though, with an &lt;a href="https://www.youtube.com/watch?v=Sk0x-xMNQks" target="_blank"&gt;eighteen-degree-of-freedom robot hand&lt;/a&gt; that costs less than $300 in parts.&lt;/p&gt;
-&lt;p&gt;Although the hand is the main point of the project, it’s really a full forearm. The skeleton is 3D printed and driven by servo motors; like a human hand, the motors are located mostly in the forearm and use tendons to actuate the joints. Unlike most servo-driven robot hands, it uses thin steel rope instead of synthetic fiber cables, which eliminates the need to tie small knots &amp;#8212; the tendon can simply be tensioned and crimped in place.&lt;/p&gt;
-&lt;p&gt;To reduce friction, each tendon runs through a PTFE tube. Wherever a tendon would have to go past a joint, it passes through the joint’s center of rotation, which keeps the length of the tendon’s path from changing as the joint bends. Each finger on the hand can move side-to-side and flex two joints independently.&lt;/p&gt;
-&lt;p&gt;The base of the arm can also rotate on a servo motor, which made powering the servo motors a challenge: the servos draw too much current for small slip-rings, and larger slip-rings were too expensive. Since the arm didn’t need to rotate continuously, though, he instead used a coil of flat ribbon cable which winds in or our as the joint rotates, with a printed cable guide to keep it from kinking; not only is this much cheaper than a slip ring, it’s also more compact.&lt;/p&gt;
-&lt;p&gt;We’ve &lt;a href="https://hackaday.com/2018/10/18/mechatronic-hand-mimics-human-anatomy-to-achieve-dexterity/"&gt;seen a few&lt;/a&gt; robot hands take the same &lt;a href="https://hackaday.com/2026/10/05/building-a-cheap-dexterous-robot-hand/"&gt;tendon-based approach&lt;/a&gt; before, and the &lt;a href="https://hackaday.com/2023/03/16/robot-hand-looks-and-acts-like-the-real-thing/"&gt;more realistic ones&lt;/a&gt; replace the servo motors with &lt;a href="https://hackaday.com/2021/10/28/taking-a-stroll-down-uncanny-valley-with-the-artificial-muscle-robotic-arm/"&gt;artificial muscles&lt;/a&gt;. Some have even 3D-printed &lt;a href="https://hackaday.com/2023/11/16/robot-hand-has-good-bones/"&gt;tendons and ligaments&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1427947"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">3810433d31812c93a030b96e1900d3c1053ead741ced7e3df1c7c3bc6531a80a</guid>
-      <pubDate>Sun, 22 Nov 2026 06:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Capturing and Mineralizing Atmospheric Carbon Dioxide - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/21/capturing-and-mineralizing-atmospheric-carbon-dioxide/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="391" src="https://hackaday.com/wp-content/uploads/2026/11/co2_capture_flow_hyperspace_pirate_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although the various panicked noises about there being &amp;#8216;too much&amp;#8217; CO&lt;sub&gt;2&lt;/sub&gt; in the atmosphere might make one think that we&amp;#8217;re pretty much breathing in pure CO&lt;sub&gt;2&lt;/sub&gt; at this point, Earth&amp;#8217;s atmosphere is thankfully still roughly 78% nitrogen and 21% oxygen, with even argon crowding out carbon dioxide. That said, even at a mere 400 ppm it&amp;#8217;s already a problem, so capturing it seems like a good idea. In &lt;a href="https://www.youtube.com/watch?v=7usi1Il5qCI" target="_blank"&gt;a recent video&lt;/a&gt; by [Hyperspace Pirate] we thus look at turning this gas into a more solid form.&lt;/p&gt;
-&lt;p&gt;Unlike common calcium-based methods the demonstrated method is based around sodium hydroxide as the capturing liquid. This produces sodium carbonate and from there sodium bicarbonate, though these are not the final forms yet. Next the captured CO&lt;sub&gt;2&lt;/sub&gt; has to be released for the actual sequestering step, which uses sulfuric acid. This itself is regenerated with a cation exchange membrane-based cell by [Rowow] which we &lt;a href="https://hackaday.com/2026/06/05/using-electrolysis-for-more-than-just-generating-hydrogen/"&gt;have covered before&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;By mineralizing the carbon dioxide it should end up in a stable form that will last the ages. Here crushed &lt;a href="https://en.wikipedia.org/wiki/Wollastonite" target="_blank"&gt;wollastonite&lt;/a&gt; is used to finally mineralize the gas, with it being fed in at high pressure and temperature to speed up the process.  Ultimately this experiment removed 4.3 grams of carbon dioxide from the atmosphere, corresponding to about 2 liters.&lt;/p&gt;
-&lt;p&gt;Direct air capture of carbon dioxide makes little sense at this point, as the calculations in the video also show by scaling up this experiment. Even when you talk about &lt;a href="https://hackaday.com/2021/10/07/creating-methane-from-captured-carbon-dioxide-and-the-future-of-carbon-capture/"&gt;carbon capture and storage/sequestration&lt;/a&gt; (CCS) directly at the source of the air pollution the economics are iffy, albeit it significantly more realistic.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429426"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">62b30a2b7bba5e2eafc7de8db16bf7eb1e05f5841890f559a3a5ed0a31be368e</guid>
-      <pubDate>Sun, 22 Nov 2026 03:00:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Thermite Powered Instant Phone Charger - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/21/thermite-powered-instant-phone-charger/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="508" src="https://hackaday.com/wp-content/uploads/2026/11/thermite_phone_charger_the_thought_emporium_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1429430 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/thermite_generator_the_thought_emporium_youtube.jpg?w=400" width="400" /&gt;Thermite is an amazing material, using mostly easily obtainable ingredients like aluminium and iron(III) oxide in a redox reaction to create a rather spectacular amount of thermal energy in very little time. In addition to its welcome use in e.g. welding railroad tracks, thermite has also seen use by the folk over at [The Thought Emporium] for less conventional uses like heating up hotdogs and &lt;a href="https://www.youtube.com/watch?v=mZyeMsLL26E" target="_blank"&gt;more recently charging a cellphone&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The rough idea is basically inspired by the radioisotope generators that power for example all the rovers currently scurrying about on the surface of Mars, not to mention the venerable Voyager 1 and 2 spacecraft on their journey through Deep Space.&lt;/p&gt;
-&lt;p&gt;Of course, the nice thing about plutonium or similar isotopes in an RTG is that they release their energy in a rather slow and controlled fashion, whereas thermite tends to be slightly more violent and of a significantly shorter duration. In short, much like how using the immense power in a lightning strike is highly impractical, is there any way to make using thermite&amp;#8217;s redox reaction for electricity production at all practical?&lt;/p&gt;
-&lt;p&gt;The core of this thermite generator uses a similar thermoelectric cooling (TEC) plate, also known as a Peltier element. After spending most of the video discussing why RTGs are far superior, 300 grams of thermite is loaded into the chamber of this thermite generator. It then took ten minutes for enough heat to build up, and produce maybe a Watt of power. Although they managed to have a slow enough thermite reaction to give the TECs some time to churn out some power, ultimately its probably the most flashy and least productive way to charge up your phone.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429423"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">9db132bcaa5b4364c07108f34092c82219cc74cb271061a9ff12ac0facaa0240</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>mass destruction of weapons - computers are bad</title>
-      <link>https://computer.rip/2026-11-22-mass-destruction-of-weapons.html</link>
-      <description>&lt;p&gt;There is a long history to chemical and biological warfare—one that, we at least
-hope, ended in 1993. The paucity of chemical and biological warfare today is a
-result of long-standing objections that culminated in the 1993 Chemical Weapons
-Convention. It is striking that this formal end to most chemical weapons
-programs came within a year of the last US test of a nuclear weapon: similar
-sentiments, and a similar 1990s &amp;quot;end of history&amp;quot; context, motivated both. The
-similarity makes the differences more striking. Nuclear weapons are still part
-of the pop culture today, the quintessential &amp;quot;weapon of mass destruction&amp;quot; and a
-symbol of the destructive potential of modern warfare.&lt;/p&gt;
-&lt;p&gt;But what of that term? Why &amp;quot;weapons of mass destruction?&amp;quot; The history of the
-phrase WMD is complex, and while it does predate nuclear weapons our modern use
-emerged in response to them. Still, it's a broader category. In today's
-language, WMD refers to nuclear, biological, or chemical weapons. Some of its
-most prominent invocations, namely in the Iraq War, referred to chemical rather
-than nuclear warfare. Still, to most Americans, chemical weapons are out of
-sight and out of mind.&lt;/p&gt;
-&lt;p&gt;There are a few reasons: chemical weapons have been more or less prohibited in
-warfare for over one hundred years, so we have little experience with or memory
-of them. In fact, today, in the United States, there are none. &lt;em&gt;That&lt;/em&gt; was the
-modern chemical war: the safe management, recovery, and destruction of an
-enormous stockpile of chemical weapons. This effort spanned military
-reservations across the United States, dismantling and burning chemical and
-biological munitions as life went on as usual outside of the fence. Well, at
-least, &amp;quot;as usual&amp;quot; for the Cold War: one of the effects of the stockpile was to
-maintain a sort of localized Cold War climate in those towns that fell downwind
-of it.&lt;/p&gt;
-&lt;p&gt;Today, with the discovery of a dangerously poorly managed stockpile of Lead
-Azide that will require an exceptionally risky emergency measure to destroy, we
-are all acutely aware of the direction that the wind blows. The upcoming plume
-of lead over Iowa is far from the first time that dangerous compounds have blown
-away from military custody. There have been dozens of such incidents, with
-varying degrees of intentionality and risk to the public. Many were, at the
-time, classified. Others were simply covered up. While not exactly the future we
-wanted, it is perhaps a sign of progress that the upcoming detonation has been
-announced at all. The public notifications seem, to me, to be the result of an
-attitude shift that happened at the tail end of the era of US chemical warfare.
-Windblown plume forecasting models, originally developed for the fallout of
-nuclear war, were reapplied to risk analysis of chemical weapon stockpiles. The
-news was bad, so bad that civilian towns were hardened against attack: not enemy
-attack, but an attack of bad luck, an accident upwind.&lt;/p&gt;
-&lt;p&gt;But first, we should consider how we got there.&lt;/p&gt;
-&lt;p&gt;There are accounts of chemical and biological warfare dating to antiquity,
-although as with most early history it can be hard to tell what was speculative
-and what was actually done. By the 18th century, there had certainly been
-multiple uses of poisons and noxious chemicals on the battlefield. Chemical
-weapons in particular took a revolutionary step forward with the development of
-a more formal science of chemistry, during the 19th century. Several important
-advancements in chemistry occurred in the pursuit of poisonous gases, and just
-about every other advance in chemistry was applied to them. Still, even in this
-early era, there was more of an appetite for the development of chemical weapons
-than for their actual use.&lt;/p&gt;
-&lt;p&gt;A particularly memorable incident in this history comes from Lyon Playfair, the
-very same who popularized the &amp;quot;Playfair Cipher&amp;quot; that makes a standard appearance
-in cryptography classes. In his role as a key scientific official during the
-Crimean War of the mid-1850s, he proposed the use of shells that would disperse
-a very poisonous form of Cyanide. Objections to the plan came not from pacifist
-do-gooders but from the weapons-builders themselves, who considered the whole
-thing morally questionable. Playfair's words in response are almost haunting in
-consideration of what would follow, outcomes of which he was simultaneously
-prescient and shockingly short-sighted.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;War is destruction, and the more destructive it can be made with the least
-suffering the sooner will be ended that barbarous method of protecting
-national rights. No doubt in time chemistry will be used to lessen the
-suffering of combatants, and even of criminals condemned to death.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;One of the reasons for the lackluster popularity of chemical weapons is that
-this notion of &amp;quot;easing the suffering&amp;quot; of the enemy, even if accepted as
-something other than madness, never really materialized. Particularly in the
-1990s, the ethics of capital punishment in the United States came to be seen as
-sort of a &lt;em&gt;technical&lt;/em&gt; problem. Maybe homicide by the state wasn't so bad if it
-was &amp;quot;painless,&amp;quot; or &amp;quot;quick,&amp;quot; or at least clinical in its appearance. The same
-idea pervaded chemical warfare in the 19th century, and in the 20th century it
-fell short in the same way that lethal injection has now.&lt;/p&gt;
-&lt;p&gt;Objection to chemical weapons generally preceded their use. The Hague Convention
-of 1899 prohibited the form of chemical weapon that was then most obvious, the
-gas shell. That this prohibition applied specifically to artillery shells is
-significant: one of the complexities of chemical warfare is its interaction with
-domestic use. Like hollow-point bullets, tear gas, for example, is widely used
-in many nations' interiors—but it has been prohibited in warfare for many
-decades. This situation was already apparent with the first large-scale use of
-chemical weapons, at the onset of the First World War.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="JACADS" src="https://computer.rip/static/img/chem/1.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;Tear gas, a broad category of irritants that are not generally fatal but induce
-painful and disabling effects, was first developed in France. Parisian police
-struggled with organized criminal groups who would barricade themselves into
-buildings and successfully repel attempts at arrest. A commission was formed to
-investigate the matter in 1912, and it recommended the adoption of ethyl
-bromoacetate. Delivered to a barricaded position, it caused uncontrollable
-tearing, difficulty breathing, and considerable pain—enough to drive gangsters
-out of cover.&lt;/p&gt;
-&lt;p&gt;That development in policing might have been controversial in its own right, but
-it was quickly overshadowed by the outbreak of the Great War. Tear gas was
-adapted to hand grenades, directed against the Germans at Alsace in 1914. In
-practice, this early chemical attack proved ineffective, but it opened Pandora's
-box. The Germans developed their own irritant shells, both sides justifying
-their use by leaning on the term &amp;quot;asphyxiating gas&amp;quot; in the Hague convention.
-Tear gases are unpleasant, but they are not asphyxiating as the term is
-defined.&lt;/p&gt;
-&lt;p&gt;It was a slippery slope, though, and once the gears of war were in motion they
-would not be stopped. German chemists improved both the chemical agents and the
-means of delivery, such that during 1915 a drifting cloud of Chlorine gas was
-used to scatter French soldiers holding a defensive line. As it happened, the
-reticence of the Germans to march into their own poisonous cloud meant that they
-gained little advantage, but it proved the concept. Once again, the legality of
-the measure was questioned, but this time, the Germans emphasized the Hague
-convention's specific use of the word &amp;quot;shells&amp;quot;—no artillery shells having been
-involved in this particular weapon.&lt;/p&gt;
-&lt;p&gt;Faced with this new threat, both sides developed countermeasures, and faced with
-those countermeasures, both developed new weapons. By the end of 1915 Phosgene
-was in wide use, and in 1917, the Germans introduced Mustard Gas.&lt;/p&gt;
-&lt;p&gt;Mustard is a terrifying weapon, causing severe blistering of any exposed skin
-and extensive bleeding. Mustard Gas was extensively used by both sides, becoming
-part of routine infantry strategy, and along the way dooming tens of thousands
-of soldiers to a torturous ordeal in the overwhelmed military hospitals.
-Ironically, despite the extreme response it induced, Mustard Has was not
-particularly fatal. Many of its victims survived, disfigured after a long
-period of extreme suffering.&lt;/p&gt;
-&lt;p&gt;These were the stories that came to be associated with chemical warfare. Far
-from Playfair's vision of &amp;quot;the least suffering,&amp;quot; Mustard Gas became one of the
-war's main sources of it. Mustard-exposed soldiers convalescing in rows, their
-skin covered in blisters, their eyes sealed closed... these were the images that
-defined chemical warfare for decades to follow.&lt;/p&gt;
-&lt;p&gt;While some use of chemical weapons continued after the First World War, Mustard
-Gas inspired a level of outrage that hung over the 1925 Geneva Conference.
-The Hague convention's prohibition on shells with asphyxiating gas was narrow
-enough that Mustard Gas arguably did not apply, so negotiators at Geneva agreed
-to stronger language. The Geneva Protocol, entering into force in 1928, broadly
-prohibited the use of chemical or biological agents in warfare between states.&lt;/p&gt;
-&lt;p&gt;That could have been the end of the story. The Geneva Protocol was not perfectly
-observed, but it did prevent almost all use of such weapons. Despite significant
-technological advances made in Germany, including the development of several
-nerve agents during the 1930s, World War II elapsed with only limited use of
-chemical or biological weapons in combat. Most chemical attacks were by the
-Japanese, perhaps less affected by the experience of the First World War, and
-even then were directed mostly against other combatants in Asia. On the European
-front, only a handful of chemical attacks took place.&lt;/p&gt;
-&lt;p&gt;Here, we arrive at the strangest contradiction in the history of chemical
-weapons: the near end of the use of chemical weapons, the Geneva Protocol, came
-before the peak of their development and manufacturing.&lt;/p&gt;
-&lt;p&gt;Despite the limited chemical attacks during WWII, chemical weapons programs
-became larger than ever before. One reason was the Geneva Protocol's
-differentiation between combat use by state actors and other uses. To say that
-the Nazis made little use of chemical weapons, while correct in a certain
-technical sense, becomes absurd in the face of the Holocaust. Domestic use of
-chemical weapons only escalated, a dichotomy that still resonates today. This
-potential for domestic use or use against non-state adversaries (such as putting
-down revolutionary movements) justified a decision by most WWI combatants to
-continue development and manufacturing of chemical weapons. That created an
-ongoing possibility of their use, despite prohibition, which itself justified
-even more development.&lt;/p&gt;
-&lt;p&gt;Consider the case of Australia, a nation that did not have a domestic chemical
-weapons program but still built massive stockpiles of imported chemical
-munitions during WWII. Why? For defense, of course: Australia was relatively
-close to Japan, the main chemical combatant, and felt the need to have a
-credible retaliation capability if Japan did decide to initiate all-out chemical
-war. This kind of reasoning, foreshadowing the doctrine that would demand
-nuclear weapons programs to the modern day, echoed around the world. Australia
-was importing those weapons principally from the US and UK, two countries that
-committed not to use chemical weapons, indeed never used them, and nevertheless
-operated major research centers and manufacturing plants throughout the war.
-The Germans clearly had a chemical inventory, which they so saliently
-demonstrated against their own population, and what if they decided to cast the
-treaty aside? Ought we to remain defenseless?&lt;/p&gt;
-&lt;p&gt;The fear was not unfounded; Germany was known to have violated the Geneva
-Protocol on several occasions and some historians take the view that their use
-of chemical weapons was limited by technical issues rather than a policy
-decision. Churchill favored a chemical &amp;quot;first strike,&amp;quot; although the suggestion
-didn't get much traction. In the US, as well, a notional retaliation capability
-was grounds for extensive R&amp;amp;D on rocket-delivered chemical warheads.&lt;/p&gt;
-&lt;p&gt;Ironically, most of the US casualties to chemical weapons were self-inflicted.
-During the war the military manufactured stockpiles of Mustard Gas, Hydrogen
-Cyanide, and Cyanogen Chloride. These compounds were packaged into weapons and,
-in at least some cases, staged at the front in preparation for use. This program
-was a closely held secret and little is known of it even today. One major detail
-could not escape discovery: a German air raid on US Navy ships in Italy, in
-1943, struck a ship carrying Mustard Gas. The resulting leakage at least
-contributed to the deaths of 69 people, and sickened hundreds. Already, perhaps
-the most dangerous thing about chemical weapons was possessing them.&lt;/p&gt;
-&lt;p&gt;Chemical warfare programs only accelerated after WWII. The newly developed
-German nerve agents, including Sarin&lt;sup class="footnote-ref" id="fnref-1"&gt;&lt;a href="#fn-1"&gt;1&lt;/a&gt;&lt;/sup&gt;, made it to the US as spoils of war. The
-research programs that formed around these new agents are some of the most
-infamous of the period, including exposure of thousands of soldiers to small
-doses of poisons to observe the effects, a program that continued at Edgewood
-Arsenal in Maryland until the public became aware—and the program collapsed in
-scandal—in 1975. The involvement of LSD in these experiments often sees them
-lumped together with MKULTRA, but the vast majority of the research was on less
-exotic substances: VX, Sarin, Mustard Gas, Tear Gas.&lt;/p&gt;
-&lt;p&gt;Edgewood was also the manufacturing center for Mustard and Phosgene. What
-Edgewood couldn't provide was storage; it didn't have room for the
-well-separated bunkers required for munitions. The Army built new installations
-for the stockpile: Redstone Arsenal in Alabama, Rocky Mountain Arsenal in
-Colorado, Pine Bluff Arsenal in Arkansas, and Tooele Ordnance Depot in Utah.
-At each of these sites, hundreds of acres of earth-covered concrete sheds stored
-weapons at a distance that wouldn't set off their neighbors.&lt;/p&gt;
-&lt;p&gt;In the very early years of the Cold War, the US Army weaponized a new chemical agent
-called BZ. BZ gained notoriety because of its psychological effects, which
-included hallucinations, and because of various accusations that it was covertly
-used by the US during the 1960s. These allegations don't generally hold up, but
-they illustrate the atmosphere of paranoia that chemical weapons created, and
-in response to which more chemical weapons were developed.&lt;/p&gt;
-&lt;p&gt;BZ was produced at Swannanoa, North Carolina, and assembled into weapons at
-Pine Bluff Arsenal, where binary (two parts that are mixed together) nerve
-agents were produced as well. Phosphate was manufactured at Muscle Shoals,
-Alabama, and VX at Newport, Indiana. The Aberdeen Proving Ground handled
-Mustard gas manufacturing and filling. The Rocky Mountain Arsenal, though,
-just outside of Denver, was the center of the post-war program: Sarin, Mustard,
-and Sulfur Mustard were all produced and stored there.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Storage configuration in a Umatilla bunker" src="https://computer.rip/static/img/chem/2.png" /&gt;&lt;/p&gt;
-&lt;p&gt;The Vietnam War proved a pivotal conflict for chemical warfare, as with so many
-other aspects of military history. Defoliants, such as Agent Orange, were not
-considered to be chemical weapons and saw heavy use in Vietnam. While targeted at
-plants, they were not safe for humans either, and played a major role in
-creating a generation of disabled veterans. In the meantime, the accidental
-dangers became more apparent: in 1968, an accident at Dugway Proving Ground in
-Utah released the nerve gas VX and killed thousands of sheep. The Army denied
-involvement, and then later admitted involvement but denied fault, a position it
-maintained into the '90s. Despite attempts to maintain secrecy, the Dugway sheep
-incident brought public attention to the chemical weapons program—which had
-maintained such a low profile that many didn't realize it existed.&lt;/p&gt;
-&lt;p&gt;Press investigations after Dugway revealed further problems: disposal practices
-that had released large quantities of chemical agents into the ocean, handling
-accidents in overseas military installations, and of course numerous human
-experiments that fell far short of the ethical standards of the time.&lt;/p&gt;
-&lt;p&gt;In short, the Dugway incident reminded the public, and Congress, that the US
-Army Chemical Corps existed. It had thousands of soldiers, dozens of facilities,
-and maintained an inventory of chemical weapons that spanned a national network of
-ammunition igloos. Ongoing manufacturing operations in the 1960s included BZ
-cluster bombs, VX shells, Hydrogen Cyanide, and others. Once the press latched
-on to the program, though, it was the beginning of the end. In 1969, President
-Nixon announced a &amp;quot;no first use&amp;quot; policy for chemical weapons and the complete
-prohibition of biological weapons—a stronger policy than has been adopted
-for nuclear weapons even to this day.&lt;/p&gt;
-&lt;p&gt;As part of the 1969 declaration, Nixon also ended the biological weapons
-program entirely. I have not spoken as much of biological weapons here, as the
-scale of the US effort was always smaller than that for chemical agents, but I
-shouldn't understate it. A half dozen viral and bacterial infections, including
-Anthrax and Botulism, were weaponized in research laboratories. In part because
-of moral and practical concerns in the military, most of these were never
-manufactured at scale and delivery systems (such as artillery shells or
-warheads) were rarely developed to maturity. When Nixon ordered the program
-ended, its small scale made it relatively straightforward to destroy stockpiled
-material. Much of the laboratory-scale work was retained, anyway, for its value
-in researching defensive measures.&lt;/p&gt;
-&lt;p&gt;Chemical weapons were a different matter entirely, because of the scale of the
-stockpiles. Continuing expansion of the chemical weapons program saw new
-stockpiles at Umatilla, Oregon; Pueblo, Colorado; Hawthorne, Nevada; Anniston,
-Alabama; and Blue Grass, Kentucky. At the peak, the United States disclosed an
-inventory of 31,100 metric tons of nerve agents and Mustard, stored across a
-dozen sites. Nearly half was concentrated in Tooele, Utah.&lt;/p&gt;
-&lt;p&gt;Due to the old age of many chemical munitions, there had already
-been efforts to dispose of aged-out stockpiles in the 1960s. This program took
-the crude form of missions like &amp;quot;Operation CHASE,&amp;quot; or &amp;quot;Cut Holes and Sink 'Em,&amp;quot;
-in which Liberty ships full of munitions were towed off of the coast of Florida
-and scuttled. Only some carried chemical weapons, but well-founded concerns
-over the environmental impacts of such a chemical assault on the ocean led to
-legislation prohibiting this means of disposal in 1972. Other smaller-scale
-disposal efforts had taken forms like loading Phosphorus into barrels, rolling
-them into a lake, and then shooting at them until they sank, but besides the
-generally crude nature of this approach there were only so many lakes that could
-be so used.&lt;/p&gt;
-&lt;p&gt;Congress had intervened in other ways, as well. Starting in 1970, the Office of
-the Surgeon General was tasked with reviewing the way that chemical weapons were
-handled and destroyed. This responsibility shifted around several agencies,
-ultimately involving the Centers for Disease Control, and brought a level of
-visibility into chemical weapons management that forced the Department of Defense
-to take a far more systematic and cautious approach to the remaining stockpile.&lt;/p&gt;
-&lt;p&gt;During the 1970s, the Army's Chemical Corps took on a new focus: safe handling
-and disposal. The most concerning—and contentious—part of the stockpile was
-weapons that had been &amp;quot;forward staged&amp;quot; in Europe and Asia. These were intended
-to allow a fast retaliation to any chemical attack on Europe, but by this point
-they had become unpopular with host nations like Germany and Japan. This set up
-the first wave of chemical demilitarization: a months-long Army/Navy effort
-moved the chemical inventory from Okinawa, thousands of tons of munitions with
-nerve agents and Mustard Gas, to Johnston Atoll.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Umatilla disposal facility" src="https://computer.rip/static/img/chem/3.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;While better known for its
-role in the nuclear weapons program, Johnston also served as a base for
-satellite programs (both intelligence collection and anti-satellite weapons)
-and a test site for biological and chemical weapons. Starting in 1971, storage
-and destruction of chemical weapons was made the installation's main purpose.
-In reaction to the safety incidents of the late '60s, legislation passed in the
-early 1970s that prohibited transfer of most chemical weapons from overseas to
-the United States. Instead, over the following decades, nearly all US chemical
-weapons that had been stored outside of North America were consolidated to
-Johnston Atoll. The inventory there in the 1990s included even German-made
-chemical shells that had been captured by the Allies and stored in Germany for
-study.&lt;/p&gt;
-&lt;p&gt;In 1972, an Army command was formally established to manage the destruction of
-chemical weapons. The first priority was made the M34 cluster bomb. Designed in
-the 1950s, the M34 was the first Cold War-era chemical weapon and already
-considered obsolete. M34s were among the weapons destroyed by ocean disposal
-during Operation CHASE, but that method had since been prohibited. The Army had to
-find another way to handle more than 20,000 M34 bombs still stored by Denver,
-and because of the location of the weapons that method would have to actually
-neutralize the agents. For the Sarin-laden M34s, a hole was carefully drilled to
-drain the Sarin from each of the &amp;quot;bomblets&amp;quot; that made up the cluster munition.
-That Sarin liquid was then mixed with a neutralizing caustic chemical in a
-sealed reaction chamber. The resulting salt brine was dried, and the
-precipitated solids (no longer a nerve agent but still an environmental toxin)
-were buried in nearly 20,000 steel drums. In the meantime, Rocky Mountain
-Arsenal burned tens of thousands of tons of Mustard gas projectiles in an
-on-site incinerator, and began chemical neutralization of outdated VX munitions
-that had been relocated to the site for storage. &lt;/p&gt;
-&lt;p&gt;These early disposal operations at Rocky Mountain Arsenal took place in part
-because of its proximity to a major city, and a political factor that had made it
-the top priority for site closure. That was also a liability: disposal
-operations added to existing environmental contamination, exacerbating a
-groundwater plume that killed nearby crops and creating a new set of toxic
-landfills. The weapons that were destroyed there in the '60s and '70s were the
-easy cases, intact weapons with chemical agents that had known neutralization
-techniques or were easily incinerated. The Army realized that many other
-chemical weapons, including older weapons that were already in poor condition
-and beginning to leak, would require a more complex approach with greater risk
-of exposure.&lt;/p&gt;
-&lt;p&gt;To develop these techniques, the Chemical Corps established the Chemical Agent
-Munitions Disposal System (CAMDS) at the Deseret Chemical Depot, a new
-purpose-built installation adjacent to the Tooele Army Depot on the south side
-of the Great Salt Lake. CAMDS became the primary R&amp;amp;D site for disposal, and
-pioneered techniques that included robotic remote handling, semi-automated
-processing lines, and high-temperature incineration with extensive filtration
-and chemical treatment of the exhaust. Over the lifespan of CAMDS, more than
-91 tons of chemical agents were treated, but most operations at CAMDS served as
-pilots for larger-scale facilities at other installations.&lt;/p&gt;
-&lt;p&gt;In 1981, an ambitious construction program started at Johnston Atoll: the
-Johnston Atoll Chemical Agent Disposal System (JACADS). Based on techniques
-in use at CAMDS and built over five years, JACADS then went through four years
-of testing and validation before the first full-scale chemical weapons disposal
-line started operation in 1990. Nerve gas shells were carefully unloaded from
-storage pallets and set up on a belt. That carried them through a sort of
-de-production line, where the shells were opened, drained, and washed. The
-explosives and chemicals they contained were burned in a high-temperature
-incinerator, while the metal casings of the shells and other components were
-treated in a high-temperature kiln to ensure they were safe to handle.
-Simultaneously, a set of &amp;quot;auxiliary&amp;quot; incinerators and kilns processed packaging
-materials and handling waste. Monitoring systems continuously sampled emissions
-for any escaping chemical weapons, and periodically such leaks were discovered.&lt;/p&gt;
-&lt;p&gt;This period of chemical weapons history is an odd one, because the political
-tide had turned against chemical weapons but the Army's inertia continued in the
-direction of chemical warfare. As JACADS was under construction, the Army built
-a set of new manufacturing plants at Pine Bluff Arsenal. This would specifically
-produce binary chemical weapons, which use two separate agents that are
-relatively safe until they are mixed to produce a nerve agent. Binary weapons
-can be much safer to handle, since the mixing doesn't occur until an in-flight
-&amp;quot;arming&amp;quot; stage. They were also seen as an escalation in chemical warfare,
-especially in the context of the Cold War.&lt;/p&gt;
-&lt;p&gt;As often happens with controversial weapons systems, the Army's work to
-productionize binary weapons was also their undoing. Controversy around the new
-weapon designs, and the facilities for manufacturing them, led to a renewal in
-negotiations with the Soviet Union for some type of chemical weapons treaty.
-Domestically, the issue made its way to Washington, where in 1986 legislation
-passed requiring that all non-binary (and thus less safe to handle) weapons
-be safely destroyed. Lack of congressional enthusiasm (resulting in limited
-funding), the intrinsic complexity of safely handling dangerous chemicals and
-explosives, and standard military acquisition problems meant that the new binary
-weapons programs were slow in coming. Despite the start of construction on
-several binary weapons plants in 1982, only one was operational by the 1990s,
-producing the M20 and M21 cartridges which produced Sarin upon mixing in an
-artillery shell. Barely after M20/M21 production started, ongoing talks with the
-Soviet Union led to an early agreement to end chemical weapons production—a
-somewhat informal memorandum, but one that kickstarted negotiations for a formal
-treaty, complete with timelines and verification requirements.&lt;/p&gt;
-&lt;p&gt;In 1991, Congress ordered the destruction of all material related to the
-chemical weapons program. This included binary materials, as well as waste,
-experimental samples, and chemical weapons waste buried in landfills. The United
-States had, at that point, officially ended its chemical weapons program—a
-position that would be reinforced by the 1997 ratification of the Chemical
-Weapons Convention, a complete demilitarization treaty with nearly every nation of
-the world, and most critically key opponent Russia, as signatories. In a certain
-strategic sense, the US was no longer a &amp;quot;chemical power,&amp;quot; the entire stockpile
-considered retired. In a practical sense, there were still thousands of tons of
-chemical agents, packaged into hundreds of thousands of tons of munitions,
-stored in concrete bunkers from Alabama to Oregon.&lt;/p&gt;
-&lt;p&gt;Throughout the last decade of that century, every chemical weapon storage site
-became a disposal operation. Congressional restrictions and political realities
-meant that chemical weapons could not generally be transported between sites.
-During the 1980s, Sarin-carrying Mk 116 &amp;quot;Weteye&amp;quot; bombs stored at Rocky Mountain
-Arsenal were dismantled there until safety concerns forced a decision to
-discontinue demilitarization operations at the edge of a major city. The
-remaining stockpile at Denver was small, but still included almost a thousand
-Weteye bombs, particularly the &amp;quot;difficult cases&amp;quot; that had begun to leak. The
-decision was made to ship these bombs to Tooele for safer storage and disposal
-at the planned CAMDS. The move did happen, but not without inspiring one of the
-largest political battles of the chemical weapons era, a media circus that
-considerably frayed relations between the Army and the state of Utah. Congress
-followed up by restricting domestic transportation, and by the time disarmament
-was fully underway it was clear that it would all need to be done &amp;quot;as is, where
-is.&amp;quot;&lt;/p&gt;
-&lt;div class="beg"&gt;
-&lt;hr /&gt;
-&lt;p&gt;I put a lot of time into writing this, and I hope that you enjoy reading
-it. If you can spare a few dollars, consider &lt;a href="https://ko-fi.com/jbcrawford"&gt;supporting me on
-ko-fi&lt;/a&gt;. You'll receive an occasional extra,
-subscribers-only post, and defray the costs of providing artisanal, hand-built
-world wide web directly from Albuquerque, New Mexico.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;/div&gt;
-&lt;p&gt;The US Army Chemical Demilitarization and Remediation Activity built the Tooele
-Chemical Agent Disposal Facility (scaled up from CAMDS), Anniston CADF, Umatilla
-CADF, and Newport CADF. Failures of several pilot programs to develop a practical
-alternative to high-temperature incineration led to the construction of the
-Aberdeen and Pine Bluff CADFs shortly after. Manufacturing facilities were
-converted, sometimes hastily, to dismantling facilities. The Chemical Weapons
-Convention's verification scheme started a comprehensive audit of military
-stockpiles, with storage sites physically searched for chemical inventory. A
-dream that seems so remote for nuclear weapons had been achieved: it was now
-military policy, and a major military objective, to find and destroy every last
-chemical weapon.&lt;/p&gt;
-&lt;p&gt;At the turn of the millennium, JACADS completed its mission, having incinerated
-nearly half a million weapons—6% of the total US stockpile—stored at
-Johnston Atoll. Disposal facilities were operating at nearly every stockpile
-site, almost exclusively by incineration, although some neutralization
-operations continued at smaller scale. While most of the chemical inventory
-took the form of large quantities of finished weapons at depots, there was also
-a sort of &amp;quot;miscellaneous&amp;quot; category. Smaller supplies of weapons that had been
-moved for testing or R&amp;amp;D, stored agents that were never assembled into
-weapons, laboratory samples and waste, and other &amp;quot;etcetera&amp;quot; cases made up the
-category of &amp;quot;non-stockpile&amp;quot; chemical materials.&lt;/p&gt;
-&lt;p&gt;For example, the military had manufactured over a hundred thousand &amp;quot;chemical
-agent identification sets,&amp;quot; sort of portable laboratories and field guides for
-soldiers that might encounter chemical weapons in the field. These contained
-small samples of several chemical weapons, and were stored at several sites.
-They met their end via the Rapid Response System, a three-semi-trailer portable
-agent disposal facility that could perform a range of neutralization processes
-at small scale. After qualification testing at Tooele, the Rapid Response System
-made a sort of nationwide tour of each facility.&lt;/p&gt;
-&lt;p&gt;A particularly hard case were those weapons that had begun to leak, or where the
-explosives had become unstable. These were dangerous to handle or transport,
-even over short distances. In response, Sandia National Laboratories developed
-the Explosive Destruction System. The EDS was a single semi trailer, but one
-that traveled with about a dozen supporting trucks. It was typically set up
-under a tent with a negative pressure air filtration system and an airlock for
-entry. Chemical munitions were set up in a tray, and shaped explosive charges
-placed across the top. This nightmare casserole is then loaded into a huge
-steel chamber, where the explosives are detonated to both &amp;quot;open&amp;quot; the weapons and
-thermally neutralize some of the contents. The rest of the chemical agent is
-destroyed by neutralizing chemicals injected into the chamber post-detonation,
-and the steel vessel is heated and rotated to mix everything up and complete the
-operation. During the '90s and '00s, multiple EDS units were used to handle
-small inventories of &amp;quot;discovered&amp;quot; chemical weapons, leaking and damaged weapons,
-and non-stockpile materials. After the Chemical Weapons Convention, the EDS
-convoy included a &amp;quot;treaty trailer&amp;quot; where staff from the international treaty
-enforcement body Organization for the Prohibition of Chemical Weapons (OPCW)
-independently observed the work.&lt;/p&gt;
-&lt;p&gt;Major storage sites required industrial-scale facilities. At Umatilla, 1,000
-concrete bunkers held artillery shells, rockets, bombs, landmines, sprayers,
-and storage containers. These weapons contained nerve agents Sarin and VX, as
-well as Mustard Gas and blister agents. 1980s upgrades to the facility included
-better sealing the igloos, fitting them with drains that would contain water
-from the bunkers for sampling, and adding air filtration on the bunker vents.
-These reduced the risk from leaking weapons, but as the stockpile aged, leakage
-was a more and more serious problem. Starting in 1998 the Army carefully
-recorded each leak; prior to that year most went unnoticed. Environmental
-personnel interviewed former employees and found multiple stories of leaks,
-cracks, and other incidents. In at least one case, a leaking munition described
-by a former worker was found, still stored, right in the bunker where he said
-it had sprayed its contents across the wall.&lt;/p&gt;
-&lt;p&gt;Contracted to Raytheon, construction of the Umatilla Chemical Agent Disposal
-Facility (UMCDF) began in 1997. The plant went in to operation in 2004. With 819 miles
-of wire, 25,000 cubic yards of concrete, and 2,655 tons of steel, the Army
-boasted that it was &amp;quot;among the most advanced industrial facilities in the
-world.&amp;quot; Destroying the full inventory at Umatilla would take years. A
-risk-prioritized approach was used in which large-quantity nerve agent weapons
-were destroyed first, and the relatively less dangerous munitions (such as those
-with only Mustard Gas or those with very small quantities of nerve agent) were
-left for later.&lt;/p&gt;
-&lt;p&gt;Operated by contractor URS, the UMCDF consisted of a Container Handling Building
-where airtight, double-walled steel containers that had been packed and sealed
-in the bunkers were inspected and transferred to conveyors. From that point,
-they moved into the Munitions Demilitarization Building where the containers
-were opened, munitions were disassembled and drained, and the chemical agents
-and components were delivered to various incinerators. While a few workers with
-extensive protective equipment performed the most complex disassembly tasks,
-most operations within the Demilitarization Building were performed by a system
-of conveyors, hoists, and robots under remote control.&lt;/p&gt;
-&lt;p&gt;Different components went into different incinerators. Liquid from washing
-weapons and containers went to the Liquid Incinerators, where it was mixed
-with air and natural gas and fed into a two-stage vortex burner system operating
-between 2,500 and 2,700 degrees Fahrenheit (1,370-1,480 C). Explosives and
-propellants, usually contaminated by residual chemical agents, went to the
-Deactivation Furnace System. A 32 foot long rotating drum kiln treated the waste
-at a minimum of 1,100 degrees Fahrenheit (590 C) for 7-10 minutes, followed by
-a discharge conveyor that kept them nearly as hot for another 15 minutes. Most
-of the material burned during this process, leaving ash (packaged for disposal
-in a chemical landfill) and flue gas that passed through a final stage of
-incineration in an afterburner chamber. Just about everything else, mostly the
-metal casings and components of weapons, went to the Metal Parts Furnace (MPF).
-The MPF was a three-stage incinerator, with a system of belts and airlocks to
-move material through it in an almost continuous stream. The three stages held
-materials for various time periods (depending on the type of waste) at
-temperatures from 1,450 F to 1,800 F (790 C to 980 C), until the materials
-arrive in the out-feed airlock where they are cooled. The air blown in for
-cooling was sampled on the way out and tested to ensure that it was free of
-chemical agents. All gases from the MPF were processed by a multi-stage
-afterburner incinerator.&lt;/p&gt;
-&lt;p&gt;The UMCDF required an array of support facilities, like the Pollution Abatement
-System that received the exhaust gases from all of the incinerators. This
-exhaust, clean of chemical agents but still bearing a variety of interesting and
-toxic chemicals, was cooled in a quench tower and then put through a series
-of chemical scrubbers and filters before a final incinerator stage for good
-measure. Liquid brines, collected from the scrubber towers and parts of the
-Demilitarization Building process, went to a treatment plant where the water
-was evaporated off (and the vapors scrubbed) to leave dry crystallized salts.
-These were packaged for disposal at a hazardous waste landfill. Laboratory,
-utility, and office buildings made up the rest of the complex.&lt;/p&gt;
-&lt;p&gt;Congressional scrutiny of chemical weapons also led to the Chemical Stockpile
-Emergency Preparedness Program. This legislation responded to accidents that had
-occurred at storage and demilitarization sites by requiring that the Army and
-FEMA take measures to protect nearby communities. The highest population
-concentration around a major depot, after the relatively early end of operations
-at Rocky Mountain Arsenal, was found in Oregon and Washington towns around
-Umatilla. In that region, FEMA funded the construction of a
-new emergency operations center, installation of sirens, and positive-pressure
-chemical filtration systems on schools. It was projected that residents of
-Umatilla would have to move into sealed shelter in less than an hour, were there
-to be an accident at the depot. A FEMA-funded computer modeling system, at the
-Emergency Operations Center, would project plume travel to inform evacuation and
-shelter decisions. The counties stockpiled protective suits and other equipment,
-and arranged military training on surviving chemical attack for firefighters.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Siren in Irrigon, Oregon" src="https://computer.rip/static/img/chem/4.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;By 2000, residents of the area were provided with &amp;quot;tone alert&amp;quot; radios to sound
-an alarm in their home. Counties distributed &amp;quot;shelter in place kits,&amp;quot; with tape
-and plastic sheeting, to offer residents something to do if the radios ever did
-sound. The East Oregonian described a county official saying that the kits
-wouldn't really seal a room, but &amp;quot;may buy more time for a family inside.&amp;quot;
-Pressurization systems were made standard in new schools in the area, and added
-to the hospital and a nursing home in Umatilla. Working with the CDC, the State
-of Oregon trained medical personnel on chemical weapons response and distributed
-the nerve agent antidote Atropine to hospitals. FEMA funds were directed to
-school districts to buy more buses—a local transportation capability that could
-be conscripted for an evacuation.&lt;/p&gt;
-&lt;p&gt;In 2008, the last nerve gas weapon, a VX land mine, passed through the plant.
-The last Mustard Gas weapon was processed in 2011, and evacuation sirens sounded
-their last Tuesday test. In 2013, the Army published a plan to remediate
-contamination at Umatilla, demolish the plant, and return the land to other use.
-Even this process was complex: many of the bunkers were contaminated and had to
-be carefully cleaned. Much of the demolition debris from the incinerator plant
-had to be handled as hazardous waste. Each and every bunker was swabbed for
-testing, soil samples were taken, buildings were knocked over and covered. At
-the building where workers changed into their protective equipment, septic
-leachate and dryer lint were collected as chemical waste. In 2023, the Army
-transferred the 9,511 acres that made up the installation to a coalition of
-local governments. Much of it will be used by the Oregon National Guard as a
-training site, other areas are slated to become industrial parks, and the
-tribal government of the Cayuse, Umatilla, and Walla Walla peoples will operate
-a large area as an environmental preserve—some of which will require an ongoing
-program of monitoring and institutional controls.&lt;/p&gt;
-&lt;p&gt;The last chemical weapons in the US stockpile were located at Blue Grass Army
-Depot, where the Blue Grass Chemical Agent Disposal Facility processed the final
-Sarin-filled M55 rocket on July 7th, 2023—just ahead of the September 30th
-deadline set by the Chemical Weapons Convention. Measured from Congress's 1986
-legislative mandate, the complete destruction of the US inventory of chemical
-and biological weapons took 37 years. Closure of the later disposal facilities
-is still ongoing, and the small-scale portable disposal systems will be retained
-for use on any chemical or biological weapons that might turn up in the future.
-An Assistant Secretary of Defense, Deborah Rosenblum, said that &amp;quot;this
-achievement demonstrates our credibility to the international community and has
-helped move the US government toward closing this particular chapter of US
-military history.&amp;quot;&lt;/p&gt;
-&lt;p&gt;There are few chapters of military history that ever close. The arc of the
-chemical weapons program, developed under wartime pressures but accelerated
-during the curious pressure of the Cold War, largely rejected by both the
-military and the public, and then wrapped up under international agreement at
-great expense... it is impossible not to compare it to that of the nuclear
-weapons program. Negotiations with the Soviet Union leading to a bilateral
-agreement, followed by an international convention, to completely disarm: the
-dream of generations of nuclear weapons protestors. It seems so far away, so
-impossible, for nuclear weapons that it's hard to remember that we've done it
-once before.&lt;/p&gt;
-&lt;p&gt;So why can't we do it again? Well, the comparison isn't entirely fair. For one,
-the strategic significance of chemical weapons has never been on par with that
-of their nuclear peers. The story of World War I shows that chemical weapons are
-hard to use effectively outside of a few very specific situations, and that
-never really changed. They have a small area of effect, making them useful
-mostly to clear the way to advance, but they poison the land such that they can
-prevent that advance actually happening. Chemical disarmament was achieved, in
-good part, because the chemical weapons just weren't that important to begin
-with.&lt;/p&gt;
-&lt;p&gt;One also wonders if the history of use is a factor: chemical weapons were widely
-used in the First World War, which both spread awareness of their horrific
-effects and made them more approachable, more understandable, as a part of
-combat. Nuclear weapons have seen such limited use that they remain more of a
-symbol than a real weapon, surrounded by such a mystique that their power seems
-both unlimited and unlikely to actually matter. &lt;/p&gt;
-&lt;p&gt;During the 1899 Hague Convention, which banned the use of &amp;quot;shells containing
-asphyxiating gas,&amp;quot; there was a sole vote against. That vote came from the United
-States, through its representative, Captain Alfred Mahan of the Navy. He
-explained his vote thus:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;The inventiveness of Americans should not be restricted in the development of
-new weapons.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;We &lt;em&gt;do&lt;/em&gt; consider ourselves to be a powerful culture. The development and
-manufacturing of chemical weapons was a massive program, involving tens of
-thousands of workers across the military and private industry. The dismantling
-of those same weapons happened on the same scale, and often faced even more
-formidable technical challenges. Perhaps our inventiveness could be less
-restricted in the &lt;em&gt;destruction&lt;/em&gt; of weapons, as well.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Weapons processed at JACADS" src="https://computer.rip/static/img/chem/5.jpg" /&gt;&lt;/p&gt;
-&lt;div class="footnotes"&gt;
-&lt;ol&gt;
-&lt;li id="fn-1"&gt;
-&lt;p&gt;German researchers gave nerve agents names such as Sarin and Tabun, while
-the US and NATO used two-letter codes like GB and GA. In fact, these are the
-same: Sarin is GB and Tabun is GA. I find the acronyms difficult to remember,
-and the German names are generally the ones used in popular media, so I use
-the German names when applicable. The problem is that nerve agents developed
-within NATO countries, such as VX, have no such names. The result will
-unfortunately be a mix of both conventions.&lt;a class="footnote" href="#fnref-1"&gt;&amp;#8617;&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;/div&gt;</description>
-      <guid isPermaLink="false">db31730f0568de6b34b98754c10e3458e86b443a7ffdd07de9ae0127e67f2469</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32 Drives MDA Display For Wireless Terminal - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/21/esp32-drives-mda-display-for-wireless-terminal/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/ESP32-TLL-CRT.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Don&amp;#8217;t you miss the days where you had to point a particle accelerator at your face for a full shift? Well, maybe not when we think of it that way, but we still love the amber glow of the Monochrome Display Adapter (MDA) monitor [Chad Boughton] has hooked up to&lt;a href="https://www.youtube.com/watch?v=MkftjQlAfIs" target="_blank"&gt; an ESP32 wireless terminal.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The particular ESP32 dev board he&amp;#8217;s using comes with PS/2 input and VGA output, but of course VGA is not compatible with the TLL signal the old monochrome monitors are looking for, so he&amp;#8217;s had to do a little bodge work&amp;#8211; though aside from the one wire, this is evidently a software project. It took a bit of trial-and-error with the oscilloscope to get the timings right, but now that he has them he&amp;#8217;s willing to share. [Chad] built that into a fork of FabGL&amp;#8217;s terminal he has&lt;a href="https://github.com/alpinedelta/fabglnetworkterminal-mda" target="_blank"&gt; up on GitHub.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;What he&amp;#8217;s displaying on the terminal is equally fun, as he&amp;#8217;s got a lovely command-line interface styled to look like IBM OfficeVision running on his server, complete with word processor and Lotus 1-2-3 spreadsheet editor&amp;#8211; though it can also control the Plex server that carries [Chad]&amp;#8217;s tunes. That&amp;#8217;s also &lt;a href="https://github.com/alpinedelta/officevision-mda/tree/main/officevision-mda-suite" target="_blank"&gt;up on GitHub &lt;/a&gt;for anyone who wants it.&lt;/p&gt;
-&lt;p&gt;If you prefer green, check out the last &lt;a href="https://hackaday.com/2026/11/13/esp32-flight-tracker-on-apple-crt/"&gt;CRT/ESP32 combo project we featured&lt;/a&gt;. For those of you with the opposite problem&amp;#8211; a TLL output and no accompanying screen&amp;#8211;&lt;a href="https://hackaday.com/2025/11/03/mce-blaster-translates-ttl-for-modernish-monitors/"&gt; there&amp;#8217;s a project for that, too. &lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thanks to [Chad] for the tip!&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428880"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">e663a5352e5bb2aadeb12283cd7323864d2d78cec9733621a2f9c68c3cacdc43</guid>
-      <pubDate>Sat, 21 Nov 2026 21:00:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Custom Firmware For The CMU200 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/21/custom-firmware-for-the-cmu200/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="451" src="https://hackaday.com/wp-content/uploads/2026/11/Rohde-Schwarz-CMU200-as-Tracking-Analyzer-v2-0-9-screenshot-e1795093451235.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Rhode &amp;amp; Schwarz CMU200 and CMU300 communications analyzers are useful tools for a variety of tasks in the RF space. However, [iu2frl] decided that they could be a little more feature-packed, and got to work whipping up some custom firmware &lt;a href="https://www.iu2frl.it/progetti/cmu200-tools/" target="_blank"&gt;for that very purpose&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;You get a whole bunch of extra features from the firmware, including a tracking generator, WFM reception with RDS decoding, and a suite of ham radio test tools based on the ARRL test guidelines. Another key feature is networking and remote control &amp;#8212; specifically, there&amp;#8217;s an FTP server, a VNC server, and an HTTP server all accessible on the device. There&amp;#8217;s even an NTP client which keeps time squared away nicely. Installing the firmware mostly just involves copying some files to a card and running some commands with an attached USB or PS/2 keyboard.&lt;/p&gt;
-&lt;p&gt;This is specialist hardware that you probably don&amp;#8217;t have on hand unless you&amp;#8217;ve got a very real use for it. In that case, you might be a little reticent to mess around with it. However, if you&amp;#8217;re game, you can unlock a great deal of extra functionality thanks to [iu2frl]&amp;#8217;s hard work. &lt;a href="https://hackaday.com/2026/11/17/custom-firmware-for-fortinet-fortigate-60-firewall-router/"&gt;We see lots of custom firmware hacks around these parts&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1428935"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">eaa64e7e91509191aaf3649fc27cbebe764afa8da98370af43e5194c88b629ba</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
