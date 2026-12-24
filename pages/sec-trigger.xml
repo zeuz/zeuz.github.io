@@ -5,7 +5,15 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security triggers category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 23:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:00:15 +0000</lastBuildDate>
+    <item>
+      <title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+      <description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
+An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.</description>
+      <guid isPermaLink="false">d8db5f36a526bea9cc0a9f6967fcda312fac820a512f5196ebc9f9e706d2107c</guid>
+      <pubDate>Thu, 24 Dec 2026 06:32:03 +0000</pubDate>
+    </item>
     <item>
       <title>CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability - Microsoft MSRC</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</link>
