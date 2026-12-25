@@ -5,7 +5,68 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:00:39 +0000</lastBuildDate>
+    <item>
+      <title>MASS-ively Skeumorphic Interface Makes Digital Music Fun Again - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="308" src="https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There&amp;#8217;s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss pawing through jewel cases but don&amp;#8217;t actually want the hassle of optical disks, [MrEcosse]&amp;#8217;s &lt;a href="https://beyondtheveg.co.uk/mass/" target="_blank"&gt;MASS Music Assistant Shelf Selector&lt;/a&gt; might be just what your home automation needs.&lt;/p&gt;
+&lt;p&gt;It does precisely what it says on the tin: serves as an unofficial front-end to Music Assistant that displays your albums as CDs sitting on a shelf for you to select and play through that service. A different mode lets you access playlists, which are rendered as mixtapes in a delightfully retro touch. Since it&amp;#8217;s polling Music Assistant those albums and mixes don&amp;#8217;t have to be on your own drives &amp;#8212; it&amp;#8217;ll manage your Spotify collection, too.&lt;/p&gt;
+&lt;p&gt;Speaking of, if you want Internet radio, the display switches to look like &amp;#8212; you guessed it &amp;#8212; an old radio. The whole thing is delightfully skeuomorphic. There&amp;#8217;s also modes for audiobooks and podcasts, and if Music Assistant goes into party mode, the widescreen display turns into a jukebox for your guests. You can see all the modes in the animation below. If you have Home Assistant running your speakers, it can talk to those too, but mostly MASS just goes through Music Assistant.&lt;/p&gt;
+&lt;p&gt;Since it&amp;#8217;s JavaScript and Python it&amp;#8217;ll run on anything, but [MrEcosse] has built it for a Raspberry Pi 5 with the big wide touchscreen. A Pi 5 seems like overkill for music selection, but we don&amp;#8217;t know what else of his home automation is running on the same machine, and every hacker uses what they have. The whole thing is &lt;a href="https://github.com/MrEcosse/MASS" target="_blank"&gt;up on GitHub&lt;/a&gt; for those interested.&lt;/p&gt;
+&lt;p&gt;Smart home tools like this are just the next step on &lt;a href="https://hackaday.com/2022/05/24/put-another-dime-in-the-jukebox/"&gt;the long evolution of the jukebox,&lt;/a&gt; but this is hardly the first time we&amp;#8217;ve &lt;a href="https://hackaday.com/2022/08/15/get-your-raspberry-pi-jamming-with-mupibox/"&gt;seen someone jamming out&lt;/a&gt; with the help of a Pi. Some people have &lt;a href="https://hackaday.com/2021/09/22/building-a-custom-linux-single-board-computer-just-to-play-spotify/"&gt;even built their own single-board computers&lt;/a&gt; for the purpose of delivering tunes. &lt;span id="more-1459825"&gt;&lt;/span&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/MASS-sections-real.gif" target="_blank"&gt;&lt;img alt="" class="alignright size-full wp-image-1459830" height="334" src="https://hackaday.com/wp-content/uploads/2026/12/MASS-sections-real.gif" width="800" /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">490ff7c5c50c5edfaf7851429ae3013d2c7170fdf3f617d46156aacf2b107426</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Experimental Demonstration of Electron–Photon Entanglement - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/</link>
+      <description>&lt;p&gt;In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample&amp;#8217;s structures to be captured in incredible levels of detail. There are however a number of limitations to TEMs, including those caused by shot &amp;#8211; also known as Poisson &amp;#8211; noise when reducing the number of electrons to not damage fragile samples. This shot noise reduces the signal-to-noise ratio and correspondingly limits the level of detail for TEMs.&lt;/p&gt;
+&lt;p&gt;Recently [Alexander Preimesberger] et al. claim &lt;a href="https://www.nature.com/articles/s41567-026-03506-x" target="_blank"&gt;with an article&lt;/a&gt; in &lt;em&gt;Nature Physics&lt;/em&gt; to have demonstrated electron-photon entanglement which could conceivably circumvent this limitation by bridging the worlds of electron- and photon-based imaging.&lt;/p&gt;
+&lt;p&gt;The primary focus of this article is on establishing, using an entanglement witness, that an electron-photon pair has indeed been formed. Where such a pair can be used is in for example using the photon to actually interact with the sample, while the electron in the pair will interact with the sensor to form the TEM image yet without the same SNR issues as traditional TEMs.&lt;/p&gt;
+&lt;p&gt;With these most recent findings it would seem that such a feat might be possible, which would open up TEM imaging to entire new categories of samples.&lt;/p&gt;</description>
+      <guid isPermaLink="false">0084e106f8fedd827607a2289b93802555d96f77f322fbb1d5822448cd94ed60</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Clamshell iBook G3 Gets Display Upgrade - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the &amp;#8220;black rectangle&amp;#8221; era we&amp;#8217;re currently in, the 90s and early 2000s had a lot more color and flair than we&amp;#8217;re used to from phones to laptops to gaming systems. The classic example would be the Game Boy Color or Nintendo 64 and their clear, tinted plastic cases but also the iBooks and iMacs from the era which also had a wide range of color as well as distinctive and unique case shapes. [David] is a fan of the &amp;#8220;clamshell&amp;#8221; iBook from this era &lt;a href="https://davidigreen.com/blog/adding-an-xga-lcd-to-an-ibook-clamshell" target="_blank"&gt;but wanted a more modern display instead of the 800&amp;#215;600 screen it shipped with&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;There&amp;#8217;s a lot of hardware shuffling going on in this build. [David] notes that versions of the G3 iBook with Firewire have been able to do this upgrade before now, but his lacks Firewire. On the flip side, these can accept a processor upgrade while the Firewire versions can&amp;#8217;t. Knowing that there are at least some versions of this laptop that allow for a display upgrade was the key to getting this to work, though. He was able to reverse engineer the ROM from working iBooks and figure out which parts control the graphics card, and then build a new ROM for his laptop that allow for the XGA upgrade.&lt;/p&gt;
+&lt;p&gt;Of course the build wasn&amp;#8217;t that straightforward. It took him a number of years and a few false starts, including damaging some delicate wiring and going down some trails that didn&amp;#8217;t pay off immediately. The XGA upgrade once it finally started working still took some fiddling to get it just right. For example, there were some kernel panics because the new driver was allocating 16 MB of VRAM when the computer only has a total of 4 MB, and in another situation he had to give the patched driver a 2026 release date so the computer would use the driver in ROM instead of the one on the disk. But in the end there&amp;#8217;s now a working display upgrade for more of these classic, colorful machines, both for OS9 and OSX.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/2026/06/01/restoring-apples-terrible-but-awesome-ibook-laptop/"&gt;Even fixing basic things on these computers can be a pain&lt;/a&gt;, though, so make sure you prepare yourself if you happen to find yourself thinking about tackling a restoration.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ec929dfb0e6b534cc6040cd6a27f70cd898d5465db4d3a67754197b9b19f37fe</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Extracting Time From Broadcast TV - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From real-time clocks in modern electronics to GPS, atomic clocks, radio signals, there&amp;#8217;s a lot of technology backstopping almost everything outside of using a sundial. But any technology can fail, so it&amp;#8217;s good to have a few backups. [Fabian] has been working on backstopping his networking time protocol (NTP) with a time signal embedded in over-the-air TV with &lt;a href="https://www.fabian.fyi/2026/09/time-for-atsc-time.html" target="_blank"&gt;a proof of concept in one part&lt;/a&gt; and &lt;a href="https://www.fabian.fyi/2026/12/atsc-time-chapter-2.html" target="_blank"&gt;an actual implementation in a follow-up&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The system works by monitoring digital TV following the ATSC standard, which includes timestamps derived from GPS with one-second resolution. This is enough to automatically set clocks on television equipment, and [Fabian] extracts this information, known as the System Time Table (STT) in the first part of his project. For part two he pipes this STT information to an NTP server on his local network so devices on his LAN can sync with this signal. He&amp;#8217;s also built the system in COBOL, Forth, and SQL partially just for fun.&lt;/p&gt;
+&lt;p&gt;Having a few alternatives for timekeeping on one&amp;#8217;s local network is generally a good idea, as devices without real-time clocks can quickly lose timekeeping without a connection to the wider Internet. Although the time delivered over the air by broadcast TV is ultimately derived from GPS, it does have the benefit of being of a higher power than GPS and could be heard in some situations where GPS might not be viable. &lt;a href="https://hackaday.com/2022/01/20/ntp-server-gets-time-from-space/"&gt;But you can always cut out the middleman and take the much higher resolution time signal from GPS directly too&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Header image: &lt;a href="https://commons.wikimedia.org/wiki/File:Cptvdisplay.jpg" target="_blank"&gt;Wags05 at English Wikipedia&lt;/a&gt;, Public domain.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ec0b641d2153870e0a0fa818fa2017180c4548a459c23c3635ee8bca346d945f</guid>
+      <pubDate>Fri, 25 Dec 2026 03:00:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>C-Portify: USB-B Replacement That Fits - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="389" src="https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png?w=692" style="margin: 0 auto; margin-bottom: 15px;" width="692" /&gt;&lt;/div&gt;&lt;p dir="auto"&gt;We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to your printer, and it used to even be found on the Arduino development boards. No doubt you’ve been in a situation where you were hunting for that one old USB-B cable to get something up and running again. [1c3d1v3r] took on this problem with &lt;a href="https://github.com/1c3d1v3r/C-Portify" rel="noopener noreferrer nofollow" target="_blank"&gt;C-Portify&lt;/a&gt;, a custom PCB that brings that connector forward in time.&lt;/p&gt;
+&lt;p dir="auto"&gt;The USB standard has a plethora of different connectors, one of the most common being the USB 2.0 Type B. The C-Portify project is a pair of custom PCBs that emulate the footprint of the USB-B connector but present a USB-C interface. Once you’ve built it, you can one-for-one swap it with almost any USB-B port on any device. The board is made up of just one small surface-mount USB-C port and two SMD resistors that communicate with the USB-C cable so power is supplied just as it was with the USB-B port. The PCB also has four holes that line up with the through-holes on the old USB-B connector; this lets you easily drop in a pin to connect it to the board beneath, or solder directly if you couldn’t fully clear the old pads. A second, thinner PCB forms the front face around the USB-C connector so nothing can sneak inside the device through the space left by the smaller connector.&lt;/p&gt;
+&lt;p dir="auto"&gt;This is an awesome little project and an easy build that leads to lots of other fun retrofit projects as you update your old devices with the now ubiquitous USB-C port. Thanks [1c3d1v3r] for sharing your cool project. Do be sure to check out the other &lt;a href="https://hackaday.com/blog/?s=retrofit" rel="noopener noreferrer nofollow" target="_blank"&gt;retrofit projects&lt;/a&gt; we’ve featured here before!&lt;/p&gt;</description>
+      <guid isPermaLink="false">a9c35d9546420ca602395e745cdae76dcc73e31d053c20acc0ca2f05bc09fe84</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>One of the Last CRT Televisions, Modded with European SCART Flair - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/</link>
+      <description>&lt;div&gt;&lt;img alt="Retro Tech YouTube thumbnail of Toshiba CRT TV RGB Mod" class="attachment-large size-large wp-post-image" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There were a few years there in the mid-2000&amp;#8217;s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. The latter offered a robust design with an immense weight that required entire rooms to be designed around them; while the former was light enough for a single person to move around to the relief of older cousins everywhere. One of those late era CRT TV&amp;#8217;s was the Toshiba 24AF45 (weighing in at 73 lbs.), and [Steve] took the time to &lt;a href="https://www.youtube.com/watch?v=I15cmwdJwIU" target="_blank"&gt;mod it into an incredible retro game machine&lt;/a&gt; complete with a RGB SCART video connection.&lt;/p&gt;
+&lt;p&gt;To say this CRT had a &amp;#8220;rough ride&amp;#8221; would be a bit of an understatement. The restoration of this set was an uphill battle, from the cosmetic damage to the corner of the frame to the huge gouge in the power cable. In the video below, [Steve] shows some pictures of what condition the screen was in with color warping due to the deflection yoke being out of alignment. Upon opening up the Toshiba set, it was revealed that it was actually an Orion tube on the inside. Further research would yield that Toshiba had an agreement to outsource the manufacturing of their television business to Orion in 2001, and the company announced they would be &lt;a href="https://en.wikipedia.org/wiki/Toshiba" target="_blank"&gt;discontinuing tube televisions altogether in 2004&lt;/a&gt;. The fact that this particular TV had a manufacture date of February 2005 likely made it part of one of the last batches to exit the assembly line.&lt;/p&gt;
+&lt;p&gt;The Toshiba 24AF45 originally came equipped with multiple composite video inputs in both the front and rear of the set in addition to featuring both a superior S-Video and component video connections. Since this television was designed to be sold in the North American market, only RCA jacks were considered for video sources. So in order to give this television the full range of retro video glory, [Steve] installed a SCART connection via a custom PCB with properly attenuated signaling. The mod involves directly wiring into the television&amp;#8217;s on-screen menu display circuitry as to allow the RGB video to take advantage of the clarity of the component video input. Plus since the TV is over twenty years old, [Steve] went the extra mile to re-flow all the solder joints in addition to replacing all the capacitors. After such a thorough restoration, hopefully this CRT has another twenty years or more of classic gaming ahead of it.&lt;br /&gt;
+&lt;span id="more-1460015"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">4a54c764197418302f20cc8977be455d04b5c1780bf06ca7100a62379770fcb7</guid>
+      <pubDate>Thu, 24 Dec 2026 21:00:10 +0000</pubDate>
+    </item>
     <item>
       <title>The Voyager 1 Spacecraft Returns Science Data Again - Hack a Day</title>
       <link>https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/</link>
@@ -66,6 +127,156 @@
 &lt;p&gt;&amp;nbsp;&lt;/p&gt;</description>
       <guid isPermaLink="false">dfb3d89490d6caec1c66cedea03aa5e6444e350d71f1d35ca160ea6b94d89694</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - lefty o'doul bridge - computers are bad</title>
+      <link>https://computer.rip/2026-12-24-advent-24.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I grew up in Portland, a city of bridges. Later, I lived for a time in San
+Francisco, a city of bridge: the Golden Gate. That bridge's fame is such that
+it overshadows the storied Bay Bridge and remarkably long San Mateo-Hayward
+Bridge, although to be fair a lot of that one is practically a causeway. The
+urban bridges of San Francisco, taking Third Street and neighbors across
+two historic channels on the city's East Side, really struggle for attention.&lt;/p&gt;
+&lt;p&gt;In the part of San Francisco still known as Mission Dolores, a small lake once
+consolidated the many rain-fed streams descending from the city's hills. From
+that lake, Mission Creek flowed east and a little south to join the bay. The
+creek's proper name was Arroyo de Nuestra Señora de los Dolores (Our Lady of
+Sorrows Creek), and it seems that it was actually the creek that lent the name
+Dolores (sorrows) to the mission and, later, the neighborhood. Of course, that
+was a very different time: it is hard to imagine naming anything after Mission
+Creek today, because the creek is all but gone.&lt;/p&gt;
+&lt;p&gt;As was common in cities of the 19th century, Mission Creek was progressively
+rerouted, filled in, buried, and culverted until it was all but forgotten. Since
+the turn of the 20th century, the water that once made up Mission Creek has
+followed storm drains and sewer tunnels until it emerges on the surface at
+Mission Bay Drive, underneath the terminus of I-280. San Francisco has a
+combined sewage system in which stormwater and sanitary sewage follow the same
+tunnels, separated by a weir or short wall. At one time, all of that wastewater,
+from a healthy section of San Francisco, was discharged directly into the bay
+from this outfall. Later, sanitary sewer was directed to a treatment plant, but
+stormwater continued into the bay.&lt;/p&gt;
+&lt;p&gt;This created a problem called &amp;quot;combined overflow,&amp;quot; present in many American
+cities, where a wet enough rainstorm causes stormwater to overflow the walls in
+the tunnels and mix together with the sanitary sewer. The whole mixture was then
+discharged into the bay, an intermittent but uncontrolled discharge of
+sewage-contaminated water that continued into the 2000s. Today, the Channel
+Pump Station's 900 HP motors can pump 103 million gallons per day into a big
+pipe, called a force main, that leads to the Southeast Wastewater Treatment
+Plant further south. That capacity is sufficient to pump and treat the storm
+water as well, so the fan-shaped outfall that makes up the head of today's short
+Mission Creek is used only when large, prolonged storms completely fill the vast
+underground tanks that buffer water for the pump stations.&lt;/p&gt;
+&lt;p&gt;What remains of Mission Creek, the park below the pump station that replaced its
+original drainage function, is now much more like a canal. It's only about four
+city blocks long, hemmed in by apartment complexes and office buildings, with a
+waterfront park on each side. On the south shore, a dock hosts San Francisco's
+only houseboats, just twenty units that rarely change hands. Downstream of the
+sewage outfall is not the most scenic description for a houseboat community, but
+it is quite unique within the city. The boats docked along here, mostly owned
+by the houseboat residents, make up the only modern navigation of Mission Creek
+besides kayaks setting out from the parks.&lt;/p&gt;
+&lt;p&gt;This waning use of what was once a navigable creek makes it all the more
+conspicuous that Mission Creek is closed in by bridges. There are two, for 3rd
+and 4th streets, which span the channel just past Oracle Park's waterfront
+concourse. It's because of its proximity to the ballpark that the bridge for
+third street was named Lefty O'Doul, a baseball star and San Francisco legend
+known not only for his career playing baseball but also for his extensive
+promotion of the sport in both the western United States and Japan.&lt;/p&gt;
+&lt;p&gt;Lefty O'Doul Bridge is also associated with another famous San Francisco figure,
+Joseph Strauss. This small bridge was doomed to forever lie in the shadow of the
+Golden Gate: Strauss was the engineer for both, and must have worked on them at
+the same time. Lefty O'Doul bridge opened in 1933, the same year that
+construction of the Golden Gate began.&lt;/p&gt;
+&lt;p&gt;The roles of the Golden Gate and the Lefty O'Doul in Strauss's life are perhaps
+a bit ironic. The land around Mission Creek is quite flat, barely above the
+water, such that the City of San Francisco frets about losing the pumping
+station to flooding in the wrong combination of high tide and heavy rain. The
+Lefty O'Doul bridge is so small that it hardly merits measurement. The deck is
+only around ten feet above the water, the bridge sitting so low down that it
+appears to be floating. The span is two hundred feet if you measure generously
+and then round up. With its pedestrian decks, it's eighty feet wide, lending the
+whole thing an &amp;quot;aspect ratio&amp;quot; that is perhaps best described as &amp;quot;short and
+squat.&amp;quot; It is painted a flat black, in an industrial environment. In short, it's
+not much to look at. And yet, this humble bridge is more representative of
+Strauss's career than the famed Golden Gate.&lt;/p&gt;
+&lt;p&gt;Within civil engineering, Joseph Strauss is known as something like the inventor
+of a major type of modern bridge, a type of which the Golden Gate is not an
+example. Strauss's career started in Chicago, where the many forks and channels
+of the Chicago River create far more urban water crossings than seen in San
+Francisco. These are more like the Lefty O'Doul than the Golden Gate, short
+bridges that get city streets over water that's just a few feet below street
+level. These channels are also navigable, used by ships. That
+combination—crossings close to the water and shipping traffic—requires a bridge
+that can move out of the way when a ship approaches.&lt;/p&gt;
+&lt;p&gt;The most common approach to this problem, the one you've probably already
+pictured in your head, is a bascule bridge. Bascule bridges have a span that is
+hinged at one end, or in the case of larger crossings, two spans, each hinged at
+the far end. When a ship approaches, the span tilts up on the hinge like a
+drawbridge, so that the road deck is almost vertical. Once the ship is clear,
+the bridge span tilts back down to meet the road (or the other span) at the
+raising end.&lt;/p&gt;
+&lt;p&gt;Strauss's experience building bridges in Chicago made him the world's leader in
+bascule bridge design, and he introduced major innovations (like concrete
+counterweights instead of iron) that greatly reduced the cost of the bascule
+design. The basic design that the Strauss Bascule Bridge Company repeated in
+Chicago is properly called a fixed-trunnion bascule bridge, but they're often
+called Chicago bridges or Strauss bridges because of the connection to his
+company. Other examples include Portland's Burnside Bridge, a double-leaf
+bascule designed by Strauss before his work in San Francisco, and the Congress
+Street Bridge in Boston, a single-leaf bascule that is similarly low to the
+water it crosses.&lt;/p&gt;
+&lt;p&gt;Those other two bridges both used counterweights suspended below the roadway,
+so that the bridge leaf is a straight beam that pivots around the trunnion,
+sending the lift span up and the counterweights down into a pit hidden below the
+approach road, often in the bridge abutments. The counterweight of a bascule
+bridge is critical, otherwise it will not be practical to actually raise the
+leaf, but it poses a problem when it is not feasible to create a pit below
+the trunnion. This was evidently the case for the Lefty O'Doul—I'm not sure why,
+but I would speculate that some combination of a high water table (being so
+close to sea level) and much of eastern San Francisco being built on
+questionable artificial fill are enough to explain the inability to accommodate
+a below-deck counterweight at Third Street. Instead, the Lefty O'Doul uses an
+overhead suspended counterweight.&lt;/p&gt;
+&lt;p&gt;Overhead counterweight Bascule bridges use an extra section of bridge truss that
+extends upwards, over the top of the roadway, on the trunnion (fixed) end.
+That framework holds the counterweights, and it's connected by pivoting joints
+and levers to the main span so that when the main span goes up, the
+counterweight frame pivots backwards, lowering the weights towards the road deck
+below. This is perhaps my favorite kind of bridge, both because of the unusual
+lopsided appearance of a span that is much bigger on one end, and because of the
+constant thought of the multi-hundred ton concrete weights somehow falling on
+approaching traffic.&lt;/p&gt;
+&lt;p&gt;About those weights: the lift span weighs 700 tons, and because of the leverage
+involved in the overhead design, the counterweights total 1,100 tons of concrete
+in two parts. They have an unusual shape, the back side angled, so that they
+don't impact the roadway when the bridge is fully open—some overhead
+counterweight bascules are designed so that the weights are always clear of the
+roadway, but this one is not. Traffic is stopped before the counterweight area,
+as they come down very close to the road. An electric motor on each side, each
+200 horsepower, can raise the span fully in around two minutes.&lt;/p&gt;
+&lt;p&gt;In 1999, a major retrofit of the bridge supplemented the original small
+bridgekeeper's shack with a much larger operator tower. If you walk on the
+bridge's historic wooden pedestrian walkway, and peer in the windows of the old
+building, you can still see the 1930s-vintage electromechanical controls that
+ran the bridge up until the '90s. The new control building has a modern
+computerized control system. A major maintenance project wrapped up in 2020,
+with everything from structural repairs to the bridge's frame to repainting.
+Most of the bridge continues to operate to Strauss's design, though, including
+the five-foot gears on the ends of the trunnion axle that do the actual lifting.&lt;/p&gt;
+&lt;p&gt;A San Francisco Public Works newsletter tells the everyday story of this huge
+historic machine: about twice a year, a gang of public works engineers climb the
+bridge in order to grease the joints. Openings are no longer very frequent,
+since it only serves the few boats stored in Mission Creek, but it seems to
+rack up about 150 a year at present. Openings must be requested at least an hour
+in advance, the bridge is not always attended. Perhaps that's a sad end for a
+bascule bridge: the &amp;quot;upriver&amp;quot; it serves progressively buried and deindustrialized
+until there is no longer traffic for which to open. But the bridge still works,
+even if it's gotten a bit creaky. I like to think of it as retirement.&lt;/p&gt;</description>
+      <guid isPermaLink="false">bd285ca2dbbfe37ceb9dab0abe27b5f45c8e0182fb63b63cf66a43a35b48b2b9</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>The Pregnancy Test Actually IS Positive for DOOM This Time - Hack a Day</title>
@@ -4723,91 +4934,6 @@ coordinating the changeover. Classic landlord stuff, atomic twist.&lt;/p&gt;</de
       <description>It’s one of those tropes that comes up every so often on Hackaday: Someone says they made something “completely” DIY, and then someone in the comments asks if they grew the silicon for the wafers…</description>
       <guid isPermaLink="false">14d6ab4b125eb6ff81c9937ac2cac4df4542172750aa5487912cfb73107b5a52</guid>
       <pubDate>Mon, 23 Nov 2026 19:30:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>No MicroDrive? No Problem! - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/no-microdrive-no-problem/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2020/08/microdrive-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;The Sinclair ZX Spectrum and QL computers contained many of Sir Clive&amp;#8217;s signature quirks, but perhaps chief among them was their take on mass storage. The Microdrive was something similar to a miniaturised version of an 8-track cartridge, with a continuous loop of tape inside that gave about 80k of storage. At the best of times, their reliability was a little suspect, but with all examples now being over four decades old, a working one is something to be cherished in 2026. If you have a QL or a Spectrum with Interface 1, though, all is not lost. [&lt;span class="header text center"&gt;Alexander Vollschwitz&lt;/span&gt;] has your back with &lt;a href="https://codeberg.org/xelalexv/oqtadrive/" target="_blank"&gt;Oqtadrive, an emulator for Sinclair microdrives&lt;/a&gt;. What it delivers is an emulated eight daisy-chained Microdrives, and even the Sinclair networking system over the Internet, something that many users never even saw locally back in the day.&lt;/p&gt;
-&lt;p&gt;At its heart is an Arduino Nano that connects to the Microdrive port and, if necessary, the network port, which in turn connects to a daemon running on a host computer. This can be anything from a PC or Mac to a Pi Zero. The Arduino emulates the hardware and the protocol for the Sinclair machine, while the daemon manages the storage and networking.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429669"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;There are quite a few options for connecting modern mass storage to a Sinclair machine, but we like this one for its use of original Sinclair methods and hardware. If we&amp;#8217;d been able to afford an Interface 1 back then, we might have wished we could have had this.&lt;/p&gt;
-&lt;p&gt;Curious about Microdrives? &lt;a href="https://hackaday.com/2020/09/18/the-zx-microdrive-budget-data-storage-1980s-style/"&gt;We took a look back in 2020&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">c24383ee5078327643db172559cd20188c7c22bb36594025e838499488a6d407</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Repairing a Cheap Rotary Evaporator for the Home Lab - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/repairing-a-cheap-rotary-evaporator-for-the-home-lab/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="503" src="https://hackaday.com/wp-content/uploads/2026/11/used_rotovap_repaired_projectsinflight_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;&lt;img alt="" class="size-medium wp-image-1429597 alignright" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/used_rotovap_projectsinflight_youtube.jpg?w=400" width="400" /&gt;After running through the chemical reactions required to get whatever substance you were targeting, it&amp;#8217;ll often still be mixed in with a lot of solvent. Getting rid of this solvent can be done in a variety of ways, but the quickest and most gentle approach is to use the rotary evaporator, or rotovap. Unfortunately, despite being rather simple devices, buying them new is quite the financial decision, so [ProjectsInFlight] opted to try and &lt;a href="https://www.youtube.com/watch?v=M9Btbm7pXMw" target="_blank"&gt;fix up a cheap broken one&lt;/a&gt; that he bought online.&lt;/p&gt;
-&lt;p&gt;A rotovap, as the name suggests, rotates the flask that the liquid is contained in. A heating bath provides gentle heating to the flask, while a vacuum lowers the boiling point of the solvent. The evaporated solvent is then condensed and collected for reuse or disposal. With even a &amp;#8216;cheap&amp;#8217; budget rotovap starting at around $1,600, finding a rather trashed one for $100 might be a steal, even with the broken glass condenser section.&lt;/p&gt;
-&lt;p&gt;A replacement condenser was sourced for pretty much the price of the rotovap, with the hope that this would create one whole unit. After some testing it turned out that this rotovap probably fell down a tall flight of stairs, with a busted bearing block for the vertical lift. This is where having a milling machine and some scrap aluminium came in useful.&lt;/p&gt;
-&lt;p&gt;Ultimately the whole machine came together just fine, and a demonstration of why you want one of these puppies in your lab. For just over $200 this rotovap is excellent at massively speeding up evaporating over a basic hotplate, although you do need to supply your own vacuum pump, plus a cold trap or similar moisture trap if you use a rotary vane vacuum pump. Here using staged (eccentric) membrane pumps might be a budget solution.&lt;/p&gt;
-&lt;p&gt;Drying things in a vacuum is overall a very useful concept, one that can be used for more than just making chemistry tasks go faster, but &lt;a href="https://hackaday.com/2026/10/01/vacuum-drying-and-making-stuff-hot-in-a-vacuum/"&gt;also speed up drying&lt;/a&gt; of desiccant and FDM filament.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429580"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">b5cf65f2de00feb25b99b9574292deceea6758412e50e0705725c9bb185a96e7</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>I Heard There Was a Secret Port… - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/22/i-heard-there-was-a-secret-port/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="484" src="https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;TCP specifies 2^16 ports, 65536, much more than are typically used. In fact, the port zero is almost never used, or, as [Acid Vegas] found out, &lt;a href="https://acid.vegas/blog/the-port-that-does-not-exist/" target="_blank"&gt;about 0.25% of hosts globally (give or take) to be precise.&lt;/a&gt; The reason is not technical, in fact TCP supports it quite well, but rather social. If one were to request the Linux kernel provide you with port 0, it would actually provide you with a randomly allocated even port between 32768 and 61000. But, there are, of course, ways around this. Raw sockets or, the route [Acid] takes, IPTables/NFTables port mapping. By this, plain text IRC is bound to irc.supernets.org on port 0, and TLS on port 1.&lt;/p&gt;
-&lt;p&gt;But, should you go try to connect to this IRC server, you will find most userland programs simply refuse to accept a port of 0. BSD NC and Telnet will simply tell you the port is too small. Chromium and Firefox derived browsers will warn you its unsafe. And Python SSL will give you an IO error. However, Python AsyncIO and socat work just fine. Once again, this is not technical limitation of the port, but rather a reflection of the fact that there really isn&amp;#8217;t a reason to use it.&lt;/p&gt;
-&lt;p&gt;Should you go looking on the internet for hosts using port zero, you will find they mostly appear accidental. Mostly likely a network device defaulted to a strange configuration that no one noticed. Regardless the reasons, some strange services are using the port. SSH, mostly DropBear, suggesting IoT or networking devices like routers. Likewise, Telnet appeared on a number of embedded devices. HTTP router admin pages also appear on the port. But, if you remember, browsers don&amp;#8217;t let you use port 0, so you need to set up a local port forwarding rule if you want to connect.&lt;/p&gt;
-&lt;p&gt;While a handful of other services including RustDesk are on port 0, the most interesting is Station Message Detail Recording. SMDR is a simple TCP protocol which logs the outputs of phone calls in plain text.&lt;/p&gt;
-&lt;p&gt;If you like Linux networking,&lt;a href="https://hackaday.com/2026/08/10/linux-fu-heads-or-tails-for-vpn/"&gt; make sure to check out this VPN hack next!&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thanks [adistuder] for the tip!&lt;/p&gt;</description>
-      <guid isPermaLink="false">bffc6941d2adaeab91eb5e9621d06b4a42eb212e1111ff6d2a58d86957529cca</guid>
-      <pubDate>Mon, 23 Nov 2026 03:00:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recycling Thousands of Coffee Capsules into a Moka Pot - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/22/recycling-thousands-of-coffee-capsules-into-a-moka-pot/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="525" src="https://hackaday.com/wp-content/uploads/2026/11/moka_pot_coffee_capsules_shake_the_future_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Everyone who has ever used a Nespresso or similar single-use pod system to make coffee may have noticed how much waste this produces in terms of empty capsules. A happy bit of trivia regarding these pods is that they are generally made of aluminium, and thus if you happen to have a kiln like [Shake the Future], you may get certain wild ideas involving collecting a few years worth of empty pods &lt;a href="https://www.youtube.com/watch?v=sD7EUUR06VI" target="_blank"&gt;to create aluminium ingots and more&lt;/a&gt;.&lt;/p&gt;
-&lt;figure class="wp-caption alignright" id="attachment_1429606" style="width: 400px;"&gt;&lt;img alt="Leaky, but definitely working." class="size-medium wp-image-1429606" height="400" src="https://hackaday.com/wp-content/uploads/2026/11/moka_pot_coffee_capsules_working_shake_the_future_youtube.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1429606"&gt;Leaky, but definitely working.&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;p&gt;The goal here is to create a &lt;a href="https://en.wikipedia.org/wiki/Moka_pot" target="_blank"&gt;Moka pot&lt;/a&gt;, which perhaps ironically is a stove top coffee maker that does not involve single-use waste beyond the easy-to-compost coffee grinds. Of course, the main question is how much good aluminium you can obtain from empty capsules, a question that started the process of melting them down to create those ingots and burn off plastic and other contaminants.&lt;/p&gt;
-&lt;p&gt;With only a fairly small furnace just this process took many hours for a few hundred capsules, but proved that the aluminium material seemed usable. Following this the two-part Moka pot design was printed in PLA for lost-PLA casting, creating two molds to pour fresh the molten aluminium into before combining both into the final pot.&lt;/p&gt;
-&lt;p&gt;The good news is that it does indeed work as a Moka pot after adding an off-the-shelf filter and seal. The bad news is that the cast aluminium is rather porous, with a significant amount of the water and also coffee happily leaking out of the bottom and sides in addition to fresh coffee pouring into the top section where it&amp;#8217;s supposed to go.&lt;/p&gt;
-&lt;p&gt;Sadly this Moka pot found itself repurposed as a flower pot, but if the porosity issue can be solved it might actually prove to be a viable approach to make some rather interesting functional items made from scrap capsules.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429599"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">e6273e4e6318504d8651af7286119e5300dca8512d9f52d717e33f76f5987887</guid>
-      <pubDate>Sun, 22 Nov 2026 21:00:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building a Single-Chip USB GPU - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/22/building-a-single-chip-usb-gpu/</link>
-      <description>&lt;div&gt;&lt;img alt="A small PCB is shown plugged into an RCA connector and a USB-C cable. The PCB has no separate connectors mounted on; the board itself plugs into both connectors." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/usb_gpu.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;
-&lt;p class="wp-block-paragraph"&gt;Considering how powerful they’ve become and how many other tasks they’ve been repurposed for, it’s easy to forget that a GPU’s primary purpose is to generate graphics. With this definition in mind, and accepting a somewhat lower standard of performance, it’s entirely possible to build a twenty-cent GPU, as &lt;a href="https://www.youtube.com/watch?v=mAM5MpFBTu8" target="_blank"&gt;[bitluni] demonstrated&lt;/a&gt; with this USB to analog video converter.&lt;/p&gt;
-&lt;p&gt;The converter is built into one tiny PCB with only one active component, a CH570 microcontroller, and a few passive components. Not only is the USB-C connector made out of the PCB itself, the analog RCA connector is also: the PCB is designed with several copper-plated cutouts which let it plug into a female RCA port. There is a quirk with this approach, though: many RCA ports apparently only have one wire to make contact with the internal pin, making this somewhat sensitive to orientation. Of the passive components, the most important was a crystal oscillator to keep the generated signal in sync with the display’s refresh rate; timing was this project’s main constraint.&lt;/p&gt;
-&lt;p&gt;To keep up with the necessary rate, all high-speed operations had to be done with SRAM; an odd performance drop turned out to be caused by the compiler using flash memory. The actual analog signal is generated with PWM. The device appears as a USB CDC device, and can display greyscale text and rudimentary graphics; [bitluni] wrote a program to use it as a serial terminal. Interestingly, when the TV he was using as a display was in wireless reception mode, it was able to pick up on the PWM signal transmitted by a jumper wire. This inspired [bitluni] to search for more transmission options; it turns out that with SPI and overclocking, the system might be able to transmit a PAL colour signal.&lt;/p&gt;
-&lt;p&gt;This isn’t [bitluni]’s first time getting video out of an unlikely microcontroller; he’s also driven VGA &lt;a href="https://hackaday.com/2023/06/28/much-better-vga-from-an-esp32/"&gt;with an ESP32&lt;/a&gt;. On a bit of a larger scale, he’s also built several &lt;a href="https://hackaday.com/2025/07/07/160-core-risc-v-board-is-the-m-2-coprocessor-you-didnt-know-you-needed/"&gt;coprocessors&lt;/a&gt; out of &lt;a href="https://hackaday.com/2026/07/06/gluing-8192-mcus-together-to-make-a-gpu/"&gt;microcontroller clusters&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">c272c86687e53a3711b0aaa118f433f4e202ca2c6695bc5a03aca0a62d5415e9</guid>
-      <pubDate>Sun, 22 Nov 2026 18:00:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Potatoes Grow in Simulated Lunar Soil as Well as on Earth - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/22/potatoes-grow-in-simulated-lunar-soil-as-well-as-on-earth/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="445" src="https://hackaday.com/wp-content/uploads/2026/11/lunar_regolith_potatoes_oregon_state_university_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Popularized by a certain book about a Martian, growing potatoes in very non-Earth-like environments has become somewhat of a meme. Perhaps unsurprisingly, it&amp;#8217;s not so far from actual science being performed today, such as Oregon State University researchers who are spending their time &lt;a href="https://www.nature.com/articles/s41526-026-00668-z" target="_blank"&gt;growing potatoes in lunar regolith simulants&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In addition to the paper in &lt;em&gt;npj Microgravity&lt;/em&gt; there&amp;#8217;re also &lt;a href="https://news.oregonstate.edu/news/study-finds-potatoes-grown-simulated-lunar-soil-match-earth-grown-performance" target="_blank"&gt;a PR piece&lt;/a&gt; from the university and a video that has been embedded below. All of this seeks to answer the question of whether you can farm potatoes on the Moon, a question that will become important if humanity sets up lunar bases and do not want to become reliant on constant food resupplies from Earth.&lt;/p&gt;
-&lt;p&gt;It&amp;#8217;s probably not too shocking that since regolith is rather poor in plant nutrients that adding fertilizer helped them grow a lot better, pretty much following what fans of &lt;em&gt;The Martian&lt;/em&gt; already knew. In addition to simply seeing how well the potatoes grew the researchers also investigated the nutritional value, absorbed metals like copper and cellular health.&lt;/p&gt;
-&lt;p&gt;Notable is that compared to the Earth soil (Adkins) control all lunar regolith potatoes were less healthy and produced less biomass. This is likely due to how sharp regolith is on a microscopic level, which are postulated to cause constant damage to the roots and other elements of the plant.&lt;/p&gt;
-&lt;p&gt;In short, while you can grow potatoes on the Moon, you better bring suitable fertilizer and expect a lower yield than on Earth.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1429417"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">9edc2e841fd6fa5eeef1b15600ffe7c157c16d2c5facff5e2f70eb6a36b77ab4</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quick WIFI Adapter Through USB - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/22/quick-wifi-adapter-through-usb/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/esp32_e51860.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There’s breaking news! Quick, check your computer and look it up! What? Your computer doesn’t have internet right now because its WiFi chip fried itself? Well, it’s a good thing that [Phil Schatzmann] made a quick 4-line upload to make a makeshift internet adapter called &lt;a href="https://github.com/pschatzmann/TinyWifiDongle" target="_blank"&gt;TinyWifiDongle&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;TinyWifiDongle is literally 4 lines of C++ (though the inclusions are doing some heavy lifting). The simple Arduino based project is not meant to browse through your streaming services at 4K, but can provide simple browsing capabilities by plugging into a USB port. The codebase has been tested on both the ESP32-S3 and Pi Pico 2 W with 600 KB/s and 250 KB/s, respectively. So certainly not blazing by any means, but enough to update your laptop&amp;#8217;s own network drivers.&lt;/p&gt;
-&lt;p&gt;Though, the TinyWifiDongle does provide some particularly useful features in a pinch. Logging and transparency features are built into the codebase to allow the adaptor to work for any light IOT devices that need monitoring.&lt;/p&gt;
-&lt;p&gt;If the slow speeds shown here aren’t quick enough for you, that doesn’t mean we can’t find something for you. How does 10 gigabit sound? If that&amp;#8217;s up your alley, be sure to check out this &lt;a href="https://hackaday.com/2026/06/20/autopsy-of-a-freshly-cooked-10gbit-sfp-network-adapter/"&gt;adaptor’s autopsy&lt;/a&gt;!&lt;/p&gt;</description>
-      <guid isPermaLink="false">8a0e0b0dc7b6b16443e07018f4c617dfb824157e27d340fcd274f7acd62f6df2</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

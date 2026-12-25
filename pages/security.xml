@@ -5,7 +5,63 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:00:39 +0000</lastBuildDate>
+    <item>
+      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
+      <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
+"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA</description>
+      <guid isPermaLink="false">60e198b17984ed6df4eff106a0cf9a983e2d677bf086b495607f8accbd47d757</guid>
+      <pubDate>Fri, 25 Dec 2026 10:01:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+      <description>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
+The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices</description>
+      <guid isPermaLink="false">85494c5d125c71b96bcc71640bb7f109fe3c081dfd3fbd9f3ec8a1d0c3ba811c</guid>
+      <pubDate>Fri, 25 Dec 2026 09:15:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+      <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
+Research by the</description>
+      <guid isPermaLink="false">5bcedaa1fb92211b96568ffe565b32be6518833e56ca0146182d3872b2ac22e6</guid>
+      <pubDate>Fri, 25 Dec 2026 06:53:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+      <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI</description>
+      <guid isPermaLink="false">c45359a7e722be408545331fdfc300c3f790b39adc458dea96f68ae829229dbc</guid>
+      <pubDate>Fri, 25 Dec 2026 06:09:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+      <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job</description>
+      <guid isPermaLink="false">48579971c37deb05eecc8bbab656c7e326e28ff27e57adb7c3e885d892334a8c</guid>
+      <pubDate>Fri, 25 Dec 2026 05:46:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+      <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.
+The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about</description>
+      <guid isPermaLink="false">d619d102fdf4e6c3406eb1d2d4ebef7920c1259ec823386d5ddc8fe00013818c</guid>
+      <pubDate>Thu, 24 Dec 2026 16:02:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+      <description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.
+Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility</description>
+      <guid isPermaLink="false">0e59ba590ca79f7c22bcf35f7d855d952e65f42bf4ed0b995665fbfddfcf033b</guid>
+      <pubDate>Thu, 24 Dec 2026 14:09:37 +0000</pubDate>
+    </item>
     <item>
       <title>GTA 6 Leak – Arion Kurtaj, the Fire Stick and the Hotel TV - Darknet - The Darkside</title>
       <link>https://www.darknet.org.uk/2026/12/gta-6-leak-arion-kurtaj-fire-stickler/</link>
@@ -46,6 +102,34 @@ The vulnerabilities are listed below -
   CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function</description>
       <guid isPermaLink="false">77fd0a43af12ae6599245bb776a399a1db5a39dc54ed406ff370fb7993650226</guid>
       <pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>ejabberd -- Multiple security vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/3b23e9fa-ff71-11f1-9ce2-901b0e9408dc.html</link>
+      <description/>
+      <guid isPermaLink="false">01be4d8df13b760d898a121baba7f68ba4290a3c4590675370e8c34f797c198b</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Emacs -- Multiple arbitrary code execution vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/3118a237-ffc3-11f1-b5eb-1c697a616631.html</link>
+      <description/>
+      <guid isPermaLink="false">160986a151d9e8611f0a80d7375b419ceabc7cb3c3afee56975a3e7643add8ac</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>openbao -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/482c5345-ff7f-11f1-9b74-3497f65b111b.html</link>
+      <description/>
+      <guid isPermaLink="false">fb60116e9e27f3c1f2e90f569452560c1434ed58ecca72b5c3f3fac7f549792d</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>traefik -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/dcf0a421-ff9e-11f1-a7ce-5404a68ad561.html</link>
+      <description/>
+      <guid isPermaLink="false">15a91dfcfe7690b665f41414aec652b23b29916054f5579067824b5fbe45da11</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner - The Hacker News</title>
@@ -1522,91 +1606,6 @@ The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codena
 People get so wrapped up in the complexity of these technologies that they</description>
       <guid isPermaLink="false">03d49a84fafacd1c5957890ff35713a50e59da8097ff03554fe2dbd7e53b2989</guid>
       <pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html</link>
-      <description>Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.
-Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity</description>
-      <guid isPermaLink="false">545822b52c0f15f01a9991428e6e240403a9213f91ca1ad254ddd316c0e9d16d</guid>
-      <pubDate>Wed, 02 Dec 2026 09:26:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html</link>
-      <description>Microsoft has disclosed details of a "rapid, adaptive intrusion" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.
-"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes</description>
-      <guid isPermaLink="false">9d8a348bfc465dd27b888a7f112e7d65b060d855d635a894ebaf3e723dab9099</guid>
-      <pubDate>Wed, 02 Dec 2026 06:22:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenSSL -- AES-SIV vulnerability - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/f9001c71-ee2a-11f1-b58b-8447094a420f.html</link>
-      <description/>
-      <guid isPermaLink="false">4ed6c35395a1d54384c591b0fbed85cbe6aaf1eec1889635811549e46c0723ff</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenSSL 4.x -- Multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/7792f523-ee2a-11f1-b58b-8447094a420f.html</link>
-      <description/>
-      <guid isPermaLink="false">49593bae7e72e6cf233631299a765c1baa17e9fc8a210aaf2a5e173fd39da002</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>chromium -- security fixes - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/e11e436c-9a8d-491f-ae2a-3893ad415a4e.html</link>
-      <description/>
-      <guid isPermaLink="false">bea7c7a22e17d32d3b4442d3ce1df2a393078af6ac3e6551d0b5f957d8508707</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>libmikmod -- Fix out-of-bounds reads in MTM and IMF loaders - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/d4abad13-eea0-11f1-a4f7-3c7c3fba4204.html</link>
-      <description/>
-      <guid isPermaLink="false">c691c41d620a26e88bc76ca59526466d03b15edc995c449ca45a5b5d4006ebea</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html</link>
-      <description>Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.
-"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at</description>
-      <guid isPermaLink="false">36147e86809d902f7516c4f9e99ec1626c7b501720040a6a30dd0f7b7c2d9a3b</guid>
-      <pubDate>Tue, 01 Dec 2026 16:50:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html</link>
-      <description>AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.
-The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab</description>
-      <guid isPermaLink="false">5f1cbe6bd660f8301f7b648787fb490116eea3415b5659bedcd05c5c462b4bcf</guid>
-      <pubDate>Tue, 01 Dec 2026 16:31:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html</link>
-      <description>A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.
-After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs</description>
-      <guid isPermaLink="false">d7d5fcd681a9afd2362341066d1e37f9cae3d0d12cc32d2b831db4baed89c06b</guid>
-      <pubDate>Tue, 01 Dec 2026 15:40:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html</link>
-      <description>Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.
-Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559</description>
-      <guid isPermaLink="false">af1469a55af0432413a2e5f8565b2af387cc6074d63a3d64deb4ee571e344ef0</guid>
-      <pubDate>Tue, 01 Dec 2026 12:36:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html</link>
-      <description>ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.
-In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.
-In the tested setup, that code ran as root inside</description>
-      <guid isPermaLink="false">5c28259c9e401ee56092a2f6e6e76834ae2d70a2b313248a647e39901b12c41e</guid>
-      <pubDate>Tue, 01 Dec 2026 10:23:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
