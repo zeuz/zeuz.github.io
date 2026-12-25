@@ -5,7 +5,15 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security triggers category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 21:00:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:00:13 +0000</lastBuildDate>
+    <item>
+      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+      <description>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
+The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices</description>
+      <guid isPermaLink="false">85494c5d125c71b96bcc71640bb7f109fe3c081dfd3fbd9f3ec8a1d0c3ba811c</guid>
+      <pubDate>Fri, 25 Dec 2026 09:15:38 +0000</pubDate>
+    </item>
     <item>
       <title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
