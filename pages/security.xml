@@ -5,7 +5,58 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 14:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <item>
+      <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+      <description>Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers.
+The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details.
+In a small number of cases, the breach also led</description>
+      <guid isPermaLink="false">a803dde8080c24dde1da1c0d9455fa2460986c8c2f1b6f9f4ee3e1a0c77e6278</guid>
+      <pubDate>Sat, 26 Dec 2026 08:47:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+      <description>Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.
+According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a</description>
+      <guid isPermaLink="false">b64c1baddc3c3a2710c105cfc4b17b396c1a57f1b882b0d17c2ac7077f49dcb6</guid>
+      <pubDate>Sat, 26 Dec 2026 06:46:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
+      <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
+The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance</description>
+      <guid isPermaLink="false">d724596647c7d42dcc0499f191f944bb625bf50ab945967b89ae8d085db7f1c5</guid>
+      <pubDate>Fri, 25 Dec 2026 22:10:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+      <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.
+"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and</description>
+      <guid isPermaLink="false">2477b742219e05deeb5752bb48f2b2f87b63641fecc15518c9a59e1f978dce99</guid>
+      <pubDate>Fri, 25 Dec 2026 18:28:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+      <description>Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
+It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
+"Earlier this morning we detected a deposit processing bug that was exploited</description>
+      <guid isPermaLink="false">826d13bacf7484122f9f44be71da7520f66839b745a0425fa98650d769f511ac</guid>
+      <pubDate>Fri, 25 Dec 2026 17:19:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
+The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.
+Updating the usual</description>
+      <guid isPermaLink="false">f35f5e46febb53380a068a3311600babfd98cf4ea15775339582ba5ee9ec9b32</guid>
+      <pubDate>Fri, 25 Dec 2026 15:53:47 +0000</pubDate>
+    </item>
     <item>
       <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
@@ -1558,54 +1609,6 @@ The activity has been attributed to a temporary state-backed threat cluster Palo
       <description/>
       <guid isPermaLink="false">ccd439840cb7ce8632fb6be16938b7337a9e41cbe8630166d9be4a7192f4908b</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>opkssh -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/d27e63a2-eef8-11f1-bda8-6ab7a97fec4b.html</link>
-      <description/>
-      <guid isPermaLink="false">f33bca135c0dcb689a58b3bacf48f455ee3e374c121278cd6acc1c26e4af4bf0</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html</link>
-      <description>Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
-They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.
-Two of them could be</description>
-      <guid isPermaLink="false">77ca91b9ca8c06a1637b45615cef17c7e86833ecd15a961f1d48f6ccd76a197b</guid>
-      <pubDate>Wed, 02 Dec 2026 15:30:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html</link>
-      <description>Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
-The vulnerabilities are listed below -
-  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that</description>
-      <guid isPermaLink="false">0f89aa56e6a9c5577605f1f92de60d70d8209d1d7f7479d7eb049cbf42a23074</guid>
-      <pubDate>Wed, 02 Dec 2026 14:57:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html</link>
-      <description>The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
-The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix</description>
-      <guid isPermaLink="false">0a87d9359bb726d93f0c0ed0523aa2f4acd4c4c03ab351879ac279bc72d48379</guid>
-      <pubDate>Wed, 02 Dec 2026 13:30:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>AlphaBay – How a Hotmail Address Pointed to Alexandre Cazes - Darknet - The Darkside</title>
-      <link>https://www.darknet.org.uk/2026/12/alphabay-dark-web-market-alexandre-cazes/</link>
-      <description>AlphaBay was a dark web market that the Justice Department called the largest criminal marketplace on the internet. Investigators linked it to Alexandre Cazes through a Hotmail address and a money trail, but he died in custody before trial. A summary of the Stickler Files episode.</description>
-      <guid isPermaLink="false">67c88c5ae5fdcacfff7fadf4f9d488865f37c17229f40105fc1fc680226a1a54</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html</link>
-      <description>Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.
-People get so wrapped up in the complexity of these technologies that they</description>
-      <guid isPermaLink="false">03d49a84fafacd1c5957890ff35713a50e59da8097ff03554fe2dbd7e53b2989</guid>
-      <pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

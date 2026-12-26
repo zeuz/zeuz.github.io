@@ -5,7 +5,186 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 14:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <item>
+      <title>CodersLegacy: GLIBC_2.34 Not Found: Fix It for Python Apps and PyInstaller - Planet Python</title>
+      <link>https://coderslegacy.com/glibc-2-34-not-found/</link>
+      <description>&lt;p&gt;Your program, or the app you froze with PyInstaller, runs fine on your machine. Copy it to a server or an older Linux box and it dies before printing a thing, with GLIBC_2.34 not found:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;/tmp/hello: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.34' not found (required by /tmp/hello)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;It means the program was built on a Linux with glibc 2.34 or newer, and the machine running it has an older one. glibc is the GNU C library that nearly every Linux program uses, and it only works in one direction. A program built against an old glibc runs on newer ones, never the other way round. So the fix is on the build side. Rebuild for the oldest Linux you need to support, and don&amp;#8217;t try to upgrade glibc on the old machine.&lt;/p&gt;
+&lt;p&gt;Two commands tell you where you stand. On the machine where it fails, check what you have:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;ldd --version | head -1&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;ldd&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--version&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;head&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;ldd (Ubuntu GLIBC 2.31-0ubuntu9.9) 2.31&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Then check what the program wants:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;objdump -T ./yourapp | grep -o 'GLIBC_&amp;#91;0-9.&amp;#93;*' | sort -uV | tail -1&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;objdump&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-T&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;./yourapp&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;grep&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-o&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;'GLIBC_&amp;#91;0-9.&amp;#93;*'&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;sort&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-uV&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;tail&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;GLIBC_2.34&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;That program wants 2.34 and the machine has 2.31, so it can&amp;#8217;t run. If yours is a PyInstaller app, that second command can give you the wrong answer, and I&amp;#8217;ll show you why further down.&lt;/p&gt;
+&lt;p&gt;I built a small C program and a PyInstaller app on newer Ubuntu and ran them on clean Ubuntu 20.04 and 22.04 systems. The result I didn&amp;#8217;t expect: an app frozen on Ubuntu 24.04 with uv&amp;#8217;s Python ran fine on 20.04. &lt;a href="https://coderslegacy.com/download/15792/"&gt;Download the check script and the build files&lt;/a&gt; if you want to try the same.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Which fix should you use?&lt;/h2&gt;
+&lt;p&gt;Here&amp;#8217;s what I&amp;#8217;d do in your place.&lt;/p&gt;
+&lt;ul class="wp-block-list"&gt;
+&lt;li&gt;If you only run the app, ask for a build made for your distro, or run it in a container of a newer distro. Don&amp;#8217;t replace your system&amp;#8217;s glibc. Everything on the machine is linked against it, your shell and apt included, and if the swap goes wrong they all break at once.&lt;/li&gt;
+&lt;li&gt;If you build a PyInstaller app, freeze it with uv&amp;#8217;s Python (Fix 2). It works from any modern distro (NumPy and friends need one extra line, below). Or build on the oldest distro you support (Fix 1).&lt;/li&gt;
+&lt;li&gt;If you ship Python wheels, the manylinux images are made for exactly that. They don&amp;#8217;t help with PyInstaller apps, though, for reasons I&amp;#8217;ll get to.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Why GLIBC_2.34 not found happens&lt;/h2&gt;
+&lt;p&gt;Every program records which glibc versions it was built against, and the loader checks them before a single line of your code runs. If the machine&amp;#8217;s glibc is older than any of them, it stops right there with this error.&lt;/p&gt;
+&lt;p&gt;So why is it 2.34 so often? Look at what my four-line C program asks for:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;objdump -T ./hello | grep GLIBC&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;objdump&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-T&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;./hello&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;grep&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;GLIBC&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.34) __libc_start_main&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) puts&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;0000000000000000  w   DF *UND*	0000000000000000 (GLIBC_2.2.5) __cxa_finalize&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;&lt;code&gt;__libc_start_main&lt;/code&gt; is the function that starts every C program, before &lt;code&gt;main()&lt;/code&gt; even runs. On glibc 2.34 and newer it carries the version GLIBC_2.34, so anything compiled there asks for 2.34, even a program that does nothing but print hello.&lt;/p&gt;
+&lt;p&gt;The number in your error is just the newest version your program needs, which depends on the machine it was built on. My PyInstaller app built on Ubuntu 22.04 failed on 20.04 asking for GLIBC_2.35, and plenty of people hit the same wall with 2.28 or 2.29. It&amp;#8217;s the same problem with the same fix. Here&amp;#8217;s what the common distros ship:&lt;/p&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Distro&lt;/th&gt;&lt;th&gt;glibc&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Ubuntu 20.04&lt;/td&gt;&lt;td&gt;2.31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ubuntu 22.04&lt;/td&gt;&lt;td&gt;2.35&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ubuntu 24.04&lt;/td&gt;&lt;td&gt;2.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debian 11 (bullseye)&lt;/td&gt;&lt;td&gt;2.31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debian 12 (bookworm)&lt;/td&gt;&lt;td&gt;2.36&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Debian 13 (trixie)&lt;/td&gt;&lt;td&gt;2.41&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;What you build depends on the system you build it on, which is also why &lt;a href="https://coderslegacy.com/python/cross-compilation-in-pyinstaller/"&gt;PyInstaller can&amp;#8217;t build for another OS either&lt;/a&gt;.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Reproducing it: built on new Linux, run on old&lt;/h2&gt;
+&lt;h3 class="wp-block-heading"&gt;A C program&lt;/h3&gt;
+&lt;p&gt;Here&amp;#8217;s the whole program:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;C++&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;#include &amp;lt;stdio.h&gt;
+int main(void) {
+    puts("hello from a new glibc");
+}&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;#include&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;&amp;lt;stdio.h&amp;gt;&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;int&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;main&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;void&lt;/span&gt;&lt;span&gt;) {&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;    &lt;/span&gt;&lt;span&gt;puts&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;&amp;quot;hello from a new glibc&amp;quot;&lt;/span&gt;&lt;span&gt;);&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;I compiled it on Ubuntu 24.04, which has glibc 2.39:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;gcc -O2 hello.c -o hello&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;gcc&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-O2&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;hello.c&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-o&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;hello&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;On Ubuntu 22.04 it printed its hello. On a clean Ubuntu 20.04 it failed with exactly the error at the top of this page.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;A PyInstaller app&lt;/h3&gt;
+&lt;p&gt;Now the case most of you are here for. I froze this little &lt;code&gt;app.py&lt;/code&gt; with PyInstaller 6.22.3 on Ubuntu 22.04, using the system&amp;#8217;s Python 3.10:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Python&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;import os
+import platform
+print(f"Python {platform.python_version()} | libc: {os.confstr('CS_GNU_LIBC_VERSION')}")&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;import&lt;/span&gt;&lt;span&gt; os&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;import&lt;/span&gt;&lt;span&gt; platform&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;print&lt;/span&gt;&lt;span&gt;(&lt;/span&gt;&lt;span&gt;f&lt;/span&gt;&lt;span&gt;&amp;quot;Python &lt;/span&gt;&lt;span&gt;{&lt;/span&gt;&lt;span&gt;platform.python_version()&lt;/span&gt;&lt;span&gt;}&lt;/span&gt;&lt;span&gt; | libc: &lt;/span&gt;&lt;span&gt;{&lt;/span&gt;&lt;span&gt;os.confstr(&lt;/span&gt;&lt;span&gt;'CS_GNU_LIBC_VERSION'&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;span&gt;}&lt;/span&gt;&lt;span&gt;&amp;quot;&lt;/span&gt;&lt;span&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;pyinstaller --onefile app.py&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;pyinstaller&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--onefile&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;app.py&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;On 22.04 it printed &lt;code&gt;Python 3.10.12 | libc: glibc 2.35&lt;/code&gt;. On 20.04 it printed this and quit:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;[PYI-3343:ERROR] Failed to load Python shared library '/tmp/_MEI.../libpython3.10.so.1.0': /lib/x86_64-linux-gnu/libm.so.6: version `GLIBC_2.35' not found (required by /tmp/_MEI.../libpython3.10.so.1.0)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Look at what actually failed. The PyInstaller launcher started fine, because it needed only glibc 2.14 in my builds. What it couldn&amp;#8217;t load was libpython, the Python library it copies from your build machine into the app, and Ubuntu 22.04&amp;#8217;s libpython needs 2.35.&lt;/p&gt;
+&lt;p&gt;That&amp;#8217;s also why the objdump check from the top can fool you on a PyInstaller app. On a one-file app it only sees the launcher:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;objdump -T dist/app | grep -o 'GLIBC_&amp;#91;0-9.&amp;#93;*' | sort -uV | tail -1&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;objdump&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-T&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;dist/app&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;grep&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-o&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;'GLIBC_&amp;#91;0-9.&amp;#93;*'&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;sort&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-uV&lt;/span&gt;&lt;span&gt; | &lt;/span&gt;&lt;span&gt;tail&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;GLIBC_2.14&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;That looks perfectly safe, and it&amp;#8217;s wrong. The &lt;code&gt;check_glibc.sh&lt;/code&gt; script in the download checks every library bundled inside too. Give it a Python that has PyInstaller installed, such as your build venv (&lt;code&gt;.venv-build&lt;/code&gt; if you follow Fix 2), through the &lt;code&gt;PYTHON&lt;/code&gt; variable: &lt;code&gt;PYTHON=.venv/bin/python sh check_glibc.sh dist/app&lt;/code&gt;. Without one it only sees the launcher too, and it&amp;#8217;ll tell you so. Here&amp;#8217;s what it said on Ubuntu 20.04 about the app built on 22.04:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;This machine: glibc 2.31&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;/share/app-2204 needs: glibc 2.14&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;  bundled libraries checked: 19, the most demanding first:&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;    libpython3.10.so.1.0 needs: glibc 2.35&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;    libcrypto.so.3 needs: glibc 2.34&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;    liblzma.so.5 needs: glibc 2.34&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;Verdict: needs glibc 2.35, this machine has 2.31. Rebuild it on a system with glibc 2.31 or older.&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Fix 1: build on the oldest Linux you support&lt;/h2&gt;
+&lt;p&gt;This is PyInstaller&amp;#8217;s own advice. &lt;a href="https://pyinstaller.org/en/stable/usage.html"&gt;Its docs&lt;/a&gt; say to &amp;#8220;always build your app on the oldest version of GNU/Linux you mean to support&amp;#8221;, and it works. The same app built on Ubuntu 20.04 ran on 20.04, 22.04 and 24.04.&lt;/p&gt;
+&lt;p&gt;The price is that you&amp;#8217;re stuck with that distro&amp;#8217;s Python. On Ubuntu 20.04 that&amp;#8217;s Python 3.8, which is end of life, so your code and every package you use has to still work on 3.8. That&amp;#8217;s a big ask for a lot of projects.&lt;/p&gt;
+&lt;p&gt;One trap if you use Debian&amp;#8217;s or Ubuntu&amp;#8217;s system Python. PyInstaller needs the shared libpython, and that&amp;#8217;s a separate package. Without it the build stops with this:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;ERROR: ERROR: Python shared library ('libpython3.10.so.1.0') was not found! If you are using system python on Debian/Ubuntu, you might need to install a separate package by running `apt install libpython3.10`.&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;At least the message tells you what to do. Install the package for your Python version and build again:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;sudo apt install libpython3.10&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;sudo&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;apt&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;install&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;libpython3.10&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Fix 2: freeze with a Python built for old glibc (uv)&lt;/h2&gt;
+&lt;p&gt;This is the fix I&amp;#8217;d use, and I haven&amp;#8217;t seen it in any of the answers out there. uv&amp;#8217;s own Python 3.12 build needs only glibc 2.17, so the libpython that PyInstaller bundles runs on very old systems, whatever distro you build on. Three commands:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;uv venv --managed-python -p 3.12 .venv-build
+uv pip install --python .venv-build/bin/python pyinstaller==6.22.3
+.venv-build/bin/pyinstaller --onefile app.py&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;uv&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;venv&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--managed-python&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-p&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;3.12&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;.venv-build&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;uv&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;pip&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;install&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--python&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;.venv-build/bin/python&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;pyinstaller==&lt;/span&gt;&lt;span&gt;6.22&lt;/span&gt;&lt;span&gt;.3&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;.venv-build/bin/pyinstaller&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--onefile&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;app.py&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;I ran that on Ubuntu 24.04 (glibc 2.39), copied &lt;code&gt;dist/app&lt;/code&gt; to Ubuntu 20.04, and it worked:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Output&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;Python 3.12.16 | libc: glibc 2.31&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;That&amp;#8217;s Python 3.12 running on a system whose own Python is 3.8, which still makes me smile. The &lt;code&gt;--managed-python&lt;/code&gt; flag is what makes it work. It tells uv to use its own Python build, so it doesn&amp;#8217;t pick up your system&amp;#8217;s Python and, with it, your system&amp;#8217;s glibc. Everything else is the same as building in &lt;a href="https://coderslegacy.com/pyinstaller-virtual-environment-with-venv/"&gt;a clean virtual environment for PyInstaller&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If your app uses NumPy or another package with C++ inside, there&amp;#8217;s one more step. PyInstaller also copies your build machine&amp;#8217;s &lt;code&gt;libstdc++.so.6&lt;/code&gt; into the app, and a new one needs a new glibc. My NumPy app died on 20.04 asking for GLIBC_2.38. Open the &lt;code&gt;app.spec&lt;/code&gt; that PyInstaller wrote and add this line above &lt;code&gt;pyz = PYZ(a.pure)&lt;/code&gt;:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Python&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;a.binaries = [b for b in a.binaries if b&amp;#91;0&amp;#93; not in ("libstdc++.so.6", "libgcc_s.so.1")]&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;a.binaries = [b &lt;/span&gt;&lt;span&gt;for&lt;/span&gt;&lt;span&gt; b &lt;/span&gt;&lt;span&gt;in&lt;/span&gt;&lt;span&gt; a.binaries &lt;/span&gt;&lt;span&gt;if&lt;/span&gt;&lt;span&gt; b&amp;#91;&lt;/span&gt;&lt;span&gt;0&lt;/span&gt;&lt;span&gt;&amp;#93; &lt;/span&gt;&lt;span&gt;not&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;in&lt;/span&gt;&lt;span&gt; (&lt;/span&gt;&lt;span&gt;&amp;quot;libstdc++.so.6&amp;quot;&lt;/span&gt;&lt;span&gt;, &lt;/span&gt;&lt;span&gt;&amp;quot;libgcc_s.so.1&amp;quot;&lt;/span&gt;&lt;span&gt;)]&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Then build from the spec:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;.venv-build/bin/pyinstaller --noconfirm app.spec&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;.venv-build/bin/pyinstaller&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--noconfirm&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;app.spec&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;The app then uses the old machine&amp;#8217;s own copy of those two, and mine ran fine on 20.04.&lt;/p&gt;
+&lt;p&gt;There&amp;#8217;s one more catch. Every compiled package you bundle has to support old glibc too. Wheels on PyPI carry a tag like &lt;code&gt;manylinux_2_28&lt;/code&gt;, which means &amp;#8220;needs glibc 2.28 or newer&amp;#8221;. NumPy 2.5.5 only ships &lt;code&gt;manylinux_2_27&lt;/code&gt; and &lt;code&gt;manylinux_2_28&lt;/code&gt; wheels for 64-bit Linux, so going by those tags, an app that bundles NumPy needs at least glibc 2.27 no matter which Python you freeze it with. Still a long way below 2.34.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Fix 3: build in a container of an old distro&lt;/h2&gt;
+&lt;p&gt;This is Fix 1 without installing an old OS. Build inside an &lt;code&gt;ubuntu:20.04&lt;/code&gt; container, or &lt;code&gt;ubuntu:22.04&lt;/code&gt; if glibc 2.35 is old enough for your users. The download has a Dockerfile for it:&lt;/p&gt;
+&lt;div class="wp-block-kevinbatdorf-code-block-pro"&gt;&lt;span&gt;Bash&lt;/span&gt;&lt;span class="code-block-pro-copy-button" tabindex="0"&gt;&lt;pre class="code-block-pro-copy-button-pre"&gt;&lt;textarea class="code-block-pro-copy-button-textarea" readonly="readonly" tabindex="-1"&gt;FROM ubuntu:20.04
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ &amp;amp;&amp;amp; apt-get install -y --no-install-recommends python3-venv libpython3.8 binutils \
+ &amp;amp;&amp;amp; rm -rf /var/lib/apt/lists/*
+RUN python3 -m venv /venv &amp;amp;&amp;amp; /venv/bin/pip install pyinstaller==6.22.3
+WORKDIR /src
+COPY app.py .
+RUN /venv/bin/pyinstaller --onefile app.py&lt;/textarea&gt;&lt;/pre&gt;&lt;/span&gt;&lt;pre class="shiki dark-plus" tabindex="0"&gt;&lt;code&gt;&lt;span class="line"&gt;&lt;span&gt;FROM&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;ubuntu:20.04&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;ENV&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;DEBIAN_FRONTEND=noninteractive&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;RUN&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;apt-get&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;update&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;\&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt; &amp;amp;&amp;amp; &lt;/span&gt;&lt;span&gt;apt-get&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;install&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-y&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--no-install-recommends&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;python3-venv&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;libpython3.8&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;binutils&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;\&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt; &amp;amp;&amp;amp; &lt;/span&gt;&lt;span&gt;rm&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-rf&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;/var/lib/apt/lists/&lt;/span&gt;&lt;span&gt;*&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;RUN&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;python3&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;-m&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;venv&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;/venv&lt;/span&gt;&lt;span&gt; &amp;amp;&amp;amp; &lt;/span&gt;&lt;span&gt;/venv/bin/pip&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;install&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;pyinstaller==&lt;/span&gt;&lt;span&gt;6.22&lt;/span&gt;&lt;span&gt;.3&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;WORKDIR&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;/src&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;COPY&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;app.py&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;.&lt;/span&gt;&lt;/span&gt;
+&lt;span class="line"&gt;&lt;span&gt;RUN&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;/venv/bin/pyinstaller&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;--onefile&lt;/span&gt;&lt;span&gt; &lt;/span&gt;&lt;span&gt;app.py&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;I ran these steps directly on Ubuntu&amp;#8217;s own 20.04 base system, without Docker, and that&amp;#8217;s the build that worked on 20.04, 22.04 and 24.04.&lt;/p&gt;
+&lt;p&gt;Whatever you do, don&amp;#8217;t reach for the official &lt;code&gt;python:3.x-slim&lt;/code&gt; images here. They look like the obvious choice, but &lt;code&gt;python:3.14-slim&lt;/code&gt; is the same image as &lt;code&gt;3.14-slim-trixie&lt;/code&gt;, which is Debian 13 with glibc 2.41. The other maintained tags are Debian 12, with glibc 2.36. Going by Debian&amp;#8217;s package versions, a build there would ask for a newer glibc than Ubuntu 20.04 or 22.04 has. The bullseye tags (glibc 2.31) would do, but they stopped getting updates in mid-2025.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Why manylinux images don&amp;#8217;t work for PyInstaller&lt;/h2&gt;
+&lt;p&gt;If you&amp;#8217;ve built wheels before, you know the manylinux images: old CentOS or AlmaLinux systems with a row of Pythons in &lt;code&gt;/opt/python&lt;/code&gt;. They look perfect for this. But going by their build script, those Pythons are compiled with &lt;code&gt;--disable-shared&lt;/code&gt;, so there&amp;#8217;s no shared libpython, and that&amp;#8217;s the one file PyInstaller can&amp;#8217;t do without. Leave them to building wheels.&lt;/p&gt;
+&lt;p&gt;Where manylinux does matter to you is pip, which picks wheels by those tags. With pip 25.0.1 on Ubuntu 20.04, the newest tag it accepted was &lt;code&gt;manylinux_2_31&lt;/code&gt;, which matches the system&amp;#8217;s glibc. The pip you get in a fresh 20.04 venv (20.0.2) is so old that it stops at &lt;code&gt;manylinux2014&lt;/code&gt;, which means glibc 2.17, so it won&amp;#8217;t even look at a wheel tagged &lt;code&gt;manylinux_2_28&lt;/code&gt;. Upgrade pip before you install anything there. That&amp;#8217;s also why a package installs as a ready-made wheel on one machine and tries to compile from source on another.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;Alpine and musl&lt;/h2&gt;
+&lt;p&gt;Alpine doesn&amp;#8217;t use glibc at all. It uses a different C library called musl, so a glibc program never even reaches the version check. My C program and both PyInstaller apps failed there with a bare &lt;code&gt;not found&lt;/code&gt;, for a file that was sitting right there. Build on Alpine if you want to run on Alpine. PyInstaller publishes a separate musllinux wheel for that.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;h2 class="wp-block-heading"&gt;FAQ&lt;/h2&gt;
+&lt;h3 class="wp-block-heading"&gt;Can I just upgrade glibc on Ubuntu 20.04?&lt;/h3&gt;
+&lt;p&gt;I wouldn&amp;#8217;t. Every program on the system is linked against it, so a mistake breaks all of them at once. Upgrade the distro instead (22.04 has 2.35), or rebuild the app with one of the fixes above.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;Why does mine say GLIBC_2.35, or 2.28?&lt;/h3&gt;
+&lt;p&gt;The error names the newest version the program needs, and that depends on where it was built. The cause and the fixes are the same.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;Can PyInstaller bundle glibc?&lt;/h3&gt;
+&lt;p&gt;No. PyInstaller&amp;#8217;s docs say plainly that it &amp;#8220;does not bundle &lt;code&gt;libc&lt;/code&gt;&amp;#8220;. That&amp;#8217;s why the build machine matters so much.&lt;/p&gt;
+&lt;h3 class="wp-block-heading"&gt;I got this on a Raspberry Pi, in WSL or in Docker&lt;/h3&gt;
+&lt;p&gt;Same cause, as far as I know. Check both sides: &lt;code&gt;ldd --version&lt;/code&gt; where it fails, and the objdump command or &lt;code&gt;check_glibc.sh&lt;/code&gt; on the program.&lt;/p&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class="wp-block-spacer"&gt;&lt;/div&gt;
+&lt;p&gt;Grab &lt;a href="https://coderslegacy.com/download/15792/"&gt;the download&lt;/a&gt; and run &lt;code&gt;check_glibc.sh&lt;/code&gt; on your program. For a PyInstaller app do that on the machine you built it on, where PyInstaller is installed, and compare the number with &lt;code&gt;ldd --version&lt;/code&gt; on the old one. If you build with PyInstaller, try Fix 2 first, since it gets you a current Python on old systems. If you need the distro&amp;#8217;s own Python, go with Fix 1 or the Dockerfile. New to PyInstaller? Start with &lt;a href="https://coderslegacy.com/python/libraries-in-python/python-pyinstaller/"&gt;getting started with PyInstaller&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Questions or suggestions? Leave them in the comments below.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://coderslegacy.com/glibc-2-34-not-found/"&gt;GLIBC_2.34 Not Found: Fix It for Python Apps and PyInstaller&lt;/a&gt; appeared first on &lt;a href="https://coderslegacy.com"&gt;CodersLegacy&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">9c7906d2422a5d372575393aadd7771897220bf8749e1d1104185c5d5661c14b</guid>
+      <pubDate>Sat, 26 Dec 2026 09:09:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Python decorators: Wrapping a function to modify its output - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/</link>
+      <description>&lt;img alt="Python decorators: Wrapping a function to modify its output" class="wp-image-19742" height="574" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-25.png" width="999" /&gt;
+&lt;p class="wp-block-paragraph"&gt;Slight rewrite of yesterday&amp;#8217;s Python:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;def deco_output(func):
+    def wrapper(*args):
+        return f'func says {func(*args)}'
+    return wrapper&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;def add(x, y):
+    return x + y&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;loud_add = deco_output(add)
+loud_add(10, 20) # 'func says 30'&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/25/python-decorators-wrapping-a-function-to-modify-its-output/"&gt;Python decorators: Wrapping a function to modify its output&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">9a373a4325d11b5bc94ec27de0bb6122e1a85ea8571f10ed3436d30f4389fc36</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Doug Hellmann: sphinxcontrib-datatemplates 0.12.0 - Planet Python</title>
       <link>https://doughellmann.com/releases/sphinxcontrib-datatemplates-0-12-0/</link>
@@ -40,6 +219,25 @@
 &lt;/ul&gt;</description>
       <guid isPermaLink="false">a783ec5301508202812f97d9c623cd286a384a4244034147f0b53afd841b5bfe</guid>
       <pubDate>Wed, 23 Dec 2026 16:17:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Python nonlocal: Changing enclosing function variables in closures - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/</link>
+      <description>&lt;img alt="Python nonlocal: Changing enclosing function variables in closures" class="wp-image-19738" height="596" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-23.png" width="1000" /&gt;
+&lt;p class="wp-block-paragraph"&gt;An inner Python function can change a local in the enclosing function with &amp;#8220;nonlocal&amp;#8221;:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;def x():
+    c = 0
+    def y(b):
+        nonlocal c
+        c += 1
+        return f'{b=}, {c=}'
+    return y&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;func = x()
+func(2)  # 'b=2, c=1'
+func(3)  # 'b=3, c=2' — c survived!&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/23/python-nonlocal-changing-enclosing-function-variables-in-closures/"&gt;Python nonlocal: Changing enclosing function variables in closures&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">1b6bcb17d2a6deef8f4ad1f251f0851124b47bc4e157d452eef1b3ff1a5ec6a2</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Paolo Melchiorre: Standing on the shoulders of giants - Planet Python</title>
@@ -18144,255 +18342,6 @@ sys.exit(app.exec())
 &lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/10/07/pandas-groupby-with-two-columns-reshape-results-with-unstack/"&gt;Pandas groupby with two columns: Reshape results with unstack&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">473234b11b199a43a07967d178c4ef81f265200c84e45d78939af6882bd9af08</guid>
       <pubDate>Wed, 07 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tryton News: Tryton Release 8.2 - Planet Python</title>
-      <link>https://discuss.tryton.org/t/tryton-release-8-2/9421</link>
-      <description>&lt;div&gt; &lt;/div&gt;
-&lt;p&gt;&lt;/p&gt;&lt;div class="lightbox-wrapper"&gt;&lt;a class="lightbox" href="https://discuss-cdn.tryton.org/uploads/default/original/2X/5/540fb2923602ec7b3bd69ee701714d0c6bc2d424.jpeg" title="Credit: Pexels by fauxels"&gt;&lt;img alt="Coworkers analyzing data charts on laptops during a team meeting" height="459" src="https://discuss-cdn.tryton.org/uploads/default/optimized/2X/5/540fb2923602ec7b3bd69ee701714d0c6bc2d424_2_690x459.jpeg" title="Credit: Pexels by fauxels" width="690" /&gt;&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;
-&lt;p&gt;We are proud to announce the 8.2 release of &lt;a href="https://www.tryton.org/"&gt;Tryton&lt;/a&gt;.&lt;br /&gt;
-This release provides many bug fixes, performance improvements and some fine tuning.&lt;br /&gt;
-You can give it a &lt;a href="https://www.tryton.org/demo"&gt;try on the demo server&lt;/a&gt;, &lt;a href="https://hub.docker.com/r/tryton/tryton/"&gt;use the docker image&lt;/a&gt; or &lt;a href="https://www.tryton.org/download"&gt;download it here&lt;/a&gt;.&lt;br /&gt;
-As usual &lt;a href="https://docs.tryton.org/8.2/server/topics/setup_database.html#update-a-database"&gt;upgrading from previous series&lt;/a&gt; is fully supported.&lt;/p&gt;
-&lt;p&gt;Here is a list of the most noticeable changes:&lt;/p&gt;
-&lt;h2 id="heading--user"&gt;Changes for the User&lt;/h2&gt;
-&lt;h3 id="heading--user-client"&gt;Client&lt;/h3&gt;
-&lt;p&gt;When deleting or removing multiple rows from a list widget, a popup is displayed to confirm the selection that will be deleted or removed.&lt;br /&gt;
-And when clicking on delete or remove from a list widget with no row selected, a search popup is raised to search and select the rows to delete or remove.&lt;/p&gt;
-&lt;p&gt;When selecting multiple rows for editing from a &lt;code&gt;One2Many&lt;/code&gt; widget, the edition popup loops over each record. This is a faster and more reliable way to perform a mass edition.&lt;/p&gt;
-&lt;p&gt;The login services can now display an icon to represent the service provider. This makes it easier for users to select the right services.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;Binary&lt;/code&gt; widget supports filtering the file selection per file extension and mime type.&lt;br /&gt;
-And when the field has no file name defined, the widget will use the record name as a fallback file name when the content is downloaded.&lt;/p&gt;
-&lt;p&gt;It is now possible to mark as read a set of notifications.&lt;/p&gt;
-&lt;h3 id="heading--user-accounting"&gt;Accounting&lt;/h3&gt;
-&lt;p&gt;The “Open Journal” menu entry has been replaced by the “Lines” menu entry which uses a journal and period header as default values.&lt;br /&gt;
-This new menu entry also provides a new way to search for accounting lines.&lt;/p&gt;
-&lt;p&gt;We now use the maturity date before the effective date to calculate the reconciliation date.&lt;/p&gt;
-&lt;p&gt;The wizard to create dunning allows limiting the creation to a selection of companies.&lt;/p&gt;
-&lt;p&gt;The wizard to create direct debits allows limiting the creation to a selection of companies.&lt;/p&gt;
-&lt;p&gt;When posting an invoice, the system will check the validity of the European tax identifiers used.&lt;/p&gt;
-&lt;p&gt;A relate is now available from the period and the fiscal year to open the related invoices.&lt;br /&gt;
-This is useful when you need to collect all the invoices done in a period, for example to send to an external accountant.&lt;/p&gt;
-&lt;p&gt;The SEPA payment module now includes the flavors &lt;code&gt;pain.001.001.09&lt;/code&gt; and &lt;code&gt;pain.008.001.08&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;A generic CSV format has been added to import statements. You can configure the format to map columns to the Tryton fields.&lt;br /&gt;
-It is common that banks provide only a custom CSV format for the statements.&lt;/p&gt;
-&lt;p&gt;It is now possible to create tax rules based on organizations.&lt;br /&gt;
-This is useful for example to create a single rule that applies to all European countries.&lt;/p&gt;
-&lt;h3 id="heading--user-edocument"&gt;E-document&lt;/h3&gt;
-&lt;h4 id="heading--user-edocument-peppol"&gt;PEPPOL&lt;/h4&gt;
-&lt;p&gt;We added a configurable processing delay on each PEPPOL service.&lt;br /&gt;
-This prevents sending the newly posted invoice directly and allows some time for the user to correct any mistakes.&lt;/p&gt;
-&lt;h4 id="heading--user-edocument-uncefact"&gt;UN/CEFACT&lt;/h4&gt;
-&lt;p&gt;Tryton can now parse the UN/CEFACT invoice to create a supplier invoice.&lt;br /&gt;
-This will be useful to implement &lt;a href="https://discuss.tryton.org/t/sponsoring-super-pdp-integration/9229"&gt;French e-invoicing&lt;/a&gt;.&lt;/p&gt;
-&lt;h3 id="heading--user-party"&gt;Party&lt;/h3&gt;
-&lt;p&gt;The wizard to check VAT numbers with the VIES service has been replaced by an automatic background task.&lt;br /&gt;
-Once a number has been validated, it is considered valid for a configurable period before being re-validated.&lt;/p&gt;
-&lt;p&gt;When entering a contact mechanism, the system will try to guess the type.&lt;/p&gt;
-&lt;h3 id="heading--user-product"&gt;Product&lt;/h3&gt;
-&lt;p&gt;The products can now be added or removed directly from the category form.&lt;/p&gt;
-&lt;h3 id="heading--user-production"&gt;Production&lt;/h3&gt;
-&lt;p&gt;A tolerance can now be configured on each &lt;a href="https://en.wikipedia.org/wiki/Bill_of_materials"&gt;BoM&lt;/a&gt;. It raises warnings when the input or output quantities deviate from the calculated quantities from the BoM. It also detects additional or missing products.&lt;/p&gt;
-&lt;h3 id="heading--user-purchase"&gt;Purchase&lt;/h3&gt;
-&lt;p&gt;Tryton now calculates the actual average lead time of each product supplier over the last year.&lt;br /&gt;
-This is useful to update the configured lead time or to find poor suppliers.&lt;/p&gt;
-&lt;h3 id="heading--user-sales"&gt;Sales&lt;/h3&gt;
-&lt;p&gt;It is now possible to configure sales to create customer shipments only in draft (instead of waiting).&lt;br /&gt;
-This is useful when the workflow requires a manual validation of the shipment before being processed.&lt;/p&gt;
-&lt;p&gt;The wizard to create invoices and consumptions of subscriptions allows limiting the creation to a selection of companies.&lt;/p&gt;
-&lt;p&gt;A stock lot can now be set on the sale line from a POS.&lt;br /&gt;
-This is useful for businesses that require tracking the lot sold to customers.&lt;/p&gt;
-&lt;h3 id="heading--user-stock"&gt;Stock&lt;/h3&gt;
-&lt;p&gt;Tryton now warns when an inventory modifies the quantities or costs too much.&lt;br /&gt;
-The variations are now displayed with a visual hint when they are close to the tolerance.&lt;/p&gt;
-&lt;p&gt;A scheduled task has been added to create stock periods automatically using a configured interval. And another task closes them after a configured delay.&lt;br /&gt;
-This removes the need to manually close stock periods, which is important for performance.&lt;/p&gt;
-&lt;h3 id="heading--user-web-shop"&gt;Web Shop&lt;/h3&gt;
-&lt;p&gt;A scheduled task has been added to cancel abandoned sales after a configured delay per web shop.&lt;br /&gt;
-This prevents the list of draft sales from increasing too much.&lt;/p&gt;
-&lt;h2 id="heading--new-modules"&gt;New Modules&lt;/h2&gt;
-&lt;h3 id="heading--module-account-invoice-factur-x"&gt;Account Invoice Factur-X&lt;/h3&gt;
-&lt;p&gt;The &lt;a href="https://docs.tryton.org/8.2/modules-account-invoice-factur-x"&gt;&lt;em&gt;Account Invoice Factur-X Module&lt;/em&gt;&lt;/a&gt; allows to generate invoices in &lt;a href="https://fnfe-mpe.org/factur-x/factur-x_en/"&gt;Factur-X&lt;/a&gt; format.&lt;/p&gt;
-&lt;h3 id="heading--module-document-incoming-ocr-eagle-doc"&gt;Document Incoming OCR Eagle Doc&lt;/h3&gt;
-&lt;p&gt;The &lt;a href="https://docs.tryton.org/8.2/modules-document-incoming-ocr-eagle-doc"&gt;&lt;em&gt;Document Incoming OCR Eagle Doc Module&lt;/em&gt;&lt;/a&gt; provides integration with &lt;a href="https://www.eagle-doc.com/"&gt;Eagle Doc&lt;/a&gt; services.&lt;/p&gt;
-&lt;h3 id="heading--module-project-disbursement"&gt;Project Disbursement&lt;/h3&gt;
-&lt;p&gt;The &lt;a href="https://docs.tryton.org/8.2/modules-project-disbursement"&gt;&lt;em&gt;Project Disbursement Module&lt;/em&gt;&lt;/a&gt; provides support for paying and invoicing disbursements per project.&lt;/p&gt;
-&lt;h3 id="heading--module-stock-conversion"&gt;Stock Conversion&lt;/h3&gt;
-&lt;p&gt;The &lt;a href="https://docs.tryton.org/8.2/modules-stock-conversion"&gt;&lt;em&gt;Stock Conversion Module&lt;/em&gt;&lt;/a&gt; transforms one product into another with ease.&lt;/p&gt;
-&lt;h2 id="heading--sysadmin"&gt;Changes for the System Administrator&lt;/h2&gt;
-&lt;h3 id="heading--sysadmin-server"&gt;Server&lt;/h3&gt;
-&lt;p&gt;The “Administration” group has been replaced by an “Administrator” flag on the user.&lt;br /&gt;
-This ensures that an administrator always has access to everything even if a resource access is restricted to a group (which was not the “Administration” group).&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;trytond-admin&lt;/code&gt; command can now manage any user. This means that it can create a new user, activate or deactivate, promote as administrator or demote from administrator, set the email or password and send a reset password email.&lt;/p&gt;
-&lt;p&gt;The unfinished queued tasks are now retried automatically by a scheduled task.&lt;/p&gt;
-&lt;p&gt;A timer is now attached to every RPC request with a &lt;code&gt;timeout&lt;/code&gt; defined. It ensures that the request does not last longer by raising a &lt;code&gt;TimeOutException&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img alt=":warning:" class="emoji" height="20" src="https://discuss-cdn.tryton.org/images/emoji/twitter/warning.png?v=15" title=":warning:" width="20" /&gt; The webhooks must be updated to include the &lt;code&gt;/r/&lt;/code&gt; prefix inherited from the new &lt;code&gt;Router&lt;/code&gt;.&lt;br /&gt;
-We have kept the former routes for backward compatibility.&lt;/p&gt;
-&lt;h3 id="heading--sysadmin-accounting"&gt;Accounting&lt;/h3&gt;
-&lt;p&gt;The Stripe API has been updated to the version &lt;code&gt;2026-09-30.endive&lt;/code&gt;.&lt;/p&gt;
-&lt;h3 id="heading--sysadmin-stock"&gt;Stock&lt;/h3&gt;
-&lt;p&gt;The DPD Shipment Service API has been updated to version &lt;code&gt;4.5&lt;/code&gt;.&lt;/p&gt;
-&lt;h2 id="heading--developer"&gt;Changes for the Developer&lt;/h2&gt;
-&lt;h3 id="heading--developer-server"&gt;Server&lt;/h3&gt;
-&lt;p&gt;The &lt;code&gt;readonly&lt;/code&gt; attribute and &lt;code&gt;states&lt;/code&gt; are now enforced on the server-side when checking the access rights of the user.&lt;/p&gt;
-&lt;p&gt;The fields have a new &lt;code&gt;editable&lt;/code&gt; &lt;code&gt;states&lt;/code&gt; which completes the existing &lt;code&gt;readonly&lt;/code&gt; but it is not enforced, only used for UI purposes.&lt;/p&gt;
-&lt;p&gt;We added &lt;code&gt;BulkBuffer&lt;/code&gt; for creation, deletion, save or any function on &lt;code&gt;ModelStorage&lt;/code&gt;.&lt;br /&gt;
-The &lt;code&gt;BulkBuffer&lt;/code&gt;s are &lt;a href="http://docs.python.org/reference/datamodel.html#context-managers"&gt;context managers&lt;/a&gt; that are flushed when reaching a defined size by calling a function with the current content.&lt;br /&gt;
-This is useful when looping on a large set of records to limit the memory consumption.&lt;br /&gt;
-Ex:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="lang-python"&gt;# records are saved every 2000 records
-with Model.bulk_save() as save:
-    for record in records:
-         record.amount += 10
-         save.push(record)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;A new &lt;code&gt;router&lt;/code&gt; type of object is now supported in the &lt;code&gt;Pool&lt;/code&gt;.&lt;br /&gt;
-A &lt;code&gt;Router&lt;/code&gt; exposes entrypoints but as it is registered in the &lt;code&gt;Pool&lt;/code&gt; it can be extended by other modules.&lt;br /&gt;
-The entrypoint of a &lt;code&gt;Router&lt;/code&gt; is only registered for the database for which the origin module is activated.&lt;/p&gt;
-&lt;p&gt;A route has been added for the &lt;code&gt;custom.js&lt;/code&gt; and &lt;code&gt;custom.css&lt;/code&gt; files of sao. It chains a list of files that can be extended by any module.&lt;/p&gt;
-&lt;p&gt;The ORM is now using a &lt;code&gt;BrowseList&lt;/code&gt; instead of a simple list of instances. The &lt;code&gt;BrowseList&lt;/code&gt; allows keeping the cache and prefetching aligned with its content when it is mutated, for example by &lt;code&gt;.sort()&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;It is now possible to define the filename extension of &lt;code&gt;Binary&lt;/code&gt; fields.&lt;br /&gt;
-And it is also possible to set filters on the &lt;code&gt;binary&lt;/code&gt; and &lt;code&gt;image&lt;/code&gt; widgets.&lt;/p&gt;
-&lt;p&gt;The database connection &lt;code&gt;cursor&lt;/code&gt; now supports row factories like &lt;code&gt;dict_row&lt;/code&gt;, &lt;code&gt;namedtuple_row&lt;/code&gt; and &lt;code&gt;scalar_row&lt;/code&gt;. They change the default &lt;code&gt;tuple&lt;/code&gt; type of fetched records.&lt;br /&gt;
-Thanks to the row factory, the &lt;code&gt;cursor_dict&lt;/code&gt; has been removed.&lt;/p&gt;
-&lt;p&gt;It is now possible to configure &lt;a href="https://en.wikipedia.org/wiki/Mixin"&gt;Mixins&lt;/a&gt; to apply to the &lt;code&gt;Database&lt;/code&gt; and &lt;code&gt;TableHandler&lt;/code&gt; of the backend.&lt;br /&gt;
-This feature is now used for the &lt;a href="https://en.wikipedia.org/wiki/Geographic_information_system"&gt;GIS&lt;/a&gt; backend.&lt;/p&gt;
-&lt;p&gt;We added support for &lt;code&gt;AGE&lt;/code&gt; to the SQLite backend.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;DBTestCase&lt;/code&gt; is now public and can be reused by modules. It is useful to create test cases based on a module but without the generic tests from &lt;code&gt;ModuleTestCase&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/XML"&gt;XML&lt;/a&gt; record tag now supports a &lt;code&gt;search&lt;/code&gt; attribute. The value is a domain used to search for existing records and reuse them when the &lt;code&gt;id&lt;/code&gt; is not yet known.&lt;br /&gt;
-This is useful for example to create a country record which may have been already created.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;convert&lt;/code&gt; module gains an &lt;code&gt;import_xml&lt;/code&gt; function which can be used to import &lt;a href="https://en.wikipedia.org/wiki/XML"&gt;XML&lt;/a&gt; files into the database (like the file declared in the module).&lt;br /&gt;
-It can be useful for tests that need to have such records created.&lt;/p&gt;
-&lt;p&gt;The email validation tools now have a check deliverability option.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;URLAccessor&lt;/code&gt; can now accept a &lt;code&gt;request&lt;/code&gt; parameter to use instead of the &lt;code&gt;Transaction.context&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;ResourceAccessMixin&lt;/code&gt; gains two new fields &lt;code&gt;last_user&lt;/code&gt; and &lt;code&gt;last_modification&lt;/code&gt;.&lt;/p&gt;
-&lt;h3 id="heading--developer-proteus"&gt;Proteus &lt;small&gt;the scripting client&lt;/small&gt;&lt;/h3&gt;
-&lt;p&gt;When configured with &lt;code&gt;trytond&lt;/code&gt; (on the server host), it allows controlling access checks with the &lt;code&gt;_check_access&lt;/code&gt; contextual keyword.&lt;/p&gt;
-&lt;h3 id="heading--developer-company"&gt;Company&lt;/h3&gt;
-&lt;p&gt;The &lt;code&gt;companies&lt;/code&gt; and &lt;code&gt;employees&lt;/code&gt; are now in the user context.&lt;br /&gt;
-This is useful to write domains that restrict a selection to only allowed companies or employees.&lt;/p&gt;
-            &lt;p&gt;&lt;small&gt;1 post - 1 participant&lt;/small&gt;&lt;/p&gt;
-            &lt;p&gt;&lt;a href="https://discuss.tryton.org/t/tryton-release-8-2/9421"&gt;Read full topic&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">3f668f511d661938e5494d2516d75de920ab20eda954e4697954dfde5703fe2d</guid>
-      <pubDate>Tue, 06 Oct 2026 16:00:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Django Weblog: Django security releases issued: 6.1.2, 6.0.9, and 5.2.18 - Planet Python</title>
-      <link>https://www.djangoproject.com/weblog/2026/oct/06/security-releases/</link>
-      <description>&lt;p&gt;In accordance with &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/"&gt;our security release policy&lt;/a&gt;,
-the Django team is issuing releases for
-&lt;a href="https://docs.djangoproject.com/en/dev/releases/6.1.2/"&gt;Django 6.1.2&lt;/a&gt;, &lt;a href="https://docs.djangoproject.com/en/dev/releases/6.0.9/"&gt;Django
-6.0.9&lt;/a&gt;, and &lt;a href="https://docs.djangoproject.com/en/dev/releases/5.2.18/"&gt;Django
-5.2.18&lt;/a&gt;.
-These releases address the security issues detailed below. We encourage all
-users of Django to upgrade as soon as possible.&lt;/p&gt;
-&lt;h2 id="s-cve-2026-77050-potential-denial-of-service-vulnerability-in-get_supported_language_variant"&gt;CVE-2026-77050: Potential denial-of-service vulnerability in &lt;code&gt;get_supported_language_variant()&lt;/code&gt;&lt;/h2&gt;
-&lt;p&gt;&lt;code&gt;django.utils.translation.get_supported_language_variant()&lt;/code&gt; was subject to
-a potential denial-of-service attack when processing many distinct, very long
-language codes. Language codes were used as keys in an in-memory cache before
-their length was limited, potentially consuming excessive process memory.&lt;/p&gt;
-&lt;p&gt;To mitigate this vulnerability, language codes longer than 500 characters are
-now rejected or truncated before the cached lookup.&lt;/p&gt;
-&lt;p&gt;This issue has severity "low" according to the &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Thanks to Gleb Lizunov for the report.&lt;/p&gt;
-&lt;h2 id="s-cve-2026-84429-potential-denial-of-service-vulnerability-in-http-header-parsing"&gt;CVE-2026-84429: Potential denial-of-service vulnerability in HTTP header parsing&lt;/h2&gt;
-&lt;p&gt;&lt;code&gt;django.utils.http.parse_header_parameters()&lt;/code&gt; was subject to a potential denial-of-service attack due to quadratic time complexity when parsing a value with many separators inside a quoted parameter. An unauthenticated request could reach this parsing through headers such as &lt;code&gt;Accept&lt;/code&gt; or &lt;code&gt;Content-Type&lt;/code&gt;, for instance via the content negotiation performed by &lt;code&gt;HttpRequest.accepts()&lt;/code&gt;. The per-call length limit does not bound the combined size of repeated headers.&lt;/p&gt;
-&lt;p&gt;The undocumented &lt;code&gt;django.utils.http.parse_header_parameters()&lt;/code&gt; function now uses Python's &lt;code&gt;email.message.Message&lt;/code&gt; for parsing. As a result, parsing of some malformed or unusual header values may differ, for example, RFC 2231 values with a missing encoding are now decoded.&lt;/p&gt;
-&lt;p&gt;This issue has severity "moderate" according to the &lt;a href="https://docs.djangoproject.com/en/stable/internals/security/#severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Thanks to Jisung Chae for the report.&lt;/p&gt;
-&lt;h2 id="s-cve-2026-87890-potential-request-forgery-via-spatial-lookup-byte-values"&gt;CVE-2026-87890: Potential request forgery via spatial lookup byte values&lt;/h2&gt;
-&lt;p&gt;Spatial lookups accepted raster values provided as &lt;code&gt;bytes&lt;/code&gt; without requiring
-them to be explicitly wrapped in &lt;code&gt;django.contrib.gis.gdal.GDALRaster&lt;/code&gt;.
-Although these values were opened through GDAL's in-memory virtual filesystem,
-they could contain a VRT document referencing an external raster source. This
-could cause GDAL to issue network requests as the Django process user while
-preparing the lookup.&lt;/p&gt;
-&lt;p&gt;This issue could be exploited by applications that passed attacker-controlled
-bytes directly to a spatial lookup. It was overlooked in the fix for
-CVE-2026-15307.&lt;/p&gt;
-&lt;p&gt;To mitigate this issue, raster values provided as &lt;code&gt;bytes&lt;/code&gt; must now be wrapped
-in &lt;code&gt;GDALRaster&lt;/code&gt; before being used in spatial lookups. Byte values representing
-valid hexadecimal geometries remain accepted.&lt;/p&gt;
-&lt;p&gt;This is a backward incompatible change. As a reminder, all untrusted user input
-should be validated before use.&lt;/p&gt;
-&lt;p&gt;This issue has severity "moderate" according to the &lt;a href="https://docs.djangoproject.com/en/dev/internals/security/#security-issue-severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Thanks to sicksec for the report.&lt;/p&gt;
-&lt;h2 id="s-cve-2026-87975-privilege-abuse-in-model-formsets-with-editable-primary-keys"&gt;CVE-2026-87975: Privilege abuse in model formsets with editable primary keys&lt;/h2&gt;
-&lt;p&gt;Model formsets incorrectly allowed forged &lt;code&gt;POST&lt;/code&gt; data to either delete
-instances outside the limiting queryset or create instances via &lt;code&gt;edit-only&lt;/code&gt;
-formsets when the model's primary key could be set through the form, 
-such as with: a &lt;code&gt;OneToOneField&lt;/code&gt; (or parent link used as the primary key
-of an inline formset's model), or a natural or UUID primary key included
-in the form's fields. Models using the default &lt;code&gt;BigAutoField&lt;/code&gt; primary key
-were not affected.&lt;/p&gt;
-&lt;p&gt;This issue has severity "moderate" according to the &lt;a href="https://docs.djangoproject.com/en/stable/internals/security/#severity-levels"&gt;Django security policy&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Thanks to Seonggwon Yoon for the report.&lt;/p&gt;
-&lt;h2 id="s-affected-supported-versions"&gt;Affected supported versions&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Django main&lt;/li&gt;
-&lt;li&gt;Django 6.1&lt;/li&gt;
-&lt;li&gt;Django 6.0&lt;/li&gt;
-&lt;li&gt;Django 5.2&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="s-resolution"&gt;Resolution&lt;/h2&gt;
-&lt;p&gt;Patches to resolve the issue have been applied to Django's
-main, 6.1, 6.0, and 5.2 branches.
-The patches may be obtained from the following changesets.&lt;/p&gt;
-&lt;h3 id="s-cve-2026-77050-potential-denial-of-service-vulnerability-in-get_supported_language_variant_1"&gt;CVE-2026-77050: Potential denial-of-service vulnerability in &lt;code&gt;get_supported_language_variant()&lt;/code&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/c88b304cc2d90fc37d3bd1f5f3829706fa6c13bc"&gt;main branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/7e878b0f8bd42260903e6a0d38996a93b0474a0b"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/3d32ee80ae52745d686bf94d3555000ddf073267"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/02a69e3791e3df23d45ea4ea7e7fc489f0eef2be"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="s-cve-2026-84429-potential-denial-of-service-vulnerability-in-http-header-parsing_1"&gt;CVE-2026-84429: Potential denial-of-service vulnerability in HTTP header parsing&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/7ff7fcc0508864a4bc39693128ace38b1e95a890"&gt;main branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/de56deeabd4c48dfb5193f0001469d80102fb367"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/3d8f121695c21234aff3071de0d38b6bd38c3f52"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/6ecd66e09a383be004a78a3a738ea9727ff07b0e"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="s-cve-2026-87890-potential-request-forgery-via-spatial-lookup-byte-values_1"&gt;CVE-2026-87890: Potential request forgery via spatial lookup byte values&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/ebcb13b327301f28cbc6cd5e4988a719f00575aa"&gt;main branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/4e77ef1e69c94780006b82795aa7db101996c3af"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/a2347fe8234a1831d56c875acc0ea51e0742957c"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/dd0558d1617619e0d66163675ef02135d0f54e5f"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="s-cve-2026-87975-privilege-abuse-in-model-formsets-with-editable-primary-keys_1"&gt;CVE-2026-87975: Privilege abuse in model formsets with editable primary keys&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/83cbd21be57483e6b3eb6e4688a561c841aff75e"&gt;main branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/cce6c57ed30ea83725f9d6abb2fe5ee932bab107"&gt;6.1 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/b83ab92bc5474558b083a840ea4628b3261b2cfe"&gt;6.0 branch&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;On the &lt;a href="https://github.com/django/django/commit/ff27883ca055aa9ab23015b50674a5b10dfe5a41"&gt;5.2 branch&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="s-the-following-releases-have-been-issued"&gt;The following releases have been issued&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Django 6.1.2 (&lt;a href="https://www.djangoproject.com/download/6.1.2/tarball/"&gt;tarball&lt;/a&gt; | &lt;a href="https://www.djangoproject.com/download/6.1.2/checksum/"&gt;checksums&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Django 6.0.9 (&lt;a href="https://www.djangoproject.com/download/6.0.9/tarball/"&gt;tarball&lt;/a&gt; | &lt;a href="https://www.djangoproject.com/download/6.0.9/checksum/"&gt;checksums&lt;/a&gt;)&lt;/li&gt;
-&lt;li&gt;Django 5.2.18 (&lt;a href="https://www.djangoproject.com/download/5.2.18/tarball/"&gt;tarball&lt;/a&gt; | &lt;a href="https://www.djangoproject.com/download/5.2.18/checksum/"&gt;checksums&lt;/a&gt;)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The PGP key ID used for this release is Sarah Boyce: &lt;a href="https://github.com/sarahboyce.gpg"&gt;3955B19851EA96EF&lt;/a&gt;&lt;/p&gt;
-&lt;h2 id="s-general-notes-regarding-security-reporting"&gt;General notes regarding security reporting&lt;/h2&gt;
-&lt;p&gt;As always, we ask that potential security issues be reported via private email
-to &lt;code&gt;security@djangoproject.com&lt;/code&gt;, and not via Django's Trac instance, nor via
-the Django Forum. Please see
-&lt;a href="https://www.djangoproject.com/security/"&gt;our security policies&lt;/a&gt; for further
-information.&lt;/p&gt;</description>
-      <guid isPermaLink="false">89aa7b60a5dbc59e3bd0b98d5bc2ef38cde2d6ade466901e69face754caf0f1a</guid>
-      <pubDate>Tue, 06 Oct 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Pandas groupby with sort=False: Keep groups in order of appearance - Planet Python</title>
-      <link>https://lernerpython.com/2026/10/06/pandas-groupby-with-sort-false-keep-groups-in-order-of-appearance/</link>
-      <description>&lt;img alt="Pandas groupby with sort=False: Keep groups in order of appearance" class="wp-image-17972" height="1194" src="https://lernerpython.com/wp-content/uploads/2026/10/2026-10-06.png" width="2535" /&gt;
-&lt;p class="wp-block-paragraph"&gt;A &amp;#8220;groupby&amp;#8221; call in Python Pandas is normally sorted by index.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;But if you&amp;#8217;re grouping by month name, April will come before January.&lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Pass &amp;#8220;sort=False&amp;#8221;, and the index will reflect the order of appearance:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;df.groupby('passenger_count', sort=False)['trip_distance'].mean()&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/10/06/pandas-groupby-with-sort-false-keep-groups-in-order-of-appearance/"&gt;Pandas groupby with sort=False: Keep groups in order of appearance&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">18dc6c760370c255dd06613f3809ee131087dc36eedf46fc4aefdc4cc5d1624c</guid>
-      <pubDate>Tue, 06 Oct 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

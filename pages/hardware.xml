@@ -5,7 +5,76 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 14:00:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <item>
+      <title>Improving Atari Video Output By Several Decades - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. Original 2600s mixed the video and audio into a radio frequency signal that could be patched into TVs of the era, but that analog technology has long since disappeared from modern displays. There are several options like stringing together several stages of adapters or &lt;a href="https://lectronz.com/products/tiara-atari-2600-s-video-and-composite-mod-v2" target="_blank"&gt;installing a custom chip that outputs more modern video signals&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The chip from [TheRetroChannel] is called the TIARA and solders directly to the TIA chip on most of the 2600 consoles. The TIA chip is responsible for creating the analog video signal an unmodified Atari produces (among other things) so this chip intercepts that video signal at the source. The Atari is still a very analog machine though, so the signals the first version of the TIARA sent out often had tiny timing issues that could cause a slight blur of the pixels. This is actually the second version of the TIARA which replaces the high-speed buffer with an edge-triggered flip-flop, which clears up this issue and helps to account for the variability among the TIA chips from console to console.&lt;/p&gt;
+&lt;p&gt;With the mod installed, retro gamers won&amp;#8217;t need to figure out how to connect the RF output to a more modern display anymore. Instead, the TIARA generates an analog S-video or composite video signal that can be routed to new connectors installed on the case. For the authentic 2600 experience we might recommend a similarly-aged TV with the ability to receive RF signals, but even at the time this type of system was fairly limited.&lt;/p&gt;
+&lt;p&gt;Instead, we might recommend a more in-depth console mod for these Ataris like &lt;a href="https://hackaday.com/2026/10/07/handheld-atari-2600-packs-a-crt/"&gt;this handheld 2600 which uses the original hardware from the console&lt;/a&gt; and pairs it with a mini CRT too.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1460116"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">57d4bfa985b2ccd90b500cb0488131c70f22265522c99d1dec86c19d314e30fb</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Investigating the Purpose of Vertical Pupils in Nocturnal Mammals - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="421" src="https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an important optimization that determines not only how much light hits the retina, but also which parts of the retina. In the case of vertical pupils as seen with nocturnal mammals &amp;#8211; including our domestic &lt;em&gt;Felis catus&lt;/em&gt; house tiger &amp;#8211; the theory was often that this would protect their retinas against bright light, but as &lt;a href="https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of" target="_blank"&gt;a study&lt;/a&gt; by [Jesse J. Parsons] et al. shows it&amp;#8217;s more likely to optimize the light amount reaching its peripheral areas.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1460330" style="width: 300px;"&gt;&lt;img alt="Cat pupil close-up. (Credit: Miskatonic, Wikimedia)" class="wp-image-1460330 " height="300" src="https://hackaday.com/wp-content/uploads/2026/12/cat_pupil_miskatonic_wikimedia_cropped.jpg?w=245" width="300" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1460330"&gt;Cat pupil close-up. (Credit: &lt;a href="https://commons.wikimedia.org/wiki/File:Catpupil03042006.jpg" target="_blank"&gt;Miskatonic&lt;/a&gt;, Wikimedia)&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;Unlike a digital camera sensor where each element is functionality identical, a mammalian retina has distinct areas, with the &lt;a href="https://en.wikipedia.org/wiki/Fovea_centralis" target="_blank"&gt;fovea centralis&lt;/a&gt; being the sole area where sharp (color) vision is possible, while the peripheral retina is optimized for highly sensitive but monochrome vision. Correspondingly how much light reaches the retina is less important in especially dim light adapted animals than which parts of the retina are illuminated.&lt;/p&gt;
+&lt;p&gt;What [Parsons] et al. found was that a simulated &lt;em&gt;F. catus&lt;/em&gt; eye model showed an 11% increase in light received by these peripheral regions compared to a round retina. This would seem to be the primary evolutionary impetus for having a vertical pupil, much like how horizontal pupils in prey animals improves the detection of potential predators along the horizontal axis, while also conferring similar peripheral illumination benefits.&lt;/p&gt;
+&lt;p&gt;These findings are interesting in the context of e.g. crepuscular hunters like the many fox species in the clade &lt;a href="https://en.wikipedia.org/wiki/Caninae" target="_blank"&gt;caninae&lt;/a&gt;, who have round pupils even though they usually hunt in dim light. While for red foxes the argument can be made that they use their excellent sense of hearing and smell more than their vision, the rather similar coyotes tend to more often hunt in groups, something which confers its own benefits. The nocturnally hunting grey wolves have taken this to the extreme with large packs of individuals, capable of overwhelming large prey animals.&lt;/p&gt;
+&lt;p&gt;Although associated with solitary nocturnal hunters like the various feline species who&amp;#8217;d benefit from having more optimized visual acuity to stalk their prey with, various non-carnivorous mammals also have vertical slit pupils, including herbivores like koalas. From the pupil shape distribution across the species investigated in the paper it&amp;#8217;s clear that it&amp;#8217;s a property that appears to have evolved separately across different families due to different evolutionary pressures, rather than something as simplistic as being a prey or predatory animal.&lt;/p&gt;</description>
+      <guid isPermaLink="false">b38e2b1fa6ecdc7526f1d173fd16eab89f982d252feea11907f17abc843d3198</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="398" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to the point that [Brian McLoughlin] managed to fit &lt;a href="https://weareallscrewed.com" target="_blank"&gt;the local-running browser-based catastrophe simulator WeAreAllScrewed&lt;/a&gt; in just 2.4 MB &amp;#8212; plus another 0.8 MB to fetch live winds so you know which way to flee.&lt;/p&gt;
+&lt;p&gt;You can set off a nuke from a list of American or Russian nuclear weapons anywhere on the map, or let it geolocate a bomb on your house. Since this application runs locally in-browser, that should be private. Unfortunately the strategic exchange simulation is rather limited, only having a handful of targets in the USA and notably not including the absolute pasting Europe would receive in such a conflict. That&amp;#8217;s more to do with the UI limitations: an actual exchange would include thousands of overlapping blasts and fallout plumes, and it&amp;#8217;d be hard to see much on the small mobile screens most people use these days.&lt;/p&gt;
+&lt;p&gt;Still, seeing potential fallout plumes with built-in decay curves to help you know when it might be safe to go outside and what sort of shelter you&amp;#8217;d best hide in does have a certain morbid fascination, and WeAreAllScrewed does not limit itself to human-made catastrophes! If you wanted to see where the dust plume from the Yellowstone Supervolcano&amp;#8211; or other major volcanoes&amp;#8211; might go, you can try that here. If you ever wondered what meteors ranging from Tunguska to the Chixulub impactor would do to London, well, that&amp;#8217;s an option too.&lt;/p&gt;
+&lt;p&gt;This one might count as a holiday hack for dedicated fans of Weird Al Yankovic, but nobody else. Meanwhile if you spend nights worrying if a nuke has gone off, &lt;a href="https://hackaday.com/2025/06/22/has-a-nuke-gone-off-indicator/"&gt;there was a hack for that&lt;/a&gt; a while back. If you&amp;#8217;re that &lt;a href="https://hackaday.com/2023/04/06/if-they-fire-the-nukes-will-they-even-work/"&gt;if they fire the nukes, they won&amp;#8217;t even work&lt;/a&gt;, we can&amp;#8217;t give you much hope on that front&amp;#8211; even a high failure rate is going to end the world as we know it.&lt;/p&gt;</description>
+      <guid isPermaLink="false">f7b220d4c1d815bd34320c94cd150b3c5dbf65290117af3c9d44dfae87c329a8</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP8266 DNS Blocker Makes a Hash of Ads - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There&amp;#8217;s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the &lt;a href="https://github.com/M-Abozaid/esp32-c3-adblock" target="_blank"&gt;ESP32-C3 a while back&lt;/a&gt;, that even runs on ESP8266.&lt;/p&gt;
+&lt;p&gt;You might be wondering how the tiny memory of the ESP32-C3 can hold any appreciable number of addresses to perform the lookup necessary for this kind of network-level ad-block&amp;#8211; to say nothing of the 8266. Sure, with an -S3 and the optional PSRAM you could hold a healthy list of strings, but these cheaper chips don&amp;#8217;t do PSRAM. Instead [M-Abozaid] used a clever trick in which the lookup doesn&amp;#8217;t care about URL strings at all: it cares about hashes.&lt;/p&gt;
+&lt;p&gt;Specifically, the block-list is stored as 40-bit hashes on the chip&amp;#8217;s flash memory, all sorted, and the chip does a binary search when called. This lets you cram a decently large blocklist onto a tiny microcontroller: a hundred forty thousand domains take about 0.7 MB of flash, and the matching process only uses about 50 kB of RAM, returning a result in around 10 ms. Obviously you&amp;#8217;re not going to be using this on a big institutional network, but for home use, you&amp;#8217;re not likely to ever notice the delay.&lt;/p&gt;
+&lt;p&gt;It should not suprize us that Expressif&amp;#8217;s powerful little MCUs can be used like this&amp;#8211; we featured an&lt;a href="https://hackaday.com/2014/11/15/running-a-web-server-on-the-esp8266/"&gt; ESP8266 web server a dozen years back, &lt;/a&gt;and plenty of challenging hacks since then, but its still weird to see an MCU in a role some us still have &lt;a href="https://hackaday.com/2025/06/02/what-use-is-an-original-raspberry-pi/"&gt;our original Raspberry Pi&lt;/a&gt;&amp;#8216;s still trucking away in.&lt;/p&gt;</description>
+      <guid isPermaLink="false">587c5eec3ba8ad4e05922d35490bba86bda1f660085cad65d64108a3b54e1b01</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>It’s a Christmas E-ink Bauble Miracle! - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/</link>
+      <description>&lt;div&gt;&lt;img alt="An e-ink ornament on a Christmas tree, enclosed in an aluminum teardrop shape enclosure" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Carl Bugeja] was &lt;a href="https://www.youtube.com/watch?v=Cv4TAnJEOos" rel="noopener" target="_blank"&gt;on the quest to make a Christmas bauble&lt;/a&gt; for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas.&lt;/p&gt;
+&lt;p&gt;The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour round e-ink display, which can display twelve colours through dithering. A custom circuit board contains the display driver, lithium-polymer battery charger, USB-C, an ESP32-C6-Mini, and a cutout for the battery to sit in.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Red circuit board in the shape of a circle with a cutout for the battery" class="size-medium wp-image-1460268 alignright" height="391" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-at-9.59.20-PM.png?w=400" width="400" /&gt;The device uses just 97 µA while in sleep mode, waking up every 30 minutes to change the photo. The low power consumption was achieved using two voltage regulators: one for the display and the other for the MCU, which allowed the display to be turned off while in sleep mode.&lt;/p&gt;
+&lt;p&gt;A teardrop shaped bezel with a transparent lens forms the enclosure, milled from anodized aluminum (with a holly laser-engraved onto it, too). The tolerances of the milled enclosure were different from the 3D printed prototype, and ended up shattering the display. Thankfully, [Carl] had a spare.&lt;/p&gt;
+&lt;p&gt;With only three days remaining, a new revision of the circuit board arrived. Upon enclosing it, the display shattered again, this time due to the small addition of height from the solder on the standoffs.&lt;/p&gt;
+&lt;p&gt;Time for a miracle, with only one display left. [Carl] added a 3D printed spacer, and assembled both halves with glue. With much anticipation, it all worked! The gift was delivered with a few hours remaining, and received as one of the best baubles. Mission accomplished!&lt;/p&gt;
+&lt;p&gt;In the spirit of down to the wire Christmas ornaments, &lt;a href="https://hackaday.com/2021/12/16/christmas-lithophanes-make-neat-decorations/"&gt;you might consider making your own 3D printed lithopanes&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1460259"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">a90b5205670882c06aef63b88737f8d3c02d91b26a28ba8506a137ebc8c2bf9b</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Curiosity Rover Becomes Longest Operating Mars Surface Mission - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="428" src="https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Although the &lt;em&gt;Perseverance&lt;/em&gt; rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its &lt;em&gt;Ingenuity&lt;/em&gt; helicopter buddy, the &lt;em&gt;Curiosity&lt;/em&gt; rover is still going strong since it landed on Aeolis Palus inside the Gale crater on August 6 of 2012. The car-sized rover is still going strong today, which allowed it to break the record for longest operating surface mission on Mars, an event &lt;a href="https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/" target="_blank"&gt;marked by NASA with a &lt;em&gt;Curiosity&lt;/em&gt; rover selfie&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The previous record was held by &lt;em&gt;Opportunity&lt;/em&gt;, a much smaller (185 kg vs 899 kg) and solar-powered rover that used to scurry around on Mars along with its sibling &lt;em&gt;Spirit&lt;/em&gt; until &lt;a href="https://hackaday.com/2018/08/28/martian-dust-storm-may-spell-doom-for-rover/"&gt;increasing dust cover&lt;/a&gt; on the solar panels along with potential other issues led to us saying farewell to &lt;em&gt;Opportunity&lt;/em&gt; in early 2019 when it ceased to respond, an incredible 5,111 sols into its 90 sols mission.&lt;/p&gt;
+&lt;p&gt;With &lt;em&gt;Curiosity&lt;/em&gt; now well past this count, and powered by a &lt;a href="https://hackaday.com/2023/05/03/nasas-voyager-space-probes-reserve-power-and-the-intricacies-of-rtg-based-power-systems/"&gt;radio-isotope generator&lt;/a&gt; (RTG) that also keeps its electronics toasty warm during the cold Martian nights, it would seem that this rover is well-equipped as it heads into new territory. Without solar panels to get covered, its lifespan is mostly limited by its multi-mission RTG (MMRTG), which still produces about 100 Watt of the original 110 Watt after passing its minimum rated lifespan at 14 years.&lt;/p&gt;
+&lt;p&gt;So far the biggest problem that the rover had to struggle with was a rapid degradation of its wheels, which was addressed by a &lt;a href="https://hackaday.com/2023/05/02/nasas-curiosity-mars-rover-gets-a-major-software-upgrade/"&gt;major 2023 firmware update&lt;/a&gt; that reduces the amount of steering that the rover has to perform. Overall we&amp;#8217;re fortunate to have &lt;em&gt;Curiosity&lt;/em&gt; and its sibling &lt;em&gt;Perseverance&lt;/em&gt; on Mars to do not just scientific exploration, but also to &lt;a href="https://hackaday.com/2024/12/02/exploring-the-sounds-and-sights-of-alien-worlds/"&gt;record the sounds of Mars&lt;/a&gt; in lieu of us Earth-bound humans.&lt;/p&gt;</description>
+      <guid isPermaLink="false">6970b2aa9eae0e44da9fc5212871c5a5590bca603c3cb7dff17bb7a3ba7f0f3a</guid>
+      <pubDate>Fri, 25 Dec 2026 18:00:25 +0000</pubDate>
+    </item>
     <item>
       <title>MASS-ively Skeumorphic Interface Makes Digital Music Fun Again - Hack a Day</title>
       <link>https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/</link>
@@ -55,6 +124,116 @@
 &lt;p dir="auto"&gt;This is an awesome little project and an easy build that leads to lots of other fun retrofit projects as you update your old devices with the now ubiquitous USB-C port. Thanks [1c3d1v3r] for sharing your cool project. Do be sure to check out the other &lt;a href="https://hackaday.com/blog/?s=retrofit" rel="noopener noreferrer nofollow" target="_blank"&gt;retrofit projects&lt;/a&gt; we’ve featured here before!&lt;/p&gt;</description>
       <guid isPermaLink="false">a9c35d9546420ca602395e745cdae76dcc73e31d053c20acc0ca2f05bc09fe84</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>advent of places - colmor cutoff - computers are bad</title>
+      <link>https://computer.rip/2026-12-25-advent-25.html</link>
+      <description>&lt;p&gt;&lt;em&gt;Advent of Places is a special series for the holidays, a short article each day
+on a place that feels significant to me personally. For email subscribers, these
+will be sent in batches.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;It's an interesting artifact of our local history that the Rocky Mountains were
+so thoroughly developed by railroad interests, considering that railroads do not
+take very well to mountains. The challenging terrain of the mountain states lead
+to extensive narrow gauge railroads, the Santa Fe not actually serving Santa Fe,
+and more than a few false starts on tracks that never really worked out. One of
+those is the Colmor Cutoff, so named for the town that it never reached.&lt;/p&gt;
+&lt;p&gt;There were two major historic trails into New Mexico from the north, one through
+the Raton Pass into Colorado, and one entering New Mexico from the Oklahoma
+Panhandle, and then cutting southwest through the state from its corner. The
+Santa Fe Railroad built its mainline through the first route, a feat of
+engineering that is still in use today, but the company was interested in the
+other route from the start. It featured in promotional material for the original
+Atchison and Topeka railroad plan, and even as the Raton Pass line was built,
+the Santa Fe's track surveyor wrote that the other route was the preferable one
+from an engineering perspective. It had far fewer tight curves and a gentler
+grade, factors that made it faster running for trains and easier to maintain.
+The reasons for the selection of the Raton Pass were, in various parts,
+financial and political—not technical.&lt;/p&gt;
+&lt;p&gt;Despite the railroad's rejection of the &amp;quot;Cimarron route,&amp;quot; so called because part
+of it followed the Cimarron river, it was an idea that wouldn't die. The route
+was level, and it was even fairly short. Railroad managers kept surfacing the
+possible new route, and a series of surveys starting in 1910 refined the route
+into a more definite proposal. The proposed new route would split from the
+existing mainline at Mount Dora, New Mexico, a railroad stop in the northwest
+corner of the state, and then connect back to the main line at Colmor, now on
+I-25 around fifty miles south of Raton. In doing so, it would take almost fifty
+miles off of the existing route and reduce the maximum grade from 4% to 1%—and
+even that only for a short distance, the majority of the route being at 0.6% and
+better.&lt;/p&gt;
+&lt;p&gt;At the time, the railroad was working on several projects to improve its
+existing routes by finding more direct paths—these were called cutoffs, and
+usually named after their western (&amp;quot;outward&amp;quot; in the Santa Fe Railroad view)
+destination. Thus the Cimarron route, in this more refined form, came to be
+known as the Colmor Cutoff.&lt;/p&gt;
+&lt;p&gt;Eventually, the turbulent winds of railroad politics changed, and conditions
+once again favored the new route. The Santa Fe railroad had purchased a huge
+piece of land in Kansas and wanted to sell it, which meant making it appealing
+to buyers—by building a railroad. The long-imagined Colmor Cutoff would start
+in Kansas and pass right through the new land, so the Santa Fe did what
+railroads did best and built the Colmor Cutoff from Dodge City to Elkhart,
+Kansas, in 1913. Now, that still didn't even quite come within one state of
+New Mexico, but it got the ball rolling. More surveys were performed, railroads
+were purchased, and the Santa Fe became suitably scared of the Rock Island's
+increasing ambitions in New Mexico.&lt;/p&gt;
+&lt;p&gt;After the First World War largely suspended railroad construction, the Santa Fe
+came back to the Colmor Cutoff project in 1921. Work resumed, in fits and
+spurts, and in 1924 the railroad reached Felt, Oklahoma, most of the way to the
+&amp;quot;tri-state&amp;quot; point where New Mexico, Texas, and Oklahoma all meet. It stayed
+there for a while longer, stuck by the more difficult terrain west of Felt,
+until oil was discovered in Texas. Suddenly the Permian Basin region was an
+economic center with a great need for shipping, and trains clogged the southern
+mainline route that passed through Amarillo. The extra capacity of the Colmor
+Cutoff seemed for the first time to be in actual demand, and in 1929, the
+railroad formalized its plan to finish the line.&lt;/p&gt;
+&lt;p&gt;Well, progress was still slow. In 1931, the Colmor Cutoff reached Farley, NM, an
+addition of sixty or so miles, but half of that had come by agreement with an
+existing railroad (the Colorado &amp;amp; Southern) rather than construction. The Santa
+Fe had more important projects and slow-rolled the construction of the last 35
+miles from Farley to Colmor, the most difficult part of the route. As the Great
+Depression struck the country, there was little interest in an expensive
+railroad project through largely undeveloped country.&lt;/p&gt;
+&lt;p&gt;Besides, the Belen Cutoff, an improved mainline route from Texico (on the
+southern transcon) to Belen, NM, had been completed in 1908. While it was an
+improvement to a different route than the Colmor Cutoff, it still met much the
+same demand, enough to offset the oil traffic especially as the depression
+limited expansion. The Colmor Cutoff had been a solution in search of a problem,
+perhaps for as long as it had been thought of, but at least since 1910 or so.&lt;/p&gt;
+&lt;p&gt;The last 35 miles were never complete, leaving the Colmor Cutoff an unusual
+railroad from Dodge City, Kansas, to Nowhere, New Mexico. At the semi-ghost
+town (poltergeist town? spectral town?) of Farley, the tracks pass an old metal
+depot building on the edge of town, make it not quite one mile further west, and
+end in a field. Or, at least, they used to—the Santa Fe officially abandoned the
+line in 1942, and pulled up the rails. Today, only the right of way, concrete
+culvert and bridge structures, and a few buildings remain of the Colmor Cutoff.
+Far from a fifty mile shortcut on the mainline, it was a three hundred mile
+out-and-back. The tracks interconnected with various short line railroads along
+the way, but not with anything that made it a viable transportation corridor.&lt;/p&gt;
+&lt;p&gt;It's a folly, a historical mistake, one that still dictates the landscape of
+northeastern New Mexico. County roads follow most of the old route. One house
+along the way, at the old Bulgarian farming cooperative of Sofia, New Mexico,
+seems to be on the land of a former railroad depot. There's still a caboose
+there, sitting on an isolated patch of rail. Farley only ever existed because of
+the railroad, so it stopped existing along with Colmor Cutoff plans. The town's
+most prominent feature is a large abandoned schoolhouse, built by the WPA for
+the children of the booming railroad town that never actually boomed.&lt;/p&gt;
+&lt;p&gt;That's it for Advent of Places. I'm as surprised as you are that I've actually
+pulled off 25 articles in 25 days, even if they're short ones. If this series
+has any kind of theme, or thesis, it's this: pay close attention to the world
+around you, because it's like that for a reason.&lt;/p&gt;
+&lt;p&gt;These last three weeks of posts have featured the work of the military, the
+electronics industry, tourism entrepreneurs—and yes, the greatest tourism
+entrepreneur of all, the Santa Fe Railroad. Generations of wartime fear,
+peacetime ambition, and no small number of harebrained schemes made the West
+what it is today. Towns rose from the desert, or didn't. Engineers blazed new
+transportation routes, and sometimes they even found use. Entire fields of
+engineering developed to defend the nation from attacks that never came.
+Businesses flourished, and then went elsewhere, or failed, and left something
+unique behind. It can feel like things happen mostly by accident. I don't think
+that's quite right, things tend to happen by intention, but then endure by
+accident; or maybe it's the other way around. The point is this: you can't
+fault someone for trying. Success or failure, both make for interesting stories.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ad48b814337c3d2e91a013aeee92d095c106714cecc9b7f6064e507751831a90</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>One of the Last CRT Televisions, Modded with European SCART Flair - Hack a Day</title>
@@ -4885,55 +5064,6 @@ coordinating the changeover. Classic landlord stuff, atomic twist.&lt;/p&gt;</de
 &lt;p&gt;That said, structured light scanning holds the promise of higher accuracy, which is where you&amp;#8217;d reckon that it&amp;#8217;d do better than a mere photogrammetry system when it comes to the fine detail on a small PCB or a complex mechanical part. Feel free to sound off in the comments with helpful tips and references, as well as your experiences with both photogrammetry and structured light scanning.&lt;/p&gt;</description>
       <guid isPermaLink="false">f82d3df54f2ba3bda3fa87327fd26bd46563e7d7c3167a9c5ef57e54ed2266ca</guid>
       <pubDate>Tue, 24 Nov 2026 15:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Troubleshooting Ethernet Networks with the ESP32 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/24/troubleshooting-ethernet-networks-with-the-esp32/</link>
-      <description>While there are cheap handheld testers that can tell you if an Ethernet jack is wired improperly or if the cable itself has a broken conductor, figuring out if there’s a live TCP/IP network over it…</description>
-      <guid isPermaLink="false">be071b68c7ddfa143d8a74d7929a1c66e8afc0adbc0765e94902a03427946a8b</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>RF Remote Cloning Without the Benefit of an SDR - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/24/rf-remote-cloning-without-the-benefit-of-an-sdr/</link>
-      <description>It’s difficult to overstate just how transformative the RTL-SDR project was for the hobbyist. It wasn’t that software-defined radios didn’t exist before that, of course. It’s that folks like us…</description>
-      <guid isPermaLink="false">fbea71650a5f3d8ea663dfb8befc92127af6047795034ba888bd970c5bd77526</guid>
-      <pubDate>Tue, 24 Nov 2026 09:00:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>It isn’t that the Trackpad Sings Well… - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/it-isnt-that-the-trackpad-sings-well/</link>
-      <description>[Samuel Johnson] once remarked something about when a dog walks on its hind legs, it isn’t that it is done well, it is that it’s done at all. We imagine that’s what [os6]’s nospeaker project is…</description>
-      <guid isPermaLink="false">ea60c1cd1ace5336defbc401548684f89cf2b6b09e62e5fb2374c97f24d4f606</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP Microcontrollers as Analog Radios - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/esp-microcontrollers-as-analog-radios/</link>
-      <description>The release of the hidden SDR functionality in the radio section of Espressif microcontrollers has led to an explosion of SDR hacking, both transmit and receive. We’ve seen SDR front ends and…</description>
-      <guid isPermaLink="false">5c544e41f7377ddb89cafe5e81f2a6704b2788efb52253362104672c61b38dab</guid>
-      <pubDate>Tue, 24 Nov 2026 03:00:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>That Java Phone Can Still Go Online - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/that-java-phone-can-still-go-online/</link>
-      <description>The first generation of internet-connected mobile phones weren’t smartphones; instead, they were so-called feature phones, somewhere between a basic phone-only device and the type of phone we know…</description>
-      <guid isPermaLink="false">6a8c3e25eb1e69344e0d3836b0ec88c686d0d75dd4efbcc0de9f412f826e1397</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Debian Comes to the Surface Duo 2 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/debian-comes-to-the-surface-duo-2/</link>
-      <description>With all the hubub about the iPhone Duo, it’s nice to look back on other dual screen devices that have come before. I turns out, some are still seeing active development like Linux on the Microsoft…</description>
-      <guid isPermaLink="false">ab2f6907dfe767ba9df2fdac8d1b758a7f253500d6965e353f301fb63b6401e0</guid>
-      <pubDate>Mon, 23 Nov 2026 21:00:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Dozen Completely DIY Robot Actuators - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/23/a-dozen-completely-diy-robot-actuators/</link>
-      <description>It’s one of those tropes that comes up every so often on Hackaday: Someone says they made something “completely” DIY, and then someone in the comments asks if they grew the silicon for the wafers…</description>
-      <guid isPermaLink="false">14d6ab4b125eb6ff81c9937ac2cac4df4542172750aa5487912cfb73107b5a52</guid>
-      <pubDate>Mon, 23 Nov 2026 19:30:53 +0000</pubDate>
     </item>
   </channel>
 </rss>
