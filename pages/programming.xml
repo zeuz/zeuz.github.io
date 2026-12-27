@@ -5,7 +5,397 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <item>
+      <title>Anarcat: Unbricking a Fiio Echo Mini - Planet Python</title>
+      <link>https://anarc.at/blog/2026-12-26-fiio-unbrick/</link>
+      <description>&lt;p&gt;I somehow managed to brick my music player, a &lt;a href="https://www.fiio.com/echomini"&gt;Fiio Echo Mini&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id="how-it-failed"&gt;How it failed&lt;/h1&gt;
+&lt;p&gt;I did nothing special, at least as far as I can tell. I tried to
+upgrade from 2.5.0 to 5.1.0 following the &lt;a href="https://forum.fiio.com/note/showNoteContent.do?id=202501210934383987154"&gt;upstream instructions&lt;/a&gt;:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;made a backup (which I am &lt;em&gt;really&lt;/em&gt; happy about now, because the
+procedures later erased the whole flash)&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;copied the wrong firmware file (for the "Fiio Echo", instead of
+the "Fiio Echo Mini") which, as far as I can tell, did nothing but
+could be the worsening factor: that firmware might have ended up
+the "B" firmware&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;that didn't seem to do anything, was still running the old
+firmware&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;found the right firmware, copied it over&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;rebooted into "Updating... Do not power off"&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;device powers itself off&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;power on by hand, go to 5&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;At this point, the device is "bricked" in the sense that it seems
+impossible to bring it back to a working state. It doesn't show up as
+a USB device at all, so we can't try flashing another firmware.&lt;/p&gt;
+&lt;p&gt;I couldn't figure out how to fix this through Fiio's official
+documentation. Support didn't respond after 24h and reseller was ready
+to replace the device, but I didn't have the receipt on hand so I just
+bought another one to bring it back to speed, and figure out if I
+could recover.&lt;/p&gt;
+&lt;p&gt;What follows is a condensed, clarified version of a set of
+instructions I found in the &lt;a href="https://github.com/BasilSkyWalk/echopod/blob/main/docs/device-recovery.md"&gt;echopod documentation&lt;/a&gt;, the &lt;a href="https://github.com/brnomt/ReChord/blob/master/docs/DEBRICK-LINUX.md"&gt;ReChord
+documentation&lt;/a&gt;, and &lt;a href="https://www.reddit.com/r/snowsky/comments/1rql5fy/how_to_unbrick_a_echo_mini/"&gt;this video&lt;/a&gt; (which hinted that one does not
+need to hold the reset pin *along with all the other button!).&lt;/p&gt;
+&lt;p&gt;It took me a couple of hours to sort through all of this in the right
+order, hopefully those instructions should be more readable for you
+(and my future self).&lt;/p&gt;
+&lt;h1 id="get-a-working-rockusb-device-flashing-tool"&gt;Get a working Rockusb device flashing tool&lt;/h1&gt;
+&lt;p&gt;First, we need to &lt;strike&gt;smoke some curl bash crap&lt;/strike&gt; get some
+fine source code to be able to talk to the device over USB, which is
+still possible!&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;Get the source code:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;git clone https://github.com/rockchip-linux/rkdeveloptool.git
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;add &lt;a href="https://anarc.at/tag/python-planet/fiio.patch"&gt;this patch&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Those patches have not been submitted upstream,
+unfortunately. That is a version derived from running &lt;a href="https://github.com/BasilSkyWalk/echopod/blob/main/tools/patch_rkdeveloptool.py"&gt;this
+script from the echopod repository&lt;/a&gt;, which itself seems derived
+from &lt;a href="https://github.com/brnomt/ReChord/blob/master/tools/patch-rkdeveloptool-echo-mini.sh"&gt;this ReChord bash/python script&lt;/a&gt;.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;compile and install the patched version:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;./autogen.sh &amp;amp;&amp;amp; ./configure &amp;amp;&amp;amp; make
+sudo make install
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Below, we now assume &lt;code&gt;rkdeveloptool&lt;/code&gt; will end up in &lt;code&gt;$PATH&lt;/code&gt; (above
+installs it in &lt;code&gt;/usr/local/bin&lt;/code&gt;.&lt;/p&gt;
+&lt;h1 id="switch-into-flashing-mode"&gt;Switch into flashing mode&lt;/h1&gt;
+&lt;p&gt;This should enter the &lt;code&gt;Maskrom&lt;/code&gt; mode which allows you to write
+firmware directly over USB:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;Unplug the USB cable.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Press the RST hole with the paperclip ONCE, so the player is fully
+off. Don't use the Power button.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Hold every button except Power: ▶‖, ≡, ↩ and the volume
+rocker.&lt;/p&gt;
+&lt;p&gt;Yes, that is five buttons, at once, and you have to do it all in
+one hand because the other will plug in the USB cable.&lt;/p&gt;
+&lt;p&gt;Pro tip: unplug both sides of the USB cable, plug in the Fiio,
+then press the buttons while plugging in the cable in the
+computer, which is easier than the Fiio&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Still holding, plug the USB cable in.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Monitor for a new device (e.g. &lt;code&gt;dmesg -W&lt;/code&gt; or desktop
+notifications). Should take about 2–3 seconds. The screen stays
+completely black. That's expected.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Confirm the USB device ID is something like &lt;code&gt;2207:262d Fuzhou
+Rockchip Electronics Company&lt;/code&gt;&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;lsusb | grep -i rockchip
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h1 id="actually-flash-the-stock-firmware"&gt;Actually flash the stock firmware&lt;/h1&gt;
+&lt;p&gt;As root:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;disable auto-suspend: &lt;code&gt;echo -1 &amp;gt; /sys/module/usbcore/parameters/autosuspend&lt;/code&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;list devices with &lt;code&gt;rkdeveloptool ld&lt;/code&gt;, expect a device in &lt;code&gt;Maskrom&lt;/code&gt;
+(not &lt;code&gt;Loader&lt;/code&gt;) mode, good:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;# rkdeveloptool ld
+DevNo=1 Vid=0x2207,Pid=0x262d,LocationID=305    Maskrom
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;bad:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;# rkdeveloptool ld
+DevNo=1 Vid=0x2207,Pid=0x262d,LocationID=305    Loader
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This can happen if you only hit volume down instead of the five
+buttons, or if you have not applied the patch.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;test the device with &lt;code&gt;td&lt;/code&gt;, expecting &lt;code&gt;Test Device OK&lt;/code&gt;, good:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;# rkdeveloptool td
+Test Device OK.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Bad:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;# rkdeveloptool td
+Test Device failed!
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This can happen if you do not run as root, if the patch is not
+applied, or if autosuspend is active.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Flash the firmware with &lt;code&gt;rw&lt;/code&gt;, good:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;# rkdeveloptool wl 0 ~anarcat/Downloads/ECHO\ MINI\ V3.7.0/HIFIEC37.IMG 
+Write LBA from file (100%)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;&lt;code&gt;wl&lt;/code&gt; writes 32 MiB in small transfers and prints about 2,000
+progress lines up to 100%. Don't unplug, and don't let the
+computer sleep, until it finishes.&lt;/p&gt;
+&lt;p&gt;Bad:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Write LBA failed!
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That can happen likely for the same reasons as &lt;code&gt;td&lt;/code&gt;, but I've also
+seen it just fail once and succeed after a retry. Go back to
+"enter maskrom".&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;Reset the device:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;# rkdeveloptoo rd
+Reset Device OK.
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The player should starts FiiO's firmware. If it stays black, unplug
+USB, press RST, then press Power. Settings → About should show the
+version right version.&lt;/p&gt;
+&lt;p&gt;Now you should feel more confident with messing around with newer versions.&lt;/p&gt;
+&lt;h1 id="the-final-upgrade"&gt;The final upgrade&lt;/h1&gt;
+&lt;p&gt;I have ultimately tried to upgrade to 5.1.0 again, after recover.&lt;/p&gt;
+&lt;p&gt;After seeing the dreaded:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;Updating... 
+Don't power off
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;... for about 30 seconds, I left the device sit there for a couple more
+seconds, then plugged it into USB.&lt;/p&gt;
+&lt;p&gt;The file system was cleared again (or, at least, the firmware image was
+gone, and it seems settings were lost as well).&lt;/p&gt;
+&lt;p&gt;I could have sworn I had found a "green" style in the release notes,
+but now I can't see it. And, in theory, there are playlists now, so I
+guess that's the next step.&lt;/p&gt;
+&lt;h1 id="credits"&gt;Credits&lt;/h1&gt;
+&lt;p&gt;Shout out to the various modding communities who made this possible:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://recho.atzkey.workers.dev/"&gt;Recho&lt;/a&gt; - seems closed source? but also claims to be "the OG
+custom firmware for the RKNanoD platform, the only one that was
+written from scratch"&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/brnomt/ReChord/"&gt;ReChord&lt;/a&gt; - free, from-source custom firmware for the Echo Mini —
+not a patch, not a byte-mod of the stock binary, no longer
+maintained&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/BasilSkyWalk/echopod"&gt;EchoPod&lt;/a&gt; - free, open-source, m3u playlists, covers, DAC&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Also a shout out to the Fiio people for making such a cute device
+that's relatively hackable, even if, frankly, your firmware kind of
+sucks.&lt;/p&gt;
+&lt;p&gt;I have not dared trying the alternative firmwares just yet, but they
+seem pretty cool, and if I keep struggling with the stock, I might
+give EchoPod a try!&lt;/p&gt;
+&lt;!-- posted to the federation on 2026-12-26T23:04:33.435895 --&gt;</description>
+      <guid isPermaLink="false">e6ceec9e8cc5513d8c9581ae562fe51dfd8e6eb369efd344d950ba3eea4b1d4e</guid>
+      <pubDate>Sun, 27 Dec 2026 04:04:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Armin Ronacher: Endings and Beginnings - Planet Python</title>
+      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
+      <description>&lt;p&gt;Looking back at this year, I was very wrong.  In January I was convinced that
+models had peaked and that we had already seen most of the change they would
+bring to software engineering.&lt;/p&gt;
+&lt;p&gt;It felt this way because the way we wrote software throughout most of 2026 was
+more or less the same and the code we produced looked similar too.  But the
+shift in capabilities of the models has fundamentally changed my view of the
+world.  If I look at what models do today versus what they did a year ago, it&amp;#8217;s
+clear that profound changes are happening to our industry.&lt;/p&gt;
+&lt;h2&gt;New Bottlenecks&lt;/h2&gt;
+&lt;p&gt;At the beginning of the year &lt;a href="https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/"&gt;I wrote about&lt;/a&gt;
+how humans are now the bottleneck.  I&amp;#8217;m ending the year realizing that&amp;#8217;s no
+longer true, because we are increasingly &lt;a href="https://lucumr.pocoo.org/2026/6/23/the-coming-loop/"&gt;leaving the
+loop&lt;/a&gt;.  What holds us back
+now are our inefficient systems.  I cannot tell you how many times I entered a
+room in the last two months and heard MacBooks with their fans spinning.  And
+compared to some of my peers we&amp;#8217;re living in the past here, because more and
+more software engineers are moving off their local machines towards doing
+development in ephemeral boxes in the cloud where you can&amp;#8217;t hear the fan.  But
+the problem is the same there: it takes us minutes to verify instead of
+milliseconds where we want to land.&lt;/p&gt;
+&lt;p&gt;There is now a push to not just make &lt;a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"&gt;languages that are more efficient for
+agents&lt;/a&gt;, but also to create programming
+environments that are just fundamentally faster to iterate on.&lt;/p&gt;
+&lt;p&gt;And yes, those languages themselves are built at such speeds that it challenges
+human comprehension.  &lt;a href="https://blood-lang.org/"&gt;Blood&lt;/a&gt; is 1.5 million lines of
+code and was written in two months.  And yet it makes no sense to dismiss it as
+slop.  It&amp;#8217;s shockingly impressive for something produced this quickly, and it
+won&amp;#8217;t be the last programming language shipped this way.&lt;/p&gt;
+&lt;h2&gt;Looking At Code&lt;/h2&gt;
+&lt;p&gt;More and more I&amp;#8217;m skipping the last pieces that remind me of traditional
+software engineering.  Why are we still looking at code?  The path we&amp;#8217;re on will
+ask very different questions, and very soon.  The entire concept of a
+programming language that is to be consumed by a human programmer already looks
+archaic.  We&amp;#8217;re testing the waters of formal verification right in our runtimes
+and languages that do away with syntax and source code entirely.&lt;/p&gt;
+&lt;p&gt;We are looking for ways to do the least amount of work as we iterate with the
+highest amount of compile time verification.  On that path, we&amp;#8217;re going to throw
+all the things overboard that we once held dear and important.  It&amp;#8217;s not just
+that languages will release without documentation for humans, we will also ship
+them with tooling that is just made for agents.  You can already see quite a bit
+of this with the new agentic languages that people are working on.  Their
+compiler output is minimal and largely human unreadable but perfect for an agent
+to work with.&lt;/p&gt;
+&lt;p&gt;What follows from this is uncomfortable.  None of this recent development was
+intentionally made to exclude anyone, but it will by necessity.  These languages
+are no longer meant for us humans.  The documentation, to the degree that it
+exists, is now frequently hill climbed to be efficient for agents rather than
+people, with exactly the results that you expect: terse and unreadable.  And
+with that, they shut out anyone not willing or able to use agents.&lt;/p&gt;
+&lt;h2&gt;Bringing My Friends Along&lt;/h2&gt;
+&lt;p&gt;As engineering moves in this direction, some people will not come along.  For
+most of the people I know, that is not a question of ability or even of money.
+It&amp;#8217;s a choice, and often a principled one.&lt;/p&gt;
+&lt;p&gt;Some of them that haven&amp;#8217;t made the move yet will leave the industry rather than
+adopt these tools, and I understand why.  The argument about whether this
+technology works is settled as the evidence is overwhelming.  The conversation
+even by skeptics has moved on to whether we should be using it for moral or
+ethical reasons or what it does to their communities or their sanity.  Those
+concerns are all real, and there are many of them.&lt;/p&gt;
+&lt;p&gt;The moral and societal challenges bother me too and I think we need to take them
+seriously.  Yet the world will not pause until we have them figured out.&lt;/p&gt;
+&lt;p&gt;Which is another reason why this moment is the hardest part of the transition.
+We&amp;#8217;re crossing an event horizon.  There are now projects that are entirely made
+with agents and are impenetrable to people who do not use those tools.  In some
+cases the developers that created those projects don&amp;#8217;t even know how to
+contribute to their own code bases without the help of agents, as script
+runners, makefiles and build setups are no longer maintained or might not even
+exist.&lt;/p&gt;
+&lt;p&gt;Many of the people I worked with, learned from and spent time with have made the
+opposite choice.  To many of my former colleagues I have lost the plot, and some
+of what I&amp;#8217;m writing will look silly to them.  I&amp;#8217;m writing it anyway, because
+this technology is about to have a painful impact on the communities I call my
+home.  It does not matter if it&amp;#8217;s Python, Rust or JavaScript, all of them will
+be affected.&lt;/p&gt;
+&lt;p&gt;Take Rust.  People, including myself, have complained about the performance of
+rustc since the very beginning.  I know for a fact that today most of that could
+be fixed in very little time with agents alone.  I know it, because people do
+it.  But the Rust project cannot and does not want to be run the way Blood is
+run.  It is built on extensive code review, consensus building through the RFC
+process and the people working on the language feel a level of responsibility
+for the code they maintain that would be hard to do with agents at speed.
+Neither the project nor its community is ready to make that switch.  It&amp;#8217;s
+understandable, but it also puts the project into a tricky situation and it
+won&amp;#8217;t be able to avoid dealing with what&amp;#8217;s happening to it forever.&lt;/p&gt;
+&lt;h2&gt;No Going Back&lt;/h2&gt;
+&lt;p&gt;Today you can take a pre-existing project and have an agent clone it.  And you
+won&amp;#8217;t just end up with a copy, but with a better version of it.  It can be made
+faster, it can be made to be exactly what you want and it can be made in a way
+that sidesteps some of the legacy cruft that the original software project had
+to deal with.&lt;/p&gt;
+&lt;p&gt;What is going to unfold is both exciting and deeply disturbing because it will
+question our very existence not just as programmers, but also as humans.  Just
+in the last three months, while doing other work for Earendil, I built a new
+implementation of both Python and
+&lt;a href="https://github.com/earendil-works/djs"&gt;JavaScript&lt;/a&gt;.  I designed several
+programming languages.  I replaced the firmware of my router with a custom one.
+I made a handful of 3D games with my kids and a platform independent
+&lt;a href="https://github.com/mitsuhiko/tvpipe"&gt;implementation of AirPlay&lt;/a&gt; for
+Jackbox-style games, and &lt;a href="https://tvpipe.party/games/"&gt;a whole collection of games for
+it&lt;/a&gt;.  I got Linux running on an old iPhone and
+wrote my own operating system.  I made an agent deployed to a hacked up CarPlay
+adapter I bought from China.  I am now seriously playing with agentic
+programming languages over Rust, I am routinely using &amp;#8220;vibecoded&amp;#8221; replacement
+software for other things I used to pay a lot of money for including Photoshop
+and Premiere.&lt;/p&gt;
+&lt;p&gt;And yet, if you ask me what I have accomplished this year that has really moved
+the needle, it&amp;#8217;s the time I put into &lt;a href="https://pi.dev/cli"&gt;Pi&lt;/a&gt; and &lt;a href="https://pi.dev/roam"&gt;Roam&lt;/a&gt;.  Not because I&amp;#8217;m not proud of
+the other things I created, but because there is not much of an audience for
+them.  We can now all create software that is better than anything else we have
+built before, in record time, but since everyone can do it, it hardly impresses.
+Most of what I made I did not even put on GitHub anymore.&lt;/p&gt;
+&lt;p&gt;I&amp;#8217;m in countless chats where friends and colleagues send me their latest
+vibecoded things.  Individually they are remarkable, but I rarely care about
+them.  That&amp;#8217;s where we are.&lt;/p&gt;
+&lt;p&gt;When it takes you a weekend to build an impressive 3D game, then there is very
+little impressive about it.  Knowing that someone might have produced the same
+thing in two years of work by hand also loses its weight, because it looks just
+the same as some vibecoded project.  When &lt;a href="https://en.wikipedia.org/wiki/Tiny_Glade"&gt;Tiny
+Glade&lt;/a&gt; came out I was blown away by
+it.  I have since seen so many clones, many of which look way better, scroll
+past my feed.  It&amp;#8217;s impossible to judge these things by the human creative
+energy that went into them, because you cannot tell any more.&lt;/p&gt;
+&lt;p&gt;Once you accept that conundrum, the questions change.  What happens to human
+collaboration, what happens to quality: those questions don&amp;#8217;t go away, but the
+people who have gone all in are working out their own answers from their own
+experience.  And because they are no longer debating whether, they are exploring
+genuinely new terrain.  And they are having fun!&lt;/p&gt;
+&lt;h2&gt;The Music Has Stopped&lt;/h2&gt;
+&lt;p&gt;In a way I like thinking about the scene in Margin Call in which Jeremy Irons
+says &amp;#8220;So, now that we know the music has stopped, what can we do about it?&amp;#8221;
+There is a lot of power in recognizing the reality of a situation and working
+with it.  Mourning how we used to do things is natural, but it will not change
+where we are going.&lt;/p&gt;
+&lt;p&gt;We&amp;#8217;re living in times of dramatic and quick change and it has major consequences
+everywhere.  This affects us all and instead of trying to resist it, we need to
+find ways to be an agent of change and steer it in the right direction.  There
+is a version of the future where Open Source will die a sorry death, destroyed
+by this newfound abundance of generated code.  A future in which mortal wounds
+were inflicted on communities by avalanches of low quality code.&lt;/p&gt;
+&lt;p&gt;But there is also a path to even better creations.  Far more ambitious projects
+than we ever attempted because we were just not able to.  If we push the right
+way we end up using better operating systems.  Open Source drivers for even the
+most obscure hardware.  More secure and more user friendly software.  It&amp;#8217;s a
+future we can have!  But it&amp;#8217;s one that will again require human collaboration
+and people being open to the idea of doing things together and not alone.
+Software might no longer be just for the western world with most of it
+untranslated and made accessible to others.  Software might finally also be
+enjoyable for people working in niche professions.&lt;/p&gt;
+&lt;p&gt;Now this does not move us past the moral problems, and it does not move us past
+the fundamental challenges of access.  This technology is sadly heavily skewed
+towards rich westerners who can dish out 200 USD a month to get access to this
+token millionaire game.  But those of us who have the means should
+be working hard towards building out a future that truly democratizes
+that through a combination of Open Weight models, pushing down the token prices
+quickly and by ensuring that laws and regulations are put in place to protect
+the commons and not to destroy them.&lt;/p&gt;
+&lt;p&gt;The fight of the Open Source and Free Software communities for freely available
+software under liberal licenses was an important one.  And we won it.  Now our
+view has to shift to a dramatically different environment where large language
+models are trained on information in the open, but the doors are being closed
+behind the companies that came first.&lt;/p&gt;
+&lt;p&gt;Many of our communities see this change as a threat to their existence, and they
+are not wrong about the risks.  But much of what is happening is also aligned
+with the values we fought for in the first place.&lt;/p&gt;
+&lt;p&gt;And precisely because there are moral challenges and because we might see a
+complete reconfiguration of labor I wish many of the people who are currently
+opting out of that conversation were part of it.&lt;/p&gt;
+&lt;h2&gt;Machines of Power&lt;/h2&gt;
+&lt;p&gt;The people training these models believe they are going to be so powerful that
+you and I cannot be trusted with them.  That they need to be guarded and
+protected and that, in the hands of the wrong people, they are weapons to be
+compared with nukes.  I do not see what they see, but if that is the way they
+think of that technology, then I don&amp;#8217;t believe for a second that the right
+approach is to have private corporations, &lt;a href="https://lucumr.pocoo.org/2026/6/13/americans-only/"&gt;domiciled in two
+countries&lt;/a&gt;, be the ones that make those decisions of
+right and wrong.&lt;/p&gt;
+&lt;p&gt;That push has to come from society and for society to be able to decide well, it
+requires open minded people who are technical who can help be the mediators in
+that conversation that is not taking place.  So I&amp;#8217;m asking my friends who reject
+my position to spend the holidays considering whether this technology deserves
+&lt;a href="https://lucumr.pocoo.org/2026/4/11/the-center-has-a-bias/"&gt;genuine engagement&lt;/a&gt;.  One that takes the
+venture money, the politics and the moral quandaries seriously, without letting
+them be the end of the conversation, and that looks for a path forward.&lt;/p&gt;
+&lt;h2&gt;The Next Generation&lt;/h2&gt;
+&lt;p&gt;And if for no other reason than that our next generation is growing up with the
+normality of this technology.  My kids are growing up with a search engine that
+programs for them.  A chat bot that creates them learning material for school.
+Surrounded by incredibly capable machines that are given to them.  That just
+show up in their lives.  We have already badly messed this up with social media
+and just having them walk into this without the adults in the room having found
+a reasonable relationship would be very wrong.&lt;/p&gt;
+&lt;p&gt;Too many times have I heard some of my colleagues either jokingly or seriously
+express that they will become farmers or just live in a cottage.  Closing a door
+to the life they once had, because they are not sure how to exist in this
+changing world.  If they don&amp;#8217;t know how to deal with it, with all the
+experiences that they accumulated, how should our children?&lt;/p&gt;
+&lt;p&gt;In a way I am an optimist.  I just know that the next generation will find their
+way, because humans always do.  But whether they find it in a world we helped
+shape is still up to us.  I would much rather our Open Source communities be
+part of shaping that future than wither into irrelevance.  And the folks with
+decades of experience in those communities, the ones that are longing for the
+old ways back, are exactly the voices that are missing the most for what comes
+next.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ecdff72ca13a15002961ccf9ad660a9117f7c3386748345e35a51507abba1a3d</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Doug Hellmann: sphinxcontrib-spelling 9.2.0 - Planet Python</title>
+      <link>https://doughellmann.com/releases/sphinxcontrib-spelling-9-2-0/</link>
+      <description>&lt;h2 id="whats-new-in-920"&gt;What&amp;rsquo;s new in 9.2.0?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fix duplicate release history heading&lt;/li&gt;
+&lt;li&gt;Prepare 9.2.0 release&lt;/li&gt;
+&lt;li&gt;fix: update release instructions&lt;/li&gt;
+&lt;li&gt;Check the spelling of bold, italic and link text (contributions by menttii)&lt;/li&gt;
+&lt;li&gt;Add automatic GitHub release workflow&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <guid isPermaLink="false">5ec51ff8cc6c93b5e3195db3eea9271698c59c4c4e739cf770218369c8a156bd</guid>
+      <pubDate>Sat, 26 Dec 2026 22:27:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>The No Title® Tech Blog: Just updated - Optimize Images v2.3.0 - Planet Python</title>
+      <link>https://no-title.victordomingos.com/articles/2026/updated_optimize-images-v2-3-0</link>
+      <description>&lt;p&gt;Optimize Images 2.3.0 has just been released, and it lets you process several sources in one run, keep your originals untouched with a new output directory or &lt;span class="caps"&gt;ZIP&lt;/span&gt; bundle, name the results the way you want, and only process files changed since a given date. It also adds lossless &lt;span class="caps"&gt;PNG&lt;/span&gt; colour-type reduction, a lossless-strict conversion mode, and exact WebP colours for transparent pixels, all with a backwards-compatible public &lt;span class="caps"&gt;API&lt;/span&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">dd13b0c8e7a5d7c3fc8cfbc862e651ae3183c5613df37c31865d1ce97eb9a8bc</guid>
+      <pubDate>Sat, 26 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>CodersLegacy: GLIBC_2.34 Not Found: Fix It for Python Apps and PyInstaller - Planet Python</title>
       <link>https://coderslegacy.com/glibc-2-34-not-found/</link>
@@ -17554,794 +17944,6 @@ on Windows, unit test discovery, and display themes.&lt;/p&gt;
 &lt;p&gt;Security issues should be reported by emailing &lt;strong&gt;&lt;a href="mailto:security@djangoproject.com"&gt;security@djangoproject.com&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">ac6420d90c37b5692f01918407076e78b2c1f2c2cb936cfa47b73f29b006009e</guid>
       <pubDate>Thu, 08 Oct 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Eli Bendersky: Monte-Carlo simulations - Planet Python</title>
-      <link>https://eli.thegreenplace.net/2026/monte-carlo-simulations/</link>
-      <description>&lt;p&gt;Monte Carlo simulations (or &lt;em&gt;methods&lt;/em&gt;) is the technique of applying
-randomness and the &lt;a class="reference external" href="https://en.wikipedia.org/wiki/Law_of_large_numbers"&gt;Law of large numbers&lt;/a&gt;
-to the solution of various scientific and engineering problems. One of its
-first documented uses was by Stanislaw Ulam and John von Neumann for nuclear
-weapon simulations after WWII &lt;a class="footnote-reference" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-1" id="footnote-reference-1"&gt;[1]&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In this post I want to provide examples of some simple uses of Monte Carlo
-simulations. We'll start with the classical example of calculating the value
-of \pi by throwing darts.&lt;/p&gt;
-&lt;div class="section" id="estimating-pi"&gt;
-&lt;h2&gt;Estimating pi&lt;/h2&gt;
-&lt;p&gt;Suppose we take a square board and inscribe a quarter of a circle into it. We
-then proceed to throw darts at the board and record whether each dart hits
-inside or outside the quarter circle. Having thrown many such darts, we
-calculate the ratio of the darts inside the circle to the total number thrown.&lt;/p&gt;
-&lt;p&gt;Assuming our darts are distributed uniformly over the
-square, by the Law of large numbers this ratio should approach the ratio of
-areas of the quarter circle A_{circ} to the full square A_{square}.&lt;/p&gt;
-&lt;p&gt;With a square side length of 1, we have:&lt;/p&gt;
-\[\frac{A_{circ}}{A_{square}}=\frac{\pi/4}{1}=\frac{\pi}{4}\]
-&lt;p&gt;Therefore:&lt;/p&gt;
-\[\pi\approx 4\frac{\text{hits inside}}{\text{total throws}}\]
-&lt;p&gt;Here's a visualization:&lt;/p&gt;
-&lt;div class="pi-monte-carlo-wrap"&gt;
-    A quarter circle of radius 1 inside a unit square.
-  &lt;div class="pi-monte-carlo-controls"&gt;
-    &lt;div class="pi-monte-carlo-row"&gt;
-      &lt;div class="pi-monte-carlo-slider"&gt;
-        &lt;label class="pi-monte-carlo-label" for="pi-monte-carlo-samples"&gt;
-          Samples 200
-        &lt;/label&gt;
-        &lt;input class="pi-monte-carlo-range" id="pi-monte-carlo-samples" type="range" value="200" /&gt;
-        &lt;div class="pi-monte-carlo-range-labels"&gt;&lt;span&gt;10&lt;/span&gt;&lt;span&gt;1000&lt;/span&gt;&lt;/div&gt;
-      &lt;/div&gt;
-      &lt;button class="pi-monte-carlo-button" id="pi-monte-carlo-go" type="button"&gt;Run&lt;/button&gt;
-    &lt;/div&gt;
-    &lt;p class="pi-monte-carlo-result"&gt;
-      &lt;span class="pi-monte-carlo-symbol"&gt;π&lt;/span&gt; ≈ &lt;span id="pi-monte-carlo-estimate"&gt;—&lt;/span&gt;
-    &lt;/p&gt;
-  &lt;/div&gt;
-&lt;/div&gt;
-&lt;p&gt;Change the number of samples (dart throws) and click &amp;quot;Run&amp;quot; to regenerate. The
-code is very simple - here's a slightly sanitized version:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;total&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Number&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;samples&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;value&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="kd"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;inside&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mf"&gt;0&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="k"&gt;for&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="kd"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;i&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mf"&gt;0&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;i&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;total&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;i&lt;/span&gt;&lt;span class="o"&gt;++&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;x&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Math&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;random&lt;/span&gt;&lt;span class="p"&gt;();&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;y&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nb"&gt;Math&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;random&lt;/span&gt;&lt;span class="p"&gt;();&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;inCircle&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;x&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;x&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;+&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;y&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;y&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;&amp;lt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mf"&gt;1&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="k"&gt;if&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;inCircle&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;inside&lt;/span&gt;&lt;span class="o"&gt;++&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="p"&gt;}&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;span class="nx"&gt;estimateValue&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mf"&gt;4&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;*&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;inside&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;total&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;You'll notice that the estimate is relatively poor - even with 1000 samples - if
-you click &amp;quot;Run&amp;quot; several times, some numbers will be way off mark. While this
-method does estimate \pi, it's not a particularly &lt;em&gt;good&lt;/em&gt; estimate. I
-find that running ~10 billion samples is necessary to estimate it to 4 digits
-after the decimal with reasonable reliability.&lt;/p&gt;
-&lt;p&gt;In general, for independent trials like these, the typical sampling error
-decreases in proportion to 1/\sqrt{N}, where N is the number of trials.
-This means that halving the error requires four times as many samples.&lt;/p&gt;
-&lt;p&gt;While the \pi estimation may seem whimsical, it's an example of an
-important class of problems to which Monte Carlo simulation is applied:
-numerical integration. Our simulation estimates the area
-under the quarter-circle curve, which is a definite integral.&lt;/p&gt;
-&lt;p&gt;Many integrals are very difficult to solve analytically, and much research has
-been done in the area of numerical analysis to develop methods to calculate
-integrals. Monte Carlo methods are
-particularly useful for high-dimensional integrals, where other numerical
-methods can become prohibitively expensive.&lt;/p&gt;
-&lt;/div&gt;
-&lt;div class="section" id="combinatorial-simulation-the-game-of-set"&gt;
-&lt;h2&gt;Combinatorial simulation - the game of SET&lt;/h2&gt;
-&lt;p&gt;A common use of Monte Carlo methods is estimating complex combinatorial
-calculations. These often don't have analytical solutions, and enumerating all
-options is intractable due to the scale of the numbers involved. As an example,
-let's consider &lt;a class="reference external" href="https://en.wikipedia.org/wiki/Set_(card_game)"&gt;the game of SET&lt;/a&gt;. Each SET card has four
-attributes:&lt;/p&gt;
-&lt;ol class="arabic simple"&gt;
-&lt;li&gt;Number of shapes (1, 2 or 3)&lt;/li&gt;
-&lt;li&gt;Color (Red, Green or Purple)&lt;/li&gt;
-&lt;li&gt;Shape type (Oval, Diamond or Squiggle)&lt;/li&gt;
-&lt;li&gt;Shading (Empty, Striped or Solid)&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;And the goal is to find a &amp;quot;set&amp;quot; - three cards that are either all different or
-all the same &lt;em&gt;for each attribute separately&lt;/em&gt;. As an example, here's
-a hand with a single set; see if you can find it &lt;a class="footnote-reference" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-2" id="footnote-reference-2"&gt;[2]&lt;/a&gt;:&lt;/p&gt;
-SET hand with a single set
-&lt;p&gt;And the next hand doesn't have any sets:&lt;/p&gt;
-SET hand with no hands
-&lt;p&gt;Here's a question: given a freshly shuffled SET deck, what are the odds that
-the first 12 cards drawn will have no sets among them? This question is
-difficult to answer without using a computer.&lt;/p&gt;
-&lt;p&gt;It's easy to calculate the number of ways to deal a 12-card hand from
-a deck of 81:&lt;/p&gt;
-\[\binom{81}{12}=70,724,320,184,700\]
-&lt;p&gt;But how many of these hands have no sets? Enumerating 70 trillion SET hands
-and checking each one can take quite a while, and there is no straightforward
-counting formula to answer this question. Some clever methods can be employed to
-leverage symmetries and other mathematical properties of SET to cut down this
-search space considerably. Donald Knuth himself worked on this problem and came
-up with a neat program (&lt;tt class="docutils literal"&gt;&lt;span class="pre"&gt;setset-all&lt;/span&gt;&lt;/tt&gt; on &lt;a class="reference external" href="https://cs.stanford.edu/~knuth/programs.html"&gt;his programs page&lt;/a&gt;) that found 2,284,535,476,080
-such hands. Therefore, the answer to our question is:&lt;/p&gt;
-\[\frac{2,284,535,476,080}{70,724,320,184,700}\approx 0.0323\]
-&lt;p&gt;There's a 3.23% chance that a randomly drawn hand of 12 cards from a full deck
-of SET will have no set in it.&lt;/p&gt;
-&lt;p&gt;Let's see how we can use a Monte Carlo simulation to answer this question
-with relatively small effort, without deep knowledge of the mathematical
-properties of SET that enable cutting down the search space Knuth-style.
-We can use the following pseudo-code:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;C = 0
-run N times:
-  draw a random 12-card hand from a fresh deck
-  count sets in the hand
-  if no sets:
-    C += 1
-Estimated probability = C / N
-&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;After running 10 million simulated draws, I got an answer of 0.0323, which
-matches the real answer very closely.&lt;/p&gt;
-&lt;p&gt;The Monte Carlo approach lets us solve rather complicated problems in a very
-simple way. Suppose we want to answer the same question for a hand of 15 cards;
-this would blow up the search space considerably - there are about 100x more
-ways to select 15-card hands than there are to select 12-card hands. But for
-a Monte Carlo simulation, we adjust one small parameter and get a very reliable
-&lt;a class="footnote-reference" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-3" id="footnote-reference-3"&gt;[3]&lt;/a&gt; answer (about 0.00037, in case you were wondering).&lt;/p&gt;
-&lt;/div&gt;
-&lt;div class="section" id="retirement-projection"&gt;
-&lt;h2&gt;Retirement projection&lt;/h2&gt;
-&lt;p&gt;One domain where Monte Carlo simulations are ubiquitous is projections for
-retirement portfolios. Suppose someone prepares to retire with a total sum
-of 1 million dollars in their portfolio; they'd like to be able to draw
-$30,000 a year from the portfolio for their living expenses. Would that work?&lt;/p&gt;
-&lt;p&gt;There's a large number of factors to take into account when analyzing this
-question, but for simplicity let's focus on just two: portfolio return and
-inflation. We can run a naive estimate, assuming average values: suppose an
-average yearly portfolio return of 4%, and average yearly inflation of 2% &lt;a class="footnote-reference" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-4" id="footnote-reference-4"&gt;[4]&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Let's denote our portfolio return as r=0.04, and inflation as
-q=0.02. Then the real return each year is:&lt;/p&gt;
-\[r^{\mathrm{real}}=\frac{1+r}{1+q}-1\approx0.0196\]
-&lt;p&gt;Starting with $1,000,000, at the end of the year we'll have $1,019,600
-and then draw $30,000 for living expenses &lt;a class="footnote-reference" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-5" id="footnote-reference-5"&gt;[5]&lt;/a&gt;, ending with $989,600. If we
-continue this way, the money runs out after ~55 years, which means that a
-person retiring at the age of 65 should be reasonably safe, right?&lt;/p&gt;
-&lt;p&gt;But this is &lt;em&gt;very simplistic&lt;/em&gt;; assuming just average returns is risky, because
-they do a poor job of representing reality, and many factors have uncertainty.
-For example, the sequence of returns matters a lot; a bad year (-10%) followed
-by a great year (+18%) would still count as &amp;quot;4% on average&amp;quot; but produces
-significantly less money than two consecutive +4% years.
-Inflation is also unpredictable, and sometimes
-correlated with portfolio returns; there could be bad years of high inflation and
-low / volatile returns that can wreak havoc on a portfolio.&lt;/p&gt;
-&lt;p&gt;As we add factors (variance in yearly draws, mixed portfolios of stocks, bonds,
-real estate, life expectancy, unexpected events, changing tax laws etc.),
-relying on a single average estimate becomes increasingly more fraught. This
-is why Monte Carlo simulations are very popular in this domain: by drawing
-from reasonable distributions based on historical data, a Monte Carlo simulation
-can easily run a million different scenarios and provide estimates: for example,
-what are the odds of money running out before death.&lt;/p&gt;
-&lt;p&gt;Here's a useful chart from a simulation I ran:&lt;/p&gt;
-&lt;img alt="Monte Carlo simulation of retirement, showing percentiles and odds of funds running out" class="align-center" src="https://eli.thegreenplace.net/images/2026/retirement-monte-carlo.png" /&gt;
-&lt;p&gt;In the top chart:&lt;/p&gt;
-&lt;ul class="simple"&gt;
-&lt;li&gt;The dashed line shows the constant assumptions mentioned before: what happens
-when yearly return is always 4% and inflation is always 2%.&lt;/li&gt;
-&lt;li&gt;The shaded blue areas demonstrate the outcomes of 1,000,000 simulations where
-inflation and return numbers are drawn from reasonable normal distributions
-based on historical data. We see that in 25% of the cases, all money ran out
-by roughly 22 years.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;In the bottom chart:&lt;/p&gt;
-&lt;ul class="simple"&gt;
-&lt;li&gt;It's even easier to see how long the funds last; if we're interested in
-knowing, say, what are the odds that this plan will have enough money for
-30 years - the chart shows it's about 60% (since in 40% of the simulations
-the funds were depleted at this point).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Looking a this simulation, under the current assumptions the plan sounds much
-riskier than the average assumption makes it appear. Assuming that a 65-y.o.
-person would plan for
-25 years of retirement until death, the ~30% odds of not having sufficient funds
-for this duration of time are sobering. Perhaps a change in plans is needed
-(such as a more frugal lifestyle or securing additional funds in some way).&lt;/p&gt;
-&lt;p&gt;Retirement projection is only one of may ways in which Monte Carlo simulations
-are used for financial and economical applications; given the high uncertainty
-of these domains, it's very difficult to plan using analytical calculations.
-Company sales projections, growth projections, stock offering prices and much
-more uses Monte Carlo simulations to arrive at estimates with reasonable error
-bars.&lt;/p&gt;
-&lt;/div&gt;
-&lt;div class="section" id="code"&gt;
-&lt;h2&gt;Code&lt;/h2&gt;
-&lt;p&gt;All the code for the explorations in this post is &lt;a class="reference external" href="https://github.com/eliben/code-for-blog/tree/main/2026/monte-carlo"&gt;available on GitHub&lt;/a&gt;.&lt;/p&gt;
-&lt;hr class="docutils" /&gt;
-&lt;table class="docutils footnote" frame="void" id="footnote-1" rules="none"&gt;
-&lt;colgroup&gt;&lt;col class="label" /&gt;&lt;col /&gt;&lt;/colgroup&gt;
-&lt;tbody valign="top"&gt;
-&lt;tr&gt;&lt;td class="label"&gt;&lt;a class="fn-backref" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-reference-1"&gt;[1]&lt;/a&gt;&lt;/td&gt;&lt;td&gt;While these techniques were conceptually understood much earlier, it's
-not surprising that their first real applications coincided with the
-development of the first digital computers. As we'll see later in the
-post, Monte Carlo simulations benefit from running large numbers of
-trials to get reasonable accuracy.&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;table class="docutils footnote" frame="void" id="footnote-2" rules="none"&gt;
-&lt;colgroup&gt;&lt;col class="label" /&gt;&lt;col /&gt;&lt;/colgroup&gt;
-&lt;tbody valign="top"&gt;
-&lt;tr&gt;&lt;td class="label"&gt;&lt;a class="fn-backref" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-reference-2"&gt;[2]&lt;/a&gt;&lt;/td&gt;&lt;td&gt;The answer is: three empty red diamonds, three solid purple ovals, three
-striped green squiggles. Note that for each of the 4 SET attributes,
-these three cards are either all the same or all different.&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;table class="docutils footnote" frame="void" id="footnote-3" rules="none"&gt;
-&lt;colgroup&gt;&lt;col class="label" /&gt;&lt;col /&gt;&lt;/colgroup&gt;
-&lt;tbody valign="top"&gt;
-&lt;tr&gt;&lt;td class="label"&gt;&lt;a class="fn-backref" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-reference-3"&gt;[3]&lt;/a&gt;&lt;/td&gt;&lt;td&gt;For the same number of trials, this estimate has greater relative
-uncertainty than the 12-card estimate, because we encounter far fewer
-hands without a set.&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;table class="docutils footnote" frame="void" id="footnote-4" rules="none"&gt;
-&lt;colgroup&gt;&lt;col class="label" /&gt;&lt;col /&gt;&lt;/colgroup&gt;
-&lt;tbody valign="top"&gt;
-&lt;tr&gt;&lt;td class="label"&gt;&lt;a class="fn-backref" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-reference-4"&gt;[4]&lt;/a&gt;&lt;/td&gt;&lt;td&gt;For the examples in this post, we'll be using &lt;em&gt;real dollars&lt;/em&gt;, or today's
-value of the money. We'll assume that the $30,000 yearly draw doesn't
-change and will instead apply inflation to the portfolio itself.&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;table class="docutils footnote" frame="void" id="footnote-5" rules="none"&gt;
-&lt;colgroup&gt;&lt;col class="label" /&gt;&lt;col /&gt;&lt;/colgroup&gt;
-&lt;tbody valign="top"&gt;
-&lt;tr&gt;&lt;td class="label"&gt;&lt;a class="fn-backref" href="https://eli.thegreenplace.net/feeds/python.atom.xml#footnote-reference-5"&gt;[5]&lt;/a&gt;&lt;/td&gt;&lt;td&gt;More sophisticated simulations would let us control these parameters;
-for example, are the expense funds drawn at the beginning or end of each
-year, or distributed on a monthly basis?&lt;/td&gt;&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;/div&gt;</description>
-      <guid isPermaLink="false">7475b6967a82f9b846ff4da2505aa58a709ac9d6b2af580282ecf1e51673152b</guid>
-      <pubDate>Thu, 08 Oct 2026 09:35:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python GUIs: Change the color of the ProgressBar indicator text when it exceeds 50% - Planet Python</title>
-      <link>https://www.pythonguis.com/faq/change-the-color-of-the-progressbar-indicator-text-when-it-exceeds-50/</link>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;How can I change the text color from black to white of the percentage indicator inside the &lt;code&gt;QProgressBar&lt;/code&gt; when it exceeds the value of 50?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;When a &lt;code&gt;QProgressBar&lt;/code&gt; fills past the halfway mark, the dark-colored chunk behind the text can make the default black percentage label hard to read. A common solution is to switch the text color to white once the value crosses 50%. Let's walk through how to do this in PyQt5 using stylesheets and a signal connection.&lt;/p&gt;
-&lt;h2 id="why-the-text-becomes-hard-to-read"&gt;Why the text becomes hard to read&lt;/h2&gt;
-&lt;p&gt;By default, &lt;code&gt;QProgressBar&lt;/code&gt; draws its percentage text on top of the bar. When the colored "chunk" is small, the text sits against a light background and black text is fine. As the chunk grows and fills most of the bar, the text ends up on top of a dark background &amp;mdash; and black-on-dark is difficult to see.&lt;/p&gt;
-&lt;p&gt;The fix is straightforward: watch for value changes and update the stylesheet to swap the text color at the right moment.&lt;/p&gt;
-&lt;h2 id="styling-the-qprogressbar-text"&gt;Styling the &lt;code&gt;QProgressBar&lt;/code&gt; text&lt;/h2&gt;
-&lt;p&gt;The text color on a &lt;code&gt;QProgressBar&lt;/code&gt; is controlled by the &lt;code&gt;color&lt;/code&gt; property on the &lt;code&gt;QProgressBar&lt;/code&gt; selector itself &amp;mdash; not on &lt;code&gt;QProgressBar::chunk&lt;/code&gt;. The &lt;code&gt;::chunk&lt;/code&gt; sub-control only styles the filled portion of the bar (its background color, border, etc.), while &lt;code&gt;color&lt;/code&gt; on &lt;code&gt;QProgressBar&lt;/code&gt; sets the text color.&lt;/p&gt;
-&lt;p&gt;Here's a quick example of setting the text to white:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;self.progress_bar.setStyleSheet("QProgressBar { color: white; }")
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;And setting it back to black:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;self.progress_bar.setStyleSheet("QProgressBar { color: black; }")
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;h2 id="responding-to-value-changes"&gt;Responding to value changes&lt;/h2&gt;
-&lt;p&gt;&lt;code&gt;QProgressBar&lt;/code&gt; emits a &lt;code&gt;valueChanged&lt;/code&gt; signal every time its value updates. You can connect a slot to this signal that checks the current value and applies the appropriate stylesheet.&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;self.progress_bar.valueChanged.connect(self.update_progress_text_color)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Then define the slot:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;def update_progress_text_color(self, value):
-    if value &amp;gt; 50:
-        self.progress_bar.setStyleSheet("""
-            QProgressBar {
-                color: white;
-            }
-        """)
-    else:
-        self.progress_bar.setStyleSheet("""
-            QProgressBar {
-                color: black;
-            }
-        """)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Each time the value changes, this method checks whether it's above 50 and sets the text color accordingly.&lt;/p&gt;
-&lt;h2 id="preserving-other-styles"&gt;Preserving other styles&lt;/h2&gt;
-&lt;p&gt;If you already have a stylesheet on your progress bar (for example, customizing the chunk color or the bar's border), you'll want to include those properties in both branches so they aren't lost when the stylesheet is replaced. Every call to &lt;code&gt;setStyleSheet()&lt;/code&gt; replaces the previous stylesheet entirely.&lt;/p&gt;
-&lt;p&gt;For example:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;BASE_STYLE = """
-    QProgressBar {
-        border: 1px solid grey;
-        border-radius: 5px;
-        text-align: center;
-    }
-    QProgressBar::chunk {
-        background-color: #4CAF50;
-        border-radius: 5px;
-    }
-"""
-def update_progress_text_color(self, value):
-    if value &amp;gt; 50:
-        color_style = "QProgressBar { color: white; }"
-    else:
-        color_style = "QProgressBar { color: black; }"
-    self.progress_bar.setStyleSheet(BASE_STYLE + color_style)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Because the &lt;code&gt;color_style&lt;/code&gt; rule comes after &lt;code&gt;BASE_STYLE&lt;/code&gt;, it overrides the text color while keeping everything else intact.&lt;/p&gt;
-&lt;h2 id="complete-working-example"&gt;Complete working example&lt;/h2&gt;
-&lt;p&gt;Here's a full PyQt5 application you can copy and run. It uses a &lt;code&gt;QTimer&lt;/code&gt; to increment the progress bar automatically so you can see the text color flip from black to white as the bar crosses 50%.&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-from PyQt5.QtWidgets import (
-    QApplication, QWidget, QVBoxLayout, QProgressBar, QPushButton,
-)
-from PyQt5.QtCore import QTimer
-BASE_STYLE = """
-    QProgressBar {
-        border: 1px solid grey;
-        border-radius: 5px;
-        text-align: center;
-        font-size: 14px;
-    }
-    QProgressBar::chunk {
-        background-color: #3874f2;
-        border-radius: 5px;
-    }
-"""
-class MainWindow(QWidget):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("QProgressBar Text Color Demo")
-        self.resize(400, 120)
-        layout = QVBoxLayout()
-        self.setLayout(layout)
-        self.progress_bar = QProgressBar()
-        self.progress_bar.setMinimum(0)
-        self.progress_bar.setMaximum(100)
-        self.progress_bar.setValue(0)
-        self.progress_bar.setStyleSheet(BASE_STYLE + "QProgressBar { color: black; }")
-        layout.addWidget(self.progress_bar)
-        self.start_button = QPushButton("Start")
-        self.start_button.clicked.connect(self.start_progress)
-        layout.addWidget(self.start_button)
-        self.progress_bar.valueChanged.connect(self.update_progress_text_color)
-        self.timer = QTimer()
-        self.timer.timeout.connect(self.advance_progress)
-    def start_progress(self):
-        self.progress_bar.setValue(0)
-        self.timer.start(50)
-    def advance_progress(self):
-        current = self.progress_bar.value()
-        if current &amp;gt;= 100:
-            self.timer.stop()
-            return
-        self.progress_bar.setValue(current + 1)
-    def update_progress_text_color(self, value):
-        if value &amp;gt; 50:
-            color_style = "QProgressBar { color: white; }"
-        else:
-            color_style = "QProgressBar { color: black; }"
-        self.progress_bar.setStyleSheet(BASE_STYLE + color_style)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-sys.exit(app.exec_())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;When you run this, click &lt;strong&gt;Start&lt;/strong&gt; and watch the percentage label. While the bar is at 50% or below, the text is black. The moment it passes 50%, the text switches to white, keeping it readable against the blue chunk.&lt;/p&gt;
-&lt;p&gt;You can adjust the threshold, the colors, or even add a gradual transition by checking at multiple thresholds &amp;mdash; the same pattern applies. Connect to &lt;code&gt;valueChanged&lt;/code&gt;, check the value, and set the stylesheet accordingly.&lt;/p&gt;
-            &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt5 see my book, &lt;a href="https://www.pythonguis.com/pyqt5-book/"&gt;Create GUI Applications with Python &amp;amp; Qt5.&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">554cd4d367539c97ee43840b388ec992b7561320ecd33c0fdcdbaa900b618ed2</guid>
-      <pubDate>Wed, 07 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python GUIs: Using Complex Data Sources with PyQt6 Model/View Architecture — How to use JSON, nested data, and other complex structures in your Qt table and list views - Planet Python</title>
-      <link>https://www.pythonguis.com/faq/complex-data-in-pyqt-models/</link>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;I have a complex data set in a JSON file. Is it possible to use this as my model's data in PyQt6 views, or do I need to simplify it to a basic table?&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Great news: you can use &lt;em&gt;any&lt;/em&gt; data structure you like in a PyQt6 model. JSON files, nested dictionaries, lists of objects, database results &amp;mdash; it all works. The model acts as an interface between how &lt;em&gt;you&lt;/em&gt; store your data and how &lt;em&gt;Qt&lt;/em&gt; expects to see it. As long as your model returns data in the format Qt expects, the view will display it without complaint.&lt;/p&gt;
-&lt;p&gt;In this tutorial, we'll walk through how to load a JSON file and display its data in a &lt;code&gt;QTableView&lt;/code&gt; using a custom &lt;code&gt;QAbstractTableModel&lt;/code&gt;. Along the way, you'll see how the model translates between your real-world data and Qt's row-and-column view of the world.&lt;/p&gt;
-&lt;h2 id="how-modelview-works-with-complex-data"&gt;How Model/View Works with Complex Data&lt;/h2&gt;
-&lt;p&gt;Qt's &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-modelview-architecture/"&gt;Model/View architecture&lt;/a&gt; separates &lt;em&gt;data&lt;/em&gt; from &lt;em&gt;presentation&lt;/em&gt;. The view (e.g. &lt;code&gt;QTableView&lt;/code&gt;, &lt;code&gt;QListView&lt;/code&gt;) asks the model questions like:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;"How many rows are there?"&lt;/li&gt;
-&lt;li&gt;"How many columns are there?"&lt;/li&gt;
-&lt;li&gt;"What's the data at row 2, column 3?"&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Your model answers these questions by looking at whatever underlying data structure you're using. The view doesn't care whether your data lives in a flat list, a JSON file, a pandas DataFrame, or a SQL database. It only cares about the answers.&lt;/p&gt;
-&lt;p&gt;This means you can wrap &lt;em&gt;any&lt;/em&gt; data source in a model. You just need to translate between your data's shape and the row/column format that Qt uses.&lt;/p&gt;
-&lt;h2 id="a-simple-json-example"&gt;A Simple JSON Example&lt;/h2&gt;
-&lt;p&gt;Let's start with a straightforward example. Suppose you have a JSON file containing a list of people, where each person has several fields:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-json"&gt;json&lt;/span&gt;
-&lt;pre&gt;&lt;code class="json"&gt;[
-    {
-        "name": "Alice",
-        "age": 34,
-        "city": "Berlin",
-        "role": "Engineer"
-    },
-    {
-        "name": "Bob",
-        "age": 28,
-        "city": "London",
-        "role": "Designer"
-    },
-    {
-        "name": "Charlie",
-        "age": 41,
-        "city": "New York",
-        "role": "Manager"
-    },
-    {
-        "name": "Diana",
-        "age": 25,
-        "city": "Tokyo",
-        "role": "Developer"
-    }
-]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Save this as &lt;code&gt;people.json&lt;/code&gt; in the same directory as your Python script.&lt;/p&gt;
-&lt;p&gt;Each object in the list becomes a row in the table, and each field becomes a column. The model's job is to map between these two representations.&lt;/p&gt;
-&lt;h2 id="building-the-model"&gt;Building the Model&lt;/h2&gt;
-&lt;p&gt;To display this data in a &lt;code&gt;QTableView&lt;/code&gt;, we subclass &lt;code&gt;QAbstractTableModel&lt;/code&gt; and implement three required methods:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;rowCount()&lt;/code&gt; &amp;mdash; returns the number of rows&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;columnCount()&lt;/code&gt; &amp;mdash; returns the number of columns&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;data()&lt;/code&gt; &amp;mdash; returns the data for a given row and column&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Here's how that looks:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import json
-from PyQt6.QtCore import Qt, QAbstractTableModel
-class JsonTableModel(QAbstractTableModel):
-    def __init__(self, data, headers=None):
-        super().__init__()
-        self._data = data
-        # Use provided headers, or extract keys from the first item.
-        if headers:
-            self._headers = headers
-        elif data:
-            self._headers = list(data[0].keys())
-        else:
-            self._headers = []
-    def rowCount(self, parent=None):
-        return len(self._data)
-    def columnCount(self, parent=None):
-        return len(self._headers)
-    def data(self, index, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            row = self._data[index.row()]
-            key = self._headers[index.column()]
-            return str(row.get(key, ""))
-        return None
-    def headerData(self, section, orientation, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            if orientation == Qt.Orientation.Horizontal:
-                return self._headers[section].capitalize()
-        return None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Let's walk through what's happening here.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;__init__&lt;/code&gt; method stores the list of dictionaries and figures out the column headers. If you don't provide headers explicitly, it grabs the keys from the first dictionary in the list.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;rowCount()&lt;/code&gt; method returns the length of the data list &amp;mdash; one row per dictionary.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;columnCount()&lt;/code&gt; method returns the number of headers &amp;mdash; one column per key.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;data()&lt;/code&gt; method is where the translation happens. Qt calls this method with an &lt;code&gt;index&lt;/code&gt; (which contains a row and column number) and a &lt;code&gt;role&lt;/code&gt; (which describes &lt;em&gt;what kind&lt;/em&gt; of data Qt wants). For display purposes, we use &lt;code&gt;Qt.ItemDataRole.DisplayRole&lt;/code&gt;. We look up the right dictionary from the list using the row number, then look up the right value using the column header as a key.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;headerData()&lt;/code&gt; method provides labels for the column headers at the top of the table.&lt;/p&gt;
-&lt;h2 id="displaying-the-data"&gt;Displaying the Data&lt;/h2&gt;
-&lt;p&gt;Now let's wire everything together in a small application:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-import json
-from PyQt6.QtWidgets import QApplication, QMainWindow, QTableView
-from PyQt6.QtCore import Qt, QAbstractTableModel
-class JsonTableModel(QAbstractTableModel):
-    def __init__(self, data, headers=None):
-        super().__init__()
-        self._data = data
-        if headers:
-            self._headers = headers
-        elif data:
-            self._headers = list(data[0].keys())
-        else:
-            self._headers = []
-    def rowCount(self, parent=None):
-        return len(self._data)
-    def columnCount(self, parent=None):
-        return len(self._headers)
-    def data(self, index, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            row = self._data[index.row()]
-            key = self._headers[index.column()]
-            return str(row.get(key, ""))
-        return None
-    def headerData(self, section, orientation, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            if orientation == Qt.Orientation.Horizontal:
-                return self._headers[section].capitalize()
-        return None
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("JSON Table Model")
-        # Load data from the JSON file.
-        with open("people.json", "r") as f:
-            data = json.load(f)
-        # Create the model and view.
-        self.model = JsonTableModel(data)
-        self.table = QTableView()
-        self.table.setModel(self.model)
-        self.setCentralWidget(self.table)
-        self.resize(500, 300)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-sys.exit(app.exec())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Run this and you'll see a table view displaying the data from your JSON file, complete with column headers.&lt;/p&gt;
-&lt;h2 id="working-with-nested-json"&gt;Working with Nested JSON&lt;/h2&gt;
-&lt;p&gt;Real-world JSON is often more complex than a flat list of objects. You might have nested structures like this:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-json"&gt;json&lt;/span&gt;
-&lt;pre&gt;&lt;code class="json"&gt;[
-    {
-        "name": "Alice",
-        "age": 34,
-        "address": {
-            "city": "Berlin",
-            "country": "Germany"
-        },
-        "skills": ["Python", "C++"]
-    },
-    {
-        "name": "Bob",
-        "age": 28,
-        "address": {
-            "city": "London",
-            "country": "UK"
-        },
-        "skills": ["JavaScript", "CSS"]
-    }
-]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Save this as &lt;code&gt;people_nested.json&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;A &lt;code&gt;QTableView&lt;/code&gt; is inherently a flat, two-dimensional grid. You can't directly display nested structures in it, but you &lt;em&gt;can&lt;/em&gt; flatten the data in your model. The model is the perfect place to do this &amp;mdash; your original data stays complex, but the model presents a simplified view to Qt.&lt;/p&gt;
-&lt;p&gt;Here's a model that handles nested dictionaries by using dot-notation column definitions:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;class NestedJsonTableModel(QAbstractTableModel):
-    def __init__(self, data, columns):
-        super().__init__()
-        self._data = data
-        # columns is a list of tuples: (header_label, key_path)
-        # key_path is a dot-separated string like "address.city"
-        self._columns = columns
-    def rowCount(self, parent=None):
-        return len(self._data)
-    def columnCount(self, parent=None):
-        return len(self._columns)
-    def _resolve(self, obj, key_path):
-        """Walk into a nested dict using a dot-separated path."""
-        keys = key_path.split(".")
-        for key in keys:
-            if isinstance(obj, dict):
-                obj = obj.get(key, "")
-            else:
-                return ""
-        return obj
-    def data(self, index, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            row = self._data[index.row()]
-            _, key_path = self._columns[index.column()]
-            value = self._resolve(row, key_path)
-            # Handle lists by joining them into a string.
-            if isinstance(value, list):
-                return ", ".join(str(v) for v in value)
-            return str(value)
-        return None
-    def headerData(self, section, orientation, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            if orientation == Qt.Orientation.Horizontal:
-                label, _ = self._columns[section]
-                return label
-        return None
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;The &lt;code&gt;_resolve&lt;/code&gt; method walks through the nested dictionary using a dot-separated path. So &lt;code&gt;"address.city"&lt;/code&gt; first looks up &lt;code&gt;"address"&lt;/code&gt; (getting a nested dict), then looks up &lt;code&gt;"city"&lt;/code&gt; inside that. This keeps the logic clean and reusable.&lt;/p&gt;
-&lt;p&gt;You define the columns you want to display when creating the model:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;columns = [
-    ("Name", "name"),
-    ("Age", "age"),
-    ("City", "address.city"),
-    ("Country", "address.country"),
-    ("Skills", "skills"),
-]
-with open("people_nested.json", "r") as f:
-    data = json.load(f)
-model = NestedJsonTableModel(data, columns)
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;This approach gives you full control over which parts of your data appear in the table and in what order. Your JSON stays as-is &amp;mdash; the model handles the mapping.&lt;/p&gt;
-&lt;h2 id="complete-working-example-with-nested-data"&gt;Complete Working Example with Nested Data&lt;/h2&gt;
-&lt;p&gt;Here's the full application with the nested JSON model:&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-import json
-from PyQt6.QtWidgets import QApplication, QMainWindow, QTableView
-from PyQt6.QtCore import Qt, QAbstractTableModel
-class NestedJsonTableModel(QAbstractTableModel):
-    """A table model that can display data from nested JSON structures."""
-    def __init__(self, data, columns):
-        super().__init__()
-        self._data = data
-        # columns: list of (header_label, dot_separated_key_path)
-        self._columns = columns
-    def rowCount(self, parent=None):
-        return len(self._data)
-    def columnCount(self, parent=None):
-        return len(self._columns)
-    def _resolve(self, obj, key_path):
-        """Walk into a nested dict using a dot-separated path."""
-        keys = key_path.split(".")
-        for key in keys:
-            if isinstance(obj, dict):
-                obj = obj.get(key, "")
-            else:
-                return ""
-        return obj
-    def data(self, index, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            row = self._data[index.row()]
-            _, key_path = self._columns[index.column()]
-            value = self._resolve(row, key_path)
-            if isinstance(value, list):
-                return ", ".join(str(v) for v in value)
-            return str(value)
-        return None
-    def headerData(self, section, orientation, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            if orientation == Qt.Orientation.Horizontal:
-                label, _ = self._columns[section]
-                return label
-        return None
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("Nested JSON Table Model")
-        # Define which fields to show and how to reach them.
-        columns = [
-            ("Name", "name"),
-            ("Age", "age"),
-            ("City", "address.city"),
-            ("Country", "address.country"),
-            ("Skills", "skills"),
-        ]
-        # Load the nested JSON data.
-        with open("people_nested.json", "r") as f:
-            data = json.load(f)
-        self.model = NestedJsonTableModel(data, columns)
-        self.table = QTableView()
-        self.table.setModel(self.model)
-        # Resize columns to fit their contents.
-        self.table.resizeColumnsToContents()
-        self.setCentralWidget(self.table)
-        self.resize(600, 300)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-sys.exit(app.exec())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;h2 id="adding-sorting-with-qsortfilterproxymodel"&gt;Adding Sorting with QSortFilterProxyModel&lt;/h2&gt;
-&lt;p&gt;Once you have your model working, adding sorting is straightforward using &lt;code&gt;QSortFilterProxyModel&lt;/code&gt;. This sits between your model and the view, providing sort and filter capabilities without modifying your original data. For more details on sorting and filtering tables, see our &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-modelview-sort-filter-tables/"&gt;guide to sorting and filtering in Qt Model/View&lt;/a&gt;.&lt;/p&gt;
-&lt;div class="code-block"&gt;
-&lt;span class="code-block-language code-block-python"&gt;python&lt;/span&gt;
-&lt;pre&gt;&lt;code class="python"&gt;import sys
-import json
-from PyQt6.QtWidgets import QApplication, QMainWindow, QTableView
-from PyQt6.QtCore import Qt, QAbstractTableModel, QSortFilterProxyModel
-class NestedJsonTableModel(QAbstractTableModel):
-    def __init__(self, data, columns):
-        super().__init__()
-        self._data = data
-        self._columns = columns
-    def rowCount(self, parent=None):
-        return len(self._data)
-    def columnCount(self, parent=None):
-        return len(self._columns)
-    def _resolve(self, obj, key_path):
-        keys = key_path.split(".")
-        for key in keys:
-            if isinstance(obj, dict):
-                obj = obj.get(key, "")
-            else:
-                return ""
-        return obj
-    def data(self, index, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            row = self._data[index.row()]
-            _, key_path = self._columns[index.column()]
-            value = self._resolve(row, key_path)
-            if isinstance(value, list):
-                return ", ".join(str(v) for v in value)
-            return str(value)
-        return None
-    def headerData(self, section, orientation, role=Qt.ItemDataRole.DisplayRole):
-        if role == Qt.ItemDataRole.DisplayRole:
-            if orientation == Qt.Orientation.Horizontal:
-                label, _ = self._columns[section]
-                return label
-        return None
-class MainWindow(QMainWindow):
-    def __init__(self):
-        super().__init__()
-        self.setWindowTitle("Sortable JSON Table")
-        columns = [
-            ("Name", "name"),
-            ("Age", "age"),
-            ("City", "address.city"),
-            ("Country", "address.country"),
-            ("Skills", "skills"),
-        ]
-        with open("people_nested.json", "r") as f:
-            data = json.load(f)
-        # Create the source model.
-        self.source_model = NestedJsonTableModel(data, columns)
-        # Wrap it in a proxy model for sorting.
-        self.proxy_model = QSortFilterProxyModel()
-        self.proxy_model.setSourceModel(self.source_model)
-        self.table = QTableView()
-        self.table.setModel(self.proxy_model)
-        self.table.setSortingEnabled(True)
-        self.table.resizeColumnsToContents()
-        self.setCentralWidget(self.table)
-        self.resize(600, 300)
-app = QApplication(sys.argv)
-window = MainWindow()
-window.show()
-sys.exit(app.exec())
-&lt;/code&gt;&lt;/pre&gt;
-&lt;/div&gt;
-&lt;p&gt;Click any column header to sort by that column. Click again to reverse the sort order. The &lt;code&gt;QSortFilterProxyModel&lt;/code&gt; handles all of this automatically &amp;mdash; you don't need to write any sorting logic yourself.&lt;/p&gt;
-&lt;h2 id="summary"&gt;Summary&lt;/h2&gt;
-&lt;p&gt;The Model/View architecture in PyQt6 is designed to work with whatever data you have. The model is a translation layer: it takes your data &amp;mdash; whether it's a flat list, nested JSON, a database query, or anything else &amp;mdash; and presents it in the row-and-column format that Qt's views expect.&lt;/p&gt;
-&lt;p&gt;When working with complex data structures, keep these principles in mind:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Your data stays as-is.&lt;/strong&gt; You don't need to restructure your JSON or flatten your database. The model handles the translation.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Define your columns explicitly.&lt;/strong&gt; For nested data, decide upfront which fields you want to display and how to reach them.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Use helper methods.&lt;/strong&gt; A small utility like &lt;code&gt;_resolve()&lt;/code&gt; keeps your &lt;code&gt;data()&lt;/code&gt; method clean and makes it easy to access deeply nested values.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Layer on functionality.&lt;/strong&gt; Use &lt;code&gt;QSortFilterProxyModel&lt;/code&gt; to add sorting and filtering without touching your model code.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;If you're working with tabular data from pandas or numpy instead of JSON, take a look at our tutorial on &lt;a href="https://www.pythonguis.com/tutorials/pyqt6-qtableview-modelviews-numpy-pandas/"&gt;displaying pandas DataFrames in QTableView&lt;/a&gt;. For making your table cells editable, see our guide on &lt;a href="https://www.pythonguis.com/faq/editing-pyqt6-tableview/"&gt;editing data in a PyQt6 QTableView&lt;/a&gt;.&lt;/p&gt;
-            &lt;p&gt;For an in-depth guide to building Python GUIs with PyQt6 see my book, &lt;a href="https://www.pythonguis.com/pyqt6-book/"&gt;Create GUI Applications with Python &amp;amp; Qt6.&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">7e473aea66895183aefeeb9835a40cce81c2a62562a48087cc16905e9c0929f1</guid>
-      <pubDate>Wed, 07 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Pandas groupby with two columns: Reshape results with unstack - Planet Python</title>
-      <link>https://lernerpython.com/2026/10/07/pandas-groupby-with-two-columns-reshape-results-with-unstack/</link>
-      <description>&lt;img alt="Pandas groupby with two columns: Reshape results with unstack" class="wp-image-17978" height="1306" src="https://lernerpython.com/wp-content/uploads/2026/10/2026-10-07.png" width="1876" /&gt;
-&lt;p class="wp-block-paragraph"&gt;Invoke &amp;#8220;groupby&amp;#8221; with two categorical columns in Python Pandas, and get a two-part multi-index:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;g = df.groupby(['passenger_count', 'VendorID'])['trip_distance'].mean()&lt;/code&gt;&lt;/pre&gt;
-&lt;p class="wp-block-paragraph"&gt;Turn into a data frame with unstack:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;g.unstack()  # index 0-6 (passenger_count), columns 1-2 (VendorID)&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/10/07/pandas-groupby-with-two-columns-reshape-results-with-unstack/"&gt;Pandas groupby with two columns: Reshape results with unstack&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">473234b11b199a43a07967d178c4ef81f265200c84e45d78939af6882bd9af08</guid>
-      <pubDate>Wed, 07 Oct 2026 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
