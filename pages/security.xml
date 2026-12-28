@@ -5,7 +5,56 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:00:40 +0000</lastBuildDate>
+    <item>
+      <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+      <description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.
+The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw</description>
+      <guid isPermaLink="false">b146cb90c4985dd750e582ec14dba9aec52e7248fee22adbc70a410e26bd0200</guid>
+      <pubDate>Mon, 28 Dec 2026 05:46:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+      <description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
+The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,</description>
+      <guid isPermaLink="false">6a920e2584920b0f00ab5711abf14c1cdf20b81279451f7aece9f421d8f01087</guid>
+      <pubDate>Mon, 28 Dec 2026 04:34:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+      <description>A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
+The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.
+The vulnerability, tracked as</description>
+      <guid isPermaLink="false">0a71b94c1a5b9d6e6793019d76867f29d551bd1fe048c77eefc832076bd6e0a2</guid>
+      <pubDate>Mon, 28 Dec 2026 04:16:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+      <description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.
+HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can</description>
+      <guid isPermaLink="false">3fca2e21ceff4f732cce97d4805a48da839a2c212e8c5fe22ccb3df0bf671d91</guid>
+      <pubDate>Mon, 28 Dec 2026 03:49:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+      <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
+The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.
+The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the</description>
+      <guid isPermaLink="false">5d0b5d02cf3ecf9c786ca22d1f325f2c44af44778794b547cab4a6ad226b0a46</guid>
+      <pubDate>Mon, 28 Dec 2026 03:04:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>libde265 -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/e2507816-0130-11f2-a655-0d9f5c33953f.html</link>
+      <description/>
+      <guid isPermaLink="false">478db7418b91325aa5727934217ea032ff700b59ee27202023b90e9a6a9893ec</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
@@ -1559,55 +1608,6 @@ Thirteen of the 26 affected products have a fixed version</description>
 The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion</description>
       <guid isPermaLink="false">f4534b249990da1557a4b1486e505b4b8c3ba0ef931a4577296664a7e6aae5dd</guid>
       <pubDate>Thu, 03 Dec 2026 17:24:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-      <description>Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.
-The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the</description>
-      <guid isPermaLink="false">7070faf16bc882290d710e3f96053886ae0fcb12de81e49624b760923e8f0326</guid>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/lunex-stealer-targets-european.html</link>
-      <description>Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.
-"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a</description>
-      <guid isPermaLink="false">56ab778f5375727d8568843f474a05fc789f6c342934d2d10f29bc3af74c0d07</guid>
-      <pubDate>Thu, 03 Dec 2026 14:13:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html</link>
-      <description>A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.
-The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have</description>
-      <guid isPermaLink="false">89c8b0293aa7d5c1e9af6c365ea1d5c728a91495bb6663abcce56b85ec098df7</guid>
-      <pubDate>Thu, 03 Dec 2026 09:33:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html</link>
-      <description>Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.
-"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,</description>
-      <guid isPermaLink="false">2a6d5d8fb242e95f5d051dde22136994b822cb1051708876524868278384d537</guid>
-      <pubDate>Thu, 03 Dec 2026 08:56:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html</link>
-      <description>The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.
-Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development "a significant threat to</description>
-      <guid isPermaLink="false">90aebd6667064a451af4be3bdc5240a65ff49873a6eda26d146d6110b84134b3</guid>
-      <pubDate>Thu, 03 Dec 2026 07:03:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html</link>
-      <description>JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
-The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.
-"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server</description>
-      <guid isPermaLink="false">019777cf649cd5bb2290770941397932164b4fc03749a31dee131d6bade4470d</guid>
-      <pubDate>Thu, 03 Dec 2026 06:44:42 +0000</pubDate>
     </item>
   </channel>
 </rss>

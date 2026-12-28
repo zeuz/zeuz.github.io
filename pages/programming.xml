@@ -5,7 +5,149 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 14:00:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:00:40 +0000</lastBuildDate>
+    <item>
+      <title>Brett Cannon: Moving from Mullvad VPN to Proton VPN - Planet Python</title>
+      <link>https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/</link>
+      <description>&lt;p&gt;In 2026, it came to light that one of the &lt;a href="https://mullvad.net/en/about"&gt;two co-owners of Mullvad VPN&lt;/a&gt; was the main &lt;a href="https://mullvad.net/en/blog/donation-controversy"&gt;sponsor of a right-wing political party in Sweden&lt;/a&gt;. Not only do the politics of the party not align with my own, but they would grave consequences for friends of mine who live in Sweden if their plans were ever implemented. As such, I could not with good conscience pay for a service where my money would directly support someone with those political views and help enable them to spread those views. And so I went looking for another VPN provider who didn&amp;amp;apost have political issues for myself like Mullvad.&lt;/p&gt;&lt;p&gt;In the end, the decision came down to &lt;a href="https://windscribe.com"&gt;Windscribe&lt;/a&gt; or &lt;a href="https://protonvpn.com"&gt;Proton VPN&lt;/a&gt;.&lt;/p&gt;&lt;h1 id="pricing"&gt;Pricing&lt;/h1&gt;&lt;p&gt;While i&amp;amp;aposm lucky enough to have the means to afford a VPN service primarily so my ISP can&amp;amp;apost track me and have an extra layer of protection in case some app is lax in using TLS and I&amp;amp;aposm not on my home network, I don&amp;amp;apost want to pay a ton for that sort of service either. Luckily, both services were within budget, especially when paying by the year (or more in Proton&amp;amp;aposs case). And since I had used Mullvad for over a year, I knew I would be using a VPN for the foreseeable future.&lt;/p&gt;&lt;p&gt;What did stand out, though, was who offered pricing in CAD versus some other currency. On &lt;a href="https://windscribe.com/upgrade?cpid=homepage&amp;amp;pcpid=homepage&amp;amp;_lang=eng"&gt;Windscribe&amp;amp;aposs pricing page&lt;/a&gt;, it&amp;amp;aposs all in USD (at least for me, which is ironic since they are a Canadian company). &lt;a href="https://protonvpn.com/pricing"&gt;Proton VPN&amp;amp;aposs pricing page&lt;/a&gt;, on the other hand, bills in CAD. This matters as it means I don&amp;amp;apost have to worry about the exchange rate making my VPN costs fluctuate. I also appreciate it when a company recognizes CAD even exists as a currency.&lt;/p&gt;&lt;h1 id="proven-no-logs-policy"&gt;Proven &amp;quot;No logs&amp;quot; Policy&lt;/h1&gt;&lt;p&gt;Since you&amp;amp;aposre trusting your VPN to keep your browsing private, you hope you don&amp;amp;apost have to rely on their word that they are going to not keep any logs of what you are doing. This matters as you don&amp;amp;apost want your VPN provider to hand over a list of where you have  been on the internet to the police in case some country that you may visit someday disagrees with you looking up some political website or something.&lt;/p&gt;&lt;p&gt;Luckily both companies have been audited. &lt;a href="https://windscribe.com/knowledge-base/articles/has-windscribe-been-audited"&gt;Windscribe was last audited in 2024&lt;/a&gt;, but they have also been &lt;a href="https://windscribe.com/blog/windscribe-greek-court-case/"&gt;hauled into court in Greece and shown to have no logs&lt;/a&gt;. For Proton VPN, their claims of keeping no logs have not proven in court, but they are &lt;a href="https://protonvpn.com/blog/no-logs-audit"&gt;audited annually&lt;/a&gt; and Swiss privacy law is considered rather strong compared to most places in the world.&lt;/p&gt;&lt;h1 id="os-availability"&gt;OS Availability&lt;/h1&gt;&lt;p&gt;Having VPN clients be available as open source is nice-to-have. It enhances the auditing of the code as well as gives you a chance to help deal with any nasty bugs that you might come across. Luckily &lt;a href="https://github.com/windscribe"&gt;Windscribe&lt;/a&gt; and &lt;a href="https://github.com/protonvpn"&gt;Proton VPN&lt;/a&gt; both open source a bunch of their code.&lt;/p&gt;&lt;p&gt;I also need access on Android and Fedora. Luckily both &lt;a href="https://windscribe.com/download?platform=desktop&amp;amp;os=linux&amp;amp;cpid=homepage&amp;amp;pcpid=homepage"&gt;Windscribe&lt;/a&gt; and &lt;a href="https://protonvpn.com/download"&gt;Proton VPN&lt;/a&gt; support both OSs directly.&lt;/p&gt;&lt;h1 id="social-media"&gt;Social Media&lt;/h1&gt;&lt;p&gt;This is a minor thing, but it&amp;amp;aposs interesting to see what social media a company is willing to use. For instance, any company only on X is a no-go in my book. Companies only on walled gardens are a bit annoying as I&amp;amp;aposm not on them. Ideally they would be where I am, which is federated platforms: primarily Mastodon, but I&amp;amp;aposll accept Bluesky.&lt;/p&gt;&lt;p&gt;Windscribe isn&amp;amp;apost on any federated platforms, but at least they are not only on X (although they are in complete denial by still using the old Twitter logo on their site). Proton VPN, on the other hand, is on both &lt;a href="https://mastodon.social/@protonprivacy"&gt;Mastodon&lt;/a&gt; and &lt;a href="https://bsky.app/profile/proton.me"&gt;Bluesky&lt;/a&gt;.&lt;/p&gt;&lt;h1 id="account-anonymity"&gt;Account Anonymity&lt;/h1&gt;&lt;p&gt;To enhance the &amp;quot;no logs&amp;quot; policy for a VPN, some offer fully anonymous accounts. Mullvad VPN, for instance, gave you an account number and allowed you to buy gift cards on a 3rd-party site like Amazon, making you fully anonymous in their system.&lt;/p&gt;&lt;p&gt;Windscribe lets you &lt;a href="https://windscribe.com/signup#hash-account"&gt;sign up with an anonymous &amp;quot;account hash&amp;quot;&lt;/a&gt;. Unfortunately, Proton VPN &lt;a href="https://account.protonvpn.com/signup"&gt;requires an email address to sign up&lt;/a&gt;. My guess is Proton VPN wants an email address to help smooth out signing up for their other services like &lt;a href="https://proton.me/mail"&gt;Proton Mail&lt;/a&gt;.&lt;/p&gt;&lt;h1 id="corporate-structure"&gt;Corporate structure&lt;/h1&gt;&lt;p&gt;Since corporate governance is how I ended up in this situation of changing VPN providers, I realized it does somewhat matter who owns the company, profits from it, and who gets to make decisions.&lt;/p&gt;&lt;p&gt;Windscribe is a typical company, so nothing special there. But Proton, on the other hand, is a &lt;a href="https://proton.me/blog/proton-non-profit-foundation"&gt;non-profit registered in Switzerland&lt;/a&gt;. You can here more about how that impacts things in an &lt;a href="https://www.theverge.com/podcast/966074/proton-cto-bart-butler-privacy-encryption-surveillance-age-verification"&gt;interview with the CTO of Proton.&lt;/a&gt;&lt;/p&gt;&lt;h1 id="conclusion"&gt;Conclusion&lt;/h1&gt;&lt;p&gt;In the end I &lt;a href="https://mullvad.net/en/help/install-mullvad-app-linux"&gt;uninstalled Mullvad VPN&lt;/a&gt; and signed up for a 2-year plan with Proton VPN. The only real drawback with Proton VPN was the lack of anonymous account name, but I can live with that thanks to their &amp;quot;no logs&amp;quot; practices which are audited annually and the difficulty of getting at the company thanks to being based in Switzerland.&lt;/p&gt;&lt;p&gt;I&amp;amp;aposve been using Proton VPN for several months now. Initially it was a little rougher than Mullvad VPN, but within a couple of months they had new client releases which smoothed things out nicely. At this point I&amp;amp;aposm a very happy customer and have no regrets with my decision.&lt;/p&gt;</description>
+      <guid isPermaLink="false">a4d6823bc4c73f9113ad1ea899c834e216a413ffeed939827d0354ce817c181b</guid>
+      <pubDate>Sun, 27 Dec 2026 21:31:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ned Batchelder: Skipping macOS in CI - Planet Python</title>
+      <link>https://nedbatchelder.com/blog/202612/skipping_macos_in_ci</link>
+      <description>&lt;p&gt;Recently GitHub&amp;#8217;s continuous integration (CI) has been annoying: macOS jobs
+wait forever and then are cancelled because there aren&amp;#8217;t enough runners
+available.  Every pull request required me to click &amp;#8220;Re-run failed jobs&amp;#8221; a few
+times before all the macOS jobs completed.  On top of
+&lt;a href="https://nedbatchelder.com/blog/202612/how_coveragepy_is_going"&gt;the other current aggravations&lt;/a&gt;, this felt
+like an insulting waste of time and attention.&lt;/p&gt;&lt;p&gt;My code rarely fails for Mac-specific reasons, and I use a Mac locally, so
+I&amp;#8217;d likely find out about those problems anyway. To streamline merges I decided
+to disable Mac jobs in CI. But at the same time, I wanted to be as cautious as
+possible. So instead of turning off Mac jobs completely, I skipped them for pull
+requests, and kept them for new commits on the main branch.&lt;/p&gt;&lt;p&gt;To do that, the &lt;a href="https://github.com/coveragepy/coveragepy/blob/main/.github/workflows/testsuite.yml" rel="external noopener"&gt;test suite matrix&lt;/a&gt; has all
+three operating systems, and then I use a computed exclusion. If the &amp;#8220;ref&amp;#8221;
+isn&amp;#8217;t main, I exclude &amp;#8220;os: macos&amp;#8221;.  Otherwise I exclude &amp;#8220;os: none&amp;#8221;, which
+excludes nothing since there is no os called &amp;#8220;none&amp;#8221; (the code samples here are
+all simplified from their full form in my
+&lt;a href="https://github.com/coveragepy/coveragepy/blob/main/.github/workflows/testsuite.yml" rel="external noopener"&gt;testsuite.yml&lt;/a&gt;):&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="yaml"&gt;&lt;span class="nt"&gt;strategy&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="nt"&gt;matrix&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="nt"&gt;os&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;-&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;ubuntu&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;-&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;macos&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;-&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;windows&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="nt"&gt;exclude&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;-&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;os&lt;/span&gt;&lt;span class="err"&gt;:&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;${{&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;github.ref&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;!=&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;'refs/heads/main'&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;&amp;amp;&amp;amp;&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;'macos'&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;||&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;'none'&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;}}&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;This way, pull requests could complete and merge quickly. The CI runs for
+main could still take a few retries to complete, but I didn&amp;#8217;t need every one of
+them to complete anyway.  If I merge five pull requests, I don&amp;#8217;t need all five
+main merges to run complete CI.  Running the complete test matrix on the last
+merge will be enough.&lt;/p&gt;&lt;p&gt;But now I had a new problem: another kind of caution in this repo is that
+pull requests must meet some &amp;#8220;complete coverage&amp;#8221; goals. It&amp;#8217;s not as simple as
+&lt;code&gt;--fail-under=100&lt;/code&gt; since coverage.py has a lot of code that cannot itself
+be coverage-measured. I use &lt;a href="https://nedbatchelder.com/blog/202111/coverage_goals"&gt;goals.py&lt;/a&gt; to
+examine subsets of the files for coverage levels:&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="python"&gt;&lt;span class="o"&gt;-&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&amp;#xa0;&lt;span class="s2"&gt;"Check&amp;#xa0;targets"&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;run&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;|&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="c1"&gt;#&amp;#xa0;Absolutely&amp;#xa0;all&amp;#xa0;of&amp;#xa0;our&amp;#xa0;test&amp;#xa0;code&amp;#xa0;should&amp;#xa0;be&amp;#xa0;covered.&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="k"&gt;if&lt;/span&gt;&amp;#xa0;&lt;span class="err"&gt;!&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;python&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;goals&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;py&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;--&lt;/span&gt;&lt;span class="n"&gt;file&lt;/span&gt;&amp;#xa0;&lt;span class="mi"&gt;100&lt;/span&gt;&amp;#xa0;&lt;span class="s2"&gt;"tests/test_*.py"&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;then&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;echo&lt;/span&gt;&amp;#xa0;&lt;span class="s1"&gt;'*****&amp;#xa0;Coverage&amp;#xa0;of&amp;#xa0;test&amp;#xa0;files&amp;#xa0;must&amp;#xa0;be&amp;#xa0;100%!'&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;exit&lt;/span&gt;&amp;#xa0;&lt;span class="mi"&gt;1&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;fi&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="c1"&gt;#&amp;#xa0;Files&amp;#xa0;that&amp;#xa0;have&amp;#xa0;reached&amp;#xa0;100%&amp;#xa0;coverage&amp;#xa0;should&amp;#xa0;stay&amp;#xa0;that&amp;#xa0;way.&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="k"&gt;if&lt;/span&gt;&amp;#xa0;&lt;span class="err"&gt;!&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;python&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;goals&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;py&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;--&lt;/span&gt;&lt;span class="n"&gt;file&lt;/span&gt;&amp;#xa0;&lt;span class="mi"&gt;100&lt;/span&gt;&amp;#xa0;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;grep&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;l&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;-&lt;/span&gt;&lt;span class="n"&gt;R&lt;/span&gt;&amp;#xa0;&lt;span class="s1"&gt;'enforce&amp;#xa0;100%&amp;#xa0;coverage'&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;then&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;echo&lt;/span&gt;&amp;#xa0;&lt;span class="s1"&gt;'*****&amp;#xa0;Coverage&amp;#xa0;dropped&amp;#xa0;for&amp;#xa0;a&amp;#xa0;100%&amp;#xa0;file!'&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;exit&lt;/span&gt;&amp;#xa0;&lt;span class="mi"&gt;1&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="n"&gt;fi&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;The first check says that every test_*.py file needs to have 100% coverage.
+The second finds all the files that have an &amp;#8220;enforce 100% coverage&amp;#8221; line in
+them, and checks that each is at 100% to prevent backsliding.&lt;/p&gt;&lt;p&gt;The problem was that without a Mac run, these two checks failed. A test
+file had one line that only ran on Mac, and one of my test helper files that had
+been 100% covered had OS-specific code that was now missing.&lt;/p&gt;&lt;p&gt;I could exclude those lines from measurement, but just like I&amp;#8217;m still running
+the Mac tests on main, I&amp;#8217;d like to keep my strict coverage measurement on main.
+Could I let coverage slide a bit on pull requests, but still enforce it on
+main?&lt;/p&gt;&lt;p&gt;An advanced feature of coverage.py is that environment variable references
+are expanded in the configuration files. And the configuration file defines the
+line patterns that get excluded from totals.&lt;/p&gt;&lt;p&gt;First, in &lt;a href="https://github.com/coveragepy/coveragepy/blob/main/.github/workflows/testsuite.yml" rel="external noopener"&gt;testsuite.yml&lt;/a&gt; I define a
+BRANCH_TYPE environment variable to be either &amp;#8220;main&amp;#8221; or &amp;#8220;not main&amp;#8221;:&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="yaml"&gt;&lt;span class="nt"&gt;env&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&lt;span class="err"&gt;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;BRANCH_TYPE&lt;/span&gt;&lt;span class="err"&gt;:&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;"${{&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;github.ref&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;==&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;'refs/heads/main'&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;&amp;amp;&amp;amp;&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;'main'&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;||&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;'not&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;main'&lt;/span&gt;&lt;span class="err"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="l l-Scalar l-Scalar-Plain"&gt;}}"&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;Then in the coverage configuration file I use it to define exclusion
+patterns:&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="ini"&gt;&lt;span class="k"&gt;[report]&lt;/span&gt;
+&lt;br /&gt;&lt;span class="na"&gt;exclude_also&amp;#xa0;&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;pragma&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;skip&amp;#xa0;if&amp;#xa0;${BRANCH_TYPE}&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="na"&gt;partial_also&amp;#xa0;&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;pragma&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;partial&amp;#xa0;if&amp;#xa0;${BRANCH_TYPE}&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;Now &lt;a href="https://github.com/coveragepy/coveragepy/blob/main/tests/osinfo.py" rel="external noopener"&gt;my file with OS-specific code&lt;/a&gt; can be marked
+like this:&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="python"&gt;&lt;span class="sd"&gt;"""OS&amp;#xa0;information&amp;#xa0;for&amp;#xa0;testing."""&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="c1"&gt;#&amp;#xa0;pragma:&amp;#xa0;enforce&amp;#xa0;100%&amp;#xa0;coverage&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="kn"&gt;import&lt;/span&gt;&lt;span class="w"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="nn"&gt;sys&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="k"&gt;if&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;sys&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;platform&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;==&lt;/span&gt;&amp;#xa0;&lt;span class="s2"&gt;"win32"&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="nf"&gt;process_ram&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&amp;#xa0;&lt;span class="nb"&gt;int&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="c1"&gt;#&amp;#xa0;Windows&amp;#xa0;implementation&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="k"&gt;elif&lt;/span&gt;&amp;#xa0;&lt;span class="n"&gt;sys&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;platform&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;startswith&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s2"&gt;"linux"&lt;/span&gt;&lt;span class="p"&gt;):&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="nf"&gt;process_ram&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&amp;#xa0;&lt;span class="nb"&gt;int&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="c1"&gt;#&amp;#xa0;Linux&amp;#xa0;implementation&lt;/span&gt;
+&lt;br /&gt;
+&lt;br /&gt;&lt;span class="k"&gt;else&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&amp;#xa0;&amp;#xa0;&lt;span class="c1"&gt;#&amp;#xa0;pragma:&amp;#xa0;skip&amp;#xa0;if&amp;#xa0;not&amp;#xa0;main&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="k"&gt;def&lt;/span&gt;&lt;span class="w"&gt;&amp;#xa0;&lt;/span&gt;&lt;span class="nf"&gt;process_ram&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&amp;#xa0;&lt;span class="nb"&gt;int&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="c1"&gt;#&amp;#xa0;Generic&amp;#xa0;implementation,&amp;#xa0;for&amp;#xa0;Mac.&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;When running in a pull request I&amp;#8217;m skipping Mac, so the &lt;code&gt;else:&lt;/code&gt; code
+doesn&amp;#8217;t run. But the pragma excludes that code, so the file still measures as
+100% covered. On main, the code isn&amp;#8217;t excluded, but I&amp;#8217;m running the Mac jobs
+there, so the code will run, and the file is also still at 100%.&lt;/p&gt;&lt;p&gt;As a side effect, on main coverage.py would exclude any line with &amp;#8220;skip if
+main&amp;#8221;, but I have no reason to write that line, so it doesn&amp;#8217;t matter.&lt;/p&gt;&lt;p&gt;BTW: be careful with these patterns. Originally I used &amp;#8220;pragma: not covered
+if not main&amp;#8221;, but I also have a pattern of &amp;#8220;pragma: not covered&amp;#8221;, which matched
+the conditional exclusions regardless of whether it was main or not!&lt;/p&gt;&lt;p&gt;A few projects use this idea to have exclusions specific to the Python
+version.  The first time I saw it was in &lt;a href="https://github.com/pyga/ebb-lint" rel="external noopener"&gt;ebb-lint&lt;/a&gt; years
+ago.  Their tox.ini defines environment variables:&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="ini"&gt;&lt;span class="k"&gt;[testenv]&lt;/span&gt;
+&lt;br /&gt;&lt;span class="na"&gt;setenv&amp;#xa0;&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;py27&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;COVERAGE_MAJOR&amp;#xa0;=&amp;#xa0;2&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;py27&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;COVERAGE_MAJORMINOR&amp;#xa0;=&amp;#xa0;27&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;py{34,35}&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;COVERAGE_MAJOR&amp;#xa0;=&amp;#xa0;3&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;py34&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;COVERAGE_MAJORMINOR&amp;#xa0;=&amp;#xa0;34&lt;/span&gt;
+&lt;br /&gt;&lt;span class="w"&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;/span&gt;&lt;span class="na"&gt;py35&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="s"&gt;&amp;#xa0;COVERAGE_MAJORMINOR&amp;#xa0;=&amp;#xa0;35&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;and their coverage configuration uses them to define exclusion patterns:&lt;/p&gt;&lt;blockquote class="code"&gt;&lt;div class="source"&gt;&lt;pre class="python"&gt;&lt;span class="p"&gt;[&lt;/span&gt;&lt;span class="n"&gt;report&lt;/span&gt;&lt;span class="p"&gt;]&lt;/span&gt;
+&lt;br /&gt;&lt;span class="n"&gt;exclude_lines&lt;/span&gt;&amp;#xa0;&lt;span class="o"&gt;=&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="err"&gt;✘&lt;/span&gt;&lt;span class="n"&gt;py&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="n"&gt;COVERAGE_MAJOR&lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;br /&gt;&amp;#xa0;&amp;#xa0;&amp;#xa0;&amp;#xa0;&lt;span class="err"&gt;✘&lt;/span&gt;&lt;span class="n"&gt;py&lt;/span&gt;&lt;span class="err"&gt;$&lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="n"&gt;COVERAGE_MAJORMINOR&lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;br /&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/blockquote&gt;&lt;p&gt;Toshio Kuratomi &lt;a href="https://anonbadger.wordpress.com/2017/11/24/better-unittest-coverage-stats-excluding-code-that-only-executes-on-python-2-3/" rel="external noopener"&gt;did something similar&lt;/a&gt;, with
+environment variables defined by a &lt;a href="https://pypi.org/project/pytest-env-info/" rel="external noopener"&gt;pytest plugin&lt;/a&gt; he
+wrote.&lt;/p&gt;&lt;p&gt;It&amp;#8217;s very satisfying that coverage.py has simple configuration tools that are
+still quite powerful, and that people can use them to craft just the measurement
+they want.&lt;/p&gt;</description>
+      <guid isPermaLink="false">5d77298878c5cf9cef02f84ee8a4cb2b1f9a41ecd3167cd0d439759618335494</guid>
+      <pubDate>Sun, 27 Dec 2026 14:12:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Python decorators: Using @ syntax to wrap a function’s output - Planet Python</title>
+      <link>https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/</link>
+      <description>&lt;img alt="Python decorators: Using @ syntax to wrap a function&amp;#x27;s output" class="wp-image-19770" height="480" src="https://lernerpython.com/wp-content/uploads/2026/12/2026-12-27.png" width="1000" /&gt;
+&lt;p class="wp-block-paragraph"&gt;We can rewrite yesterday&amp;#8217;s Python further:&lt;/p&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;def deco_output(func):
+    def wrapper(*args):
+        return f'func says {func(*args)}'
+    return wrapper&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;@deco_output  # same as "add = deco_output(add)" after def
+def add(x, y):
+    return x + y&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class="wp-block-code"&gt;&lt;code&gt;add(10, 20) # 'func says 30'&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/12/27/python-decorators-using-syntax-to-wrap-a-functions-output/"&gt;Python decorators: Using @ syntax to wrap a function&amp;#8217;s output&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">881bacc3c6e5d7a6832b0cd18f772abfd3e559af8cab643f46a164c163d89f7a</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Anarcat: Unbricking a Fiio Echo Mini - Planet Python</title>
       <link>https://anarc.at/blog/2026-12-26-fiio-unbrick/</link>
@@ -373,6 +515,13 @@ decades of experience in those communities, the ones that are longing for the
 old ways back, are exactly the voices that are missing the most for what comes
 next.&lt;/p&gt;</description>
       <guid isPermaLink="false">ecdff72ca13a15002961ccf9ad660a9117f7c3386748345e35a51507abba1a3d</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Python Insider: Modernising speed.python.org - Planet Python</title>
+      <link>https://blog.python.org/2026/12/spe-refresh/</link>
+      <description>What happened to the benchmark results on the Python Speed Center homepage?</description>
+      <guid isPermaLink="false">45a5c6563ca80096bc3d932a0e5c543a4719a6ecdab8673d8e9b897eaa3bea8d</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -17823,127 +17972,6 @@ endeavors&lt;/a&gt;, you can &lt;a href="https://glyph.twistedmatrix.com/pages/p
 sponsor&lt;/a&gt;!&lt;/p&gt;</description>
       <guid isPermaLink="false">102267a8f19d8f0b697d91b351745b1c53ee513446ac61c851b1ea51d71e17e8</guid>
       <pubDate>Fri, 09 Oct 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LernerPython blog, from Reuven Lerner: Pandas groupby: Get a data frame instead of a series - Planet Python</title>
-      <link>https://lernerpython.com/2026/10/09/pandas-groupby-get-a-data-frame-instead-of-a-series/</link>
-      <description>&lt;img alt="Pandas groupby: Get a data frame instead of a series" class="wp-image-17993" height="1356" src="https://lernerpython.com/wp-content/uploads/2026/10/2026-10-09.png" width="2098" /&gt;
-&lt;p class="wp-block-paragraph"&gt;groupby on a single column in Python Pandas returns a series. Want a single-column data frame? &lt;/p&gt;
-&lt;p class="wp-block-paragraph"&gt;Instead of&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;df.groupby('passenger_count')['total_amount'].mean()&lt;/code&gt;&lt;/pre&gt;
-&lt;p class="wp-block-paragraph"&gt;pass a one-element list of data columns:&lt;/p&gt;
-&lt;pre class="wp-block-code"&gt;&lt;code&gt;df.groupby('passenger_count')[['total_amount']].mean()&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/10/09/pandas-groupby-get-a-data-frame-instead-of-a-series/"&gt;Pandas groupby: Get a data frame instead of a series&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">4333c7a5d5a8d585beded013e92a58f853da41835e59aec57efe1af5714b8cf2</guid>
-      <pubDate>Fri, 09 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Wingware: Wing Python IDE 12.1 Beta - October 9, 2026 - Planet Python</title>
-      <link>https://wingware.com/news/2026-10-09</link>
-      <description>&lt;p&gt;Wing 12.1 is now available as a beta release. It introduces guided autonomous
-development. You specify the goals, answer questions, and review results. AI
-agents design and write the code, unit tests, and documentation. Wing keeps
-you in control. Wing Pro 12.1 now supports Claude Code, Codex, Antigravity,
-Copilot, Cursor, goose, OpenCode, and other ACP-compatible AI coding agents.
-It also adds a new Modern look and display themes, graphical revision control
-history, and many other improvements.&lt;/p&gt;
-&lt;img alt="Wing 12.1 Screen Shot" class="eye-candy-image unfloat-at-900" src="https://wingware.com/images/screenshots/wing12.1-screenshot.png" width="650px" /&gt;&lt;h3&gt;Downloads&lt;/h3&gt;&lt;div class="note"&gt;
-&lt;strong&gt;IMPORTANT&lt;/strong&gt; Be sure to &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Check&lt;/span&gt; &lt;span class="pre"&gt;for&lt;/span&gt; &lt;span class="pre"&gt;Updates&lt;/span&gt;&lt;/tt&gt; from Wing's &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Help&lt;/span&gt;&lt;/tt&gt; menu
-after installing so that you have the latest hot fixes.&lt;/div&gt;
-&lt;p&gt;This is a beta release. Please try it and &lt;a class="reference" href="mailto:support@wingware.com?subject=Wing%2012.1%20Early%20Access%20Feedback"&gt;email us&lt;/a&gt;
-if you find problems or have suggestions!&lt;/p&gt;
-&lt;p&gt;&lt;a class="reference" href="http://wingware.com/downloads/wing-pro/12.1.0"&gt;Wing 12.1.0&lt;/a&gt; -- Full-featured Python IDE
-with two licensing tiers&lt;/p&gt;
-&lt;p&gt;&lt;a class="reference" href="http://wingware.com/downloads/wing-101/12.1.0"&gt;Wing 101 12.1.0&lt;/a&gt; -- Free IDE for teaching
-beginners to program&lt;/p&gt;
-&lt;p&gt;Wing 12.1 will replace Wing 12.0 when it is installed. You can revert to Wing
-12.0 by reinstalling it at any time.&lt;/p&gt;
-&lt;p&gt;To get started quickly with autonomous development in Wing 12.1, see
-&lt;a class="reference" href="https://wingware.com/wingide/early-details"&gt;Getting Started with Autonomous Development&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;New in Wing 12.1&lt;/h2&gt;&lt;h3&gt;Autonomous Development with the Tasks Manager&lt;/h3&gt;&lt;p&gt;The new &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Tasks&lt;/span&gt; &lt;span class="pre"&gt;Manager&lt;/span&gt;&lt;/tt&gt; is an agent that runs the &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Tasks&lt;/span&gt;&lt;/tt&gt; tool's queues
-for you, so that development proceeds autonomously under your direction. You
-write tasks, mark the ones you want started as &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Ready&lt;/span&gt;&lt;/tt&gt;, and review the results.&lt;/p&gt;
-&lt;p&gt;The Manager accepts anything from a bug report to a high-level specification
-for a new software project. It can break down larger tasks into a design and
-development plan. It decides task order, serializes those that are likely to
-edit the same files, and runs closely related tasks in shared session
-context. It can message a running agent to tell it about related work or new
-insights, or redirect it if it goes astray.&lt;/p&gt;
-&lt;p&gt;While the Manager is on, tasks run autonomously: Rather than stopping to ask
-questions or present intermediate results, each works as far as it can and
-ends with a report of the judgement calls it made along the way, and any
-questions it has left. A new &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Questions&lt;/span&gt;&lt;/tt&gt; tab in the &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Tasks&lt;/span&gt;&lt;/tt&gt; tool collects
-everything that is waiting for you, so you can provide answers in one place.
-Follow-up work and problems that agents notice as they run are added to the
-&lt;tt class="literal"&gt;&lt;span class="pre"&gt;Plan&lt;/span&gt;&lt;/tt&gt; tab of the &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Tasks&lt;/span&gt;&lt;/tt&gt; tool as new tasks. The Manager may
-automatically start found tasks that are closely related to ongoing work;
-others wait for your review.&lt;/p&gt;
-&lt;p&gt;You stay in control of which work runs, how much the Manager can do, and how
-results are reviewed. Every change the Manager makes is listed and can be
-reverted or revised, even after changes have been committed. You can also
-talk to the Manager to ask about the status of development or give it special
-instructions about your development workflow.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Claude Code&lt;/strong&gt; and &lt;strong&gt;Codex&lt;/strong&gt; are best for autonomous development, since they
-self-check the safety of commands that they run. &lt;strong&gt;Antigravity&lt;/strong&gt;,
-&lt;strong&gt;Copilot&lt;/strong&gt;, and &lt;strong&gt;Cursor&lt;/strong&gt; also work but don't implement the same level of
-safety checks. See &lt;tt class="literal"&gt;&lt;span class="pre"&gt;AI&lt;/span&gt; &lt;span class="pre"&gt;Agent&lt;/span&gt; &lt;span class="pre"&gt;Safety&lt;/span&gt;&lt;/tt&gt; in the &lt;tt class="literal"&gt;&lt;span class="pre"&gt;AI&lt;/span&gt; &lt;span class="pre"&gt;Agent-Assisted&lt;/span&gt;
-&lt;span class="pre"&gt;Development&lt;/span&gt;&lt;/tt&gt; chapter of the manual in Wing 12.1's &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Help&lt;/span&gt;&lt;/tt&gt; menu for details
-and safety recommendations.&lt;/p&gt;
-&lt;p&gt;The Manager agent itself and queues in the &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Tasks&lt;/span&gt;&lt;/tt&gt; tool can each use a
-different agent. You bring your own subscriptions or API keys for the agents
-you choose. Wing does not install agents or provide access to models.&lt;/p&gt;
-&lt;h3&gt;Other Improvements&lt;/h3&gt;&lt;p&gt;&lt;strong&gt;Your Choice of AI Agent:&lt;/strong&gt; Wing 12.1 adds support for other AI agents, now
-including Claude Code, Codex, Antigravity, Copilot, Cursor, goose, and
-OpenCode, either using their Textual User Interfaces (TUIs) or the Agent
-Client Protocol (ACP).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;User Interface:&lt;/strong&gt; An optional new &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Modern&lt;/span&gt;&lt;/tt&gt; look redesigns the toolbar,
-&lt;tt class="literal"&gt;&lt;span class="pre"&gt;Preferences&lt;/span&gt;&lt;/tt&gt; dialog, status bar, and tab overflow, and improves the
-display font. A welcome window lets you choose what to open at startup. Two
-new display themes, &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Night&lt;/span&gt; &lt;span class="pre"&gt;Flight&lt;/span&gt;&lt;/tt&gt; and &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Solo&lt;/span&gt; &lt;span class="pre"&gt;Flight&lt;/span&gt;&lt;/tt&gt;, have been added.
-Themes can now incorporate transparent colors, be imported from VS Code,
-created from a small set of colors, or exported from your current color
-configuration.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks Tool (Wing Pro):&lt;/strong&gt; New &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Checklists&lt;/span&gt;&lt;/tt&gt; hold recurring reviews, fixes,
-and release and deployment steps. A task's committed changes can now be
-reverted, edited, or commented on. Every task has a short ID that links to
-the task wherever it is cited, and mini-search works on every tab. Tracking
-of changes made by concurrently running tasks is more reliable, and there are
-many other fixes to task and session management.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Version Control (Wing Pro and Wing Classic):&lt;/strong&gt; The &lt;tt class="literal"&gt;&lt;span class="pre"&gt;git&lt;/span&gt;&lt;/tt&gt; and
-&lt;tt class="literal"&gt;&lt;span class="pre"&gt;mercurial&lt;/span&gt;&lt;/tt&gt; logs now show a graphical history with expandable diffs,
-&lt;tt class="literal"&gt;&lt;span class="pre"&gt;Project&lt;/span&gt; &lt;span class="pre"&gt;Log&lt;/span&gt;&lt;/tt&gt; replaces &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Show&lt;/span&gt; &lt;span class="pre"&gt;Changeset&lt;/span&gt;&lt;/tt&gt;, and the editor can show
-annotations with commit message tooltips.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Editor and Analysis:&lt;/strong&gt; In all products, the editor's scroll bar shows marks
-for diffs, search matches, and errors and warnings. Source analysis is faster
-and its database is about 30% smaller.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Other Changes:&lt;/strong&gt; Wing now offers to remove large cache directories left
-behind by older versions. &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Accept&lt;/span&gt; &lt;span class="pre"&gt;Debug&lt;/span&gt; &lt;span class="pre"&gt;Connections&lt;/span&gt;&lt;/tt&gt; has moved to &lt;tt class="literal"&gt;&lt;span class="pre"&gt;Project&lt;/span&gt;
-&lt;span class="pre"&gt;Properties&lt;/span&gt;&lt;/tt&gt; so it is set per project. Wing 12.1 also includes many bug
-fixes, particularly for remote development and Docker containers, debugging
-free-threaded Python on Windows, git worktrees and submodules, non-ASCII text
-on Windows, unit test discovery, and display themes.&lt;/p&gt;
-&lt;p&gt;See the &lt;a class="reference" href="https://wingware.com/pub/wingpro/12.1.0.0/CHANGELOG.txt"&gt;change log&lt;/a&gt; for details.&lt;/p&gt;
-&lt;h3&gt;Getting Started with Autonomous Development&lt;/h3&gt;&lt;p&gt;To get started quickly with autonomous development in Wing 12.1, see
-&lt;a class="reference" href="https://wingware.com/wingide/early-details"&gt;Getting Started with Autonomous Development&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;If you have questions, please don't hesitate to contact us at &lt;a class="reference" href="mailto:support@wingware.com"&gt;support&amp;#64;wingware.com&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid isPermaLink="false">4a9630d58724b144a0d7db40cce6ebd7d846ded8864803943eda9dc017083fae</guid>
-      <pubDate>Fri, 09 Oct 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Python Insider: Python 3.15.0 (final) is here! - Planet Python</title>
-      <link>https://blog.python.org/2026/10/python-3150-final-is-here/</link>
-      <description>A brand new Python here for you to enjoy!</description>
-      <guid isPermaLink="false">9350f18e0d752fd5e1491aae37ea60e1c52b925498189ca9889445bf5ea1663f</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Django Weblog: Django security reporting update - Planet Python</title>
-      <link>https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/</link>
-      <description>&lt;p&gt;We are no longer accepting new security reports for the Django project through HackerOne. Existing reports submitted through HackerOne will remain open and continue to be handled by the Django Security Team.&lt;/p&gt;
-&lt;p&gt;If you discover a security issue in Django, please follow the reporting process described in the &lt;a href="https://www.djangoproject.com/security/"&gt;Django security policies&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Security issues should be reported by emailing &lt;strong&gt;&lt;a href="mailto:security@djangoproject.com"&gt;security@djangoproject.com&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">ac6420d90c37b5692f01918407076e78b2c1f2c2cb936cfa47b73f29b006009e</guid>
-      <pubDate>Thu, 08 Oct 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
