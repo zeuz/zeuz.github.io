@@ -5,7 +5,132 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 14:00:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:00:55 +0000</lastBuildDate>
+    <item>
+      <title>New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</link>
+      <description>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.
+The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's</description>
+      <guid isPermaLink="false">a89c498b818488752d564db9e59787367ee664271c299e8bb8bc1815faa2c498</guid>
+      <pubDate>Tue, 29 Dec 2026 12:46:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html</link>
+      <description>Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.
+The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.
+It has been described as a shortcoming arising from the use of unvalidated external</description>
+      <guid isPermaLink="false">5e6ae18391a1bcd622087e5f9eda1485bd9992d4b189f3ab10ce11009cb91c3b</guid>
+      <pubDate>Tue, 29 Dec 2026 12:31:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The vulnerabilities are listed below -</description>
+      <guid isPermaLink="false">35f8f41a0bf233140d1a6abedef53d863e83b35310a898bee42dcb7970fb2e88</guid>
+      <pubDate>Tue, 29 Dec 2026 12:03:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chainsaw – Hunt Windows Event Logs with Sigma Rules - Darknet - The Darkside</title>
+      <link>https://www.darknet.org.uk/2026/12/chainsaw-windows-event-log-sigma-hunting/</link>
+      <description>Install Chainsaw 2.18.3, hunt Windows event logs with Sigma rules, and see why keeping your old mapping file leaves rules that load but never fire.</description>
+      <guid isPermaLink="false">8fbf626437cbc82dafa9c4f76a5d562fdd24d6853769afc9237dfedd93c55ee1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:36:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+      <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.
+The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.
+According to Pluto Security,</description>
+      <guid isPermaLink="false">4f49360c32302d775c5bba2d668b792acb931e3c0e5b58f0c59776153408933d</guid>
+      <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+      <description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.
+"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of</description>
+      <guid isPermaLink="false">0978f47da581c3d498a6dc4e4b37bb667db3d29bc2df6fb8b5197f1d79c7fe32</guid>
+      <pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+      <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.
+A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.
+The developers left the key in place on</description>
+      <guid isPermaLink="false">0379fe70bae71186f8cc2bed95a3bf3118e4e1ab4482e5f89b13346366ceebb0</guid>
+      <pubDate>Tue, 29 Dec 2026 04:07:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+      <description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.
+The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.
+The service stores secrets that</description>
+      <guid isPermaLink="false">91715a11a033df1879781f04c0cc8bda3796059bb35295e07a81e9cde6e26c4b</guid>
+      <pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+      <description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.
+The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not</description>
+      <guid isPermaLink="false">670e6ab26a975cf0d65a9b613b122c9e1b892bf7a50a66cc961cb9f2486b5c51</guid>
+      <pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+      <description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.
+The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.</description>
+      <guid isPermaLink="false">c79e21ea5a6b51a0fc5749c2063292414899569081e3b9741134e5c54bf10653</guid>
+      <pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+      <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.
+The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.
+The only release with</description>
+      <guid isPermaLink="false">cfbce1692ffbf30d0845fad2bad8f363af53e5a7403fd6c5208fa1e742e763ce</guid>
+      <pubDate>Tue, 29 Dec 2026 03:01:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html</link>
+      <description>Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.
+The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes.
+"One reached a company's</description>
+      <guid isPermaLink="false">01ea3c574f332fb54eb5c3f8ec3d88b869dab4e310925fd55853a3bdb91407de</guid>
+      <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+      <description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.
+The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH</description>
+      <guid isPermaLink="false">9b4caaaaf5e5a24b0ebcce8618fa813a9bbe67378aceadefbde6d7a38372be72</guid>
+      <pubDate>Mon, 28 Dec 2026 16:09:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html</link>
+      <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).
+The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are</description>
+      <guid isPermaLink="false">5c74114d3e190dfbea8088a537d0c4a84080342b96e557353aadedb2e68329e4</guid>
+      <pubDate>Mon, 28 Dec 2026 16:04:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html</link>
+      <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.
+To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security</description>
+      <guid isPermaLink="false">65016b4ffee9d3334345da8f4fab3730623b8b2f4755ae8635aa47c957e2188e</guid>
+      <pubDate>Mon, 28 Dec 2026 15:47:05 +0000</pubDate>
+    </item>
     <item>
       <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
@@ -49,10 +174,66 @@ The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the</description>
       <pubDate>Mon, 28 Dec 2026 03:04:29 +0000</pubDate>
     </item>
     <item>
+      <title>DjVuLibre -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/504ed43d-02af-11f2-8930-901b0e13f1a0.html</link>
+      <description/>
+      <guid isPermaLink="false">7954c4698963f4234523a0bbc7647b2ec9a3539ac77b64d717997a768710177f</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>HotCRP -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/985d81cf-02a7-11f2-9d40-27699446cf4a.html</link>
+      <description/>
+      <guid isPermaLink="false">0e3ea31948217a703c9b47cff34de7d798b9c4a5db3ca5a50589c69eae712ec0</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>librelp -- TLS peer name check can be bypassed - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/f4cec6a7-02dd-11f2-98c4-04421a04139e.html</link>
+      <description/>
+      <guid isPermaLink="false">9f68a51795a2477c80d331d6914de56f97101d93c7403c10ffa90bed2103ee66</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenSSH -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/ea380578-02ef-11f2-9212-bc241107513d.html</link>
+      <description/>
+      <guid isPermaLink="false">f32adc3c95545bc22c0a8f02d830375e766503a91f77833d3f3d08dfe49c903e</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>p5-Email-Sender -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/6e7e66fa-0293-11f2-a4d6-40b034429ecf.html</link>
+      <description/>
+      <guid isPermaLink="false">27f8325dbc8fd0cd34ff9374c9486badf85dea85844e29f7eec2d22d5dee99ac</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>py-strawberry-graphql -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/88ceb36f-f726-11f1-aff8-901b0edee044.html</link>
+      <description/>
+      <guid isPermaLink="false">f5fd68d92c13610fcf5c735dd80b21e18a22b571bd2741fafa3ebb15ac2cfa48</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stalwart -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/e1230674-02ae-11f2-b148-1d8492787921.html</link>
+      <description/>
+      <guid isPermaLink="false">a7a193a6355ce06c2b983370ab84a49870758efb7f3e3afd0248f1f5e06eaf82</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>libde265 -- multiple vulnerabilities - FreeBSD VuXML</title>
       <link>http://www.vuxml.org/freebsd/e2507816-0130-11f2-a655-0d9f5c33953f.html</link>
       <description/>
       <guid isPermaLink="false">478db7418b91325aa5727934217ea032ff700b59ee27202023b90e9a6a9893ec</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>p5-SQL-Abstract -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/7d3d5d22-0241-11f2-a4d6-40b034429ecf.html</link>
+      <description/>
+      <guid isPermaLink="false">6b2686937d2c36978c8143c98fc50dc9b5ab41d2d353333f35539903acaa8749</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1426,188 +1607,6 @@ At a high level, the issue allows authorization rules on the API to be bypassed,
       <description/>
       <guid isPermaLink="false">13c254b79b0ad308647b11aaad4f220e3f5cc363533f6061dbdb198405eb587f</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Use-after-free via process generation counter wraparound - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/299209ee-f235-11f1-9efa-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">789ae2608b386b50084bc182f52774e37228ee85f5bd8bd7e921c52bc014fc13</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Use-after-free via ptrace(PT_SC_REMOTE) and execve(2) - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/025966e8-f235-11f1-9efa-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">e1b86c1d4c0afd3706a9abcbafa372494d148f518335f1a3725fad02822eb51b</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD -- Use-after-free when changing another process's limits - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/b4a5863b-f234-11f1-9efa-bc241121aa0a.html</link>
-      <description/>
-      <guid isPermaLink="false">cbe08eb4dd3411e20f9fd0814925d897c886315d82cb404a613ef5a50c44b0bd</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>strongSwan -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/101bcc98-f248-11f1-96a4-f1830faf1187.html</link>
-      <description/>
-      <guid isPermaLink="false">92fe61082a640c9159bf3798c466d9f285e8f2970ec1f79a6ec1c907db1c348b</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>lua-resty-session -- SQL injection in the mysql and postgres storages - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/84c51edb-f167-11f1-82d5-13fed3253b1c.html</link>
-      <description/>
-      <guid isPermaLink="false">45e654e534e39b84d076688c77b8e83632525a7e6e19e14a7ac26514d0b1fe04</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
-      <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
-"The weaknesses are in the underlying mathematics and have always existed," the companies said. According to</description>
-      <guid isPermaLink="false">6f0f4c38e0429aa80698e89a3eb75e313fe3d603b39a5cd8bf170e5acc2af1ac</guid>
-      <pubDate>Sat, 05 Dec 2026 18:12:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
-      <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.</description>
-      <guid isPermaLink="false">969dd2c12e3cb12ea486085dc4595c223ece009d0feed123cdeb9ab3ce2a3c60</guid>
-      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-      <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
-The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
-  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which</description>
-      <guid isPermaLink="false">eb38e64f36e048db59d0ab1b19b5fcbea0089d1379aaa9426febd1c6b9f92aa7</guid>
-      <pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</link>
-      <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.
-The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics</description>
-      <guid isPermaLink="false">7654375ec56e6c1a929fb155f3ea058d2b34cc5ffcb6eb6eca36ef6e330c932f</guid>
-      <pubDate>Sat, 05 Dec 2026 05:55:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
-The vulnerabilities are listed below -
-  CVE-2026-80325 (CVSS score: 9.3)</description>
-      <guid isPermaLink="false">3e3e2c67c5d09a0615e81b152d353f096aad5b3e7326e265d52fea24bd599935</guid>
-      <pubDate>Sat, 05 Dec 2026 05:51:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>xrdp -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/3c67bffa-eff5-11f1-a5c0-98b78501ef2a.html</link>
-      <description/>
-      <guid isPermaLink="false">2fe2addc3b335f98685943ab73d271ab5371b025d5b0624893377586bbb23fdd</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html</link>
-      <description>Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
-The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.
-EAGERBEE (</description>
-      <guid isPermaLink="false">e0b3a530bc4b4ba63e5d00400aa84a143b98e628e3b5a46f0bdef5eb7f51f43d</guid>
-      <pubDate>Fri, 04 Dec 2026 16:16:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Twitter Hacked – The Forum Alias That Led to a Real Name - Darknet - The Darkside</title>
-      <link>https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/</link>
-      <description>In July 2020 callers posing as Twitter's IT help desk reached the company's internal tools, and famous accounts posted a bitcoin scam. A summary of the Stickler Files episode, following the charging papers from two forum nicknames to the two adults charged.</description>
-      <guid isPermaLink="false">949f4b49441996d179b0e09c6f138429b5e2e016aced31c19f2d31eda245a232</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html</link>
-      <description>A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
-Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors</description>
-      <guid isPermaLink="false">007d6aa21bab3028e28c88b8e50e36d09bec32c707265e825649f7f37eb097fe</guid>
-      <pubDate>Fri, 04 Dec 2026 12:02:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
-      <description>Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.
-The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.
-Its</description>
-      <guid isPermaLink="false">b86643712d7023be9ef39432e1d031da397f6a1bea6fc1aa25d06f028bd9d043</guid>
-      <pubDate>Fri, 04 Dec 2026 11:36:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</link>
-      <description>On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
-The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl</description>
-      <guid isPermaLink="false">db933abd671dd43c22098c6ef96e690c96eb3f6cffe41182785b48b8cac2b346</guid>
-      <pubDate>Fri, 04 Dec 2026 11:01:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
-      <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
-From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a</description>
-      <guid isPermaLink="false">a2a52995b2b10c38e2eaeb3ce0716279348a7ef8ebf4eee6f391d97834140344</guid>
-      <pubDate>Fri, 04 Dec 2026 09:56:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</link>
-      <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.
-The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.
-Zimbra released version 10.1.22 the same day, but the</description>
-      <guid isPermaLink="false">f7b98bfb7a2c4a912507e61c36b71adf1cc60fa8dde3ed7e78198b7af55e66eb</guid>
-      <pubDate>Fri, 04 Dec 2026 07:26:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
-      <description>The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
-As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms</description>
-      <guid isPermaLink="false">a1cd4feb133b36c4d58d6a7d02da9420596764dd19bb1b07a47a7d197063e059</guid>
-      <pubDate>Fri, 04 Dec 2026 07:08:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been</description>
-      <guid isPermaLink="false">bc9ca08c453607ef1a0f64e5b16ab2c0bb216a5f5c73f6b799a39fed1e7441ea</guid>
-      <pubDate>Fri, 04 Dec 2026 04:19:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>stalwart -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/cfb1f804-efad-11f1-9715-3e8a5be4839f.html</link>
-      <description/>
-      <guid isPermaLink="false">7774146101a3e1f0a1935bab4d25a09ea16ee402507081469a9c7bae717f3176</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
-      <description>A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.
-The one requirement is network access to the controller's online services, the interface used to program and manage it.
-Thirteen of the 26 affected products have a fixed version</description>
-      <guid isPermaLink="false">fb9aeb1618ef024791447e919eb7de46a6e952ee0122de729b04ede5cf5da227</guid>
-      <pubDate>Thu, 03 Dec 2026 17:43:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html</link>
-      <description>An "active and evolving" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.
-The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion</description>
-      <guid isPermaLink="false">f4534b249990da1557a4b1486e505b4b8c3ba0ef931a4577296664a7e6aae5dd</guid>
-      <pubDate>Thu, 03 Dec 2026 17:24:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
