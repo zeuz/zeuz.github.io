@@ -5,7 +5,57 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Security category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:00:38 +0000</lastBuildDate>
+    <item>
+      <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates - The Hacker News</title>
+      <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
+      <description>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.
+The cybersecurity company blamed the incident on an internal red team exercise and</description>
+      <guid isPermaLink="false">e7ddb3b6fab7d7d64d55d2972ea40f781e0870afcb0789d91acb9fb89efeb844</guid>
+      <pubDate>Fri, 01 Jan 2027 11:20:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years - The Hacker News</title>
+      <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
+      <description>Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.
+"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial</description>
+      <guid isPermaLink="false">e3d7e4bde18e1e44ea91cf24f4e408e1e3f21801350fcc408fd9ec94e3a3cc1d</guid>
+      <pubDate>Fri, 01 Jan 2027 10:32:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets - The Hacker News</title>
+      <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+      <description>Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in an advisory.</description>
+      <guid isPermaLink="false">22095ce5f73cdb87060f6727e2d3d7cf8d0fa0a3a57e1c8672beee3cd10f8e71</guid>
+      <pubDate>Fri, 01 Jan 2027 07:02:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens - The Hacker News</title>
+      <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+      <description>Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
+The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not</description>
+      <guid isPermaLink="false">e960771416d1cdcdda052100559a46948efec6fb77eccc5b1cfd918bd5d29501</guid>
+      <pubDate>Fri, 01 Jan 2027 06:54:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation - The Hacker News</title>
+      <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
+The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.
+"</description>
+      <guid isPermaLink="false">9bc265442b5fe665223bcf5c0adfa875113ede6b370c88c30a0a23b7fcbcf581</guid>
+      <pubDate>Fri, 01 Jan 2027 05:47:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks - The Hacker News</title>
+      <link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+      <description>ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.
+According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.
+In</description>
+      <guid isPermaLink="false">2ac570fbc4ddda156142a8a6a36bcb5475c02ca4e438a8d449175f7be17bbe58</guid>
+      <pubDate>Thu, 31 Dec 2026 15:17:26 +0000</pubDate>
+    </item>
     <item>
       <title>GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions - The Hacker News</title>
       <link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
@@ -77,6 +127,41 @@ The activity involved Numa, an AI agent harness that's assessed to be used by a 
       <link>http://www.vuxml.org/freebsd/40116285-050e-11f2-ade5-48210b569b93.html</link>
       <description/>
       <guid isPermaLink="false">5f56cd6f00bd30d56d3ea45c169ae8025a4079520ba9876917f3680b2555755c</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>nginx/angie auth-spnego module -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/a8c95cc4-0546-11f2-9c29-d733f9120f78.html</link>
+      <description/>
+      <guid isPermaLink="false">c91de0e8ce570a1be3192f025cf3b0c3eae815438c7aa30d3428443c09ece885</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>nginx/angie cache-purge module -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/a8c95c56-0546-11f2-9c29-d733f9120f78.html</link>
+      <description/>
+      <guid isPermaLink="false">b6971a44a7ea05f7dc61111a6462b9fc00e9d8e59bd1b8c81d29e008f1a76cb0</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>nostromo -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/8e2c7a41-9b63-4d15-a6f2-31c8e5b709da.html</link>
+      <description/>
+      <guid isPermaLink="false">3ede790dc393da7d04f59e241207bf2a5c35688038a99ed84fec294aacb9f013</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>WeeChat -- Multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/05c3d3db-053f-11f2-abde-8447094a420f.html</link>
+      <description/>
+      <guid isPermaLink="false">f002da992a79e9a10f1f466f0cd275c1c9da4a4e04d6d1f270d920cd92094902</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>xrdp -- multiple vulnerabilities - FreeBSD VuXML</title>
+      <link>http://www.vuxml.org/freebsd/0e927322-0519-11f2-a219-98b78501ef2a.html</link>
+      <description/>
+      <guid isPermaLink="false">922676156679d1d7bf461e0298c5a756215579923c2bcb8785bc1bd45bf7893d</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -1526,87 +1611,6 @@ The malware gave a potential attacker a way into an affected computer, and the c
 The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability</description>
       <guid isPermaLink="false">e325f093ee83ebd3a401379e4137a8c9a8391ef853f344eec9e5afb15cf996cb</guid>
       <pubDate>Mon, 14 Dec 2026 07:57:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
-      <description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.
-"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should</description>
-      <guid isPermaLink="false">454ed67514e051c52c7e61bf35b3fd4ce0beeef01b58f0d402e3fe5033d3ab7b</guid>
-      <pubDate>Mon, 14 Dec 2026 07:48:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>p5-TimeDate -- Inefficient Algorithmic/Regular Expression Complexity - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/06be5345-f7a8-11f1-9cbe-3c7c3fba4204.html</link>
-      <description/>
-      <guid isPermaLink="false">10fb813b0e84661a77f14905cc2209a451b27949ee0b64de15ed0e9c31f0b6a7</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>miniupnpd -- Divide by zero in SSDP M-SEARCH handling - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/2cfef148-f7fa-11f1-9dbd-771f9ab30480.html</link>
-      <description/>
-      <guid isPermaLink="false">d36ffb6079eb1a680dd2f157141dc0a5a70d9e68a7bebb7bd033cf0eb55cbd58</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stalwart -- multiple vulnerabilities - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/a03ff7a2-f7e4-11f1-9f41-4528bf872a3a.html</link>
-      <description/>
-      <guid isPermaLink="false">2e22333d67985a762f5a0af224137fa18f726ca2253a2fb5d33a592905a344c5</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
-      <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&amp;nbsp; Tibetan organizations with an aim to deliver the Sliver implant.
-The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,</description>
-      <guid isPermaLink="false">0ef35aca49a40b2c77517c9161e04db12af8521ce408c81f6b290d995a6b2cb8</guid>
-      <pubDate>Sun, 13 Dec 2026 06:14:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>fluidsynth -- out-of-bounds write via SoundFont modulator destination - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/86dbbfc1-f6c2-11f1-8ead-93299b7f89e8.html</link>
-      <description/>
-      <guid isPermaLink="false">fe623332ab331bc76ac308602f445d21418b5a7fcf4cd0f8e84c533eb3b641e1</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>mailpit -- Unbounded memory amplification in `/proxy` CSS rewriting via long stylesheet URLs enables single-request OOM DoS - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/01ed9906-f6f3-11f1-9eec-58d812477294.html</link>
-      <description/>
-      <guid isPermaLink="false">0d70920de61e09b8db827d607e545b39729978f28ccfd645ad8e9f78f578ac55</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>WeeChat -- Out of bounds read - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/d36fde7e-f6d7-11f1-abde-8447094a420f.html</link>
-      <description/>
-      <guid isPermaLink="false">0cd62ffe8e0c0da8907e6762e5058a279addb8395c087b52937515c4641e28b4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ssldump -- Private key passphrase visible in process arguments - FreeBSD VuXML</title>
-      <link>http://www.vuxml.org/freebsd/9386dfe0-f73b-11f1-84ab-74563cf85f9d.html</link>
-      <description/>
-      <guid isPermaLink="false">e7639e0403cfa75e8750a82a8d3684868ac6fd126c956ce8698b3b83eb4a581f</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
-      <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
-It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their</description>
-      <guid isPermaLink="false">3c3f2a273e8f4c735299447243e9b32530cc80bdd2aaefb653c92a9989d2cd43</guid>
-      <pubDate>Sat, 12 Dec 2026 11:48:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline - The Hacker News</title>
-      <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
-      <description>A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
-HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for</description>
-      <guid isPermaLink="false">087a0d1cc298dc7e6db02e1e5b58ced2ea79d8143f4efe4eba67325fcf995837</guid>
-      <pubDate>Sat, 12 Dec 2026 10:53:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

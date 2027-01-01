@@ -5,7 +5,89 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Hardware category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:00:38 +0000</lastBuildDate>
+    <item>
+      <title>Nanopositioner Precisely Slides to the Right, Slides to the Left - Hack a Day</title>
+      <link>https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/</link>
+      <description>&lt;div&gt;&lt;img alt="Left: Little robot figurine on a xyz movement stage. Right: Assembly view of horizontal mechanism." class="attachment-large size-large wp-post-image" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/xyz_nanopositioner.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a &lt;a href="https://www.hardware-x.com/article/S2468-0672(22)00062-1/fulltext" rel="noopener" target="_blank"&gt;3D printable, open source XYZ nanopositioner&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Arduino Mega and DAC electronics" class=" wp-image-1461781 alignleft" height="258" src="https://hackaday.com/wp-content/uploads/2026/12/gr6_lrg.jpg?w=400" width="359" /&gt;Measuring in at just 21 x 21 x 40 mm, their device uses a magnet-based &lt;a href="https://en.wikipedia.org/wiki/Stick%E2%80%93slip_phenomenon" rel="noopener" target="_blank"&gt;stick-slip driving mechanism&lt;/a&gt;. It contains a miniaturized linear slide, neodymium magnets, a piezo stack actuator, and a connector. In their paper, they describe their 3D printed version used a standard hobby printer with PLA.&lt;/p&gt;
+&lt;p&gt;The controller is open source as well, and used an Arduino Mega, DACs, and voltage / current amplifiers to provide the 0-35 V to drive the device. Sending a triangular or sawtooth waveform as the drive signal results in a range of approximately 3.7 µm in high resolution scanning mode, or 12 mm of movement in long-range stepping mode.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Nanopositioner inside a vacuum chamber" class="wp-image-1461782 alignright" height="146" src="https://hackaday.com/wp-content/uploads/2026/12/gr14_lrg.jpg?w=400" width="452" /&gt;This nanopositioner certainly punches above its weight &amp;#8212; literally, as it has been able to move 12 kg of granite horizontally (video proof can be found in the &lt;a href="https://hackaday.io/project/185518/files" rel="noopener" target="_blank"&gt;project files&lt;/a&gt;). As well, it has been placed inside a small vacuum chamber (&amp;lt;10−3 Torr), served as a micro-structure alignment device for a vibrometer, and in the approaching / scanning mechanism for atomic force microscopy. More applications could be possible too, as the article gives &lt;a href="https://www.sciencedirect.com/science/article/pii/S2468067222000621#s0095" rel="noopener" target="_blank"&gt;eleven different design variations&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;We’ve had [Edwin En-Te Hwu] on a &lt;a href="https://hackaday.com/2022/06/13/low-cost-nanopositioning-hack-chat/" rel="noopener" target="_blank"&gt;Hack Chat before&lt;/a&gt;, and it looks like he has been uploading &lt;a href="https://www.youtube.com/c/EdwinHwuHacks4Science/videos" rel="noopener" target="_blank"&gt;interesting video clips&lt;/a&gt; of his team’s work the past few days. With [Edwin En-Te Hwu]’s saying of turning consumer electronics, such as gaming consoles, into low-cost scientific instruments, it’s definitely worth a look!&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1461638"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Images in this post credit: &lt;a href="https://www.hardware-x.com/article/S2468-0672(22)00062-1/fulltext" rel="noopener" target="_blank"&gt;Low-cost, open-source XYZ nanopositioner for high-precision analytical applications&lt;/a&gt;, &lt;a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank"&gt;CC-BY-4.0&lt;/a&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">543b3ceadb762aadf0ac271d02e2cb65d2c239bbbd6d981e0a68eb7eb40a06d3</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Blendy, CAD for Android - Hack a Day</title>
+      <link>https://hackaday.com/2027/01/01/blendy-cad-for-android/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="607" src="https://hackaday.com/wp-content/uploads/2026/12/blendy_montage.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Running CAD on Android is one of those things that you don&amp;#8217;t often do, and doesn&amp;#8217;t sound entirely sane. However sometimes it&amp;#8217;s very handy, which is where &lt;a href="https://play.google.com/store/apps/details?id=app.blendy" target="_blank"&gt;[Filip Polasik]&amp;#8217;s free Blendy.app comes in&lt;/a&gt; &amp;#8212; and you&amp;#8217;re going to need that link because Google Play&amp;#8217;s algorithm makes it very hard to find.&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1461795" style="width: 400px;"&gt;&lt;img alt="Hackaday logo in 3D print of white on black, resting on red and white 10mm grid mat" class="wp-image-1461795 size-medium" height="377" src="https://hackaday.com/wp-content/uploads/2026/12/blendy_jolly_wrencher.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1461795"&gt;Our own Wrencher, sitting 2mm proud of a 1mm thick disc. Printed in PLA, default Prusa XL web app settings.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;It&amp;#8217;s a phone-based modeler, roughly like &lt;a href="https://hackaday.com/2026/11/19/dabblecad-takes-design-offline"&gt;DabbleCAD&lt;/a&gt; rather than a full-on CAD implementation like &lt;a href="https://www.freecad.org/" target="_blank"&gt;FreeCAD&lt;/a&gt;, so &amp;#8220;Why not use &lt;a href="https://www.tinkercad.com/" target="_blank"&gt;Tinkercad&lt;/a&gt;?&amp;#8221; we hear you ask. Well, that needs reliable internet, and an account. Blendy needs neither as it&amp;#8217;s an actual app, not a wrapper for a web page. Frankly the Tinkercad UI experience is really not compatible with a small screen either, which Blendy was optimized for.&lt;/p&gt;
+&lt;p&gt;So we put Blendy through its paces a bit, creating a &lt;a href="https://en.wikipedia.org/wiki/Constructive_solid_geometry" target="_blank"&gt;CSG&lt;/a&gt;, colored Jolly Wrencher (not &lt;em&gt;quite&lt;/em&gt; canonical, but close) entirely on the phone, and sent it to be sliced. The exported 3MF colours showed in &lt;a href="https://sceneview.dev/3mf-viewer/" target="_blank"&gt;3MF Viewer&lt;/a&gt; but not on Prusa&amp;#8217;s app. Printing was done with the phone app. Nothing else went wrong, so obviously we try harder next time.&lt;/p&gt;
+&lt;p&gt;Blendy supports painting and sculpting of the objects too, it does sensible things in landscape format, and of course it benefits from a tablet&amp;#8217;s larger screen. Which begs the question, why do this offline on a phone at all? Well, not everyone has laptops, or desktops, or unlimited fast internet. For some people a small tablet or the phone is all they have, and often those are exactly the people that need to learn creative Maker skills. This app fills that gap.&lt;/p&gt;</description>
+      <guid isPermaLink="false">88a41c308996e5fbe738e3f1989f44c4a3f83b39009320c484e129a8552a7ef0</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>DIY E-Paper Clamshell Typer - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/</link>
+      <description>&lt;div&gt;&lt;img alt="e-ink clamshell design next to small succulent plant" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/e-inktyper-feature_fe7566.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This &lt;a href="https://www.youtube.com/watch?v=6n1MkKi2LR0" target="_blank"&gt;Tiny E-Ink Typer&lt;/a&gt; that [HVT Lab] designed and built. What is equally impressive with this minimalist design is the feature packed custom software that runs on it. It not only can be your distraction free portable writing deck but can also be a Bluetooth keyboard for other devices.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hackaday.com/wp-content/uploads/2026/12/e-inktyperdiagram.png" target="_blank"&gt;&lt;img alt="clam shell design e-ink typer diagram of parts" class="size-medium wp-image-1461615 alignright" height="340" src="https://hackaday.com/wp-content/uploads/2026/12/e-inktyperdiagram.png?w=400" width="400" /&gt;&lt;/a&gt;The e-paper display supports partial refreshing for what looks like a responsive experience. The device autosaves to an SD card so there is low risk of losing your work. There is a WiFi mode that allows you to manage the content on the device from other computing systems. The e-paper does not have backlighting so [HVT Lab]  had the &lt;em&gt;bright&lt;/em&gt; idea to implement a rigid LED filament strip with adjustable brightness that adds a nice glow.&lt;/p&gt;
+&lt;p&gt;The modular approach of using off the shelf hardware (including a keyboard kit) combined with &lt;a href="https://www.huyvector.org/smart-devices/e-ink-typer" target="_blank"&gt;full documentation&lt;/a&gt; means you can more easily go build this yourself! Note: The links to parts are affiliate links that benefit the creator.&lt;/p&gt;
+&lt;p&gt;Much like cyberdecks, these writingdecks have unlimited potential for diverse aesthetics like &lt;a href="https://hackaday.com/2026/07/24/e-ink-writing-deck-rocks-a-typewriter-aesthetic/"&gt;this typewriter styled version&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1461598"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">97e3d2e75b73170dffdf5c72398b9a82c34671065f92cf94dff95181b2fb5ece</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nanobots On The Brain - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/31/nanobots-on-the-brain/</link>
+      <description>&lt;div&gt;&lt;img alt="Grainy black and white SEM image of eight mushroom-shaped nanobots." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/12/Gao_Wei-SEM-of-BrainBots-WEB.88ed8b8f.width-450.jpg?w=450" style="margin: 0 auto; margin-bottom: 15px;" width="450" /&gt;&lt;/div&gt;&lt;p&gt;Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the individual. Inside is the blood-brain barrier (BBB) which keeps the smaller stuff out. Any medication for the brain needs to pass this barrier, and that limits the types of life-saving drugs that can be used &amp;#8211; unless you strap them to a nanoscale rocket and &lt;a href="https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain" target="_blank"&gt;fire them through&lt;/a&gt; [via CalTech].&lt;/p&gt;
+&lt;figure class="wp-caption alignright" id="attachment_1461593" style="width: 365px;"&gt;&lt;img alt="Graphic showing BrainBots beign injected into arm, transported to brain, and activated" class="wp-image-1461593 size-medium" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/Gao_Wei-Delivery.png?w=365" width="365" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1461593"&gt;Injected BrainBots seek their target. Hang on, shouldn&amp;#8217;t that be a mouse?&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p style="text-align: left;"&gt;A &lt;a href="https://hackaday.com/2022/01/09/fail-of-the-week-3d-printed-parts-that-burn-like-nasas-rocket-fuel"&gt;powerful propellant&lt;/a&gt; is contra-indicated, and the back end of the 250 nanometre BrainBot projectile (which we think looks disturbingly like an &lt;a href="https://en.wikipedia.org/wiki/Pellet_(air_gun)" target="_blank"&gt;airgun pellet&lt;/a&gt;) is instead packed with ammonium bicarbonate. A seal of waxy &lt;a href="https://en.wikipedia.org/wiki/Lauric_acid" target="_blank"&gt;lauric acid&lt;/a&gt; keeps body fluids out, forming a very cunning aiming mechanism.&lt;/p&gt;
+&lt;p&gt;A near infrared beam shines through the skull, directed at the tumor or other target. Lauric acid melts at 43 °C , and a bit of &lt;a href="https://en.wikipedia.org/wiki/Indocyanine_green" target="_blank"&gt;indocyanine green&lt;/a&gt; in it absorbs the infrared. The waxy cap melts, the heated ammonium bicarbonate decomposes in body fluids, and BrainBot does a tiny but more controlled impression of a vinegar and soda rocket. It flies away from the beam, and hits the BBB.&lt;/p&gt;
+&lt;p&gt;The payload end is coated with DNA molecules called aptamers which selectively bind to the BBB, and help the BrainBot through where it releases the drug payload. Eventually the BrainBots biodegrade, their job done, having delivered a dose five times larger than conventional techniques.&lt;/p&gt;
+&lt;p&gt;BrainBots don&amp;#8217;t have to target brain tissue, and have other potential applications. If you fancy a bit of bedtime reading on the subject the paper is &lt;a href="https://www.science.org/doi/10.1126/scirobotics.aef1928" target="_blank"&gt;Photothermally gated nanorobots for active blood-brain barrier transcytosis and brain delivery&lt;/a&gt; (in mice). If you want something lighter, check out that &amp;#8217;60s retro nanobiology movie classic &lt;a href="https://www.rottentomatoes.com/m/fantastic_voyage" target="_blank"&gt;&lt;em&gt;Fantastic Voyage&lt;/em&gt;&lt;/a&gt; which clocks 91% on the tomatometer.&lt;/p&gt;
+&lt;p&gt;[Images credit: Gao Lab/Caltech]&lt;/p&gt;</description>
+      <guid isPermaLink="false">2601f26b556695b4284d2f890f6b2e4c0235987e8b8370a3892df71fccba57ff</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Look Inside the ESP32-S3’s Multi-Die Package - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/</link>
+      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="362" src="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;figure class="wp-caption alignright" id="attachment_1461492" style="width: 400px;"&gt;&lt;img alt="RF die of the ESP32-S3. (Credit: electronupdate, YouTube)" class="size-medium wp-image-1461492" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_rf_die_electronupdate_youtube.jpg?w=400" width="400" /&gt;&lt;figcaption class="wp-caption-text" id="caption-attachment-1461492"&gt;RF die of the ESP32-S3. (Credit: electronupdate, YouTube)&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;With Espressif&amp;#8217;s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it&amp;#8217;s little wonder that this MCU is found everywhere these days. Naturally that also meant that [electronupdate] had to take one apart to ogle at &lt;a href="https://www.youtube.com/watch?v=lZCYytWGt7M" target="_blank"&gt;its bare dies for an analysis&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Interestingly, he also did an investigation of the popularity of different ESP32 MCUs in GitHub projects, finding that about three times more projects target the ESP32-S3 than the also popular ESP32-C3 variant, while wildly outpacing all other variants.&lt;/p&gt;
+&lt;p&gt;Inside the ESP32-S3&amp;#8217;s IC package we find actually three dies, being the RF section, the digital logic and processor section, as well as the PSRAM which is integrated with this particular version of the ESP32-S3. There are of course also variants of the MCU that integrate Flash in addition to the PSRAM, but this of course doesn&amp;#8217;t change the other dies.&lt;/p&gt;
+&lt;p&gt;The RF section features the typical inductors that make such functionality easy to identify. In the video this inductors section is compared to a schematic diagram to explain its workings. This is the section that generates the 2.4 GHz frequency that enables the BLE and Wi-Fi functionality, also allowing data from the processor to be mixed in and data from the receiver side to be extracted.&lt;/p&gt;
+&lt;p&gt;Using multiple dies like this makes a lot of sense, as the RF die can be reused across ESP32 variants, while amounts of in-package Flash and PSRAM can be easily changed during assembly and packaging.&lt;/p&gt;
+&lt;p&gt;Since this module has external Flash, this die is analyzed separately, along with the voltage regulator and the USB-UART adapter ICs elsewhere on the development board. What the analysis of the main ESP32-S3 die sadly also shows is that the use of optical microscopy is hitting limits with resolving features even with non-cutting edge processes as used here.&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1461484"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">877bd72efd7533bec04b6aeac94b9314193e662b0011128d145491d3bee9c6ac</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Christmas Tree Evades Cat, Uses its Motors to Travel the World - Hack a Day</title>
+      <link>https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/</link>
+      <description>&lt;div&gt;&lt;img alt="Left: Cat omniously observing Christmas tree. Right: Tree in mobile robot base." class="attachment-large size-large wp-post-image" height="448" src="https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to &lt;a href="https://www.youtube.com/watch?v=nYnUcbK_zQU" rel="noopener" target="_blank"&gt;protect the tree by making it into a mobile robot&lt;/a&gt;. Complete with simultaneous location and mapping (SLAM) and visual recognition, the tree was able to be summoned and escape the cat, baubles and all!&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Christmas tree on the move with its mobile robot base" class="wp-image-1461634 size-medium alignleft" height="400" src="https://hackaday.com/wp-content/uploads/2026/12/tree_robot_sharpened.jpg?w=245" width="245" /&gt;&lt;/p&gt;
+&lt;p&gt;A key ornament is the camera, placed near the middle of the tree to limit the swaying induced by the robot’s movement. The robot base uses omniwheels driven by servo motors. The base uses the &lt;a href="https://github.com/liyiteng/AlohaMini" rel="noopener" target="_blank"&gt;AlohaMini2 project&lt;/a&gt;, built on &lt;a href="https://github.com/huggingface/lerobot" rel="noopener" target="_blank"&gt;Hugging Face’s LeRobot&lt;/a&gt;. Both the motor driver and camera connect to a Raspberry Pi 5, which is running all the software to control the robot, powered by a 5000 mAh lithium polymer battery.&lt;/p&gt;
+&lt;p&gt;The tree’s strategy: detect the cat, plan an escape route, and move. To detect the cat, [yesotech] implemented &lt;a href="https://github.com/facebookresearch/dinov2" rel="noopener" target="_blank"&gt;DINOv2 visual recognition&lt;/a&gt;. The next step, determining depth from an RGB camera image, also known as monocular depth estimation, uses &lt;a href="https://github.com/DepthAnything/Depth-Anything-V2" rel="noopener" target="_blank"&gt;Depth Anything V2&lt;/a&gt; and supplemented with the camera’s intrinsic parameters.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Mobile robot base for the Christmas tree, using three omniwheels" class="size-medium wp-image-1461633 alignright" height="251" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-8.34.54-PM.png?w=400" width="400" /&gt;To a robot, obstacles indoors can be defined as anything that sticks out from the floor. Detecting the floor is accomplished by using &lt;a href="https://en.wikipedia.org/wiki/Random_sample_consensus" rel="noopener" target="_blank"&gt;random sample consensus&lt;/a&gt; (RANSAC) with the 3D point cloud from the previous step. This process determines planes, and the camera’s extrinsic parameters, such as height and angle, can be fed into that system to know which plane is indeed the floor, and not a wall or table.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Dashboard view from the robot, showing camera image, depth, and overview map" class="size-medium wp-image-1461632 alignleft" height="220" src="https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-at-8.23.01-PM.png?w=400" width="400" /&gt;Before the robot can plot out the escape route, it needs to implement the occupancy grid. Feature mapping is used to track common features across the frames, and thus estimate the camera’s movement. This estimation allows for a shared coordinate system! The thickness of the tree envelope is also accounted for in its path planning. Along the way, [yesotech] noticed that errors in the pipeline tend to accumulate, which means fixing even minor bugs makes a real difference, a good lesson for all.&lt;/p&gt;
+&lt;p&gt;Although the tree prefers to move closer to grandma, [yesotech] summons the robot, and with much joy, it arrives! As for the cat, it seems to be unbothered now. After the whole ordeal and its new capabilities, the tree breaks free, enjoying Christmas magic in every corner of the world!&lt;/p&gt;
+&lt;p&gt;&lt;span id="more-1461521"&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Thanks [​​Christoffer] for the tip!&lt;/p&gt;</description>
+      <guid isPermaLink="false">ee5b6d9151e589855451adcc0001fd35b5213c1263d59508d8d024106ba1b082</guid>
+      <pubDate>Thu, 31 Dec 2026 18:00:07 +0000</pubDate>
+    </item>
     <item>
       <title>Found on a CD: The Source For Microsoft Windows 3.1 - Hack a Day</title>
       <link>https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/</link>
@@ -4728,166 +4810,6 @@ were to rename Stover for today's paydirt, we'd call it Television Avenue.&lt;/p
 &lt;p&gt;If you&amp;#8217;d like to see some other interesting projects either with or inspired by retro hardware, be sure to check out our &lt;a href="https://hackaday.com/2026/11/04/yesterday-has-never-looked-this-good-feast-your-eyes-on-the-2026-retrocomputing-challenge-winners/"&gt;Retrocomputing Challenge!&lt;/a&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">4ac36897c0225637b147459d15ff5a11b2764160c77b93056e66ff8bbca14af3</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>advent of places - elk ridge mobile home park - computers are bad</title>
-      <link>https://computer.rip/2026-12-01-advent-1.html</link>
-      <description>&lt;p&gt;Here is a concept, or at least an idea: an advent calendar of places. These will
-be short, minimally researched, and I will probably miss at least one day and
-catch up the next one. But I think it will be fun, and perhaps compensate for
-the limited time I have to write full articles around the holidays. Out of
-respect for everyone's inboxes, I will not email these out each day - instead,
-I will email out a digest once or twice. And without further ado...&lt;/p&gt;
-&lt;p&gt;There are two ways to drive into the town of Los Alamos, Main Hill Road and what
-is commonly called the truck route. Main Hill Road has a charismatic historic
-guard tower, which postdates the famous Los Alamos Project gatehouse by a couple
-of decades but is &lt;em&gt;genuinely&lt;/em&gt; historic, unlike the reproduction of the better
-known structure across the road from it. The truck route is of similar, later
-vintage.&lt;/p&gt;
-&lt;p&gt;One of the reasons that Los Alamos was well suited for a secret government
-laboratory is that it is genuinely hard to get to. The town sits on a series of
-finger mesas, the &amp;quot;wrist&amp;quot; of the hand is a steep mountain and the fingers are
-surrounded by steep cliffs. Main Hill Road wasn't easy to put in, and it still
-isn't that easy to drive, with a couple of sharp turns around projections in the
-mesa it hugs. Now, I thought that it would be trivially easy to tell you when
-the truck route was put in to alleviate the problems with Main Hill Road, but
-that turns out to be a harder question to answer than I expected. LANL's
-environmental division has a nice report on historic transportation routes in
-the area, and from its references to the truck route—more formally, East Jemez
-Road—I can infer that it was not present until after the Second World War. The
-authors of the report seem a little confused at the lack of more obvious
-documentation of when the current, paved road was put in. I think it's probably
-from the '50s, based on a visual assessment (ocular patdown; vibe scan) of the
-old guard shack at its base.&lt;/p&gt;
-&lt;p&gt;Near the top of that road, on a mesa projecting from the lab's core TA-3, there
-is a mobile home park. Now called Elk Ridge, it's strangely far away from any
-other residential area in the town. It's basically surrounded by the laboratory
-on all sides, and I think it's fair to say that it's the only residential area
-south of the Omega bridge, which generally separates laboratory from modern
-town.&lt;/p&gt;
-&lt;p&gt;It's also a place that a mobile home park probably shouldn't be. I often run
-into mentions of Elk Ridge because of it's close proximity to the lab. In
-environmental reports related to lab activities, whether impact assessments of
-planned activity or investigations of past accidents, Elk Ridge and its former
-name Royal Crest make frequent appearances. Sometimes it represents the only
-residential community within the study area, sometimes it's just mentioned as
-being the closest. A trivial search doesn't turn up why it's there, or when it
-was built.&lt;/p&gt;
-&lt;p&gt;Royal Crest Trailer Park opened to residents around September 15th of 1960, with
-Jerry Geiger taking the rental applications. Earlier that year, the AEC, as part
-of one of its more unusual Los Alamos housing schemes, had let a contract for a
-private company to develop a trailer park on an unsued section of AEC land. It's
-a bit odd, but you have to remember that this was a very strange time in Los
-Alamos, as I wrote about in my series &lt;a href="https://computer.rip/2023-04-27-los-alamos---compound-to-county-pt-I.html"&gt;compound to county&lt;/a&gt;. There was a significant
-shortage of housing for the lab's growing staff, but the AEC was already unhappy
-abut its role as accidental landlord to the &amp;quot;Atomic Communities.&amp;quot; It was not
-inclined to do more government-funded construction, but the fact that Los Alamos
-was still virtually all government propert without ready plans for disposal
-ruled out privately-built housing.&lt;/p&gt;
-&lt;p&gt;The AEC experimented with various compromise points, and Royal Crest ended up
-bundling together two of them. On the east end of Los Alamos mesa, there is a
-small project called DP Mesa. Back in the 1950s, the AEC had built a trailer
-park on DP Mesa and then let out a contract for a property management company to
-operate it. It seems like that situation proved unsatisfactory, because the AEC
-took a second shot at it with a different setup. This time, AEC leased the land
-to Royal Crest and left them to do everything else. That was a lot less work for
-the AEC, and they took the opportunity to solve two problems at once: as part
-of the contract deal for the land lease, the bidders would also take over the
-DP Mesa trailer park, at least for the interim.&lt;/p&gt;
-&lt;p&gt;The winner was a Las Vegas based company called Royal Crest, Inc. There's a
-neighborhood in Las Vegas called Royal Crest, and therefore several apartment
-and condo buildings with variations on that name, but I don't know if there's
-any relation. E. A. Collins was the president of Royal Crest, and I would infer
-that Jerry Geiger worked for them. The deal was $26 per acre per month for about
-20 acres, which would fit 125 spaces. The article announcing the new park
-emphasized that the trailers would be &amp;quot;modern trailrs with built-in bath
-facilities,&amp;quot; drawing a distinction to the spartan Army-era trailers that were
-still kicking around the town.&lt;/p&gt;
-&lt;p&gt;There were apparently high points and low points in the relationship. In 1962,
-under the era's &amp;quot;master plan&amp;quot; to transition the town to private property, DP
-mesa had been selected for private sale. That meant removing the trailer park,
-so in 1963 the AEC reached a deal with Royal Crest: the DP Mesa trailer park
-would be razed, and Royal Crest proper expanded by adding the former &amp;quot;Civil
-Defense Fire Brigade&amp;quot; building and yard on to the trailer park—about four acres.&lt;/p&gt;
-&lt;p&gt;In 1965, the Albuquerque Journal reported on an unusual form of landlord-tenant
-dispute. Royal Crest residents, frustrated with the company's management of the
-trailer park, took their concerns to the AEC. The AEC investigated and
-apparently determined that there were indeed deficiencies, but their response
-illustrates the complexity of Los Alamos's transition: the AEC directed the Zia
-Company, the private company which held the contract to manage the town, to
-revise their contract with Royal Crest, who operated the trailer park, to
-require better maintenance.&lt;/p&gt;
-&lt;p&gt;After that, Royal Crest continued how trailer parks tend to... it's still there
-today, under the name Elk Ridge and the management of YES Communities. If the
-name &amp;quot;YES Communities&amp;quot; gave you a twitch, yeah, residents still have their
-complaints. A recent controversy is another bit of only-in-Los-Alamos arcana:
-the trailers used natural gas, which was obtained from the laboratory via a
-master meter that Los Alamos county used to bill the trailer park and reimburse
-the lab. The condition of those gas lines was deteriorating and the lab did not
-liek the arrangement, so a few years ago YES decided to drop natural gas
-entirely and switch to propane. This requires conversions for appliances, and
-YES seems to have done a slipshod job of communicating with residents and
-coordinating the changeover. Classic landlord stuff, atomic twist.&lt;/p&gt;</description>
-      <guid isPermaLink="false">be1b34fde338d3ccabeef52469762b08dd00f07706ee6c2429f9ba4b3c49e690</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Prius Air Conditioner Compressor Drives Cable Winch - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/30/prius-air-conditioner-compressor-drives-cable-winch/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/jeep-winch-main.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;In addition to its fuel efficiency and legendary reliability, the Toyota Prius has a number of things going for it that make it an extremely useful car to own. It can be easily converted into a capable generator that also functions as transportation, and makes a good stealth camping setup since its climate control can run off of the battery in some situations. But beyond keeping it in tact as a usable vehicle with special use cases, its various electrical parts are increasingly finding themselves in all kinds of unusual scenarios as well. [Jeremy] used &lt;a href="https://www.youtube.com/watch?v=r69pqb3GcJY" target="_blank"&gt;the electric compressor from one&amp;#8217;s air conditioning system to instead drive a winch on his electric Jeep conversion&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The winch that [Jeremy] got was by way of an online classified ad, by way of sitting outside unused on a trailer for a number of years. So there was a bit of renovation that needed to happen, which included tearing the entire mechanical system down and restoring it part-by-part. That doesn&amp;#8217;t solve the main problem with this winch, though, because it was originally set up to use a 12V motor. This isn&amp;#8217;t an issue on a standard vehicle with a large 12V battery, but his Jeep conversion has a small 12V battery that wouldn&amp;#8217;t drive the winch very well. Noticing that he has a large 400V battery also, he set about converting the winch to use that instead.&lt;/p&gt;
-&lt;p&gt;A compressor for a Prius is already designed to run on higher voltage, &lt;a href="https://hackaday.com/2026/02/20/electric-jeep-with-modified-prius-hardware/"&gt;plus the Prius electronics he&amp;#8217;s using already&lt;/a&gt; have a readily-accessible way to deliver power to it, so he mostly only needed a coupler for this motor to mate to the winch. A side effect of this modification is that much smaller cables are needed for the same amount of power delivered. The gearbox in the winch has around a 300:1 gear reduction so the compressor motor had more than enough torque to pull the Jeep around even with the brakes applied.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1431235"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">3b93705a0214a504ad692ea55f63cfa1a8f8a0f45d4dab177346b7af5c3f7005</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ship Tracking On The Commodore 128 - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="444" src="https://hackaday.com/wp-content/uploads/2026/11/CBM-AIS-feat.png?w=656" style="margin: 0 auto; margin-bottom: 15px;" width="656" /&gt;&lt;/div&gt;&lt;p&gt;Most of the world found out about AIS, the Automatic Identification System used in maritime operations back in 2021, when ship trackers got a flood of traffic from people caught up in the drama of the MV &lt;em&gt;Ever Given&lt;/em&gt;&amp;#8216;s Suez snafu. [Ioannis Anagnostopoulos] a.k.a [Greek Geek] had a more professional introduction to AIS, but also just enjoys tracking ships. He also likes his vintage Commodore 128 8-bit computer, so in a years-long labour of love he&amp;#8217;s&lt;a href="https://hackaday.io/project/207464-ais4cbm" target="_blank"&gt; created AIS4CBM,&lt;/a&gt; a full-featured ship tracking application for the vintage machine.&lt;/p&gt;
-&lt;p&gt;Alas, it doesn&amp;#8217;t quite run on a full-stock C128 &amp;#8212; the AIS protocol streams data at 38,400 bps, which isn&amp;#8217;t impossible for a 1980s serial port, but it is for the serial port on the C128. He started by using an Arduino to buffer the data feed and trickle information to the Commodore, but later moved to a SwiftLink/Turbo-232-style cartridge to allow for period-appropriate fast-serial reads. [Ioannis] taught himself 6502 assembly to parse the data stream rapidly enough, but the rest of AIS4CBM is in BASIC &amp;#8212; though not standard Commodore Basic. [Ioannis] is instead using BASIC 8, an extension by Walrus Soft that dates to the 1980s and should not be confused with DEC&amp;#8217;s earlier BASIC 8 for PDP-8s. BASIC 8 has some fast draw routines for the 128&amp;#8217;s video chip that can take advantage of up to 64kB of VDC memory. Getting up to 64kB of video memory was the upgrade that took [Ionnis]&amp;#8217;s C128 beyond a stock machine, since it wasn&amp;#8217;t a 128D. We&amp;#8217;re pretty sure the warranty was void by now anyway.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1431219"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;The extra VDC memory is key to let him draw a map with vessel positions on screen &amp;#8212; otherwise the 6502 is so busy parsing data AIS4CBM can only show an 80-column text interface with BASIC 8. That still gives position, course, and speed for vessels in the area of interest, sure, but there&amp;#8217;s something about a map that makes it much easier.&lt;/p&gt;
-&lt;p&gt;If you&amp;#8217;re into ships and no more than 8-bits, you can grab the code for yourself &lt;a href="https://gitlab.com/janagn/ais-cbm" target="_blank"&gt;over on GitLab&lt;/a&gt;. If you&amp;#8217;re near a coastline, you can get AIS data easily enough &lt;a href="https://hackaday.com/2013/05/06/tracking-ships-using-software-defined-radio-sdr/"&gt;via Software Defined Radio, as we learned years ago.&lt;/a&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">5bfa61a16686d664d981848242679554482b120f3c9186cff7bd987528bab0c7</guid>
-      <pubDate>Mon, 30 Nov 2026 19:30:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Robot Jellyfish Swims On Solar Power - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/I-Built-a-Robotic-Jellyfish-26-40-screenshot-1.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures &lt;a href="https://www.youtube.com/watch?v=35T9oz1o83g" target="_blank"&gt;with a rather stylish robotic build&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The build is based around the use of solar panels for energy. Of course, small solar panels that are submerged beneath the water and in a waterproof housing can&amp;#8217;t be counted on to produce a lot of energy. Certainly not enough to run any sizeable motor on a continuous basis. Thus, [Robert] set about building a circuit to accumulate charge from the panels in a capacitor bank. Every so often, when the charge builds up high enough, a microcontroller triggers the geared propulsion system to turn a cam that pushes out the silicone arms of the jellyfish, before they spring back down after reaching full extension, pushing water away to thrust the whole robot upwards.&lt;/p&gt;
-&lt;p&gt;[Robert]&amp;#8217;s video goes deep into the design and testing process, and does a great job of showing you how he built such a pleasing aquarium toy. We don&amp;#8217;t have a &amp;#8220;jellyfish hacks&amp;#8221; category just yet, &lt;a href="https://hackaday.com/2024/03/01/the-six-million-dollar-jellyfish/"&gt;but maybe we should&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1430483"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">8667272f7eea1bc2322e50c590b93b1ffc2dd517e862065f81e1177897b330a1</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who Resurrected the Electric Car? - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/28/who-resurrected-the-electric-car/</link>
-      <description>&lt;div&gt;&lt;img alt="A dark green two door coupe sits in the center of an auto garage with its hood open. Two men stand on either side of it while another sits inside testing the vehicle. A pair of shoes sit on the floor next to the door." class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/EV1-V212.jpeg?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;There are a few cars that serve as touchstones of the state-of-the-art, even if they weren&amp;#8217;t necessarily a commercial success. Some only survive as memories, but a &lt;a href="https://www.youtube.com/watch?v=gNlBC6k7Npc" target="_blank"&gt;restored EV1&lt;/a&gt; has just shown that this electric car couldn&amp;#8217;t be killed.&lt;/p&gt;
-&lt;p&gt;A full body off-vehicle restoration is quite a project, and setting a one year turn around for such a task is aggressive. The restoration of V212 turns it up to 11 since only a handful of examples are even still in existence, and this is the only one in private hands. Thankfully, GM lent a hand with parts and technical knowledge in an about face from the company&amp;#8217;s position when it took all EV1s off the road at the end of their leases. Most were crushed, although a few were sent to museums, universities, or storage at GM.&lt;/p&gt;
-&lt;p&gt;This final installment in the restoration of the vehicle, covers the final days before the 30th Anniversary of the first EV1 rolling off the production line. The crew from [The Questionable Garage] race against the clock to get the vehicle running again after having the magic smoke release from some of the power electronics boards. Most of us can relate to having to trace down mysterious electrical gremlins on a project, and we&amp;#8217;re glad that they were eventually successful in getting this icon moving again under its own power.&lt;/p&gt;
-&lt;p&gt;We previously covered the teardown of V212 when it &lt;a href="https://hackaday.com/2025/12/04/raising-a-gm-ev1-from-the-dead/"&gt;first arrived at the garage&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1430492"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">c12274b060af08328aad90b804317300321b51a0b4ed56400a31b078cba0e95c</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Repurposing Lava Lamps To Cook Dinner - Hack a Day</title>
-      <link>https://hackaday.com/2026/11/27/repurposing-lava-lamps-to-cook-dinner/</link>
-      <description>&lt;div&gt;&lt;img alt="" class="attachment-large size-large wp-post-image" height="450" src="https://hackaday.com/wp-content/uploads/2026/11/Can-I-cook-Thanksgiving-dinner-with-lava-lamps_-9-10-screenshot.png?w=800" style="margin: 0 auto; margin-bottom: 15px;" width="800" /&gt;&lt;/div&gt;&lt;p&gt;Should you cook anything with a lava lamp? Probably not. &lt;em&gt;Can &lt;/em&gt;you? Well, &lt;a href="https://www.youtube.com/watch?v=1Jhklia1JwI" target="_blank"&gt;[Nate Scovill] seemed to think he could, and he set out to demonstrate just that.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;From the factory, lava lamps ship containing a bunch of wax sitting in chemically-treated water. Heat from a bulb in the base melts the wax, and causes blobs of it to float up and down the water column as the relative density of the wax and the fluid changes. None of this is conducive to cooking.&lt;/p&gt;
-&lt;p&gt;[Nate] decided he&amp;#8217;d figure out how to use this unlikely apparatus to cook turkey, buttermilk squash, mash potato, apple cider, pumpkin pie—that is, a full Thanksgiving dinner. Or, more accurately, he decided to build lava lamps full of food instead of wax. He used lava lamp bases with sealed jars on top. The lava lamp bulbs heated the jars and their contents, cooking them, with aluminium foil used as insulation to ensure the jars got up to safe cooking temperatures.&lt;/p&gt;
-&lt;p&gt;Ultimately, the hack was vaguely successful. The light bulbs produced heat which cooked the various foods, with the squash and mashed potatoes being particularly edible. However, the rig that [Nate] built didn&amp;#8217;t exactly look or operate like a lava lamp—there were no gloopy blobs of potato floating up and down in the jars to pleasant visual effect.&lt;/p&gt;
-&lt;p&gt;We wouldn&amp;#8217;t recommend cooking with lamps as it&amp;#8217;s just tiresome compared to using a &lt;a href="https://hackaday.com/2025/02/27/how-do-air-fryers-work/"&gt;proper oven or air fryer. &lt;/a&gt;But you know, sometimes it&amp;#8217;s fun to try something weird for the bit. Video after the break.&lt;/p&gt;
-&lt;p&gt;&lt;span id="more-1430480"&gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">fccc198899a01944746e501160d4b1db811ef770aa50dd240dffab91415a9109</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
