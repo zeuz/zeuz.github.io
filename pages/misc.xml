@@ -5,7 +5,68 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Misc category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 14:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:00:33 +0000</lastBuildDate>
+    <item>
+      <title>Some collisions - And now it's all this</title>
+      <link>https://leancrew.com/all-this/2027/01/some-collisions/</link>
+      <description>&lt;p&gt;Last night I read &lt;a href="https://rjallain.medium.com/modeling-inelastic-collisions-in-python-from-carts-to-rotating-sticks-86a01499bcb3?sk=d4eb5e8784b28a4633068f187e195080"&gt;this article&lt;/a&gt; by Rhett Allain on inelastic collisions and felt it needed some commentary. I don’t like to start off the year being disagreeable, so let’s just say I believe Prof. Allain could have explained his results better in some parts of the article and maybe should have taken a different approach in getting his results in other parts.&lt;sup id="fnref:medium"&gt;&lt;a href="#fn:medium" rel="footnote"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;His topic is inelastic collisions, something you usually run into&lt;sup id="fnref:ha"&gt;&lt;a href="#fn:ha" rel="footnote"&gt;2&lt;/a&gt;&lt;/sup&gt; in an elementary mechanics class as part of your study of momentum and, potentially,&lt;sup id="fnref:ha2"&gt;&lt;a href="#fn:ha2" rel="footnote"&gt;3&lt;/a&gt;&lt;/sup&gt; work and energy. He starts off with an experiment involving these two instrumented carts running along a level track:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Allain carts" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Allain%20carts.jpg" title="Allain carts" width="100%" /&gt;&lt;/p&gt;
+&lt;p&gt;The carts, &lt;a href="https://www.vernier.com/product/go-direct-sensor-cart/"&gt;Go Direct Sensor Carts&lt;/a&gt; by Vernier Science Education, each have a bumper with a force gauge and an encoder wheel that tracks position. Allain has put a glob of clay on one of the bumpers so the carts stick together when they collide. He sends the yellow one down the track to hit the initially stationary green one&lt;sup id="fnref:color"&gt;&lt;a href="#fn:color" rel="footnote"&gt;4&lt;/a&gt;&lt;/sup&gt; and they roll off together.&lt;/p&gt;
+&lt;p&gt;If you saw this problem in a textbook, it would be accompanied by a diagram something like this:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Cart diagram" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Cart%20diagram.png" title="Cart diagram" width="100%" /&gt;&lt;/p&gt;
+&lt;p&gt;The masses of the two carts are known, and their velocities are monitored by the encoder wheels and a clock (which may be in the carts or, more likely I suspect, in the data acquisition system). Here’s the plot of velocity vs. time for the two carts:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Velocity-time plots for experiment" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Velocity-time%20plots%20for%20experiment.jpg" title="Velocity-time plots for experiment" width="100%" /&gt;&lt;/p&gt;
+&lt;p&gt;We see that the speed of the yellow cart ramps up as Allain pushes it, then levels off before impact. After impact, the two carts have a common speed that slowly decays as friction in the wheels comes into play. Allain doesn’t tell us the duration of the impact, but it looks to be around 0.15 s, starting just before 1.6 s and ending at about 1.75 s. This is, I would say, kind of a long impact time, suggesting the clay is pretty squishy.&lt;/p&gt;
+&lt;p&gt;The force-time plot looks like this:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Force-time plots for experiment" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Force-time%20plots%20for%20experiment.jpg" title="Force-time plots for experiment" width="100%" /&gt;&lt;/p&gt;
+&lt;p&gt;The two force pulses look about the same, which is appropriate, but I wish Allain had explained why they both start after 1.6 s and why the green pulse starts a bit before the yellow one. Some of this might be explained by wave propagation through the soft clay and some might be explained by low resolution in the clock, but Allain doesn’t give any reason for these discrepancies.&lt;/p&gt;
+&lt;p&gt;We learn in our physics classes that momentum should be conserved through an impact, and Allain’s calculations of the total momentum of both carts show that it is, at least to within reasonable experimental error. I was surprised to see that even though he showed us the force-time plots, he didn’t integrate under them to calculate the &lt;a href="https://en.wikipedia.org/wiki/Impulse_%28physics%29"&gt;&lt;em&gt;impulse&lt;/em&gt;&lt;/a&gt; acting on each cart. The yellow impulse should be very close to the change in momentum of the yellow cart and the same should be true for the green cart. This was a missed opportunity, given the data he had right in front of him.&lt;/p&gt;
+&lt;p&gt;One of the key points you learn when studying inelastic collisions is that kinetic energy is &lt;em&gt;not&lt;/em&gt; conserved through the impact. Allain shows that first by doing a simple calculation using the carts’ masses and their pre- and post-collision velocities. He then tries to check on this by generating the force-position plots for the two carts,&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Force-position plots for experiment" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Force-position%20plots%20for%20experiment.jpg" title="Force-position plots for experiment" width="100%" /&gt;&lt;/p&gt;
+&lt;p&gt;and integrating them to calculate the work done during the impact. This doesn’t go so well: the lost energy based on velocities is 0.032 J, while the lost energy based on the work of the forces is 0.056 J—quite a difference, especially since the kinetic energy before the collision is only 0.106 J.&lt;/p&gt;
+&lt;p&gt;So what happened? Allain suggests the difference isn’t so bad (I disagree) and that maybe the data acquisition rate isn’t high enough to capture all the information needed to do an accurate calculation. While the latter may be true, I think there’s another culprit.&lt;/p&gt;
+&lt;p&gt;Look at the green force-position diagram. It says the peak force on the green cart is only 1.2 N, even though we know from the force-velocity diagram that the peak force is more like 3 N. What happened to the rest of the force? Well, the force on the green cart should start at zero and increase in the early portion of the impact. Here it starts at 1.2 N and goes down from there. If the ramp-up portion of the green pulse isn’t included in the work integral, no wonder the positive work done on the green cart isn’t as large as it should be. The real explanation for the difference between the two energy loss calculations is most likely due to this missing part of the green pulse.&lt;/p&gt;
+&lt;p&gt;OK, let’s move onto the modeling and analysis portion of the article. Allain starts by treating the clay blob between the carts as a linearly elastic spring. This is obviously not going to work, because a Hookean spring conserves mechanical energy, but it’s pretty clear from the get-go that Allain doesn’t intend this model to be his final word on the subject. He soon adds another force component between the two carts, which he says is “a type of drag force that is proportional to the relative velocity between the two [carts].” I would call this a &lt;a href="https://en.wikipedia.org/wiki/Dashpot"&gt;dashpot&lt;/a&gt; or damper, the kind of device commonly seen in the analysis of damped vibrations.&lt;/p&gt;
+&lt;p&gt;Allain is modeling the clay as a viscoelastic material. There are several types of these models. When there’s just a single spring and a single dashpot, they can be put in parallel (as Allain is doing) or in series:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Malvern simple viscoelastic models" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Malvern%20simple%20viscoelastic%20models.jpg" title="Malvern simple viscoelastic models" width="90%" /&gt;&lt;/p&gt;
+&lt;p&gt;(This images and the following two are from Malvern’s &lt;a href="https://lccn.loc.gov/69013712"&gt;&lt;em&gt;Introduction to the Mechanics of a Continuous Medium&lt;/em&gt;&lt;/a&gt;.)&lt;/p&gt;
+&lt;p&gt;More complex viscoelastic behavior can be built up from more springs and dashpots:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Malvern complex viscoelastic models" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Malvern%20complex%20viscoelastic%20models.jpg" title="Malvern complex viscoelastic models" width="90%" /&gt;&lt;/p&gt;
+&lt;p&gt;There are also elastic-viscoplastic models, which throw sliders in with the springs and dashpots:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Malvern elastic viscoplastic models" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Malvern%20elastic%20viscoplastic%20models.jpg" title="Malvern elastic viscoplastic models" width="90%" /&gt;&lt;/p&gt;
+&lt;p&gt;The biggest problem with using any of these models in your analysis is coming up with the appropriate parameters for each spring, dashpot and slider. Allain gets around this very significant problem by hiding the parameters in his Python code and never discussing his choices in the text of the article (or the non-existent comments in his code).&lt;/p&gt;
+&lt;p&gt;When I followed &lt;a href="https://trinket.gopicup.org/glowscript/114f7990fbdb"&gt;Allain’s link&lt;/a&gt; to the code for the viscoelastic model, the values for &lt;code&gt;k&lt;/code&gt; and &lt;code&gt;c&lt;/code&gt; were 100 and 10, respectively, but the two carts (which are set up as balls) were slightly offset, corresponding to the oblique impact he analyzes later in the article. When I adjusted the initial position of the yellow ball to align it with the green one, I got a force-velocity plot very much like what he shows in the article:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Force-position plots for analysis" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Force-position%20plots%20for%20analysis.jpg" title="Force-position plots for analysis" width="80%" /&gt;&lt;/p&gt;
+&lt;p&gt;And here’s the velocity-time plot for that analysis:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Velocity-time plots for analysis" class="ss" src="https://leancrew.com/all-this/images2027/20270101-Velocity-time%20plots%20for%20analysis.jpg" title="Velocity-time plots for analysis" width="80%" /&gt;&lt;/p&gt;
+&lt;p&gt;Allain’s comments on this plot are&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This gives a final velocity of 0.369 meters per second (fairly close to the 0.361 m/s in the actual experiment). Oh, notice that during the collision, the green car speeds up and then slows down because of that drag force? I like that.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;He shouldn’t like it. In a properly modeled inelastic collision, the green cart’s speed will not oscillate, and it won’t ever be greater than the yellow cart’s speed. The key feature of an inelastic collision—the thing that makes it an inelastic collision—is that the two carts move together as one after the impact.&lt;/p&gt;
+&lt;p&gt;Am I being unfair here? Probably. And I said I didn’t want to start off the year being negative, so let’s smooth things over a bit.&lt;/p&gt;
+&lt;p&gt;Modeling the real world can be hard, and I certainly don’t know the best parameters (or even the best constitutive model) to use for the clay. And Allain’s audience isn’t me, it’s people who are interested in mechanics but don’t have a lot of experience in it. For those people, the article shows how to think about momentum and energy and the simple formulas you can use to investigate problems like this. Still, I wish he had put more effort into finding and diagnosing the discrepancies. That sort of error analysis is valuable to new students.&lt;/p&gt;
+&lt;div class="footnotes"&gt;
+&lt;hr /&gt;
+&lt;ol&gt;
+&lt;li id="fn:medium"&gt;
+&lt;p&gt;Prof. Allain’s posts on Medium are usually free to nonsubscribers for a short time after publication. I’m sorry if you’re seeing this after the free window has closed. &lt;a href="#fnref:medium" rev="footnote"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:ha"&gt;
+&lt;p&gt;I slay me. &lt;a href="#fnref:ha" rev="footnote"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:ha2"&gt;
+&lt;p&gt;I still slay me. &lt;a href="#fnref:ha2" rev="footnote"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:color"&gt;
+&lt;p&gt;The “green” car is somewhere between blue and green, and if I were forced to choose a ROYGBIV color name for it, I’d choose blue, but Vernier and Allain call it green, so I will too. &lt;a href="#fnref:color" rev="footnote"&gt;↩&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">c60211b1af349a9d5076711077601037253f1adfc02531dc23abfa7d7b5eac90</guid>
+      <pubDate>Sat, 02 Jan 2027 02:38:53 +0000</pubDate>
+    </item>
     <item>
       <title>Full Control - xkcd.com</title>
       <link>https://xkcd.com/3344/</link>

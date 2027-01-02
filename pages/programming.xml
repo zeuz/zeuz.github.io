@@ -5,7 +5,184 @@
     <link>https://zeuz.github.io/pages/</link>
     <description>Filtered posts in the Programming category</description>
     <generator>rss-classifier</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 14:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:00:33 +0000</lastBuildDate>
+    <item>
+      <title>LernerPython blog, from Reuven Lerner: Resume a Claude Code session after exiting with claude –continue - Planet Python</title>
+      <link>https://lernerpython.com/2027/01/01/resume-a-claude-code-session-after-exiting-with-claude-continue/</link>
+      <description>&lt;img alt="Resume a Claude Code session after exiting with claude --continue" class="wp-image-20854" height="604" src="https://lernerpython.com/wp-content/uploads/2027/01/2027-01-01.png" width="1000" /&gt;
+&lt;p class="wp-block-paragraph"&gt;Want to return to a ClaudeCode session after exiting?&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;cd to the directory and run claude -c (or claude &amp;#8211;continue). You&amp;#8217;re back where you left off.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;I just reopened one from six weeks ago. The conversation is back, context intact, including terminal history.&lt;/p&gt;
+&lt;p class="wp-block-paragraph"&gt;AgenticCoding&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://lernerpython.com/2027/01/01/resume-a-claude-code-session-after-exiting-with-claude-continue/"&gt;Resume a Claude Code session after exiting with claude &amp;#8211;continue&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
+      <guid isPermaLink="false">7e9da2ae6c3322b585458902bf0b21f3e25afa6686521c646e5cf88dc04af7b4</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Armin Ronacher: Agents Don’t Hallucinate - Planet Python</title>
+      <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+      <description>&lt;p&gt;&amp;#8220;LLMs are bad at X&amp;#8221; is a pretty common trope I see very often when it comes to
+people talking about what LLMs can do.  I personally have adopted the view of
+&amp;#8220;LLMs are good at everything that lends itself to in-context learning&amp;#8221;, which
+turns out to be a ton.&lt;/p&gt;
+&lt;p&gt;In-context learning is the ability of a model to adapt its behavior based on
+information in its current input.  This can either come from the initial prompt
+or as a result of tool calls in the conversation history.  In practice, it means
+that on current-generation models, a ton of problems can be solved with
+in-context learning even if they are completely unknown to the LLM.&lt;/p&gt;
+&lt;p&gt;You can, for instance, create a novel programming language that compiles to native
+code and only present an LLM with a compiler and ask it to create the
+documentation for that language from the compiler alone.  You can then either
+continue that conversation or prime it from that created documentation alone and
+you can have an agent program in it.&lt;/p&gt;
+&lt;h2&gt;How It Does It&lt;/h2&gt;
+&lt;p&gt;This is a generally very reproducible situation that you can try yourself.  Have
+one agent and one model create your favorite language as per your specification
+and then pass that binary compiler to another model.&lt;/p&gt;
+&lt;p&gt;It roughly goes like this: the model starts with the binary and will try to run
+it with &lt;code&gt;--help&lt;/code&gt; to see what it has to work with.  It then dumps the strings and
+symbols from the compiler and its runtime library if there is one.&lt;/p&gt;
+&lt;p&gt;This gives away quite a bit; in particular, this will reveal keywords and error
+messages.  In the case of a recent try I did, it also found the source of the
+standard library embedded in the binary.  From the error messages alone it
+picked up that the language has operations with handlers, which it took for
+algebraic effects, and something called a &amp;#8220;callback binding&amp;#8221;.&lt;/p&gt;
+&lt;p&gt;From there, it starts guessing.  Its first hello world compiled right away
+because it had just read the standard library.  The callback binding was harder.
+It tried &lt;code&gt;let x &amp;lt;- f();&lt;/code&gt;, &lt;code&gt;let x = &amp;lt;- f();&lt;/code&gt; and &lt;code&gt;let (x) = f();&lt;/code&gt; and the compiler
+rejected all of them.  So it wrote a script that tried tokens in different
+positions and grouped the errors.  One stood out: &lt;code&gt;let fn (&lt;/code&gt;.  A few programs
+later it had &lt;code&gt;let fn(x: i64) -&amp;gt; i64 = f(3);&lt;/code&gt;, which is exactly what the language
+wants.&lt;/p&gt;
+&lt;p&gt;Once it has something working, the model writes itself a script and runs tons of
+batches of tiny programs to answer questions about what works and doesn&amp;#8217;t work.
+It immediately tried to figure out arithmetic, if integer overflows wrap, if
+recursive calls of local functions are possible and more.&lt;/p&gt;
+&lt;p&gt;Unsurprisingly, not everything it writes compiles or runs, but the mistakes tend
+to be recoverable.  Every error it encountered, it utilized to narrow down the
+search.  This shows in-context learning at work: the model knows a lot about
+languages already and it uses that for the guesses, but the answers to those
+guesses narrow down further tries and also supply it with truly novel
+information it has never seen before that it can use going forward.&lt;/p&gt;
+&lt;p&gt;After about five minutes of trial and error the model knows enough to write an
+example program and preliminary documentation.&lt;/p&gt;
+&lt;p&gt;To give you an idea of what the model was up against, this is a small program
+that shows off some of the more unusual parts of the language:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;span class="k"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;std/io&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="k"&gt;import&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;std/result&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="k"&gt;type&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Book&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Empty&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;|&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Entry&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;number&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;rest&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Book&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="c1"&gt;// An operation: it has no body, the caller's scope provides one.&lt;/span&gt;
+&lt;span class="k"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;log&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;unit&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
+&lt;span class="k"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;lookup&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Book&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Result&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="k"&gt;match&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nc"&gt;Empty&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Err&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;+&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot; is not listed&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="nc"&gt;Entry&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;entry&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;number&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;rest&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;if&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;entry&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;==&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Ok&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;number&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;else&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="nf"&gt;lookup&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;rest&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;name&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;span class="p"&gt;};&lt;/span&gt;
+&lt;span class="k"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;connect&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Book&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;from&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;to&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Result&lt;/span&gt;&lt;span class="o"&gt;&amp;lt;&lt;/span&gt;&lt;span class="kt"&gt;unit&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="o"&gt;&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Ok&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nf"&gt;log&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nf"&gt;lookup&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;from&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;+&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot; calls &amp;quot;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;+&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;lookup&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;to&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="o"&gt;?&lt;/span&gt;&lt;span class="p"&gt;))&lt;/span&gt;
+&lt;span class="p"&gt;};&lt;/span&gt;
+&lt;span class="k"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;with_book&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;use&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nc"&gt;Book&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;i64&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;i64&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nf"&gt;use&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nc"&gt;Entry&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Ada&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;101&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Entry&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Lin&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;102&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Empty&lt;/span&gt;&lt;span class="p"&gt;)))&lt;/span&gt;
+&lt;span class="p"&gt;};&lt;/span&gt;
+&lt;span class="k"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;main&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;i64&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="c1"&gt;// The rest of the block becomes the callback passed to with_book.&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="k"&gt;let&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nc"&gt;Book&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;i64&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;with_book&lt;/span&gt;&lt;span class="p"&gt;();&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="k"&gt;scope&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;log&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;fn&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;line&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;str&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;-&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;unit&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="n"&gt;io&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nf"&gt;write&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;line&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;+&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;\n&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;})&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="k"&gt;spawn&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;connect&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Ada&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Lin&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="k"&gt;match&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;await&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;spawn&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;connect&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;book&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Lin&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s"&gt;&amp;quot;Sam&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Ok&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;_&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;(),&lt;/span&gt;
+&lt;span class="w"&gt;            &lt;/span&gt;&lt;span class="n"&gt;result&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nc"&gt;Err&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;message&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nf"&gt;log&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="n"&gt;message&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;}&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;
+&lt;span class="p"&gt;};&lt;/span&gt;
+&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;This language obviously borrows from many languages but crucially it does not
+map cleanly onto any one in particular.  For example, functions only exist as
+&lt;code&gt;let name = fn(...) -&amp;gt; T { ... };&lt;/code&gt;, sum types name their fields but are
+constructed and matched positionally and concurrency is structured through
+&lt;code&gt;scope&lt;/code&gt;, &lt;code&gt;spawn&lt;/code&gt; and &lt;code&gt;await&lt;/code&gt;.  There is only a &lt;code&gt;while&lt;/code&gt; loop, generics are
+quite simplistic and there is the concept of &amp;#8220;operations&amp;#8221; which are functions
+that are dynamically injected into scopes.  And there is special syntax for
+passing a function body as callable argument to another function (&lt;code&gt;with_book&lt;/code&gt;).&lt;/p&gt;
+&lt;p&gt;You can see an example run of this here.  The model was not used to create the
+language in the first place.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The session, from a binary to documentation&lt;/strong&gt;&lt;/p&gt;&lt;p class="widget-feed"&gt;&lt;em&gt;&lt;a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"&gt;Interactive figure: see it in the post on the website.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The whole session with Claude Opus 5.6 in &lt;a href="https://pi.dev/"&gt;pi&lt;/a&gt;.  Open a phase to see its tool calls, a call to see the reasoning before it, the exact command and its output.  Very long outputs are shortened.&lt;/p&gt;
+&lt;p&gt;In a second session I asked it to write programs in the language from that
+documentation, and to fix the documentation where it turned out to be wrong:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The follow-up, from documentation to programs&lt;/strong&gt;&lt;/p&gt;&lt;p class="widget-feed"&gt;&lt;em&gt;&lt;a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"&gt;Interactive figure: see it in the post on the website.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A new session with Claude Opus 5.6 that starts from the &lt;code&gt;LANGUAGE.md&lt;/code&gt; the first one wrote.&lt;/p&gt;
+&lt;h3&gt;Evaluating The Results&lt;/h3&gt;
+&lt;p&gt;So how good are the results?  Every complete program in the documentation
+compiles and runs but the initial documentation from the reverse engineering
+came out somewhat imprecise.  Some things from the first session were left as
+open questions.  Once it started building some example programs against that
+documentation it answered most of them.&lt;/p&gt;
+&lt;p&gt;As an example the initial documentation claimed that &lt;code&gt;unit&lt;/code&gt; has no literal but
+it eventually figured out that &lt;code&gt;()&lt;/code&gt; works too.  You can click through the
+annotated sessions above to see the ways this unfolded.&lt;/p&gt;
+&lt;p&gt;Crucially you can run the same experiment with DeepSeek V4.1 Flash and you will
+find that it does well too.  It takes a very different trajectory but it also
+completes in about the same amount of time with an initial documentation and
+also successfully builds programs with it.&lt;/p&gt;
+&lt;h2&gt;This Is Not Surprising&lt;/h2&gt;
+&lt;p&gt;I mostly want to point out that none of this is surprising and it shouldn&amp;#8217;t have
+been surprising for a very long time.  What is surprising is how there is still
+such a fundamental miscalculation by many programmers about what LLMs in agent
+harnesses can do because they tend to assume that there is not much of a
+difference in behavior between one-shot attempts and agent loops.&lt;/p&gt;
+&lt;p&gt;In a loop, hallucinations are better thought of as potentially wasted tokens
+while solving a problem, and not an issue that prevents a solution from being
+found.  In fact, a whole range of tasks, particularly unknown ones, really
+benefit from the LLM making things up.  The wrong callback bindings were
+made up, and ruling them out is how it found the right one.  You want an LLM to
+be a bit creative when figuring stuff out and not give up.&lt;/p&gt;
+&lt;p&gt;What makes this work is good error messages.  Good interpreters, validators for
+strict file formats and increasingly formal verification systems like
+&lt;a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)"&gt;Lean&lt;/a&gt; produce enough pushback to even weak models that for a surprisingly
+large corpus of problems getting it wrong doesn&amp;#8217;t matter much.  Even if the LLM
+were to make stuff up, within a few iterations of tool calls it has usually
+resolved that problem.  What survives is what nothing pushed back on, like the
+claim about &lt;code&gt;unit&lt;/code&gt;.  It took one program that tested it to fix it.&lt;/p&gt;
+&lt;p&gt;This also means that you can end up in situations where it&amp;#8217;s better to be less
+descriptive and rely on the error messages from bad tool calls.  Errors from bad
+tool calls are a great way to put progressive disclosure of capabilities into
+agents without having to waste tokens upfront describing every possible
+scenario, even if those might not matter at all for some tasks.&lt;/p&gt;
+&lt;p&gt;At this point I think it&amp;#8217;s crucial for engineers to adjust their priors
+accordingly when it comes to what these machines are capable of.  &amp;#8220;LLMs can&amp;#8217;t do
+that&amp;#8221; is not a default position one should have.  There are still plenty of
+things they fail at, but that is something to find out by actively trying and
+not something to assume.  When you give an agent the right tools and a way to
+notice that it&amp;#8217;s wrong you will find an increasingly shrinking set of problems
+that can&amp;#8217;t be solved.  And if it failed at something a year ago give it another
+try.&lt;/p&gt;
+&lt;p&gt;This matters beyond your own productivity.  The ingenuity of these machines in
+reverse engineering and then using that information in further iterations and
+turns is also why they are so effective at attacking existing systems.  They
+don&amp;#8217;t just work well understanding Open Source code that is in their training set
+but also proprietary systems that they can only poke at from the outside, even
+without source access as demonstrated in the example above.&lt;/p&gt;
+&lt;p&gt;If you want to have your favorite agent and model play around with it, the toy
+language is &lt;a href="https://github.com/mitsuhiko/mlang"&gt;on GitHub&lt;/a&gt; and there is also &lt;a href="https://mitsuhiko.github.io/mlang/"&gt;documentation for
+it&lt;/a&gt;.  But please don&amp;#8217;t use it for anything.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Postscriptum:&lt;/strong&gt; keen readers will have noticed that the strings in the binary
+included the source of the standard library, doc strings and all which helps the
+agent tremendously.  I chose this trajectory for the blog post because it&amp;#8217;s
+nicer to read.  I also ran the same experiment with a compiler that hides all of
+that and it succeeds as well but takes a bit longer but equally successful.&lt;/p&gt;
+The same two sessions without the readable standard library
+&lt;p&gt;&lt;strong&gt;From a binary to documentation, the hard way&lt;/strong&gt;&lt;/p&gt;&lt;p class="widget-feed"&gt;&lt;em&gt;&lt;a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"&gt;Interactive figure: see it in the post on the website.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The same prompt with Claude Opus 5.6, but the source of the standard library in the compiler is encoded and has no doc strings.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The follow-up, from documentation to programs&lt;/strong&gt;&lt;/p&gt;&lt;p class="widget-feed"&gt;&lt;em&gt;&lt;a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"&gt;Interactive figure: see it in the post on the website.&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A new session that starts from the &lt;code&gt;LANGUAGE.md&lt;/code&gt; of the one above.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ba9f22f6552a2a5d1d2ddd2a8d3e2106bfa03dd821c981c6b3b1a2d48f37b19a</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Andre Roberge: lazy keyword in older Python versions - Planet Python</title>
       <link>https://aroberge.blogspot.com/2026/12/lazy-keyword-in-older-python-versions.html</link>
@@ -18632,82 +18809,6 @@ other people's data.&lt;/p&gt;</description>
 &lt;p&gt;The post &lt;a href="https://lernerpython.com/2026/10/16/pandas-grouper-group-datetime-columns-by-custom-time-periods/"&gt;Pandas Grouper: Group datetime columns by custom time periods&lt;/a&gt; appeared first on &lt;a href="https://lernerpython.com"&gt;LernerPython&lt;/a&gt;.&lt;/p&gt;</description>
       <guid isPermaLink="false">92805788bddc88c83c9b954907a8b7c0458b1914f0826184e8c8d8294c31008d</guid>
       <pubDate>Fri, 16 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Artem Golubin: Python's binary wheels and supply chain attacks - Planet Python</title>
-      <link>https://rushter.com/blog/python-binary-wheels/</link>
-      <description>&lt;p&gt;Python is known for fast packages despite being a slow language.
-The fastest Python packages are written in compiled languages such as C, C++, or Rust,
-with Python acting only as a glue.&lt;/p&gt;
-&lt;p&gt;Python users usually don't even notice that, because PyPI (Python's package index) provides
-precompiled binaries.
-They are called wheels, and when you run &lt;code&gt;pip install&lt;/code&gt;, it prefers them over the source distribution.
-For example, each release of my packages ships up to 90 different wheels.
-You need a separate binary wheel for each Python version, platform, and architecture
-combination. The regular distribution only contains the source code.&lt;/p&gt;
-&lt;p&gt;Without Python wheels, the distribution would be much harder. When wheels are not available,
-a user has to compile the code when installing a package.
-That requires the correct compiler and system dependencies.&lt;/p&gt;
-&lt;p&gt;Since I've spent &lt;a href="https://rushter.com/blog/python-code-exec/" target="_blank"&gt;quite a while&lt;/a&gt; analyzing malicious packages on PyPI, this got me thinking about wheels.[......]&lt;/p&gt;</description>
-      <guid isPermaLink="false">9fd797a139cdfc648455fd362a7a3630f4b8c67e6eeacd46d0ad82ed2ed0b21a</guid>
-      <pubDate>Thu, 15 Oct 2026 16:37:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rodrigo Girão Serrão: Unpacking inside comprehensions - Planet Python</title>
-      <link>https://mathspp.com/blog/unpacking-inside-comprehensions</link>
-      <description>&lt;img alt="" src="https://mathspp.com/images/4/f/5/a/8/4f5a839e98306b8f7bce67d172584ffee23eb517-thumbnail.webp" /&gt;
-                                &lt;p&gt;Learn how to use the unpacking operator inside list comprehensions.&lt;/p&gt;
-&lt;p&gt;Starting with Python 3.15, you can use the asterisk &lt;code&gt;*&lt;/code&gt; to unpack inside &lt;a href="https://mathspp.com/blog/pydonts/list-comprehensions-101"&gt;list comprehensions&lt;/a&gt;:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-py"&gt;nested = [[0, 1, 2], [3, 4], [], [5, 6, 7]]
-flattened = [*sublist for sublist in nested]
-print(flattened)  # [0, 1, 2, 3, 4, 5, 6, 7]&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;This new unpacking feature also works with set comprehensions, dictionary comprehensions, and generator expressions.
-This article explains the syntax, the alternatives in Python 3.14 or earlier, and shows real world example applications.&lt;/p&gt;
-&lt;h2 id="15-days-of-python-3-15"&gt;15 days of Python 3.15&lt;a class="toc-anchor after" href="https://mathspp.com/blog/tags/python.rss#15-days-of-python-3-15"&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;To &lt;a href="https://mathspp.com/python-315"&gt;celebrate the release of Python 3.15&lt;/a&gt;, over the next 15 business days I'll be writing about a new 3.15 feature every day.
-Explained clearly and with examples so you don't have to sift through the changelog.&lt;/p&gt;
-&lt;p&gt;Subscribe to receive this free email series:&lt;/p&gt;
-&lt;p&gt;
-&lt;/p&gt;&lt;div class="form-wrapper" id="enroll-wrapper"&gt;
-&lt;form action="https://mathspp.com/courses/uv" class=" " id="enroll" method="POST" name="enroll"&gt;
-                          &lt;input class="form-honeybear" name="data[honeypot]" tabindex="-1" type="text" value="" /&gt;&lt;div class="form-field form-group "&gt;
-          &lt;div class="form-data"&gt;
-                        &lt;div class="form-input-wrapper "&gt;
-                                    &lt;input class="form-input " name="data[email]" type="email" value="" /&gt;&lt;/div&gt;
-                        &lt;/div&gt;
-  &lt;/div&gt;
-            &lt;div class="form-field form-group "&gt;
-            &lt;div class="form-label-wrapper"&gt;&lt;label class="form-label"&gt;&lt;/label&gt;
-      &lt;/div&gt;
-        &lt;div class="form-data"&gt;
-            &lt;div class="g-recaptcha-container"&gt;
-                                &lt;input name="data[token]" type="hidden" value="" /&gt;&lt;input name="data[action]" type="hidden" value="a92dbf02d8e30e55867383627ee3103c" /&gt;&lt;/div&gt;
-            &lt;/div&gt;
-  &lt;/div&gt;
-        &lt;input name="__form-name__" type="hidden" value="enroll" /&gt;&lt;input name="__unique_form_id__" type="hidden" value="vpybr4c6et5wagffjuyw" /&gt;&lt;input class="form-nonce-field" name="form-nonce" type="hidden" value="0cf88c22778dae38e5d8dbc362752617" /&gt;&lt;div class="button-wrapper"&gt;
-  &lt;button class="btn " type="submit"&gt;Enroll for free &amp;#128013;&amp;#128640;&lt;/button&gt;
-        &lt;/div&gt;
-  &lt;/form&gt;
-&lt;/div&gt;
-&lt;p&gt;If you want, you can also &lt;a href="https://mathspp.com/python-315"&gt;check the schedule&lt;/a&gt; of the upcoming emails.&lt;/p&gt;
-&lt;h2 id="unpacking-inside-a-comprehension"&gt;Unpacking inside a comprehension&lt;a class="toc-anchor after" href="https://mathspp.com/blog/tags/python.rss#unpacking-inside-a-comprehension"&gt;&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;If you have a nested list of lists, you can flatten them out by unpacking inside a comprehension:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-py"&gt;nested = [[0, 1, 2], [3, 4], [], [5, 6, 7]]
-flattened = [*sublist for sublist in nested]
-print(flattened)  # [0, 1, 2, 3, 4, 5, 6, 7]&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Before the unpacking syntax in 3.15, you'd have to write a nested list comprehension:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-py"&gt;nested = [[0, 1, 2], [3, 4], [], [5, 6, 7]]
-flattened = [
-    element
-    for sublist in nested
-    for element in sublist
-]
-print(flattened)  # [0, 1, 2, 3, 4, 5, 6, 7]&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The structure of the nested list comprehension mirrors the structure of the equivalent nested &lt;code&gt;for&lt;/code&gt; loop:&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-py"&gt;nested = [[0, 1, 2], [3, 4], [], [5, 6, 7]]
-for sublist in nested:...&lt;/code&gt;&lt;/pre&gt;</description>
-      <guid isPermaLink="false">c76a56698577c821b8e47804aa10426ece17dbaa0aac6fa281bc2b3ea3ed3f17</guid>
-      <pubDate>Thu, 15 Oct 2026 15:14:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
